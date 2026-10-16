@@ -103,17 +103,40 @@ def build(local):
     s = sub1(s, '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n',
              '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n' + sec + '\n')
     s = s.rstrip() + '\n' + rest.strip() + '\n'
-    s = sub1(s, '<title>Hub Planète Bordeaux</title>', '<title>Directions artistiques Planète Bordeaux</title>')
+    # Aperçu de lien (WhatsApp, iMessage, LinkedIn…). __ORIGIN__ est remplacé par server.js par l'adresse du site.
+    og = (
+        '<title>Directions artistiques Planète Bordeaux</title>\n'
+        '<meta name="description" content="Les pistes de design du nouveau site de Planète Bordeaux. Donnez votre avis sur chacune et partagez vos idées dans le carnet de l’équipe.">\n'
+        '<meta property="og:type" content="website">\n'
+        '<meta property="og:site_name" content="Planète Bordeaux × Triaina">\n'
+        '<meta property="og:locale" content="fr_FR">\n'
+        '<meta property="og:title" content="%s pistes pour Planète Bordeaux">\n'
+        '<meta property="og:description" content="Donnez votre avis sur chaque piste et partagez vos idées dans le carnet de l’équipe.">\n'
+        '<meta property="og:url" content="__ORIGIN__/">\n'
+        '<meta property="og:image" content="__ORIGIN__/og-image.jpg">\n'
+        '<meta property="og:image:secure_url" content="__ORIGIN__/og-image.jpg">\n'
+        '<meta property="og:image:type" content="image/jpeg">\n'
+        '<meta property="og:image:width" content="1200">\n'
+        '<meta property="og:image:height" content="630">\n'
+        '<meta property="og:image:alt" content="Aperçu de trois pistes de design pour le site de Planète Bordeaux">\n'
+        '<meta name="twitter:card" content="summary_large_image">\n'
+        '<meta name="twitter:image" content="__ORIGIN__/og-image.jpg">'
+    ) % NOMBRES.get(total, str(total))
+    s = sub1(s, '<title>Hub Planète Bordeaux</title>', og)
     assert '{{' not in s
     return s
 
 
 if __name__ == '__main__':
     loc = build(True)
+    # Titre, balises meta et feuilles de style de tête vont dans <head> (indispensable pour les aperçus de lien)
+    m = re.match(r'(?:\s*(?:<title>.*?</title>|<meta[^>]*>|<link[^>]*>))+', loc, re.S)
+    top, rest = (m.group(0), loc[m.end():]) if m else ('', loc)
+    top = re.sub(r'<meta charset="utf-8">|<meta name="viewport"[^>]*>', '', top)
     head = ('<!doctype html><html lang="fr"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"></head><body>\n')
+            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">' + top + '\n</head><body>\n')
     out = os.path.join(SP, '..', 'maquettes', 'index.html')
-    open(out, 'w', encoding='utf-8').write(head + loc + '\n</body></html>')
+    open(out, 'w', encoding='utf-8').write(head + rest + '\n</body></html>')
     print('maquettes/index.html', round(len(loc) / 1024), 'KB')
     if len(sys.argv) > 1:
         os.makedirs(sys.argv[1], exist_ok=True)

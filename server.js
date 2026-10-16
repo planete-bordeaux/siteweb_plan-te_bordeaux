@@ -93,14 +93,20 @@ function serveFile(req, res, urlPath) {
     if (err || !st.isFile()) return send(res, 404, 'Page introuvable', { 'Content-Type': 'text/plain; charset=utf-8' });
     const type = TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream';
     const headers = { 'Content-Type': type, 'Cache-Control': type.startsWith('text/html') ? 'no-cache' : 'public, max-age=3600', 'X-Robots-Tag': 'noindex, nofollow' };
+    const isHtml = type.startsWith('text/html');
     const gzip = /\bgzip\b/.test(req.headers['accept-encoding'] || '') && /^(text\/|application\/json|image\/svg)/.test(type);
-    if (!gzip) { res.writeHead(200, headers); return fs.createReadStream(file).pipe(res); }
-    const key = file + ':' + st.mtimeMs;
-    const done = (buf) => { res.writeHead(200, Object.assign(headers, { 'Content-Encoding': 'gzip', 'Vary': 'Accept-Encoding' })); res.end(buf); };
+    if (!gzip && !isHtml) { res.writeHead(200, headers); return fs.createReadStream(file).pipe(res); }
+    // Dans le HTML, __ORIGIN__ devient l'adresse du site : les aperçus de lien (WhatsApp…) exigent des URL absolues.
+    const origin = (String(req.headers['x-forwarded-proto'] || 'http').split(',')[0].trim()) + '://' + (req.headers['x-forwarded-host'] || req.headers.host || 'localhost');
+    const key = file + ':' + st.mtimeMs + ':' + (isHtml ? origin : '') + ':' + gzip;
+    const done = (buf) => { res.writeHead(200, Object.assign(headers, gzip ? { 'Content-Encoding': 'gzip', 'Vary': 'Accept-Encoding' } : {})); res.end(req.method === 'HEAD' ? undefined : buf); };
     if (gzCache.has(key)) return done(gzCache.get(key));
     fs.readFile(file, (e2, raw) => {
       if (e2) return send(res, 500, 'Erreur');
-      const buf = zlib.gzipSync(raw); gzCache.set(key, buf); done(buf);
+      const body = isHtml ? Buffer.from(raw.toString('utf8').split('__ORIGIN__').join(origin)) : raw;
+      const buf = gzip ? zlib.gzipSync(body) : body;
+      if (gzCache.size > 200) gzCache.clear();
+      gzCache.set(key, buf); done(buf);
     });
   });
 }
