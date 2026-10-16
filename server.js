@@ -95,11 +95,15 @@ function serveFile(req, res, urlPath) {
     const headers = { 'Content-Type': type, 'Cache-Control': type.startsWith('text/html') ? 'no-cache' : 'public, max-age=3600', 'X-Robots-Tag': 'noindex, nofollow' };
     const isHtml = type.startsWith('text/html');
     const gzip = /\bgzip\b/.test(req.headers['accept-encoding'] || '') && /^(text\/|application\/json|image\/svg)/.test(type);
-    if (!gzip && !isHtml) { res.writeHead(200, headers); return fs.createReadStream(file).pipe(res); }
+    if (!gzip && !isHtml) {
+      res.writeHead(200, Object.assign(headers, { 'Content-Length': st.size }));
+      if (req.method === 'HEAD') return res.end();
+      return fs.createReadStream(file).pipe(res);
+    }
     // Dans le HTML, __ORIGIN__ devient l'adresse du site : les aperçus de lien (WhatsApp…) exigent des URL absolues.
     const origin = (String(req.headers['x-forwarded-proto'] || 'http').split(',')[0].trim()) + '://' + (req.headers['x-forwarded-host'] || req.headers.host || 'localhost');
     const key = file + ':' + st.mtimeMs + ':' + (isHtml ? origin : '') + ':' + gzip;
-    const done = (buf) => { res.writeHead(200, Object.assign(headers, gzip ? { 'Content-Encoding': 'gzip', 'Vary': 'Accept-Encoding' } : {})); res.end(req.method === 'HEAD' ? undefined : buf); };
+    const done = (buf) => { res.writeHead(200, Object.assign(headers, { 'Content-Length': buf.length }, gzip ? { 'Content-Encoding': 'gzip', 'Vary': 'Accept-Encoding' } : {})); res.end(req.method === 'HEAD' ? undefined : buf); };
     if (gzCache.has(key)) return done(gzCache.get(key));
     fs.readFile(file, (e2, raw) => {
       if (e2) return send(res, 500, 'Erreur');
