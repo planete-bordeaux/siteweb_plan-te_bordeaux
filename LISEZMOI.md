@@ -19,7 +19,3 @@ Version en ligne à partager au client (privée, partage depuis le menu Partager
   - Pour que Cécile et Annabelle enregistrent leurs avis dans le hub, les inviter par e-mail avec le rôle Éditeur, sans lien public. Avec un autre accès, leurs choix restent sur leur appareil et le bouton « Copier le récapitulatif » permet de les envoyer sur WhatsApp.
 
 Anciennes versions en ligne (20 pistes, non mises à jour) : hub https://claude.ai/artifact/W8UbygytkrYJVAK7CReXpD · synthèse https://claude.ai/artifact/DxUiBnzuY4cquzFZvM1DTV
-
-## Mise en ligne sur Railway
-
-Le service Railway construit le `Dockerfile` : Caddy publie uniquement le dossier `maquettes/` (le hub `index.html` et les pistes), avec un en-tête `noindex` et un `robots.txt` qui interdit l'indexation. `kickoff/`, `sources/`, `presentation/` et `archives/` ne sont pas mis en ligne. Chaque push sur `main` redéploie le site. Sur cette version, les retours du hub restent enregistrés dans le navigateur de chaque personne : l'enregistrement partagé ne fonctionne que dans l'artifact claude.ai.

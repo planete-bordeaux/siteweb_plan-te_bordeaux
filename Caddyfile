@@ -1,9 +1,0 @@
-:{$PORT:8080} {
-	root * /srv
-	encode gzip
-
-	# Maquettes de travail : pas d'indexation par les moteurs.
-	header X-Robots-Tag "noindex, nofollow"
-
-	file_server
-}
