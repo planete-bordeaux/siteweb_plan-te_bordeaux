@@ -51,7 +51,7 @@ def build(local):
 
     data = {
         'updated': '16 octobre 2026',
-        'synthese': {'url': '', 'local': ('../presentation/' if local else 'presentation/') + PDF},
+        'synthese': {'url': '', 'local': 'presentation/' + PDF},
         'series': [
             {'id': 'retenues', 'label': 'Pistes présentées', 'range': rng(RETENUES), 'date': '23 sept.'},
         ] + ([{'id': 'octobre', 'label': 'Nouvelles pistes', 'range': rng([i['n'] for i in nouvelles]), 'date': '16 oct.'}] if nouvelles else []),

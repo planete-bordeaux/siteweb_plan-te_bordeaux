@@ -6,7 +6,7 @@ Projet signé. Kick-off le 14 octobre 2026 : voir `kickoff/`.
   - Présentées le 23 septembre : 20 Pinceau, 07 Cartes postales, 16 Institution, 15 Assemblage.
   - Nouvelles pistes du 16 octobre, nées des retours de Cécile (`kickoff/retours-cliente-2026-10-15.md`) : 27 À déguster, 28 Les pastilles, 29 La tablée, 30 Bons baisers, 31 De la vigne au verre, 32 Grand ouvert. Chacune a trois gabarits (`#accueil`, `#salles`, `#article`), la vérification d'âge et le message sanitaire. Recherche correspondante : `sources/recherche-design-v2.md`.
 - `kickoff/` : compte rendu du call et mail récapitulatif à envoyer au client.
-- `presentation/Triaina-Planete-Bordeaux-quatre-pistes.pdf` : la présentation aux élus (pistes 20, 07, 16, 15). `deck.html` + `assets/` = sa source, `outils/` = scripts de capture et de génération.
+- `maquettes/presentation/Triaina-Planete-Bordeaux-quatre-pistes.pdf` : la présentation aux élus (pistes 20, 07, 16, 15), rangée avec les maquettes pour être servie en ligne. Sa source est dans `presentation/` (`deck.html` + `assets/`, et `outils/` pour les scripts de capture et de génération).
 - `sources/` :
   - `brief-nouvelles-da.md` (cahier des charges commun), `recherche-design.md` (références et directions), `inventaire-site-actuel.md` (contenus, salles, obligations légales) ;
   - sources des DA (`daNN_src.html`), à construire avec `python3 build.py daNN_src.html ../maquettes/NN-nom.html` ;
@@ -19,3 +19,5 @@ Version en ligne à partager au client (privée, partage depuis le menu Partager
   - Pour que Cécile et Annabelle enregistrent leurs avis dans le hub, les inviter par e-mail avec le rôle Éditeur, sans lien public. Avec un autre accès, leurs choix restent sur leur appareil et le bouton « Copier le récapitulatif » permet de les envoyer sur WhatsApp.
 
 Anciennes versions en ligne (20 pistes, non mises à jour) : hub https://claude.ai/artifact/W8UbygytkrYJVAK7CReXpD · synthèse https://claude.ai/artifact/DxUiBnzuY4cquzFZvM1DTV
+
+Mise en ligne sur Railway : le fichier `Staticfile` à la racine fait servir uniquement le dossier `maquettes/` (le hub à la racine du site). Le reste du dépôt (kickoff, sources, archives) n'est pas publié. `maquettes/robots.txt` demande aux moteurs de ne pas indexer les maquettes. Sur Railway, l'espace de retours et le carnet de notes restent sur l'appareil de chaque visiteur ; ils ne sont partagés que sur le lien claude.ai.
