@@ -1,0 +1,195 @@
+<script>
+(function(){
+'use strict';
+const PB=window.PB,ACT=PB.ACT,ORDER=PB.ORDER,EXC=PB.EXC,DAYS=PB.DAYS,MONTHS=PB.MONTHS;
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const qs=new URLSearchParams(location.search);
+const ROOT=document.documentElement;
+const STATIC=ROOT.classList.contains('static');
+const HAS=typeof gsap!=='undefined'&&typeof ScrollTrigger!=='undefined';
+const G=HAS&&!STATIC;
+if(HAS){gsap.registerPlugin(ScrollTrigger);gsap.ticker.lagSmoothing(0);}
+const pad=n=>String(n).padStart(2,'0');
+const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const COL={};ORDER.forEach(id=>COL[id]=ACT[id].c);
+const SHORT={syndicat:'Le Syndicat',cave:'La Cave',salles:'Les salles',capsules:'Les capsules'};
+const RING={syndicat:'Le Syndicat viticole',cave:'La Cave des Bordeaux',salles:'Location de salles',capsules:'Service capsules'};
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+
+/* ---- heure de Beychac, statut d'une activité ---- */
+function now(){const n=PB.paris();if(qs.get('h')){const p=qs.get('h').split(':').map(Number);n.setHours(p[0]||0,p[1]||0,0,0);}if(qs.get('d')){const p=qs.get('d').split('-').map(Number);if(p.length===3)n.setFullYear(p[0],p[1]-1,p[2]);}return n;}
+function iso(d){return d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate());}
+function st(id,d){const a=ACT[id],day=d.getDay(),min=d.getHours()*60+d.getMinutes();
+  const ex=EXC.find(e=>e.act===id&&e.date===iso(d));if(ex)return{open:false,txt:'Fermé aujourd’hui · '+ex.why};
+  for(const [h1,m1,h2,m2] of (a.hours[day]||[])){const s=h1*60+m1,e=h2*60+m2;
+    if(min>=s&&min<e)return{open:true,txt:'Ouvert jusqu’à '+PB.fmt(h2,m2)};
+    if(min<s)return{open:false,txt:'Ouvre à '+PB.fmt(h1,m1)};}
+  for(let i=1;i<=7;i++){const dd=(day+i)%7,s=a.hours[dd];if(s&&s.length){const nd=new Date(d);nd.setDate(d.getDate()+i);if(EXC.find(e=>e.act===id&&e.date===iso(nd)))continue;return{open:false,txt:'Ouvre '+(i===1?'demain':DAYS[dd])+' à '+PB.fmt(s[0][0],s[0][1])};}}
+  return{open:false,txt:'Fermé'};}
+function shortTxt(t){if(t.startsWith('Ouvert jusqu’à '))return t.slice(7);if(t.startsWith('Fermé aujourd’hui'))return 'fermé ('+(t.split('· ')[1]||'')+')';const m=t.match(/^Ouvre (?:(.+?) )?à (.+)$/);if(m)return 'dès '+(m[1]?m[1]+' ':'')+m[2];return t;}
+
+/* ---- autocollants ---- */
+let SID=0;
+function badge(o){const id='rp'+(++SID),two=!!o.w2;
+  return '<svg viewBox="0 0 220 220" role="img" aria-label="'+o.label+'"><defs><path id="'+id+'" d="M110,110 m-91,0 a91,91 0 1,1 182,0 a91,91 0 1,1 -182,0"/></defs>'+
+  '<circle cx="110" cy="110" r="106" fill="'+o.bg+'"/>'+
+  '<circle cx="110" cy="110" r="76" fill="none" stroke="'+o.fg+'" stroke-opacity=".34" stroke-width="1.4" stroke-dasharray="1.5 5.5" stroke-linecap="round"/>'+
+  '<text class="ring" fill="'+o.fg+'"><textPath href="#'+id+'">'+o.ring.toUpperCase()+'</textPath></text>'+
+  (o.dot?'<circle cx="110" cy="69" r="7.5" fill="'+o.dot+'"/>':'')+
+  '<text class="w1" x="110" y="'+(two?(o.big2?106:(o.dot?117:114)):121)+'" text-anchor="middle" fill="'+o.fg+'">'+o.w1+'</text>'+
+  (two?'<text class="'+(o.big2?'w1':'w2')+'" x="110" y="'+(o.big2?138:(o.dot?143:141))+'" text-anchor="middle" fill="'+o.fg+'">'+o.w2+'</text>':'')+'</svg>';}
+function words(s){if(s.open)return['OUVERT',s.txt.replace('Ouvert ','')];
+  if(s.txt.startsWith('Fermé aujourd’hui'))return['FERMÉ',s.txt.split('· ')[1]||''];
+  const m=s.txt.match(/^Ouvre (?:(.+?) )?à (.+)$/);if(m)return['FERMÉ',m[1]?(m[1]+' à '+m[2]):('ouvre à '+m[2])];
+  return['FERMÉ',''];}
+function actSticker(id,d){const s=st(id,d),w=words(s);const bg=s.open?COL[id]:'#140E10',fg=s.open?(id==='cave'?'#FFFFFF':'#140E10'):'#FFFFFF';
+  return badge({bg,fg,ring:RING[id]+' · '+ACT[id].tel+' · ',w1:w[0],w2:w[1],dot:s.open?null:COL[id],label:RING[id]+' : '+s.txt});}
+function fitRings(root){(root||document).querySelectorAll('svg text.ring').forEach(t=>{const tp=t.firstElementChild;if(!tp)return;const n=tp.textContent.length;t.setAttribute('letter-spacing','0');let L=0;try{L=t.getComputedTextLength();}catch(e){}if(!L)return;const C=2*Math.PI*91-4;t.setAttribute('letter-spacing',Math.max(-1.5,(C-L)/n).toFixed(2));});}
+function renderStickers(d){$$('[data-sticker]').forEach(el=>{el.innerHTML=actSticker(el.dataset.sticker,d);});fitRings();}
+
+/* ---- bandeau rouge + pastilles du logo ---- */
+const TOP=['cave','syndicat','salles','capsules'];
+function renderTop(d){const box=$('#tbItems');box.innerHTML=TOP.map(id=>{const s=st(id,d);return '<span class="it'+(s.open?'':' shut')+'"><i></i>'+SHORT[id]+' · '+shortTxt(s.txt)+'</span>';}).join('');box.classList.toggle('over',box.scrollWidth>box.clientWidth+2);}
+function hex(s){s=s.replace('#','');return[0,2,4].map(i=>parseInt(s.slice(i,i+2),16));}
+function mapDots(){const out=[];$$('svg.logo-svg').forEach(svg=>{const dots=[...svg.querySelectorAll('.dot')];ORDER.forEach(id=>{const T=hex(COL[id]);let best=null,bd=1e9;dots.forEach(dt=>{const f=dt.getAttribute('fill')||'';if(!/^#[0-9a-f]{6}$/i.test(f))return;const v=hex(f).reduce((a,x,i)=>a+(x-T[i])**2,0);if(v<bd){bd=v;best=dt;}});if(best)out.push([id,best]);});});return out;}
+let DOTS=[],LAST='';
+function tick(){const d=now();renderTop(d);
+  const key=ORDER.map(id=>st(id,d).txt).join('|');if(key!==LAST){LAST=key;renderStickers(d);}
+  DOTS.forEach(([id,el])=>{const s=st(id,d);el.classList.toggle('shut',!s.open);el.classList.toggle('live',s.open&&!STATIC);});}
+
+/* ---- quatre maisons ---- */
+const MAI={cave:{img:'{{IMG:shop_shelves}}',alt:'Des bouteilles rangées sur les rayonnages d’une cave',key:'500 vins au prix producteur*',d:'La vitrine des producteurs adhérents : on goûte, on conseille, on repart avec. Sur place uniquement.',href:'#cave',rot:'-7deg'},
+ salles:{img:'{{IMG:wedding_hall}}',alt:'Une salle dressée pour une réception',key:'Devis sous 48 h ouvrées',d:'Quatre salles de 10 à 300 personnes : réunion, séminaire, réception ou mariage.',href:'#recevoir',rot:'9deg'},
+ syndicat:{img:'{{IMG:degustation}}',alt:'Une dégustation professionnelle à Planète Bordeaux',key:'Pour les producteurs adhérents',d:'Appui technique, réglementaire et promotionnel des trois appellations, élus et délégués de secteur.',href:'#syndicat',rot:'8deg'},
+ capsules:{img:'{{IMG:capsules_red}}',pos:'50% 8%',alt:'Des capsules rouges sur des bouteilles',key:'Pour toutes les AOP',d:'Le point de vente des capsules : catalogue, retrait immédiat, actualités réglementaires.',href:'#capsules',rot:'-8deg'}};
+function buildMaisons(){$('#mais').innerHTML=['cave','salles','syndicat','capsules'].map(id=>{const m=MAI[id];const h=ACT[id].txt.replace(' · Ven','<br>Ven');
+  return '<article class="mai"><span class="mini" data-sticker="'+id+'" style="--rot:'+m.rot+'"></span><div class="ph"><img src="'+m.img+'" alt="'+m.alt+'" loading="lazy"'+(m.pos?' style="object-position:'+m.pos+'"':'')+'></div><h3>'+ACT[id].name+'</h3><p class="key">'+m.key+'</p><p class="d">'+m.d+'</p><p class="hrs"><b>'+h+'</b><br>'+ACT[id].tel+'</p><a class="lk" href="'+m.href+'">En savoir plus</a></article>';}).join('');}
+
+/* ---- nuancier ---- */
+const VINS=[['AOP Bordeaux','Rouge','Merlot dominant, fruits noirs, souple : à boire jeune ou à garder trois ans.','#9A1F33'],
+ ['AOP Bordeaux','Rosé','Pressurage direct, fruits rouges, sec et vif.','#F2A2A8'],
+ ['AOP Bordeaux','Clairet','Le rouge léger d’autrefois, court en macération, servi frais.','#D9646E'],
+ ['AOP Bordeaux','Blanc sec','Sauvignon, sémillon, muscadelle : agrumes et fleurs blanches.','#EDE6B8'],
+ ['AOP Bordeaux','Haut-Benauge','Un blanc de l’Entre-deux-Mers, en dénomination géographique.','#E2D48E'],
+ ['AOP Bordeaux Supérieur','Rouge','Vendanges plus mûres, élevage plus long, rendement plus bas.','#74122A'],
+ ['AOP Bordeaux Supérieur','Blanc moelleux','Sucres résiduels, à l’apéritif comme au dessert.','#E9B84A'],
+ ['AOP Crémant de Bordeaux','Blanc','Méthode traditionnelle, neuf mois sur lattes au minimum.','#F1E9C2'],
+ ['AOP Crémant de Bordeaux','Rosé','Même méthode, robe framboise, bulle fine.','#F6CFD0'],
+ ['IG Fine Bordeaux','Eau-de-vie','Une eau-de-vie de vin, indication géographique.','#C08A3E']];
+function buildVins(){$('#cols').innerHTML=VINS.map((v,i)=>'<div class="vn" style="--c:'+v[3]+';--sm:var(--stroke-'+(i%3+1)+')"><div class="st" aria-hidden="true"></div><span class="gl">'+v[0]+'</span><h3>'+v[1]+'</h3><p>'+v[2]+'</p></div>').join('');}
+
+/* ---- ce mois-ci ---- */
+const EV=[{d:'2026-09-26',t:'Portes ouvertes : quarante producteurs à la Cave',w:'Tout public · entrée libre · 10h–18h',act:'cave',img:'{{IMG:cheers_white}}',alt:'Des verres de blanc levés entre amis',x:'Quarante producteurs adhérents servent leurs vins dans la Cave et sur le parvis : dégustation libre, ateliers d’accords, visite des salles et du comptoir des capsules.'},
+ {weekly:4,t:'Les jeudis de la Cave : un producteur à la table',w:'Chaque jeudi · 16h30–18h30',act:'cave',img:'{{IMG:pour_stand}}',alt:'Un producteur sert son vin au verre'},
+ {d:'2026-10-16',t:'Réunion des délégués de secteur',w:'Adhérents · sur inscription · 18h',act:'syndicat',img:'{{IMG:meeting_room}}',alt:'Une salle de réunion lumineuse'},
+ {d:'2026-11-14',t:'Salon des vins de Beychac',w:'Tout public · 40 producteurs* · 10h–19h',act:'salles',img:'{{IMG:bottles_labels}}',alt:'Des bouteilles de producteurs alignées'},
+ {d:'2026-12-05',t:'Chapitre d’hiver de la Confrérie',w:'Sur invitation · 19h',act:'syndicat',img:'{{IMG:confrerie}}',alt:'La Confrérie des Bordeaux réunie pour un chapitre'},
+ {d:'2027-01-22',t:'Assemblée générale du Syndicat',w:'Adhérents · convocation par courrier · 9h30',act:'syndicat'}];
+function dayStart(d){const x=new Date(d);x.setHours(0,0,0,0);return x;}
+function nextWeekday(d,wd){const x=dayStart(d);let add=(wd-x.getDay()+7)%7;if(add===0&&(d.getHours()*60+d.getMinutes())>=18*60+30)add=7;x.setDate(x.getDate()+add);return x;}
+function dateTxt(x,ref){return DAYS[x.getDay()].slice(0,3)+'. '+x.getDate()+' '+MONTHS[x.getMonth()]+(x.getFullYear()!==ref.getFullYear()?' '+x.getFullYear():'');}
+function rel(x,ref){const n=Math.round((dayStart(x)-dayStart(ref))/864e5);if(n===0)return'Aujourd’hui';if(n===1)return'Demain';if(n<=14)return'Dans '+n+' jours';return null;}
+function chip(id){return '<span class="chip'+(id==='cave'?' w':'')+'" style="--c:'+COL[id]+'">'+SHORT[id]+'</span>';}
+function buildMag(){const d=now(),t0=dayStart(d);
+  const items=EV.map(e=>Object.assign({},e,{date:e.weekly?nextWeekday(d,e.weekly):new Date(e.d+'T12:00:00')})).filter(e=>dayStart(e.date)>=t0).sort((a,b)=>a.date-b.date);
+  const withImg=items.filter(e=>e.img),feat=withImg.find(e=>e.x)||withImg[0],small=withImg.filter(e=>e!==feat).slice(0,4),rest=items.filter(e=>e!==feat&&!small.includes(e));
+  const when=e=>{const r=rel(e.date,d);return (r?'<span class="chip soon">'+r+'</span>':'')+'<span>'+(e.weekly?'prochain : ':'')+dateTxt(e.date,d)+'</span>';};
+  let h='';
+  if(feat)h+='<article class="feat"><div class="ph"><img src="'+feat.img+'" alt="'+feat.alt+'" loading="lazy"><span class="une" id="une"></span></div><div class="meta">'+chip(feat.act)+when(feat)+'</div><h3>'+feat.t+'</h3><p>'+(feat.x||'')+'</p><p style="margin-top:10px;font-size:.95rem;color:var(--muted)">'+feat.w+'</p></article>';
+  small.forEach(e=>{h+='<article class="art"><div class="ph"><img src="'+e.img+'" alt="'+e.alt+'" loading="lazy"></div><div class="meta">'+chip(e.act)+when(e)+'</div><h3>'+e.t+'</h3><p>'+e.w+'</p></article>';});
+  h+='<div class="know"><span class="lab" style="color:#6E5A00">Le saviez-vous ?</span><h3>Le claret vient d’ici</h3><p>Le « claret » que les Anglais commandent depuis le Moyen Âge tient son nom du clairet : un rouge léger, à peine macéré, qu’on sert frais. Il a toujours son allée à la Cave.</p><a class="lk" href="#vins" style="align-self:flex-start">Voir le nuancier</a></div>';
+  const byDay={};EXC.forEach(e=>{const x=new Date(e.date+'T12:00:00');if(dayStart(x)<t0||(x-d)/864e5>120)return;(byDay[e.date]=byDay[e.date]||[]).push(e);});
+  const ex=Object.keys(byDay).sort().map(k=>{const l=byDay[k],all=ORDER.every(id=>l.some(e=>e.act===id));return{date:new Date(k+'T12:00:00'),t:all?'Tout Planète Bordeaux est fermé':l.map(e=>SHORT[e.act]).join(', ')+' : fermeture exceptionnelle',w:l[0].why==='férié'?'Jour férié':'Motif : '+l[0].why,closure:true};});
+  const aussi=rest.concat(ex).sort((a,b)=>a.date-b.date);
+  if(aussi.length)h+='<div class="aussi"><h4>Et aussi</h4>'+aussi.map(e=>'<a href="#agenda"><span class="d">'+dateTxt(e.date,d)+'</span><span><span class="t">'+e.t+'</span><span class="w">'+e.w+'</span></span>'+(e.closure?'<span class="chip" style="--c:#140E10;color:#fff">Fermeture</span>':chip(e.act))+'</a>').join('')+'</div>';
+  $('#mag').innerHTML=h;
+  const une=$('#une');if(une)une.innerHTML=badge({bg:'#E50041',fg:'#FFFFFF',ring:'Ce mois-ci à Beychac · '+MONTHS[d.getMonth()]+' '+d.getFullYear()+' · ',w1:'À LA',w2:'UNE',big2:true,label:'À la une'});}
+
+/* ---- recevoir ---- */
+const ROOM={reunion:['Réunion · jusqu’à 40 personnes',[380,9],'Salle claire, écran, paperboard, café d’accueil.'],
+ seminaire:['Séminaire · jusqu’à 120 personnes',[640,14],'Plénière et sous-commissions, pauses, déjeuner sur place possible.'],
+ reception:['Réception · jusqu’à 250 personnes',[900,17],'Cocktail debout ou assis, office traiteur, terrasse.'],
+ mariage:['Mariage · jusqu’à 300 personnes',[1400,22],'Salle privatisée jusqu’à 2 h, vestiaire, parking.']};
+let curT='reunion';
+function euro(n){return n.toLocaleString('fr-FR').replace(/\s/g,' ');}
+function estim(){const t=ROOM[curT];const n=clamp(parseInt($('#np').value,10)||10,10,300);const lo=t[1][0]+t[1][1]*n,hi=Math.round(lo*1.35);
+  $('#estim').textContent=euro(Math.round(lo/10)*10)+' – '+euro(Math.round(hi/10)*10)+' €';$('#estimSm').textContent=t[2];$('#roomCap').textContent=t[0];
+  const d=new Date(now());let k=2;while(k>0){d.setDate(d.getDate()+1);if(d.getDay()!==0&&d.getDay()!==6)k--;}
+  $('#d48').textContent='Réponse avant '+DAYS[d.getDay()]+' '+d.getDate()+' '+MONTHS[d.getMonth()]+', '+pad(d.getHours())+'h'+pad(d.getMinutes())+'.';}
+function initRec(){$$('#chips button').forEach(b=>b.addEventListener('click',()=>{$$('#chips button').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-pressed','false');});b.classList.add('on');b.setAttribute('aria-pressed','true');curT=b.dataset.t;$$('#roomph img').forEach(i=>i.classList.toggle('on',i.dataset.t===curT));estim();}));
+  $('#minus').addEventListener('click',()=>{$('#np').value=clamp((+$('#np').value||10)-10,10,300);estim();});
+  $('#plus').addEventListener('click',()=>{$('#np').value=clamp((+$('#np').value||10)+10,10,300);estim();});
+  $('#np').addEventListener('input',estim);
+  const d=now(),mo=$('#dMois'),jo=$('#dJour');
+  for(let i=0;i<12;i++){const t=new Date(d.getFullYear(),d.getMonth()+i,1);mo.insertAdjacentHTML('beforeend','<option value="'+t.getFullYear()+'-'+t.getMonth()+'">'+MONTHS[t.getMonth()]+' '+t.getFullYear()+'</option>');}
+  mo.selectedIndex=6;
+  const days=()=>{jo.innerHTML='';const [y,m]=mo.value.split('-').map(Number),n=new Date(y,m+1,0).getDate();for(let i=1;i<=n;i++)jo.insertAdjacentHTML('beforeend','<option>'+i+'</option>');jo.value=String(Math.min(12,n));};
+  mo.addEventListener('change',days);days();
+  $('#devBtn').addEventListener('click',e=>{e.preventDefault();$('#devBtn').textContent='Demande envoyée · démonstration';});
+  estim();}
+
+/* ---- lettres, carte, publics ---- */
+function initLettres(){const d=now(),f=new Date(d);f.setHours(9,0,0,0);let a=(5-f.getDay()+7)%7;if(a===0&&d.getHours()>=9)a=7;f.setDate(f.getDate()+a);
+  $('#nextInfo').textContent='Prochain envoi : '+DAYS[f.getDay()]+' '+f.getDate()+' '+MONTHS[f.getMonth()]+', 9 h';
+  const m=new Date(d.getFullYear(),d.getMonth()+1,1);$('#nextCave').textContent='Prochain envoi : '+DAYS[m.getDay()]+' 1er '+MONTHS[m.getMonth()];
+  $$('.let form').forEach(f2=>f2.addEventListener('submit',ev=>{ev.preventDefault();f2.querySelector('button').textContent='Inscrit ✓';}));}
+function initMap(){const C={"Bordeaux":[259.8,395.7],"Libourne":[388.1,344.1],"Saint-Émilion":[430.1,371.7],"Langon":[385.1,547.8],"Pauillac":[195.4,201.4],"Arcachon":[36.3,491.9],"Blaye":[228.4,239.6],"La Réole":[466.3,532.9],"Lesparre-Médoc":[123.4,143.3]};
+  $('#cities').innerHTML=Object.entries(C).map(([n,[x,y]])=>{const left=x>400;return '<g><circle class="city" cx="'+x+'" cy="'+y+'" r="3.4"/><text x="'+(left?x-8:x+8)+'" y="'+(y+4)+'"'+(left?' text-anchor="end"':'')+'>'+n+'</text></g>';}).join('');}
+function initPubs(){const cur=store.get('pb20-porte');$$('.pub').forEach(p=>{p.querySelector('.mine').innerHTML=badge({bg:'#E50041',fg:'#FFFFFF',ring:'Votre entrée · mémorisée · ',w1:'C’EST',w2:'VOUS',big2:true,label:'Votre entrée'});if(p.dataset.p===cur)p.classList.add('chosen');
+  p.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{store.set('pb20-porte',p.dataset.p);$$('.pub').forEach(x=>x.classList.toggle('chosen',x===p));fitRings(p);}));});}
+
+/* ---- recherche ---- */
+const IX=[['Horaires','La Cave des Bordeaux','Lun–ven 10h–12h30 · 14h–18h30','#cave'],['Horaires','Le Syndicat','Lun–ven 9h–12h30 · 14h–17h30','#syndicat'],['Horaires','Service capsules','Lun–jeu 8h30–12h · 14h–16h30 · ven 8h30–12h','#capsules'],['Horaires','Fermetures exceptionnelles','2 nov. inventaire de la Cave · 11 nov. férié','#agenda'],
+ ['Vins','Bordeaux clairet','Le rouge léger, servi frais','#vins'],['Vins','Crémant de Bordeaux','Blanc et rosé, méthode traditionnelle','#vins'],['Vins','Bordeaux Supérieur','Rouge de garde, blanc moelleux','#vins'],['Vins','Fine Bordeaux','Eau-de-vie, indication géographique','#vins'],
+ ['Services','Devis de salle','Réunion, séminaire, réception, mariage','#recevoir'],['Services','Déposer ses vins','Règlement pour les producteurs','#cave'],['Services','Espace adhérent','Documents, cahiers des charges','#syndicat'],['Services','Itinéraire','RN 89, sortie 5 · 20 min de Bordeaux','#venir'],
+ ['Agenda','Portes ouvertes','Samedi 26 septembre, entrée libre','#agenda'],['Agenda','Les jeudis de la Cave','Chaque jeudi, 16h30–18h30','#agenda'],['Agenda','Salon des vins de Beychac','Samedi 14 novembre','#agenda'],['Agenda','L’Info des Bordeaux','Chaque vendredi à 9 h','#lettres']];
+function nrm(s){return s.normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase();}
+function initSearch(){const dlg=$('#search'),q=$('#q'),res=$('#res');
+  const draw=v=>{const n=nrm(v),cats={};IX.filter(x=>!n||nrm(x[1]+' '+x[2]+' '+x[0]).includes(n)).forEach(x=>{(cats[x[0]]=cats[x[0]]||[]).push(x);});
+    res.innerHTML=Object.entries(cats).map(([c,xs])=>'<div><h4>'+c+'</h4>'+xs.map(x=>'<a href="'+x[3]+'" data-close>'+x[1]+'<small>'+x[2]+'</small></a>').join('')+'</div>').join('')||'<p style="color:var(--muted)">Rien pour « '+v.replace(/</g,'&lt;')+' ». Essayez « horaires », « clairet », « devis ».</p>';
+    $$('#res [data-close]').forEach(a=>a.addEventListener('click',()=>dlg.close()));};
+  const open=()=>{if(!dlg.open)dlg.showModal();q.value='';draw('');setTimeout(()=>q.focus(),40);};
+  q.addEventListener('input',()=>draw(q.value));
+  $('#navSearch').addEventListener('click',open);$('#heroSearch').addEventListener('click',open);$('#searchX').addEventListener('click',()=>dlg.close());
+  addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();open();}});}
+
+/* ---- mouvement ---- */
+function paint(el,delay){if(!G){el.classList.add('in');return;}gsap.fromTo(el,{'--p':'100%'},{'--p':'-4%',duration:1,ease:'power2.inOut',delay:delay||0,onUpdate(){if(this.progress()>.6&&!el.classList.contains('in'))el.classList.add('in');},onComplete(){el.classList.add('in');}});}
+function initMotion(){const nav=$('#nav'),fb=$('#ficheBtn');
+  const onScroll=()=>{nav.classList.toggle('scrolled',scrollY>40);fb.classList.toggle('in',scrollY>innerHeight*.5);};
+  addEventListener('scroll',onScroll,{passive:true});onScroll();
+  const heroPz=$$('.hero .pz'),secPz=$$('.pz').filter(p=>!p.closest('.hero'));
+  if(STATIC||!('IntersectionObserver' in window)){$$('.pz').forEach(p=>p.classList.add('in'));$$('.vn').forEach(v=>v.classList.add('in'));}
+  else{const po=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){paint(e.target);po.unobserve(e.target);}}),{threshold:.5});secPz.forEach(p=>po.observe(p));
+    const vo=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){vo.disconnect();if(G)gsap.fromTo('.vn .st',{clipPath:'inset(0% 0% 100% 0%)'},{clipPath:'inset(0% 0% 0% 0%)',duration:1.1,ease:'power2.inOut',stagger:.075,onComplete(){$$('.vn').forEach(v=>v.classList.add('in'));}});else $$('.vn').forEach(v=>v.classList.add('in'));}},{threshold:.2});vo.observe($('#cols'));}
+  if(!G){heroPz.forEach(p=>p.classList.add('in'));return;}
+  const tl=gsap.timeline({defaults:{ease:'expo.out'}});
+  gsap.set('#h1 .l1>span',{yPercent:110});gsap.set('#h1 .l2>span',{yPercent:50,opacity:0});
+  gsap.set(['#heroLab','#heroSub','#heroActs'],{y:22,opacity:0});
+  gsap.set('.pile .stk svg',{scale:1.32,opacity:0,rotation:14,transformOrigin:'50% 50%'});
+  gsap.set('#track figure',{y:46,opacity:0});
+  tl.to('#heroLab',{y:0,opacity:1,duration:.8},.1)
+    .to('#h1 .l1>span',{yPercent:0,duration:1.1},.18)
+    .to('#h1 .l2>span',{yPercent:0,opacity:1,duration:1.1},.32)
+    .fromTo(heroPz,{'--p':'100%'},{'--p':'-4%',duration:1,ease:'power2.inOut',onUpdate(){if(this.progress()>.6)heroPz.forEach(p=>p.classList.add('in'));},onComplete(){heroPz.forEach(p=>p.classList.add('in'));}},.55)
+    .to('#heroSub',{y:0,opacity:1,duration:.9},.7)
+    .to('#heroActs',{y:0,opacity:1,duration:.9},.82)
+    .to('.pile .stk svg',{scale:1,opacity:1,rotation:0,duration:.75,ease:'back.out(1.7)',stagger:.13},.78)
+    .to('#track figure',{y:0,opacity:1,duration:1.1,stagger:.05},.95);
+  const track=$('#track');
+  gsap.to(track,{x:()=>-Math.min(760,Math.max(0,track.scrollWidth-innerWidth)*.4),ease:'none',scrollTrigger:{trigger:'#hero',start:'top top',end:'bottom top',scrub:.6,invalidateOnRefresh:true}});
+  ['.mai','.feat','.art','.know','.aussi','.roomph','.roomrow','.dev','.mos','.poles','.counters','.pub','.gmap','.addr','.let .l','.cave .ph','.caps .ph','.nu .foot'].forEach(sel=>{const els=$$(sel).filter(e=>e.getBoundingClientRect().top>innerHeight*.95);if(!els.length)return;gsap.set(els,{opacity:0,y:26});ScrollTrigger.batch(els,{start:'top 90%',once:true,onEnter:b=>gsap.to(b,{opacity:1,y:0,duration:.9,ease:'expo.out',stagger:.08})});});
+  $$('[data-count]').forEach(b=>{if(b.getBoundingClientRect().top<innerHeight)return;const end=+b.dataset.count,o={v:0};b.textContent='0';
+    gsap.to(o,{v:end,duration:1.5,ease:'power3.out',scrollTrigger:{trigger:b,start:'top 92%',once:true},onUpdate(){b.textContent=b.dataset.plain?String(Math.round(o.v)):Math.round(o.v).toLocaleString('fr-FR');}});});}
+
+/* ---- démarrage ---- */
+function start(){buildMaisons();buildVins();buildMag();initRec();initLettres();initMap();initSearch();initPubs();PB.fiche();
+  DOTS=mapDots();tick();setInterval(tick,30000);
+  initMotion();
+  $('#logo').addEventListener('click',e=>{e.preventDefault();scrollTo({top:0,behavior:STATIC?'auto':'smooth'});});
+  if(G)setTimeout(()=>ScrollTrigger.refresh(),1600);}
+let done=false;const go=()=>{if(done)return;done=true;start();};
+const guard=setTimeout(go,2200);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(()=>{clearTimeout(guard);go();fitRings();});else go();
+})();
+</script>

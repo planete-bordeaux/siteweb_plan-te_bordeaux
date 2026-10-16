@@ -1,0 +1,1396 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Planète Bordeaux 32 · Grand ouvert</title>
+<meta name="description" content="Planète Bordeaux à Beychac-et-Caillau : la Cave des Bordeaux à prix producteur, cinq salles à louer, le service capsules et le Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.">
+<meta name="theme-color" content="#FFFFFF">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22%3E%3Ccircle cx=%2216%22 cy=%2216%22 r=%2215%22 fill=%22%23E50041%22/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rubik:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap">
+<script>(function(){var R=document.documentElement;R.classList.add('js');if(/[?&]static=1/.test(location.search)||matchMedia('(prefers-reduced-motion: reduce)').matches)R.classList.add('static');var ok=null;try{ok=sessionStorage.getItem('pb32-age');}catch(e){}if(ok!=='ok')R.classList.add('gate');})();</script>
+<style>
+:root{
+ --ink:#1E1416;--ink2:#4B3D40;--mute:#6A5D60;--line:#EEE6E3;
+ --red:#E50041;--red-d:#C4003A;--red-t:#A80031;
+ --syn:#E0C18C;--cave:#C2382B;--sal:#F2A2A8;--cap:#F6D50D;
+ --pale:#FFF0F1;--cream:#FBF7F2;
+ --t-cave:#FBE4E0;--t-sal:#FDE7E9;--t-cap:#FFF6C2;--t-syn:#F7EDDB;--t-red:#FFE9EF;
+ --ok:#1E9B53;
+ --f:"Rubik",ui-rounded,"Segoe UI",system-ui,-apple-system,sans-serif;
+ --e-out:cubic-bezier(.23,1,.32,1);--e-pop:cubic-bezier(.34,1.5,.64,1);
+ --r-s:12px;--r-m:18px;--r-l:24px;--r-xl:clamp(28px,4vw,48px);
+ --g:16px;--hh:64px;--sh:0 14px 34px -14px rgba(30,20,22,.32);
+ color-scheme:light}
+@media(min-width:720px){:root{--g:28px}}
+@media(min-width:1100px){:root{--hh:78px}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--hh) + 16px)}
+html:not(.static){scroll-behavior:smooth}
+html.gate{overflow:hidden}
+body{margin:0;background:#fff;color:var(--ink);font-family:var(--f);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{background:none;border:0;cursor:pointer;padding:0}
+h1,h2,h3,h4{margin:0;font-weight:800;line-height:1.1;letter-spacing:-.025em;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+ul{margin:0;padding:0;list-style:none}
+figure{margin:0}
+.wrap{width:min(1240px,100% - 2*var(--g));margin-inline:auto}
+.tab{font-variant-numeric:tabular-nums}
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:8px}
+::selection{background:var(--cap);color:var(--ink)}
+input::placeholder,textarea::placeholder{color:#716466}
+.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* ---------- titres en deux temps ---------- */
+.tt{font-size:clamp(34px,5.2vw,66px);line-height:1.06;letter-spacing:-.032em}
+.tt .a{display:block}
+.tt .b{display:inline-block;max-width:100%;margin-top:.1em;padding:.04em .3em .1em;border-radius:.26em;background:var(--red);color:#fff;transform:rotate(-1.4deg);transform-origin:left center}
+.panel .tt .b{background:#fff;color:var(--red)}
+.tt .b.ml{display:inline;transform:none;-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:.02em .26em .08em;line-height:1.24}
+.panel.cave .tt .b{color:var(--cave)}
+.tt.xl{font-size:clamp(38px,6.4vw,86px)}
+.lead{font-size:clamp(18px,1.5vw,20px);line-height:1.55;color:var(--ink2);max-width:46ch}
+.panel .lead{color:inherit}
+
+/* ---------- boutons ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 24px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:16.5px;line-height:1.2;text-align:center;transition:transform .2s var(--e-pop),background-color .2s ease,box-shadow .2s ease}
+.btn.red{background:var(--red)}
+.btn.white{background:#fff;color:var(--ink)}
+.cave .btn.white{color:var(--cave)}
+.btn.ghost{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn:active{transform:scale(.97)}
+@media(hover:hover) and (pointer:fine){
+ .btn:hover{transform:scale(1.04)}
+ .btn.red:hover{background:var(--red-d)}
+ .btn.ghost:hover{background:rgba(255,255,255,.18)}
+ .btn:active{transform:scale(.97)}
+}
+.static .btn,.static .stk{transition:none!important}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
+.lk{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:5px;text-decoration-color:currentColor}
+.lk .i{width:18px;height:18px}
+
+/* ---------- autocollants ronds ---------- */
+.stk{position:absolute;z-index:2;display:grid;place-content:center;gap:2px;width:clamp(104px,27%,148px);aspect-ratio:1;border-radius:50%;padding:12px;text-align:center;background:#fff;color:var(--ink);font-weight:800;line-height:1.05;box-shadow:var(--sh);transform:rotate(var(--rot,-8deg));transition:transform .2s var(--e-pop)}
+.stk b{display:block;font-size:clamp(17px,1.7vw,22px);letter-spacing:-.02em}
+.stk span{display:block;font-weight:500;font-size:clamp(12.5px,1.05vw,14px);line-height:1.2;margin-top:3px}
+.stk .sd{margin:0 auto 6px}
+.stk.red{background:var(--red);color:#fff}
+.stk.ink{background:var(--ink);color:#fff}
+.stk.yel{background:var(--cap)}
+@media(hover:hover) and (pointer:fine){.stk:hover{transform:rotate(var(--rot,-8deg)) scale(1.04)}}
+
+/* points de statut */
+.sd{display:inline-block;width:10px;height:10px;border-radius:50%;flex:none;background:transparent;box-shadow:inset 0 0 0 2px currentColor;opacity:.7}
+.sd.on{background:var(--ok);box-shadow:0 0 0 3px rgba(30,155,83,.18);opacity:1}
+
+/* ---------- en-tête fixe ---------- */
+.hd{position:fixed;inset:0 0 auto;z-index:60;height:var(--hh);background:var(--tint,#fff);transition:background-color .3s ease,box-shadow .3s ease}
+.hd.sc{box-shadow:0 1px 0 rgba(30,20,22,.07)}
+.hd .wrap{height:100%;display:flex;align-items:center;gap:6px}
+.hd .logo{display:block;color:var(--ink);margin-right:8px}
+.logo-svg{height:38px;width:auto;display:block;overflow:visible}
+.hd nav{display:none}
+.hr{margin-left:auto;display:flex;align-items:center;gap:6px}
+.ibtn{width:46px;height:46px;border-radius:50%;display:inline-grid;place-items:center;transition:background-color .2s ease}
+.ibtn:hover{background:rgba(30,20,22,.07)}
+.ibtn .i{width:22px;height:22px}
+.member{display:none;align-items:center;gap:8px;height:46px;padding:0 20px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:15.5px;white-space:nowrap;transition:transform .2s var(--e-pop)}
+.member .i{width:18px;height:18px}
+@media(hover:hover) and (pointer:fine){.member:hover{transform:scale(1.04)}}
+.srch{display:none}
+@media(min-width:720px){.member{display:inline-flex}.logo-svg{height:42px}}
+@media(min-width:1100px){
+ .hd nav{display:flex;gap:2px;margin-left:10px}
+ .hd nav a{display:inline-flex;align-items:center;gap:9px;height:46px;padding:0 15px;border-radius:999px;font-weight:500;font-size:16px;white-space:nowrap;transition:background-color .2s ease}
+ .hd nav a:hover,.hd nav a[aria-current="true"]{background:rgba(30,20,22,.07)}
+ .hd nav a i{width:10px;height:10px;border-radius:50%;background:var(--c)}
+ .burger{display:none}
+ .srch{display:inline-flex;align-items:center;gap:10px;height:46px;padding:0 16px;border-radius:999px;font-weight:500;font-size:15.5px;color:var(--ink2);box-shadow:inset 0 0 0 1.5px rgba(30,20,22,.14);transition:box-shadow .2s ease}
+ .srch:hover{box-shadow:inset 0 0 0 1.5px var(--ink)}
+ .srch kbd{font:inherit;font-size:13px;color:var(--mute)}
+ .hr>.ibtn.search{display:none}
+ .logo-svg{height:46px}
+}
+/* menu mobile */
+.menu{position:fixed;z-index:58;top:var(--hh);left:0;right:0;background:#fff;border-radius:0 0 28px 28px;box-shadow:0 30px 50px -30px rgba(30,20,22,.45);padding:12px var(--g) 28px;max-height:calc(100dvh - var(--hh));overflow:auto}
+.menu[hidden]{display:none}
+.menu a.m{display:flex;align-items:center;gap:14px;padding:14px 4px;font-weight:700;font-size:24px;letter-spacing:-.02em;border-bottom:1px solid var(--line)}
+.menu a.m i{width:14px;height:14px;border-radius:50%;background:var(--c)}
+.menu a.m small{margin-left:auto;font-weight:500;font-size:14px;color:var(--mute);letter-spacing:0;display:inline-flex;align-items:center;gap:7px}
+.menu .acts{margin-top:22px}
+
+main.page{padding-top:var(--hh)}
+main.page[hidden]{display:none}
+
+/* ---------- hero « Je viens pour… » ---------- */
+.hero{padding:clamp(26px,5vw,70px) 0 clamp(40px,6vw,88px)}
+.hero .grid{display:grid;gap:40px}
+.hero .grid>div:first-child{min-width:0;container-type:inline-size}
+@supports (font-size:1cqi){.hero h1 .pick{font-size:min(.92em,calc(100cqi / 12.6))}}
+.hero h1{font-size:clamp(34px,6.1vw,82px);line-height:1.16;letter-spacing:-.035em;text-wrap:wrap}
+.pick{position:relative;display:inline-block;white-space:nowrap;font-size:min(.92em,calc((100vw - 2*var(--g)) / 13.4));vertical-align:baseline}
+.pick .v{background:var(--pc,var(--ink));color:var(--pt,#fff);padding:.0em .22em .06em .3em;border-radius:.24em;-webkit-box-decoration-break:clone;box-decoration-break:clone;transition:background-color .3s ease,color .3s ease}
+.pick .v svg{display:inline-block;width:.5em;height:.5em;margin-left:.12em;vertical-align:.08em;fill:none;stroke:currentColor;stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round}
+.pick select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px;-webkit-appearance:none;appearance:none;border:0}
+.pick:focus-within .v{outline:3px solid var(--ink);outline-offset:3px}
+.pick.p .v{--pc:var(--ink);--pt:#fff}
+.hero .lead{margin-top:22px}
+.ans{margin-top:28px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;padding:20px;border-radius:var(--r-l);background:var(--at,var(--t-cave));max-width:620px;transition:background-color .3s ease}
+.ans .ic{width:52px;height:52px;border-radius:50%;display:grid;place-items:center;background:var(--ac,var(--cave));color:var(--af,#fff);transition:background-color .3s ease}
+.ans .ic .i{width:24px;height:24px}
+.ans .bd{transition:opacity .18s ease,filter .18s ease}
+.ans.swap .bd{opacity:.35;filter:blur(2px)}
+.ans .stl{display:flex;align-items:center;gap:8px;font-weight:500;font-size:15px;color:var(--ink2)}
+.ans h2{margin-top:6px;font-size:clamp(21px,2vw,26px);line-height:1.15;letter-spacing:-.02em}
+.ans p.t{margin-top:8px;font-size:16px;line-height:1.55;color:var(--ink2)}
+.ans .acts{margin-top:16px}
+.ans .btn{min-height:48px;padding:10px 20px;font-size:16px}
+.ans .nx{margin-top:14px;display:flex;align-items:center;gap:8px;font-size:15px;font-weight:500;color:var(--ink2)}
+.ans .nx .i{width:18px;height:18px}
+.sun{position:relative;width:min(100%,560px);justify-self:center}
+.sun::after{content:"";display:block;padding-top:100%}
+.sun::before{content:"";position:absolute;inset:0;border-radius:50%;background:var(--cap)}
+.sun .ph{position:absolute;left:3%;bottom:3%;width:76%;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 8px #fff}
+.sun .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.sun .s1{top:3%;right:6%;--rot:9deg}
+.sun .s2{bottom:4%;right:1%;--rot:-10deg}
+@media(min-width:1024px){
+ .hero .grid{grid-template-columns:minmax(0,1.14fr) minmax(0,.86fr);align-items:center;gap:56px}
+}
+
+/* ---------- par ici ---------- */
+.who{padding:clamp(40px,6vw,88px) 0 clamp(48px,7vw,104px)}
+.who .tiles{display:grid;gap:14px;margin-top:clamp(28px,4vw,48px)}
+.tile{border-radius:var(--r-l);padding:22px;background:var(--tc)}
+.tile .hdt{display:flex;align-items:center;gap:16px}
+.tile .hdt img{width:76px;height:76px;border-radius:50%;object-fit:cover;flex:none}
+.tile h3{font-size:24px;font-weight:700;letter-spacing:-.02em;line-height:1.15}
+.tile h3 em{font-style:normal;font-weight:800;display:block}
+.tile ul{margin-top:18px;display:grid;gap:2px}
+.tile li a{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 0;font-weight:500;border-bottom:1.5px solid rgba(30,20,22,.1)}
+.tile li a .i{width:18px;height:18px;transition:transform .2s var(--e-out)}
+.tile li a:hover .i{transform:translateX(3px)}
+.tile .use{margin-top:18px;display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15.5px;padding:10px 16px;border-radius:999px;background:#fff;transition:transform .2s var(--e-pop)}
+@media(hover:hover) and (pointer:fine){.tile .use:hover{transform:scale(1.04)}}
+.tile .use .i{width:18px;height:18px}
+@media(min-width:880px){.who .tiles{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+
+/* ---------- sections pleines ---------- */
+#flow{display:flex;flex-direction:column;gap:clamp(12px,1.6vw,22px)}
+.panel{margin-inline:clamp(8px,1.4vw,20px);border-radius:var(--r-xl);padding:clamp(52px,7vw,104px) 0;background:var(--pb);color:var(--pf,var(--ink))}
+.panel.cave{--pb:var(--cave);--pf:#fff}
+.panel.sal{--pb:var(--sal)}
+.panel.cap{--pb:var(--cap)}
+.panel.syn{--pb:var(--syn)}
+.pgrid{display:grid;gap:40px;align-items:center}
+@media(min-width:1024px){.pgrid{grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:64px}.flip .pgrid .disc{order:-1}}
+.ptxt .lead{margin-top:22px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}
+.chips li{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.5);font-weight:500;font-size:15.5px;line-height:1.3}
+.cave .chips li{background:rgba(70,8,10,.22)}
+.chips li b{font-weight:700}
+.today{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:16px}
+.today b{font-weight:600}
+.today .h{opacity:1}
+.pro{margin-top:26px;padding-top:20px;border-top:1.5px solid rgba(255,255,255,.28);font-size:15.5px;line-height:1.55;max-width:52ch}
+.pro b{font-weight:700}
+.disc{position:relative;width:min(100%,520px);aspect-ratio:1;justify-self:center}
+@media(max-width:1023px){#flow .disc{order:-1;width:min(100%,360px)}.ans{grid-template-columns:minmax(0,1fr)}.ans .ic{display:none}}
+.disc>img.m{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.disc .s1{top:0;right:2%;--rot:8deg}
+.disc .s2{bottom:2%;left:0;--rot:-9deg}
+.disc .clogo{position:absolute;left:2%;bottom:4%;width:clamp(120px,32%,170px);border-radius:16px;transform:rotate(-6deg);box-shadow:0 0 0 6px #fff,var(--sh)}
+.js:not(.static) .rise{transform:translateY(24px);transition:transform .4s var(--e-out)}
+.js:not(.static) .rise.in{transform:none}
+.salles-list{margin-top:24px;display:flex;flex-wrap:wrap;gap:8px}
+.salles-list li{display:inline-flex;align-items:baseline;gap:8px;padding:10px 16px;border-radius:999px;background:rgba(255,255,255,.55);font-weight:700;white-space:nowrap}
+.salles-list li span{font-weight:500;font-size:15px;color:var(--ink2)}
+.swatch{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px 8px}
+.swatch li{display:flex;flex-direction:column;align-items:center;gap:6px;width:72px;font-size:13px;font-weight:500;text-align:center;line-height:1.2}
+.swatch li i{width:46px;height:46px;border-radius:50%;background:var(--c);box-shadow:inset 0 0 0 4px rgba(255,255,255,.35),0 6px 14px -6px rgba(30,20,22,.35)}
+.note{margin-top:22px;display:flex;gap:12px;align-items:flex-start;padding:16px 18px;border-radius:var(--r-m);background:#fff;font-size:15.5px;line-height:1.5;max-width:54ch}
+.note .i{color:var(--red);margin-top:1px}
+.note b{font-weight:700}
+.docs{margin-top:22px;display:grid;gap:6px;max-width:560px}
+.docs a{display:flex;align-items:center;gap:12px;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.55);font-weight:500;line-height:1.35;transition:background-color .2s ease}
+.docs a:hover{background:#fff}
+.docs a small{margin-left:auto;font-size:13.5px;color:var(--ink2);white-space:nowrap}
+.docs .i{width:20px;height:20px}
+
+/* ---------- agenda ---------- */
+.sec{padding:clamp(56px,8vw,112px) 0}
+.ag{display:grid;gap:44px;margin-top:clamp(28px,4vw,48px)}
+@media(min-width:1024px){.ag{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:64px}}
+.ev{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:start;padding:18px 0;border-bottom:1.5px solid var(--line)}
+.ev:first-child{padding-top:0}
+.ev .dt{width:72px;height:72px;border-radius:50%;background:var(--c);color:var(--f2,var(--ink));display:grid;place-content:center;text-align:center;line-height:1;font-weight:800}
+.ev .dt b{font-size:25px;letter-spacing:-.03em}
+.ev .dt span{font-size:12.5px;font-weight:600;text-transform:uppercase;letter-spacing:.04em;margin-top:3px}
+.ev h3{font-size:20px;font-weight:700;letter-spacing:-.015em;line-height:1.25}
+.ev p{margin-top:4px;font-size:15.5px;color:var(--ink2);line-height:1.5}
+.ev .tag{display:inline-block;margin-top:8px;padding:3px 11px;border-radius:999px;font-size:13.5px;font-weight:600;background:var(--t);color:var(--ink)}
+.news .feat{display:block;border-radius:var(--r-l);overflow:hidden;background:var(--t-cave)}
+.news .feat figure{aspect-ratio:16/11;overflow:hidden}
+.news .feat img{width:100%;height:100%;object-fit:cover;transition:transform .5s var(--e-out)}
+.news .feat:hover img{transform:scale(1.03)}
+.news .feat .tx{padding:20px 22px 24px}
+.news .feat .meta{font-size:14.5px;font-weight:500;color:var(--ink2)}
+.news .feat h3{margin-top:6px;font-size:clamp(22px,2vw,27px);line-height:1.15}
+.news .feat p{margin-top:8px;font-size:16px;color:var(--ink2)}
+.news ul{margin-top:12px}
+.news li a{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px;align-items:start;padding:16px 4px;border-bottom:1.5px solid var(--line)}
+.news li i{width:12px;height:12px;border-radius:50%;background:var(--c);margin-top:7px}
+.news li b{display:block;font-weight:600;line-height:1.35}
+.news li span{font-size:14.5px;color:var(--mute)}
+
+/* ---------- producteurs ---------- */
+.prod .top{display:grid;gap:22px}
+@media(min-width:1024px){.prod .top{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:end;gap:64px}}
+.rail{margin-top:clamp(28px,4vw,52px);display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 var(--g) 8px;scrollbar-width:none;overscroll-behavior-x:contain}
+.rail::-webkit-scrollbar{display:none}
+.rail figure{flex:none;width:72vw;max-width:320px;scroll-snap-align:center}
+.rail figure img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:var(--r-l)}
+.rail figcaption{margin-top:12px;font-size:15.5px;line-height:1.4;color:var(--ink2)}
+.rail figcaption b{display:block;color:var(--ink);font-weight:700;font-size:17px}
+@media(min-width:1024px){
+ .rail{display:grid;grid-template-columns:1.1fr .9fr 1fr .9fr 1.1fr;gap:18px;overflow:visible;padding:0;width:min(1240px,100% - 2*var(--g));margin-inline:auto;align-items:end}
+ .rail figure{width:auto;max-width:none}
+ .rail figure:nth-child(even) img{aspect-ratio:1}
+ .rail figure:nth-child(3) img{aspect-ratio:3/4}
+}
+
+/* ---------- lettres ---------- */
+.nl{border-radius:var(--r-xl);background:var(--pale);padding:clamp(28px,5vw,64px);display:grid;gap:30px}
+@media(min-width:1024px){.nl{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:64px}}
+.nl form{display:grid;gap:12px}
+.lists{display:grid;gap:10px}
+.opt{display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border-radius:var(--r-m);background:#fff;cursor:pointer;box-shadow:inset 0 0 0 2px transparent;transition:box-shadow .2s ease}
+.opt:has(input:checked){box-shadow:inset 0 0 0 2px var(--ink)}
+.opt input{appearance:none;-webkit-appearance:none;width:24px;height:24px;flex:none;margin:1px 0 0;border-radius:50%;box-shadow:inset 0 0 0 2px var(--ink);display:grid;place-items:center;cursor:pointer}
+.opt input:checked{background:var(--ink)}
+.opt input:checked::after{content:"";width:9px;height:5px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:translateY(-1px) rotate(-45deg)}
+.opt b{display:block;font-weight:700}
+.opt span{font-size:15px;color:var(--ink2);line-height:1.45}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.fi{flex:1 1 220px;min-width:0;height:56px;border-radius:999px;border:0;background:#fff;padding:0 22px;font-size:17px;box-shadow:inset 0 0 0 2px rgba(30,20,22,.12);transition:box-shadow .2s ease}
+.fi:focus{outline:none;box-shadow:inset 0 0 0 2px var(--ink)}
+.fine{font-size:14px;color:var(--ink2);line-height:1.5}
+.done{display:none;align-items:center;gap:12px;padding:16px 18px;border-radius:var(--r-m);background:#fff;font-weight:600}
+.done .i{color:var(--ok)}
+.sent .done{display:flex}
+.sent .hide-sent{display:none}
+
+/* ---------- venir ---------- */
+.venir .grid{display:grid;gap:40px;margin-top:clamp(28px,4vw,48px)}
+@media(min-width:1024px){.venir .grid{grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:start}}
+.addr{font-size:clamp(24px,2.6vw,34px);font-weight:700;line-height:1.2;letter-spacing:-.02em}
+.facts{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.facts li{display:inline-flex;align-items:center;gap:8px;padding:9px 15px;border-radius:999px;background:var(--cream);font-weight:500;font-size:15.5px}
+.facts .i{width:18px;height:18px}
+.hours{margin-top:30px;display:grid;gap:8px}
+.hours li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;align-items:center;padding:14px 18px;border-radius:var(--r-m);background:var(--t)}
+.hours li>i{grid-row:span 2;width:14px;height:14px;border-radius:50%;background:var(--c)}
+.hours b{font-weight:700}
+.hours .h{font-size:15px;color:var(--ink2)}
+.hours .st{font-size:15px;font-weight:500;display:inline-flex;align-items:center;gap:8px}
+@media(min-width:560px){.hours li{grid-template-columns:auto minmax(0,1fr) auto}.hours .st{grid-row:1/3;grid-column:3}}
+.map{position:relative;border-radius:var(--r-xl);background:var(--cream);padding:clamp(16px,3vw,32px);overflow:hidden}
+.map svg{width:100%;height:auto;display:block;max-height:560px}
+.map .land{fill:#EBD8B4;stroke:var(--cream);stroke-width:1.4}
+.map .riv{fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round;stroke-linejoin:round}
+.map .route{fill:none;stroke:var(--red);stroke-width:4;stroke-dasharray:2 7;stroke-linecap:round}
+.map .city{fill:var(--ink)}
+.map text{font-family:var(--f);font-weight:600;font-size:22px;fill:var(--ink)}
+.map text.big{font-weight:800;font-size:28px}
+.map .pin{fill:var(--red);stroke:#fff;stroke-width:4}
+.map .halo{fill:var(--red);opacity:.16}
+.map .cap20{position:absolute;right:clamp(14px,3vw,28px);top:clamp(14px,3vw,28px);--rot:7deg}
+
+/* ---------- pied de page ---------- */
+.sante{background:var(--ink);color:#fff;text-align:center;padding:26px var(--g)}
+.sante p{font-weight:800;font-size:clamp(18px,2.3vw,28px);line-height:1.25;letter-spacing:-.015em;max-width:62ch;margin-inline:auto;text-wrap:balance}
+.ft{padding:clamp(48px,6vw,80px) 0 calc(150px + env(safe-area-inset-bottom))}
+@media(min-width:1200px){.ft{padding-bottom:110px}}
+.ft .cols{display:grid;gap:34px}
+.ft .cols{grid-template-columns:repeat(2,minmax(0,1fr))}
+.ft .cols>div:first-child{grid-column:1/-1}
+@media(min-width:1100px){.ft .cols>div:first-child{grid-column:auto}}
+@media(min-width:1100px){.ft .cols{grid-template-columns:1.3fr 1fr 1fr 1fr}}
+.ft .logo-svg{height:52px;color:var(--ink)}
+.ft address{font-style:normal;margin-top:18px;color:var(--ink2);line-height:1.6}
+.ft h4{font-size:15px;font-weight:700;letter-spacing:0;margin-bottom:10px}
+.ft li a{display:inline-block;padding:5px 0;color:var(--ink2);transition:color .2s ease}
+.ft li a:hover{color:var(--red-t)}
+.ft .legal{margin-top:44px;padding-top:22px;border-top:1.5px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 22px;font-size:14.5px;color:var(--mute)}
+.ft .legal a:hover{color:var(--ink)}
+.soc{display:flex;gap:8px;margin-top:14px}
+.soc a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;background:var(--cream);transition:transform .2s var(--e-pop),background-color .2s ease}
+@media(hover:hover) and (pointer:fine){.soc a:hover{transform:scale(1.06);background:var(--t-cap)}}
+
+/* ---------- dock bas ---------- */
+.dock{position:fixed;z-index:55;left:8px;right:8px;bottom:calc(8px + env(safe-area-inset-bottom));display:flex;gap:2px;padding:6px;background:#fff;border-radius:26px;box-shadow:0 12px 34px -12px rgba(30,20,22,.4),0 0 0 1px rgba(30,20,22,.06)}
+.dk{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px;padding:4px 2px;border-radius:20px;transition:background-color .2s ease}
+.dk .o{position:relative;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--c);color:var(--ink);transition:transform .2s var(--e-pop)}
+.dk.cv .o{color:#fff}
+.dk .o .i{width:20px;height:20px}
+.dk .o .sd{position:absolute;right:-2px;top:-2px;width:12px;height:12px;background:#fff;box-shadow:inset 0 0 0 2px var(--mute);opacity:1}
+.dk .o .sd.on{background:var(--ok);box-shadow:0 0 0 2px #fff}
+.dk .n{font-size:12px;font-weight:600;line-height:1.1;white-space:nowrap}
+.dk .s{display:none}
+.dk.on{background:rgba(30,20,22,.06)}
+.dk.dv .o{background:var(--red);color:#fff}
+.dk:active .o{transform:scale(.94)}
+@media(hover:hover) and (pointer:fine){.dk:hover .o{transform:scale(1.06)}}
+@media(min-width:880px){
+ .dock{left:50%;right:auto;transform:translateX(-50%);border-radius:999px;bottom:16px;gap:4px}
+ .dk{flex:none;flex-direction:row;gap:10px;padding:5px 16px 5px 5px;border-radius:999px}
+ .dk .o{width:40px;height:40px}
+ .dk .t{display:flex;flex-direction:column;line-height:1.1}
+ .dk .n{font-size:15px}
+ .dk .s{display:block;font-size:12.5px;font-weight:500;color:var(--mute);margin-top:2px}
+ .dk.dv{background:var(--red);color:#fff;padding-right:20px;margin-left:4px}
+ .dk.dv .o{background:rgba(255,255,255,.18)}
+ .dk.dv .s{color:#fff}
+}
+
+/* ---------- outils de maquette ---------- */
+.gab{position:fixed;z-index:57;right:8px;bottom:calc(84px + env(safe-area-inset-bottom));background:var(--ink);color:#fff;border-radius:22px;padding:4px;box-shadow:var(--sh);font-size:14px}
+.gab .cur{display:inline-flex;align-items:center;gap:8px;height:36px;padding:0 14px;border-radius:999px;font-weight:600}
+.gab .cur .i{width:16px;height:16px;transition:transform .2s ease}
+.gab.open .cur .i{transform:rotate(180deg)}
+.gab .ls{display:none;flex-direction:column;padding:4px 4px 6px}
+.gab.open .ls{display:flex}
+.gab .ls a{padding:9px 12px;border-radius:12px;font-weight:500}
+.gab .ls a[aria-current="page"]{background:#fff;color:var(--ink);font-weight:700}
+.gab .age-again{margin-top:4px;padding:9px 12px;text-align:left;font-size:13px;color:#F9C6CC;text-decoration:underline;text-underline-offset:3px}
+@media(min-width:880px){.gab{bottom:88px}}
+@media(min-width:1200px){
+ .gab{right:16px;bottom:16px;padding:6px;border-radius:24px}
+ .gab .cur{display:none}
+ .gab .ls{display:flex;padding:0}
+ .gab .tabs{display:flex;gap:2px}
+ .gab .ls a{padding:8px 13px;border-radius:999px}
+ .gab .ls a:hover:not([aria-current]){background:rgba(255,255,255,.12)}
+ .gab .age-again{margin:2px 0 0;padding:4px 13px 4px;font-size:12.5px}
+}
+.fiche-btn{position:fixed;z-index:57;left:8px;bottom:calc(84px + env(safe-area-inset-bottom));display:inline-flex;align-items:center;gap:9px;height:44px;padding:0 16px 0 12px;border-radius:999px;background:#fff;color:var(--ink);font-weight:700;font-size:14px;box-shadow:var(--sh),0 0 0 1px rgba(30,20,22,.06);transition:transform .2s var(--e-pop)}
+.fiche-btn .dots{display:inline-flex}
+.fiche-btn .dots i{width:12px;height:12px;border-radius:50%;margin-right:-3px;box-shadow:0 0 0 2px #fff}
+.fiche-btn .dots i:last-child{margin-right:3px}
+@media(hover:hover) and (pointer:fine){.fiche-btn:hover{transform:scale(1.04)}}
+@media(min-width:880px){.fiche-btn{bottom:88px}}
+@media(min-width:1200px){.fiche-btn{left:16px;bottom:16px;height:52px;font-size:15px;padding:0 20px 0 16px}}
+.fiche{position:fixed;z-index:80;left:8px;bottom:calc(136px + env(safe-area-inset-bottom));width:min(480px,calc(100% - 16px));max-height:calc(100dvh - var(--hh) - 160px);overflow:auto;background:#fff;border-radius:var(--r-l);padding:26px 24px 28px;box-shadow:0 30px 60px -20px rgba(30,20,22,.45),0 0 0 1px rgba(30,20,22,.06);font-size:15.5px;line-height:1.55;color:var(--ink2);opacity:0;visibility:hidden;transform:translateY(10px) scale(.98);transform-origin:bottom left;transition:opacity .2s var(--e-out),transform .2s var(--e-out),visibility 0s .2s}
+.fiche.open{opacity:1;visibility:visible;transform:none;transition:opacity .2s var(--e-out),transform .2s var(--e-out)}
+@media(min-width:880px){.fiche{bottom:144px}}
+@media(min-width:1200px){.fiche{left:16px;bottom:80px;max-height:calc(100dvh - var(--hh) - 110px)}}
+.fiche .x{position:absolute;right:12px;top:12px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--cream)}
+.fiche h3{font-size:30px;color:var(--ink);padding-right:44px}
+.fiche h3 .b{display:inline-block;padding:.02em .26em .08em;border-radius:.24em;background:var(--red);color:#fff;transform:rotate(-1.4deg)}
+.fiche .sub{margin-top:6px;font-weight:600;color:var(--ink)}
+.fiche h4{margin:22px 0 8px;font-size:16px;letter-spacing:0;color:var(--ink)}
+.fiche p+p{margin-top:8px}
+.fiche ul{display:grid;gap:5px}
+.fiche li{padding-left:18px;position:relative}
+.fiche li::before{content:"";position:absolute;left:2px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--red)}
+.fiche .pal{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:4px}
+.fiche .pal div{aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(30,20,22,.1)}
+.fiche .pal span{display:block;font-size:11.5px;text-align:center;margin-top:4px;color:var(--mute)}
+.fiche b{color:var(--ink)}
+
+/* ---------- vérification d'âge ---------- */
+.age{display:none;position:fixed;inset:0;z-index:100;background:rgba(30,20,22,.5);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);place-items:center;padding:16px;overflow:auto}
+.gate .age{display:grid}
+.agec{width:min(460px,100%);background:#fff;border-radius:32px;overflow:hidden;text-align:center;box-shadow:0 40px 80px -30px rgba(0,0,0,.5)}
+.agec .vis{position:relative;height:150px;background:#fff;overflow:hidden}
+.agec .vis::before{content:"";position:absolute;left:50%;top:-190px;width:400px;height:320px;transform:translateX(-50%);border-radius:50%;background:var(--cap)}
+.agec .vis img{position:absolute;left:50%;bottom:6px;transform:translateX(-50%);height:132px;width:auto}
+.agec .agin{padding:16px 26px 26px}
+.agec h2{font-size:clamp(26px,6vw,32px);line-height:1.12;letter-spacing:-.03em}
+.agec h2 .b{display:inline-block;margin-top:.12em;padding:.02em .26em .08em;border-radius:.24em;background:var(--red);color:#fff;transform:rotate(-1.4deg)}
+.agec p{margin-top:12px;color:var(--ink2);font-size:16px}
+.agec .acts{justify-content:center;margin-top:22px}
+.agec .acts .btn{flex:1 1 180px}
+.agec .bye{display:none}
+.agec.no .q1{display:none}
+.agec.no .bye{display:block}
+.agec .san{background:var(--ink);color:#fff;padding:16px 22px;font-weight:700;font-size:15.5px;line-height:1.35}
+
+/* ---------- recherche ---------- */
+dialog.search{width:min(640px,calc(100% - 24px));max-height:min(620px,calc(100dvh - 48px));margin:calc(var(--hh) + 8px) auto auto;padding:0;border:0;border-radius:var(--r-l);box-shadow:0 40px 80px -30px rgba(30,20,22,.5);color:var(--ink)}
+dialog.search::backdrop{background:rgba(30,20,22,.35)}
+.search .bar{display:flex;align-items:center;gap:12px;padding:10px 10px 10px 22px;border-bottom:1.5px solid var(--line)}
+.search input{flex:1;min-width:0;height:52px;border:0;font-size:20px;font-weight:500;background:transparent}
+.search input:focus{outline:none}
+.search .res{padding:10px;overflow:auto;max-height:440px}
+.search .res a{display:flex;align-items:center;gap:14px;padding:12px;border-radius:14px}
+.search .res a:hover,.search .res a:focus-visible{background:var(--cream)}
+.search .res i{width:12px;height:12px;border-radius:50%;background:var(--c);flex:none}
+.search .res b{display:block;font-weight:600}
+.search .res span{font-size:14.5px;color:var(--mute)}
+.search .empty{padding:18px 12px;color:var(--mute)}
+
+/* ================= gabarit : location de salles ================= */
+.phero{margin-top:12px}
+.phero .facts li{background:rgba(255,255,255,.55)}
+.phero .disc .s1{--rot:9deg}
+.occ .pills{margin-top:clamp(24px,3vw,36px);display:flex;flex-wrap:wrap;gap:10px}
+.occ .pills button{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:10px 24px;border-radius:999px;background:var(--cream);font-weight:700;font-size:clamp(17px,1.6vw,21px);letter-spacing:-.01em;transition:transform .2s var(--e-pop),background-color .2s ease,color .2s ease}
+.occ .pills button[aria-pressed="true"]{background:var(--ink);color:#fff}
+@media(hover:hover) and (pointer:fine){.occ .pills button:hover{transform:scale(1.04)}}
+.occ .pills button:active{transform:scale(.97)}
+.occ .say{margin-top:22px;font-size:18px;color:var(--ink2);min-height:1.6em}
+.occ .say b{color:var(--ink)}
+.rooms{margin-top:clamp(28px,4vw,48px);display:grid;gap:16px}
+@media(min-width:720px){.rooms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.rooms{grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}.room{grid-column:span 2}.room:nth-child(4),.room:nth-child(5){grid-column:span 3}}
+.room{background:#fff;border-radius:var(--r-l);padding:12px 12px 22px;display:flex;flex-direction:column;transition:opacity .3s ease,transform .3s var(--e-out)}
+.room.dim{opacity:.42}
+.room.fit{transform:translateY(-4px)}
+.static .room.fit{transform:none}
+.room figure{position:relative}
+.room figure img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:var(--r-m)}
+.room:nth-child(4) figure img,.room:nth-child(5) figure img{aspect-ratio:16/9}
+.room .stk{width:92px;top:-10px;right:-6px;--rot:8deg;padding:8px}
+.room .stk b{font-size:26px}
+.room .stk span{font-size:12.5px;margin-top:0}
+.room .bd{padding:18px 10px 0;display:flex;flex-direction:column;flex:1}
+.room h3{font-size:clamp(26px,2.4vw,32px);letter-spacing:-.03em}
+.room .meta{margin-top:4px;color:var(--ink2);font-weight:500}
+.room dl{margin:16px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px}
+.room dl div{background:var(--t-sal);border-radius:14px;padding:8px 6px;text-align:center}
+.room dt{font-size:12.5px;color:var(--ink2);font-weight:500}
+.room dd{margin:0;font-weight:700;font-size:18px}
+.room .eq{margin-top:14px;display:flex;flex-wrap:wrap;gap:6px}
+.room .eq li{font-size:13.5px;font-weight:500;padding:5px 11px;border-radius:999px;background:var(--cream)}
+.room .btn{margin-top:auto;align-self:flex-start}
+.room .bd>.eq{margin-bottom:20px}
+.ast{margin-top:22px;font-size:14.5px;color:var(--ink2)}
+.devis .grid{display:grid;gap:36px}
+@media(min-width:1024px){.devis .grid{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:64px;align-items:start}}
+.incl{margin-top:26px;display:grid;gap:22px}
+.incl h3{font-size:19px;font-weight:700;letter-spacing:-.01em}
+.incl ul{margin-top:10px;display:grid;gap:8px}
+.incl li{display:flex;gap:10px;align-items:flex-start;line-height:1.45}
+.incl li .i{width:20px;height:20px;margin-top:2px;color:var(--red)}
+.ask{margin-top:26px;padding:18px 20px;border-radius:var(--r-m);background:var(--cream);font-size:16px;line-height:1.5}
+.ask a{font-weight:700;text-decoration:underline;text-underline-offset:4px}
+.qf{background:var(--pale);border-radius:var(--r-xl);padding:clamp(22px,4vw,44px)}
+.qf form{display:grid;gap:22px}
+.fld{display:grid;gap:8px;min-width:0}
+.fld>label,.fld>.lab{font-weight:600;font-size:16px}
+.fld .opt-t{font-weight:400;color:var(--mute)}
+.two{display:grid;gap:22px}
+@media(min-width:640px){.two{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.fx{width:100%;height:56px;border-radius:18px;border:0;background:#fff;padding:0 18px;font-size:17px;box-shadow:inset 0 0 0 2px rgba(30,20,22,.1);transition:box-shadow .2s ease}
+textarea.fx{height:auto;min-height:130px;padding:14px 18px;resize:vertical;line-height:1.5}
+.fx:focus{outline:none;box-shadow:inset 0 0 0 2px var(--ink)}
+select.fx{-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231E1416' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") no-repeat right 16px center/20px;padding-right:48px}
+.fx[aria-invalid="true"]{box-shadow:inset 0 0 0 2px var(--red)}
+.err{display:none;font-size:14.5px;font-weight:500;color:var(--red-t)}
+.fld.bad .err{display:block}
+.rb{display:flex;flex-wrap:wrap;gap:8px}
+.rb label{position:relative;cursor:pointer}
+.rb input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.rb span{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:8px 18px;border-radius:999px;background:#fff;font-weight:600;font-size:15.5px;box-shadow:inset 0 0 0 2px rgba(30,20,22,.1);transition:background-color .2s ease,color .2s ease,box-shadow .2s ease}
+.rb input:checked+span{background:var(--ink);color:#fff;box-shadow:none}
+.rb input:focus-visible+span{outline:3px solid var(--red);outline-offset:2px}
+.step{display:flex;align-items:center;gap:8px}
+.step button{width:56px;height:56px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:inset 0 0 0 2px rgba(30,20,22,.1);flex:none;transition:transform .15s var(--e-out)}
+.step button:active{transform:scale(.94)}
+.step .fx{text-align:center;font-weight:700;font-size:20px;padding:0 8px;-moz-appearance:textfield}
+.step .fx::-webkit-inner-spin-button{-webkit-appearance:none}
+.hint{font-size:14.5px;color:var(--ink2)}
+.fld>label.cons{font-weight:400;font-size:15px}
+.cons{display:flex;gap:12px;align-items:flex-start;font-size:15px;line-height:1.5;color:var(--ink2);cursor:pointer}
+.cons input{appearance:none;-webkit-appearance:none;width:24px;height:24px;flex:none;margin:0;border-radius:8px;background:#fff;box-shadow:inset 0 0 0 2px rgba(30,20,22,.3);display:grid;place-items:center;cursor:pointer}
+.cons input:checked{background:var(--ink);box-shadow:none}
+.cons input:checked::after{content:"";width:10px;height:5px;border:solid #fff;border-width:0 0 2.5px 2.5px;transform:translateY(-1px) rotate(-45deg)}
+.qf .btn.red{justify-self:start;min-height:58px;padding:14px 30px;font-size:17.5px}
+.ok{display:none;text-align:center;padding:clamp(12px,3vw,28px) 0}
+.qf.sent form{display:none}
+.qf.sent .ok{display:block}
+.ok .big{width:96px;height:96px;margin:0 auto;border-radius:50%;background:var(--cap);display:grid;place-items:center}
+.ok .big .i{width:44px;height:44px;stroke-width:2.4}
+.ok h3{margin-top:22px;font-size:clamp(30px,3.4vw,42px);letter-spacing:-.03em}
+.ok p{margin:12px auto 0;max-width:42ch;color:var(--ink2)}
+.ok .rec{margin:22px auto 0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px;max-width:520px}
+.ok .rec li{padding:7px 14px;border-radius:999px;background:#fff;font-weight:600;font-size:15px}
+.ok .acts{justify-content:center}
+
+/* ================= gabarit : article ================= */
+.ahero{margin-top:12px}
+.ahero .meta{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;font-weight:500;font-size:15.5px}
+.ahero .meta .cat{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;background:#fff;color:var(--cave);font-weight:700}
+.ahero .chapo{margin-top:22px;font-size:clamp(19px,1.6vw,21px);font-weight:500;line-height:1.5;max-width:44ch}
+.abody{display:grid;gap:44px}
+@media(min-width:1024px){.abody{grid-template-columns:minmax(0,1fr) 340px;gap:72px;align-items:start}}
+.prose{max-width:680px;font-size:18px;line-height:1.7;color:#2C2124}
+.prose>*+*{margin-top:22px}
+.prose h2{margin-top:52px;font-size:clamp(28px,3vw,38px);line-height:1.1;letter-spacing:-.03em;color:var(--ink)}
+.prose h2 em{font-style:normal;color:var(--red)}
+.prose .fig{margin-top:36px}
+.prose .fig img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:var(--r-l)}
+.prose .fig figcaption{margin-top:10px;font-size:15px;color:var(--mute)}
+.prose blockquote{margin:40px 0 0;position:relative;padding:34px 30px 30px;border-radius:32px;background:var(--t-cap)}
+.prose blockquote p{font-size:clamp(22px,2.2vw,27px);font-weight:600;line-height:1.35;letter-spacing:-.015em;color:var(--ink)}
+.prose blockquote svg{width:44px;height:36px;fill:var(--cap);position:absolute;top:-18px;left:28px}
+.prose blockquote footer{margin-top:14px;font-size:15.5px;color:var(--ink2)}
+.prose .acc{display:grid;gap:10px;margin-top:22px}
+.prose .acc li{display:grid;grid-template-columns:auto minmax(0,1fr);gap:16px;align-items:center;padding:14px 16px;border-radius:var(--r-m);background:var(--cream);line-height:1.45;font-size:17px}
+.prose .acc li i{width:44px;height:44px;border-radius:50%;background:var(--c)}
+.prose .acc b{display:block;color:var(--ink)}
+.prose a.in-l{color:var(--red-t);font-weight:600;text-decoration:underline;text-underline-offset:4px}
+.aside{display:grid;gap:16px}
+@media(min-width:1024px){.aside{position:sticky;top:calc(var(--hh) + 24px)}}
+.prat{border-radius:32px;background:var(--cream);padding:24px}
+.prat h2{font-size:26px;letter-spacing:-.025em}
+.prat .stks{margin-top:20px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.prat .stks div{aspect-ratio:1;border-radius:50%;background:var(--c);display:grid;place-content:center;text-align:center;padding:12px;line-height:1.15;transform:rotate(var(--rot,0deg))}
+.prat .stks b{display:block;font-weight:800;font-size:17px;letter-spacing:-.01em}
+.prat .stks span{display:block;font-size:13.5px;font-weight:500;margin-top:3px}
+.prat .stks .cv{color:#fff}
+.prat .btn{margin-top:20px;width:100%}
+.share{border-radius:32px;background:#fff;box-shadow:inset 0 0 0 2px var(--line);padding:20px 22px}
+.share h3{font-size:17px;font-weight:700;letter-spacing:0}
+.share .row{margin-top:12px;gap:8px}
+.share a,.share button{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:var(--cream);transition:transform .2s var(--e-pop),background-color .2s ease}
+@media(hover:hover) and (pointer:fine){.share a:hover,.share button:hover{transform:scale(1.06);background:var(--t-cap)}}
+.share .copied{margin-top:8px;font-size:14.5px;font-weight:600;color:var(--ok)}
+.share .copied:empty{display:none}
+.rel{display:grid;gap:14px;margin-top:clamp(28px,4vw,48px)}
+@media(min-width:900px){.rel{grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}}
+.rc{display:flex;flex-direction:column;border-radius:32px;padding:24px;background:var(--c);min-height:300px;transition:transform .2s var(--e-pop)}
+@media(hover:hover) and (pointer:fine){.rc:hover{transform:translateY(-4px)}}
+.rc .ph{width:96px;height:96px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 5px rgba(255,255,255,.7)}
+.rc .sw{display:flex}
+.rc .sw i{width:44px;height:44px;border-radius:50%;margin-right:-10px;box-shadow:0 0 0 4px var(--cap)}
+.rc .cat{margin-top:auto;padding-top:28px;font-size:14.5px;font-weight:600}
+.rc h3{margin-top:6px;font-size:clamp(22px,2vw,26px);line-height:1.15;letter-spacing:-.02em}
+.rc .lk{margin-top:14px}
+
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{transition-duration:.01ms!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-bottle" viewBox="0 0 24 24"><path d="M10 2.5h4V6l1.6 2.6c.3.5.4 1 .4 1.5V20a1.5 1.5 0 0 1-1.5 1.5h-5A1.5 1.5 0 0 1 8 20v-9.9c0-.5.1-1 .4-1.5L10 6z"/><path d="M8 13.5h8"/></symbol>
+ <symbol id="i-room" viewBox="0 0 24 24"><path d="M3 10.5 12 4l9 6.5"/><path d="M5 9v11h14V9"/><path d="M9.5 20v-5.5h5V20"/></symbol>
+ <symbol id="i-cap" viewBox="0 0 24 24"><path d="M7 3.5h10v7a5 5 0 0 1-10 0z"/><path d="M7 7.5h10"/><path d="M12 15.5v5"/><path d="M9 20.5h6"/></symbol>
+ <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7.5A1.5 1.5 0 0 0 6 4.5v15A1.5 1.5 0 0 0 7.5 21h9a1.5 1.5 0 0 0 1.5-1.5V7z"/><path d="M14 3v4h4"/><path d="M9 12.5h6M9 16.5h6"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15.5" rx="3"/><path d="M8 3v4M16 3v4M3.5 10h17"/></symbol>
+ <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></symbol>
+ <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></symbol>
+ <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+ <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+ <symbol id="i-arr" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+ <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+ <symbol id="i-chev" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+ <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+ <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+ <symbol id="i-car" viewBox="0 0 24 24"><path d="M5 16.5V12l2-5h10l2 5v4.5"/><path d="M3.5 16.5h17v3h-17z"/><path d="M5 12h14"/></symbol>
+ <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></symbol>
+ <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+ <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+ <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+ <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+ <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"/><path d="m4 7 8 6 8-6"/></symbol>
+ <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14.5 8.5H16V5.5h-2a3.5 3.5 0 0 0-3.5 3.5v2H8.5v3h2v6h3v-6h2.2l.5-3h-2.7V9.4c0-.5.4-.9 1-.9z"/></symbol>
+ <symbol id="i-in" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path d="M8 10.5v6M8 7.5v.01M12 16.5v-3.5a2.5 2.5 0 0 1 5 0v3.5M12 10.5v6"/></symbol>
+ <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7v.01"/></symbol>
+ <symbol id="i-pi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10.5 20.2 12.3 12M10 13.5c-1.3-3.4 1-6 3.4-6 2.3 0 3.6 1.6 3.6 3.6 0 2.5-1.4 4.3-3.2 4.3-1 0-1.7-.7-1.5-1.6"/></symbol>
+ <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M12 11v5.5M12 7.8v.01"/></symbol>
+ <symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v4.5a1.5 1.5 0 0 1-1.5 1.5h-11A1.5 1.5 0 0 1 4 18.5v-11A1.5 1.5 0 0 1 5.5 6H10"/></symbol>
+</svg>
+
+<a class="sr" href="#accueil">Aller au contenu</a>
+
+<!-- ================= en-tête fixe ================= -->
+<header class="hd" id="hd">
+ <div class="wrap">
+  <a class="logo" href="#accueil" aria-label="Planète Bordeaux, accueil">{{LOGO_SVG}}</a>
+  <nav aria-label="Navigation principale">
+   <a href="#syndicat" style="--c:var(--syn)"><i></i>Le Syndicat</a>
+   <a href="#cave" style="--c:var(--cave)"><i></i>La Cave</a>
+   <a href="#salles" style="--c:var(--sal)"><i></i>Les salles</a>
+   <a href="#capsules" style="--c:var(--cap)"><i></i>Capsules</a>
+   <a href="#agenda" style="--c:var(--red)"><i></i>Agenda</a>
+  </nav>
+  <div class="hr">
+   <button class="srch" type="button" data-open-search><svg class="i"><use href="#i-search"/></svg>Rechercher<kbd>⌘K</kbd></button>
+   <button class="ibtn search" type="button" data-open-search aria-label="Rechercher"><svg class="i"><use href="#i-search"/></svg></button>
+   <a class="member" href="https://pro.planete-bordeaux.fr/"><svg class="i"><use href="#i-user"/></svg>Espace adhérent</a>
+   <button class="ibtn burger" type="button" id="burger" aria-expanded="false" aria-controls="menu" aria-label="Ouvrir le menu"><svg class="i"><use href="#i-menu"/></svg></button>
+  </div>
+ </div>
+</header>
+<div class="menu" id="menu" hidden>
+ <a class="m" href="#syndicat" style="--c:var(--syn)"><i></i>Le Syndicat<small><span class="sd" data-dot="syndicat"></span><span data-short="syndicat">—</span></small></a>
+ <a class="m" href="#cave" style="--c:var(--cave)"><i></i>La Cave<small><span class="sd" data-dot="cave"></span><span data-short="cave">—</span></small></a>
+ <a class="m" href="#salles" style="--c:var(--sal)"><i></i>Les salles<small><span class="sd" data-dot="salles"></span><span data-short="salles">—</span></small></a>
+ <a class="m" href="#capsules" style="--c:var(--cap)"><i></i>Capsules<small><span class="sd" data-dot="capsules"></span><span data-short="capsules">—</span></small></a>
+ <a class="m" href="#agenda" style="--c:var(--red)"><i></i>Agenda et actualités</a>
+ <div class="acts"><a class="btn" href="https://pro.planete-bordeaux.fr/"><svg class="i"><use href="#i-user"/></svg>Espace adhérent</a><a class="btn ghost" href="tel:+33557971920"><svg class="i"><use href="#i-phone"/></svg>05 57 97 19 20</a></div>
+</div>
+
+<!-- ================================================================= -->
+<!-- ========================= ACCUEIL ================================ -->
+<!-- ================================================================= -->
+<main class="page" id="accueil" data-name="Accueil">
+
+<section class="hero" aria-label="Je viens pour…">
+ <div class="wrap grid">
+  <div>
+   <h1>Je suis <label class="pick p"><span class="v"><span class="vt" id="pv">particulier</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span><select id="selP" aria-label="Je suis">
+     <option value="part">particulier</option><option value="prod">producteur adhérent</option><option value="pro">professionnel</option></select></label>
+    et je viens pour <label class="pick int"><span class="v"><span class="vt" id="iv">acheter du vin</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span><select id="selI" aria-label="Je viens pour">
+     <option value="vin">acheter du vin</option><option value="salle">louer une salle</option><option value="caps">acheter des capsules</option><option value="doc">trouver un document</option><option value="evt">venir à un événement</option></select></label></h1>
+   <p class="lead">À Beychac-et-Caillau, au cœur du vignoble et à 20 minutes de Bordeaux : la Cave des producteurs, cinq salles à louer, le service capsules et le Syndicat des AOP Bordeaux, sous un même toit.</p>
+   <div class="ans" id="ans" aria-live="polite">
+    <span class="ic" id="ansIc"><svg class="i"><use href="#i-bottle"/></svg></span>
+    <div class="bd">
+     <p class="stl"><span class="sd" id="ansDot"></span><span id="ansSt">—</span></p>
+     <h2 id="ansT">La Cave des Bordeaux, plus de 500 vins à prix producteur</h2>
+     <p class="t" id="ansP">On goûte avant de choisir : la dégustation est gratuite, les cavistes vous conseillent. Sur place uniquement.</p>
+     <div class="acts"><a class="btn" id="ansA" href="#venir">Préparer ma visite</a><a class="btn ghost" id="ansB" href="#cave">Voir la Cave</a></div>
+     <p class="nx" id="ansN"><svg class="i"><use href="#i-down"/></svg><span>Juste en dessous : la Cave, remontée pour vous.</span></p>
+    </div>
+   </div>
+  </div>
+  <div class="sun rise">
+   <div class="ph"><img src="{{IMG:rose_top}}" alt="Verres de rosé de Bordeaux vus de dessus sur une table claire" width="560" height="560"></div>
+   <div class="stk s1" data-stk="cave"><b>La Cave</b><span>—</span></div>
+   <div class="stk s2 red"><b>500+</b><span>Bordeaux à prix producteur</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="who" aria-labelledby="whoT">
+ <div class="wrap">
+  <h2 class="tt" id="whoT"><span class="a">par ici,</span> <span class="b">selon qui vous êtes</span></h2>
+  <div class="tiles">
+   <article class="tile" style="--tc:var(--pale)">
+    <div class="hdt"><img src="{{IMG:glass_rose}}" alt="Un verre de rosé en plein soleil"><h3>Vous êtes <em>particulier</em></h3></div>
+    <ul><li><a href="#cave">Horaires et dégustation gratuite à la Cave <svg class="i"><use href="#i-arr"/></svg></a></li><li><a href="#salles">Louer une salle pour un mariage <svg class="i"><use href="#i-arr"/></svg></a></li><li><a href="#agenda">Les rendez-vous ouverts à tous <svg class="i"><use href="#i-arr"/></svg></a></li></ul>
+    <button class="use" type="button" data-prof="part">Réorganiser l’accueil pour moi <svg class="i"><use href="#i-arr"/></svg></button>
+   </article>
+   <article class="tile" style="--tc:var(--t-syn)">
+    <div class="hdt"><img src="{{IMG:harvest_cut}}" alt="Des mains gantées coupent une grappe de merlot"><h3>Vous êtes <em>producteur adhérent</em></h3></div>
+    <ul><li><a href="#syndicat">Cahiers des charges et formulaires 2026 <svg class="i"><use href="#i-arr"/></svg></a></li><li><a href="#capsules">Capsules, CRD et numéro d’accises <svg class="i"><use href="#i-arr"/></svg></a></li><li><a href="#cave">Mettre son vin à la Cave <svg class="i"><use href="#i-arr"/></svg></a></li></ul>
+    <button class="use" type="button" data-prof="prod">Réorganiser l’accueil pour moi <svg class="i"><use href="#i-arr"/></svg></button>
+   </article>
+   <article class="tile" style="--tc:var(--t-cap)">
+    <div class="hdt"><img src="{{IMG:pour_stand}}" alt="Un vin blanc servi lors d’une dégustation professionnelle"><h3>Vous êtes <em>professionnel</em></h3></div>
+    <ul><li><a href="#salles">Séminaires et réunions jusqu’à 100 personnes <svg class="i"><use href="#i-arr"/></svg></a></li><li><a href="#capsules">Le service capsules, toutes AOP <svg class="i"><use href="#i-arr"/></svg></a></li><li><a href="#agenda">Sélection des Bordeaux et rendez-vous filière <svg class="i"><use href="#i-arr"/></svg></a></li></ul>
+    <button class="use" type="button" data-prof="pro">Réorganiser l’accueil pour moi <svg class="i"><use href="#i-arr"/></svg></button>
+   </article>
+  </div>
+ </div>
+</section>
+
+<div id="flow">
+
+<section class="panel cave" id="cave" data-key="cave" data-tint="#FBE4E0" aria-labelledby="caveT">
+ <div class="wrap pgrid">
+  <div class="ptxt">
+   <h2 class="tt" id="caveT"><span class="a">la Cave,</span> <span class="b">à prix producteur</span></h2>
+   <p class="lead">Plus de 500 Bordeaux de nos producteurs adhérents : rouges, blancs, rosés, clairets, crémants et Fine Bordeaux, au prix de la propriété. On goûte avant de choisir, les cavistes conseillent, et l’on repart avec ses bouteilles.</p>
+   <ul class="chips"><li><b>Dégustation gratuite</b></li><li>Coffrets et paniers cadeaux</li><li>Épicerie fine de Gironde</li><li>Pas de vente en ligne</li></ul>
+   <p class="today"><span class="sd" data-dot="cave"></span><b data-st="cave">—</b><span class="h">· Lun–Ven 10h–12h30 · 14h–18h30</span></p>
+   <div class="acts"><a class="btn white" href="#venir">Préparer ma visite</a><a class="btn ghost" href="#article">Le mot de la Cave d’octobre</a></div>
+   <p class="pro"><b>Producteur adhérent ?</b> Mettez votre vin à la Cave en dépôt-vente : 36 bouteilles par référence, 30 % de commission, casier attribué gratuitement. <a class="lk" href="https://pro.planete-bordeaux.fr/wp-content/uploads/La-CAVE-des-Bordeaux-_-Nouveau-reglement-interieur_Octobre-2025-1.pdf">Le règlement <svg class="i"><use href="#i-arr"/></svg></a></p>
+  </div>
+  <figure class="disc rise">
+   <img class="m" src="{{IMG:bottles_crate}}" alt="Des bouteilles de Bordeaux présentées dans des caisses en bois à la Cave">
+   <div class="stk s1" data-stk="cave"><b>La Cave</b><span>—</span></div>
+   <img class="clogo" src="{{IMG:cave_logo}}" alt="Logo de La Cave des Bordeaux : rouge, blanc, rosé, crémant">
+  </figure>
+ </div>
+</section>
+
+<section class="panel sal flip" id="location" data-key="location" data-tint="#FDE7E9" aria-labelledby="locT">
+ <div class="wrap pgrid">
+  <div class="ptxt">
+   <h2 class="tt" id="locT"><span class="a">les salles,</span> <span class="b">pour 10 à 100 invités</span></h2>
+   <p class="lead">Une réunion d’équipe, un séminaire, un repas de famille ou un mariage : cinq salles au milieu des vignes, un parking pour les cars, des traiteurs du coin. On vous répond sous 48 heures.</p>
+   <ul class="salles-list">
+    <li>Merlot <span>100 pers.</span></li><li>Sauvignon <span>80 pers.</span></li><li>Cabernet <span>60 pers.</span></li><li>Marinier <span>60 pers.</span></li><li>Dégustation <span>40 pers.</span></li>
+   </ul>
+   <p class="today"><span class="sd" data-dot="salles"></span><b data-st="salles">—</b><span class="h">· accueil des réservations</span></p>
+   <div class="acts"><a class="btn" href="#devis">Demander un devis</a><a class="btn ghost" href="#salles">Voir les cinq salles</a></div>
+  </div>
+  <figure class="disc rise">
+   <img class="m" src="{{IMG:wedding_table}}" alt="Une longue table dressée en plein air sous des guirlandes">
+   <div class="stk s1 ink"><b>48 h</b><span>pour recevoir votre devis*</span></div>
+  </figure>
+ </div>
+</section>
+
+<section class="sec" id="agenda" data-key="agenda" aria-labelledby="agT">
+ <div class="wrap">
+  <h2 class="tt" id="agT"><span class="a">à venir,</span> <span class="b">à Beychac</span></h2>
+  <div class="ag">
+   <ul class="evs">
+    <li class="ev"><div class="dt tab" style="--c:var(--t-cave)"><b>02</b><span>nov.</span></div><div><h3>La Cave fermée pour inventaire</h3><p>Lundi 2 novembre, toute la journée. Réouverture le mardi à 10h.</p><span class="tag" style="--t:var(--t-cave)">Tout public</span></div></li>
+    <li class="ev"><div class="dt tab" style="--c:var(--t-syn)"><b>06</b><span>nov.</span></div><div><h3>Présélection de la Sélection des Bordeaux 2026</h3><p>Dépôt des échantillons et jury de producteurs, salle Merlot.</p><span class="tag" style="--t:var(--t-syn)">Producteurs</span></div></li>
+    <li class="ev"><div class="dt tab" style="--c:var(--t-sal)"><b>19</b><span>nov.</span></div><div><h3>Atelier Bordeaux blancs et fromages*</h3><p>Trois blancs secs, trois fromages affinés, une heure avec nos cavistes. 12 places, sur réservation.</p><span class="tag" style="--t:var(--t-sal)">Tout public</span></div></li>
+    <li class="ev"><div class="dt tab" style="--c:var(--t-syn)"><b>20</b><span>nov.</span></div><div><h3>Permanence juridique gratuite</h3><p>Marques, étiquetage, droit vitivinicole, Loi Evin : un juriste répond aux adhérents, sur rendez-vous.</p><span class="tag" style="--t:var(--t-syn)">Adhérents</span></div></li>
+    <li class="ev"><div class="dt tab" style="--c:var(--cap)"><b>12</b><span>déc.</span></div><div><h3>Le Marché de Noël des Bordeaux*</h3><p>Plus de 30 producteurs et artisans, ateliers accords mets-vins et démonstrations culinaires, les 12 et 13 décembre.</p><span class="tag" style="--t:var(--t-cap)">Tout public</span></div></li>
+   </ul>
+   <div class="news">
+    <a class="feat" href="#article">
+     <figure><img src="{{IMG:cave_interior}}" alt="Les casiers en bois de la Cave des Bordeaux, garnis de bouteilles" style="object-position:50% 0"></figure>
+     <div class="tx"><p class="meta">La Cave · 9 octobre 2026</p><h3>Octobre à la Cave : trois cépages en coffret</h3><p>Merlot, cabernet franc, cabernet sauvignon côte à côte, et le coup de cœur du caviste.</p></div>
+    </a>
+    <ul>
+     <li><a href="#capsules"><i style="--c:var(--cap)"></i><div><b>CRD : le numéro d’accises est désormais obligatoire</b><span>Service capsules · 2 octobre 2026</span></div></a></li>
+     <li><a href="#syndicat"><i style="--c:var(--syn)"></i><div><b>L’Info des Bordeaux n° 42 est en ligne</b><span>Le Syndicat · 15 octobre 2026</span></div></a></li>
+    </ul>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="panel cap" id="capsules" data-key="capsules" data-tint="#FFF6C2" aria-labelledby="capT">
+ <div class="wrap pgrid">
+  <div class="ptxt">
+   <h2 class="tt" id="capT"><span class="a">les capsules,</span> <span class="b">pour toutes les AOP</span></h2>
+   <p class="lead">Capsules complexe, aluminium, PVC ou à vis, vignettes CRD, BIB, pions fiscaux : tout pour habiller vos bouteilles, à emporter au comptoir de Beychac.</p>
+   <ul class="swatch" aria-label="Quelques coloris unis de la gamme complexe">
+    <li><i style="--c:#B5121B"></i>Rouge vif</li><li><i style="--c:#1F2A44"></i>Bleu marine</li><li><i style="--c:#1A1A1A"></i>Noir mat</li><li><i style="--c:#BFC3C7"></i>Argent mat</li><li><i style="--c:#F4F1EA"></i>Blanc mat</li><li><i style="--c:#EADBB8"></i>Crème</li><li><i style="--c:#C9A54C"></i>Doré</li>
+   </ul>
+   <p class="note"><svg class="i"><use href="#i-info"/></svg><span><b>Depuis le 1<sup>er</sup> janvier 2026</b>, votre numéro d’accises (ou d’agrément) est obligatoire pour tout achat de CRD.</span></p>
+   <p class="today"><span class="sd" data-dot="capsules"></span><b data-st="capsules">—</b><span class="h">· Lun–Jeu 8h30–12h · 14h–16h30 · Ven 8h30–12h</span></p>
+   <div class="acts"><a class="btn" href="https://pro.planete-bordeaux.fr/wp-content/uploads/Catalogue-Capsules-Beychac-V2024-2.pdf">Le catalogue (PDF)</a><a class="btn ghost" href="tel:+33557971933">05 57 97 19 33</a></div>
+  </div>
+  <figure class="disc rise">
+   <img class="m" src="{{IMG:bottles}}" alt="Des bouteilles de Bordeaux capsulées, alignées sur une étagère">
+   <div class="stk s1" data-stk="capsules"><b>Le comptoir</b><span>—</span></div>
+  </figure>
+ </div>
+</section>
+
+<section class="panel syn flip" id="syndicat" data-key="syndicat" data-tint="#F7EDDB" aria-labelledby="synT">
+ <div class="wrap pgrid">
+  <div class="ptxt">
+   <h2 class="tt" id="synT"><span class="a">le Syndicat,</span> <span class="b">aux côtés des producteurs</span></h2>
+   <p class="lead">Les AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux : défendre les appellations, les faire connaître, et accompagner au quotidien les 4 100 producteurs adhérents.</p>
+   <div class="docs">
+    <a href="https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires"><svg class="i"><use href="#i-doc"/></svg>Cahiers des charges et formulaires 2026<small>4 appellations</small></a>
+    <a href="https://pro.planete-bordeaux.fr/actus/bordeaux-info/linfo-des-bordeaux-2026"><svg class="i"><use href="#i-mail"/></svg>L’Info des Bordeaux n° 42<small>15 oct. 2026</small></a>
+    <a href="https://pro.planete-bordeaux.fr/news-pro/le-rapport-dactivite-2025"><svg class="i"><use href="#i-doc"/></svg>Rapport d’activité 2025<small>AG du 13 mars</small></a>
+    <a href="https://www.gdon-bordeaux.fr/"><svg class="i"><use href="#i-ext"/></svg>GDON des Bordeaux : flavescence dorée<small>site externe</small></a>
+   </div>
+   <p class="today"><span class="sd" data-dot="syndicat"></span><b data-st="syndicat">—</b><span class="h">· accueil 05 57 97 19 20</span></p>
+   <div class="acts"><a class="btn" href="https://pro.planete-bordeaux.fr/">Espace adhérent</a><a class="btn ghost" href="#agenda">Réunions et permanences</a></div>
+  </div>
+  <figure class="disc rise">
+   <img class="m" src="{{IMG:vigneronne}}" alt="Une vigneronne contrôle ses raisins dans les rangs de vigne">
+   <div class="stk s1 ink"><b>4 100</b><span>producteurs adhérents</span></div>
+  </figure>
+ </div>
+</section>
+
+</div><!-- /flow -->
+
+<section class="sec prod" aria-labelledby="prodT">
+ <div class="wrap top">
+  <h2 class="tt" id="prodT"><span class="a">ceux qui font</span> <span class="b">les Bordeaux</span></h2>
+  <p class="lead">Des familles, des coopératives, des vignerons qui transmettent leur métier. Leurs vins remplissent la Cave, leurs réunions animent nos salles, leurs bouteilles passent par le comptoir des capsules.</p>
+ </div>
+ <div class="rail" tabindex="0" aria-label="Producteurs et paysages, à faire défiler">
+  <figure><img src="{{IMG:vigneron_tablier}}" alt="Un vigneron souriant en tablier jaune derrière ses bouteilles"><figcaption><b>Sur les salons</b>Les producteurs présentent eux-mêmes leurs vins.</figcaption></figure>
+  <figure><img src="{{IMG:harvest_crates}}" alt="Un vendangeur porte des cagettes rouges pleines de raisin"><figcaption><b>En septembre</b>Les vendanges, à la main ou à la machine.</figcaption></figure>
+  <figure><img src="{{IMG:vg_rows_sky}}" alt="Des rangs de vigne sous un grand ciel bleu"><figcaption><b>Entre-deux-Mers</b>Le paysage autour de Beychac.</figcaption></figure>
+  <figure><img src="{{IMG:stand_femme}}" alt="Une vigneronne en tablier jaune sert un verre sous un parasol"><figcaption><b>Transmettre</b>Expliquer un vin, son sol, son année.</figcaption></figure>
+  <figure><img src="{{IMG:chateau_sky}}" alt="Un château entouré de vignes sous le soleil"><figcaption><b>49 % du vignoble girondin</b>Les AOP Bordeaux et Bordeaux Supérieur.</figcaption></figure>
+ </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="nlT">
+ <div class="wrap nl" id="nl">
+  <div>
+   <h2 class="tt" id="nlT"><span class="a">des nouvelles,</span> <span class="b">au bon rythme</span></h2>
+   <p class="lead" style="margin-top:20px">Choisissez votre lettre. On écrit quand il y a quelque chose à dire, jamais plus.</p>
+  </div>
+  <form id="nlForm" novalidate>
+   <div class="lists hide-sent">
+    <label class="opt"><input type="checkbox" name="l" value="cave" checked><div><b>Le mot de la Cave</b><span>Chaque mois : arrivages, coups de cœur, ateliers et horaires. Pour tous.</span></div></label>
+    <label class="opt"><input type="checkbox" name="l" value="info"><div><b>L’Info des Bordeaux</b><span>Chaque semaine : réglementation, marchés, réunions de secteur. Pour les adhérents.</span></div></label>
+   </div>
+   <div class="row hide-sent"><label class="sr" for="nlMail">Votre adresse e-mail</label><input class="fi" id="nlMail" type="email" placeholder="votre@adresse.fr" autocomplete="email" required><button class="btn red" type="submit">Je m’abonne</button></div>
+   <p class="fine hide-sent" id="nlErr">Envoi par Brevo. Un lien de désinscription dans chaque lettre.</p>
+   <p class="done" role="status"><svg class="i"><use href="#i-check"/></svg><span id="nlDone">C’est noté : un e-mail de confirmation vous attend.</span></p>
+  </form>
+ </div>
+</section>
+
+<section class="sec venir" id="venir" style="padding-top:0" aria-labelledby="vT">
+ <div class="wrap">
+  <h2 class="tt" id="vT"><span class="a">venir,</span> <span class="b">c’est tout droit</span></h2>
+  <div class="grid">
+   <div>
+    <p class="addr">1 route de Pasquina<br>33750 Beychac-et-Caillau</p>
+    <ul class="facts"><li><svg class="i"><use href="#i-car"/></svg>RN 89, sortie 5</li><li><svg class="i"><use href="#i-clock"/></svg>20 min de Bordeaux</li><li><svg class="i"><use href="#i-pin"/></svg>Parking voitures et autocars</li></ul>
+    <ul class="hours">
+     <li style="--c:var(--cave);--t:var(--t-cave)"><i></i><b>La Cave des Bordeaux</b><span class="h">Lun–Ven · 10h–12h30 · 14h–18h30</span><span class="st"><span class="sd" data-dot="cave"></span><span data-st="cave">—</span></span></li>
+     <li style="--c:var(--sal);--t:var(--t-sal)"><i></i><b>Location de salles</b><span class="h">Lun–Ven · 9h–12h30 · 14h–18h30</span><span class="st"><span class="sd" data-dot="salles"></span><span data-st="salles">—</span></span></li>
+     <li style="--c:var(--cap);--t:var(--t-cap)"><i></i><b>Service capsules</b><span class="h">Lun–Jeu · 8h30–12h · 14h–16h30 · Ven 8h30–12h</span><span class="st"><span class="sd" data-dot="capsules"></span><span data-st="capsules">—</span></span></li>
+     <li style="--c:var(--syn);--t:var(--t-syn)"><i></i><b>Le Syndicat</b><span class="h">Lun–Ven · 9h–12h30 · 14h–17h30</span><span class="st"><span class="sd" data-dot="syndicat"></span><span data-st="syndicat">—</span></span></li>
+    </ul>
+    <div class="acts"><a class="btn red" href="https://goo.gl/maps/nCjdEwTx8dC2">Ouvrir l’itinéraire</a><a class="btn ghost" href="tel:+33557971920">05 57 97 19 20</a></div>
+   </div>
+   <figure class="map rise">
+    <svg viewBox="{{GIRONDE_VB}}" role="img" aria-label="Carte de la Gironde : Beychac-et-Caillau, entre Bordeaux et Libourne, sur la RN 89">
+     <g>{{GIRONDE_PATHS}}</g>
+     <path class="riv" d="M466,533 L430,520 L385,548 L360,505 L330,460 L300,430 L260,396 L252,350 L252,284 L195,201 L130,110 L76,2"/>
+     <path class="riv" d="M562,394 L465,387 L388,354 L340,320 L280,300 L252,284"/>
+     <path class="route" d="M259.8,395.7 L292,391 L318,380 L332.4,373.5 L362,364 L397,354"/>
+     <circle class="city" cx="259.8" cy="395.7" r="7"/><text x="246" y="428" text-anchor="end">Bordeaux</text>
+     <circle class="city" cx="397" cy="354" r="6"/><text x="408" y="345">Libourne</text>
+     <circle class="halo" cx="332.4" cy="373.5" r="26"/><circle class="pin" cx="332.4" cy="373.5" r="11"/>
+     <text class="big" x="336" y="426" text-anchor="middle">Beychac</text>
+    </svg>
+    <div class="stk cap20 yel"><b>20 min</b><span>depuis Bordeaux</span></div>
+   </figure>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<!-- ================================================================= -->
+<!-- ===================== LOCATION DE SALLES ========================= -->
+<!-- ================================================================= -->
+<main class="page" id="salles" data-name="Location de salles" hidden>
+
+<section class="panel sal phero" data-tint="#FDE7E9" aria-labelledby="sT">
+ <div class="wrap pgrid">
+  <div class="ptxt">
+   <h1 class="tt xl" id="sT"><span class="a">cinq salles</span> <span class="b">pour vos grands moments</span></h1>
+   <p class="lead">Au milieu des vignes de l’Entre-deux-Mers, à 20 minutes de Bordeaux : de 10 à 100 personnes pour une réunion, un séminaire, un repas ou un mariage. Parking voitures et autocars, traiteurs du coin, la Cave à deux pas.</p>
+   <ul class="facts"><li><svg class="i"><use href="#i-room"/></svg>5 salles, 40 à 217 m²</li><li><svg class="i"><use href="#i-car"/></svg>RN 89, sortie 5</li><li><svg class="i"><use href="#i-clock"/></svg>Réponse sous 48 h*</li></ul>
+   <div class="acts"><a class="btn" href="#devis">Demander un devis</a><a class="btn ghost" href="#nos-salles">Comparer les salles</a></div>
+  </div>
+  <figure class="disc rise">
+   <img class="m" src="{{IMG:wedding_hall}}" alt="Une salle de réception dressée, nappes blanches et guirlandes lumineuses">
+   <div class="stk s1"><b>10 à 100</b><span>personnes</span></div>
+   <div class="stk s2 red"><b>Devis</b><span>gratuit, sans engagement</span></div>
+  </figure>
+ </div>
+</section>
+
+<section class="sec occ" aria-labelledby="oT">
+ <div class="wrap">
+  <h2 class="tt" id="oT"><span class="a">pour quelle</span> <span class="b">occasion ?</span></h2>
+  <div class="pills" role="group" aria-label="Type d’événement" id="occ">
+   <button type="button" data-o="reunion" aria-pressed="false">Réunion</button>
+   <button type="button" data-o="seminaire" aria-pressed="false">Séminaire</button>
+   <button type="button" data-o="formation" aria-pressed="false">Formation</button>
+   <button type="button" data-o="repas" aria-pressed="false">Repas d’entreprise</button>
+   <button type="button" data-o="reception" aria-pressed="false">Réception</button>
+   <button type="button" data-o="mariage" aria-pressed="false">Mariage</button>
+   <button type="button" data-o="degustation" aria-pressed="false">Dégustation privée</button>
+  </div>
+  <p class="say" id="say" aria-live="polite">Choisissez une occasion : on vous montre les salles qui s’y prêtent.</p>
+ </div>
+</section>
+
+<section class="panel sal" id="nos-salles" data-tint="#FDE7E9" aria-labelledby="rT">
+ <div class="wrap">
+  <h2 class="tt" id="rT"><span class="a">les cinq salles,</span> <span class="b">en détail</span></h2>
+  <div class="rooms" id="rooms">
+   <article class="room" data-r="merlot">
+    <figure><img src="{{IMG:salle_event}}" alt="La salle Merlot dressée pour un déjeuner de 100 personnes"><div class="stk"><b>100</b><span>places</span></div></figure>
+    <div class="bd"><h3>Merlot</h3><p class="meta">217 m² · la plus grande, de plain-pied</p>
+     <dl><div><dt>Théâtre</dt><dd>100</dd></div><div><dt>Banquet</dt><dd>90*</dd></div><div><dt>Classe</dt><dd>56*</dd></div><div><dt>Cocktail</dt><dd>100*</dd></div></dl>
+     <ul class="eq"><li>Vidéoprojecteur</li><li>Sonorisation</li><li>Scène*</li><li>Office traiteur*</li></ul>
+     <button class="btn" type="button" data-pick="Merlot">Choisir Merlot</button></div>
+   </article>
+   <article class="room" data-r="sauvignon">
+    <figure><img src="{{IMG:seminar_room}}" alt="La salle Sauvignon, baies vitrées et table de réunion"><div class="stk"><b>80</b><span>places</span></div></figure>
+    <div class="bd"><h3>Sauvignon</h3><p class="meta">92 m² · lumière du jour, vue sur les vignes*</p>
+     <dl><div><dt>Théâtre</dt><dd>80</dd></div><div><dt>Banquet</dt><dd>48*</dd></div><div><dt>Classe</dt><dd>36*</dd></div><div><dt>U</dt><dd>28*</dd></div></dl>
+     <ul class="eq"><li>Écran mural</li><li>Wi-Fi</li><li>Paperboard</li></ul>
+     <button class="btn" type="button" data-pick="Sauvignon">Choisir Sauvignon</button></div>
+   </article>
+   <article class="room" data-r="cabernet">
+    <figure><img src="{{IMG:meeting_room}}" alt="La salle Cabernet, une grande table de réunion face aux fenêtres"><div class="stk"><b>60</b><span>places</span></div></figure>
+    <div class="bd"><h3>Cabernet</h3><p class="meta">76 m² · pour travailler au calme</p>
+     <dl><div><dt>Théâtre</dt><dd>60</dd></div><div><dt>Banquet</dt><dd>40*</dd></div><div><dt>Classe</dt><dd>30*</dd></div><div><dt>U</dt><dd>24*</dd></div></dl>
+     <ul class="eq"><li>Vidéoprojecteur</li><li>Visioconférence*</li><li>Wi-Fi</li></ul>
+     <button class="btn" type="button" data-pick="Cabernet">Choisir Cabernet</button></div>
+   </article>
+   <article class="room" data-r="marinier">
+    <figure><img src="{{IMG:salle_reunion}}" alt="La salle Marinier pendant une réunion de producteurs"><div class="stk"><b>60</b><span>places</span></div></figure>
+    <div class="bd"><h3>Marinier</h3><p class="meta">76 m² · du nom du dernier cépage autorisé</p>
+     <dl><div><dt>Théâtre</dt><dd>60</dd></div><div><dt>Banquet</dt><dd>40*</dd></div><div><dt>Classe</dt><dd>30*</dd></div><div><dt>U</dt><dd>24*</dd></div></dl>
+     <ul class="eq"><li>Vidéoprojecteur</li><li>Sonorisation</li><li>Wi-Fi</li></ul>
+     <button class="btn" type="button" data-pick="Marinier">Choisir Marinier</button></div>
+   </article>
+   <article class="room" data-r="degustation">
+    <figure><img src="{{IMG:degustation}}" alt="Une dégustation à table dans la salle de dégustation"><div class="stk"><b>40</b><span>places</span></div></figure>
+    <div class="bd"><h3>Salle de dégustation</h3><p class="meta">120 m² · reliée à la Cave des Bordeaux</p>
+     <dl><div><dt>Théâtre</dt><dd>40</dd></div><div><dt>Banquet</dt><dd>32*</dd></div><div><dt>Atelier</dt><dd>24*</dd></div><div><dt>Cocktail</dt><dd>40*</dd></div></dl>
+     <ul class="eq"><li>Crachoirs et verrerie</li><li>Évier</li><li>Accès Cave</li></ul>
+     <button class="btn" type="button" data-pick="Salle de dégustation">Choisir la salle de dégustation</button></div>
+   </article>
+  </div>
+  <p class="ast">* Configurations, équipements et délais indicatifs pour la maquette, à confirmer par Planète Bordeaux. Capacités et surfaces : Office de Tourisme du Libournais.</p>
+ </div>
+</section>
+
+<section class="sec devis" id="devis" aria-labelledby="dT">
+ <div class="wrap grid">
+  <div>
+   <h2 class="tt" id="dT"><span class="a">votre devis,</span> <span class="b">sous 48 h*</span></h2>
+   <p class="lead" style="margin-top:20px">Dites-nous l’essentiel, on revient vers vous avec une proposition et les disponibilités.</p>
+   <div class="incl">
+    <div><h3>Compris dans la location*</h3><ul><li><svg class="i"><use href="#i-check"/></svg>Tables, chaises et mise en place</li><li><svg class="i"><use href="#i-check"/></svg>Vidéoprojecteur, écran, sonorisation, Wi-Fi</li><li><svg class="i"><use href="#i-check"/></svg>Parking voitures et autocars</li></ul></div>
+    <div><h3>En option*</h3><ul><li><svg class="i"><use href="#i-plus"/></svg>Traiteurs partenaires de l’Entre-deux-Mers</li><li><svg class="i"><use href="#i-plus"/></svg>Visite et dégustation commentée à la Cave</li><li><svg class="i"><use href="#i-plus"/></svg>Accords mets-vins préparés par nos cavistes</li></ul></div>
+   </div>
+   <p class="ask">Une question avant d’écrire ? <a href="tel:+33557971920">05 57 97 19 20</a>, du lundi au vendredi, 9h–12h30 et 14h–18h30.</p>
+  </div>
+  <div class="qf" id="qf">
+   <form id="qForm" novalidate>
+    <div class="fld" id="fType"><span class="lab" id="lType">Type d’événement</span>
+     <div class="rb" role="radiogroup" aria-labelledby="lType">
+      <label><input type="radio" name="type" value="Réunion"><span>Réunion</span></label>
+      <label><input type="radio" name="type" value="Séminaire"><span>Séminaire</span></label>
+      <label><input type="radio" name="type" value="Formation"><span>Formation</span></label>
+      <label><input type="radio" name="type" value="Repas d’entreprise"><span>Repas d’entreprise</span></label>
+      <label><input type="radio" name="type" value="Réception"><span>Réception</span></label>
+      <label><input type="radio" name="type" value="Mariage"><span>Mariage</span></label>
+      <label><input type="radio" name="type" value="Dégustation privée"><span>Dégustation privée</span></label>
+     </div><p class="err">Choisissez le type d’événement.</p></div>
+    <div class="two">
+     <div class="fld" id="fDate"><label for="qDate">Date souhaitée</label><input class="fx" type="date" id="qDate" name="date"><p class="err">Indiquez une date à venir.</p></div>
+     <div class="fld" id="fNb"><label for="qNb">Nombre de personnes</label><div class="step"><button type="button" data-d="-5" aria-label="5 personnes de moins"><svg class="i"><use href="#i-minus"/></svg></button><input class="fx tab" type="number" id="qNb" name="nb" value="30" min="10" max="100" step="1" inputmode="numeric"><button type="button" data-d="5" aria-label="5 personnes de plus"><svg class="i"><use href="#i-plus"/></svg></button></div><p class="hint" id="nbHint">De 10 à 100 personnes.</p></div>
+    </div>
+    <div class="fld"><label for="qRoom">Salle souhaitée</label><select class="fx" id="qRoom" name="salle"><option>Je ne sais pas encore, conseillez-moi</option><option>Merlot</option><option>Sauvignon</option><option>Cabernet</option><option>Marinier</option><option>Salle de dégustation</option></select></div>
+    <div class="two">
+     <div class="fld" id="fName"><label for="qName">Nom et prénom</label><input class="fx" id="qName" name="nom" autocomplete="name"><p class="err">Indiquez votre nom.</p></div>
+     <div class="fld"><label for="qOrg">Société ou association <span class="opt-t">(facultatif)</span></label><input class="fx" id="qOrg" name="org" autocomplete="organization"></div>
+     <div class="fld" id="fMail"><label for="qMail">E-mail</label><input class="fx" id="qMail" type="email" name="email" autocomplete="email"><p class="err">Une adresse e-mail valide, pour vous répondre.</p></div>
+     <div class="fld"><label for="qTel">Téléphone <span class="opt-t">(facultatif)</span></label><input class="fx" id="qTel" type="tel" name="tel" autocomplete="tel"></div>
+    </div>
+    <div class="fld"><label for="qMsg">Votre message <span class="opt-t">(facultatif)</span></label><textarea class="fx" id="qMsg" name="msg" placeholder="Horaires, repas, besoins particuliers…"></textarea></div>
+    <div class="fld" id="fCons"><label class="cons"><input type="checkbox" id="qCons">J’accepte que Planète Bordeaux utilise ces informations pour répondre à ma demande. Elles ne servent à rien d’autre.</label><p class="err">Cochez la case pour que l’on puisse vous répondre.</p></div>
+    <button class="btn red" type="submit">Envoyer ma demande</button>
+   </form>
+   <div class="ok" role="status" tabindex="-1" id="qOk">
+    <div class="big"><svg class="i"><use href="#i-check"/></svg></div>
+    <h3>C’est noté !</h3>
+    <p>On vous répond sous 48 h ouvrées* avec une proposition et les disponibilités.</p>
+    <ul class="rec" id="qRec"></ul>
+    <div class="acts"><button class="btn ghost" type="button" id="qAgain">Faire une autre demande</button></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<!-- ================================================================= -->
+<!-- ============================ ARTICLE ============================= -->
+<!-- ================================================================= -->
+<main class="page" id="article" data-name="Article" hidden>
+
+<section class="panel cave ahero" data-tint="#FBE4E0" aria-labelledby="aT">
+ <div class="wrap pgrid">
+  <div class="ptxt">
+   <h1 class="tt" id="aT"><span class="a">octobre à la Cave :</span> <span class="b">trois cépages en coffret</span></h1>
+   <p class="meta"><span class="cat"><svg class="i"><use href="#i-bottle"/></svg>La Cave des Bordeaux</span><span>9 octobre 2026</span><span>· 4 min de lecture</span></p>
+   <p class="chapo">Merlot, cabernet franc, cabernet sauvignon : ce mois-ci, la Cave réunit trois monocépages de producteurs adhérents dans un coffret à 28,40 €. De quoi comprendre ce que chaque cépage apporte à un Bordeaux.</p>
+  </div>
+  <figure class="disc rise">
+   <img class="m" src="{{IMG:cave_claret}}" alt="Les rayonnages de la Cave des Bordeaux, avec la présentation du Bordeaux Claret">
+   <div class="stk s1"><b>28,40 €</b><span>le coffret de trois</span></div>
+  </figure>
+ </div>
+</section>
+
+<section class="sec">
+ <div class="wrap abody">
+  <article class="prose">
+   <p>Un Bordeaux est presque toujours un assemblage. Le merlot, le cabernet franc et le cabernet sauvignon s’y partagent le travail, dans des proportions que chaque producteur choisit selon ses sols et son année. On les boit ensemble sans jamais les rencontrer seuls.</p>
+   <p>Le coffret d’octobre les sépare. Trois bouteilles, trois producteurs de l’Entre-deux-Mers*, un seul cépage par bouteille. Les cavistes l’ont pensé comme une petite leçon de choses, à refaire chez soi ou au comptoir de la Cave, où la dégustation reste gratuite.</p>
+   <h2>Un cépage, <em>une bouteille</em></h2>
+   <ul class="acc">
+    <li style="--c:#7A1631"><i></i><div><b>Merlot</b>Le plus planté en Gironde. Rond, souple, des notes de fruits noirs bien mûrs.</div></li>
+    <li style="--c:#A8324A"><i></i><div><b>Cabernet franc</b>Plus frais et plus aromatique, une touche florale et poivrée.</div></li>
+    <li style="--c:#4E0F22"><i></i><div><b>Cabernet sauvignon</b>La charpente : des tanins plus fermes, le cassis, une bonne aptitude à la garde.</div></li>
+   </ul>
+   <figure class="fig"><img src="{{IMG:red_pour}}" alt="Un vin rouge versé dans un verre lors d’une dégustation"><figcaption>Au comptoir de la Cave, la dégustation est gratuite, du lundi au vendredi.</figcaption></figure>
+   <h2>Le coup de cœur <em>du caviste</em></h2>
+   <p>À côté du coffret, les cavistes ont choisi un vin qui sort de l’ordinaire : le Château Lajarre « L’Amphore » 2023, un Bordeaux élevé en amphore de terre cuite plutôt qu’en barrique. Le bois ne parle pas, le fruit passe devant, net et juteux*.</p>
+   <blockquote>
+    <svg viewBox="0 0 44 36" aria-hidden="true"><path d="M0 36V22C0 9 7 2 19 0l2 6c-6 2-9 6-9 12h8v18zm24 0V22c0-13 7-20 19-22l1 6c-6 2-9 6-9 12h9v18z"/></svg>
+    <p>Goûtez les trois cépages côte à côte, puis revenez à un assemblage : on comprend tout de suite ce que chacun apporte.</p>
+    <footer>Raphaël, responsable de la Cave des Bordeaux*</footer>
+   </blockquote>
+   <h2>À table, <em>avec quoi ?</em></h2>
+   <p>Quelques accords simples pour ouvrir le coffret à la maison. Les cavistes en proposent d’autres au comptoir, selon ce que vous cuisinez.</p>
+   <ul class="acc">
+    <li style="--c:var(--cave)"><i></i><div><b>Merlot et volaille rôtie</b>Avec une poêlée de cèpes, c’est la saison.</div></li>
+    <li style="--c:var(--sal)"><i></i><div><b>Cabernet franc et charcuterie</b>Ou un fromage de chèvre frais.</div></li>
+    <li style="--c:var(--syn)"><i></i><div><b>Cabernet sauvignon et entrecôte</b>À la bordelaise, sur sarments de vigne.</div></li>
+   </ul>
+   <h2>Venir <em>goûter</em></h2>
+   <p>Le coffret est en vente à la Cave pendant tout le mois d’octobre, dans la limite des stocks. Pas de vente en ligne : on vous attend à Beychac-et-Caillau, RN 89 sortie 5, du lundi au vendredi. <a class="in-l" href="#venir">Préparer sa visite</a>.</p>
+  </article>
+  <aside class="aside" aria-label="En pratique">
+   <div class="prat">
+    <h2>En pratique</h2>
+    <div class="stks">
+     <div style="--c:var(--cap);--rot:-4deg"><b>Tout octobre</b><span>dans la limite des stocks</span></div>
+     <div style="--c:var(--sal);--rot:3deg"><b>Lun–Ven</b><span>10h–12h30 14h–18h30</span></div>
+     <div style="--c:var(--syn);--rot:2deg"><b>Beychac</b><span>RN 89, sortie 5</span></div>
+     <div class="cv" style="--c:var(--cave);--rot:-3deg"><b>28,40 €</b><span>le coffret, dégustation gratuite</span></div>
+    </div>
+    <a class="btn red" href="#venir">Préparer ma visite</a>
+   </div>
+   <div class="share">
+    <h3>Partager cet article</h3>
+    <div class="row">
+     <button type="button" id="copyLink" aria-label="Copier le lien"><svg class="i"><use href="#i-link"/></svg></button>
+     <a id="shFb" href="https://www.facebook.com/sharer/sharer.php" aria-label="Partager sur Facebook"><svg class="i"><use href="#i-fb"/></svg></a>
+     <a id="shIn" href="https://www.linkedin.com/sharing/share-offsite/" aria-label="Partager sur LinkedIn"><svg class="i"><use href="#i-in"/></svg></a>
+     <a id="shMail" href="mailto:?subject=Octobre%20%C3%A0%20la%20Cave" aria-label="Envoyer par e-mail"><svg class="i"><use href="#i-mail"/></svg></a>
+    </div>
+    <p class="copied" id="copied" role="status"></p>
+   </div>
+  </aside>
+ </div>
+</section>
+
+<section class="sec" style="padding-top:0" aria-labelledby="relT">
+ <div class="wrap">
+  <h2 class="tt" id="relT"><span class="a">à lire</span> <span class="b">aussi</span></h2>
+  <div class="rel">
+   <a class="rc" href="#capsules" style="--c:var(--cap)"><div class="sw" aria-hidden="true"><i style="background:#B5121B"></i><i style="background:#1F2A44"></i><i style="background:#C9A54C"></i><i style="background:#F4F1EA"></i></div><p class="cat">Service capsules · 2 octobre 2026</p><h3>CRD : votre numéro d’accises est désormais obligatoire</h3><span class="lk">Lire <svg class="i"><use href="#i-arr"/></svg></span></a>
+   <a class="rc" href="#salles" style="--c:var(--sal)"><img class="ph" src="{{IMG:wedding_tent}}" alt=""><p class="cat">Location de salles · 1er octobre 2026</p><h3>Cinq salles à louer au milieu des vignes</h3><span class="lk">Lire <svg class="i"><use href="#i-arr"/></svg></span></a>
+   <a class="rc" href="#agenda" style="--c:var(--syn)"><img class="ph" src="{{IMG:vine_gold}}" alt=""><p class="cat">Le Syndicat · 15 octobre 2026</p><h3>Permanence juridique gratuite le 20 novembre</h3><span class="lk">Lire <svg class="i"><use href="#i-arr"/></svg></span></a>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<!-- ================= pied de page ================= -->
+<footer>
+ <div class="sante" role="note"><p>L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p></div>
+ <div class="ft">
+  <div class="wrap">
+   <div class="cols">
+    <div>
+     <a class="logo" href="#accueil" aria-label="Planète Bordeaux, accueil">{{LOGO_SVG}}</a>
+     <address>Planète Bordeaux<br>1 route de Pasquina, 33750 Beychac-et-Caillau<br>RN 89, sortie 5 · <a href="tel:+33557971920">05 57 97 19 20</a></address>
+     <div class="soc">
+      <a href="https://www.facebook.com/planetebordeaux/" aria-label="Facebook"><svg class="i"><use href="#i-fb"/></svg></a>
+      <a href="https://www.instagram.com/planeteBordeaux/" aria-label="Instagram"><svg class="i"><use href="#i-ig"/></svg></a>
+      <a href="https://fr.linkedin.com/company/plan%C3%A8te-bordeaux" aria-label="LinkedIn"><svg class="i"><use href="#i-in"/></svg></a>
+      <a href="https://fr.pinterest.com/planetebordeaux/" aria-label="Pinterest"><svg class="i"><use href="#i-pi"/></svg></a>
+     </div>
+    </div>
+    <div><h4>Sur place</h4><ul><li><a href="#cave">La Cave des Bordeaux</a></li><li><a href="#salles">Location de salles</a></li><li><a href="#capsules">Service capsules</a></li><li><a href="#venir">Venir à Beychac</a></li></ul></div>
+    <div><h4>Producteurs</h4><ul><li><a href="#syndicat">Le Syndicat</a></li><li><a href="https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires">Documents et formulaires</a></li><li><a href="https://pro.planete-bordeaux.fr/actus/bordeaux-info/linfo-des-bordeaux-2026">L’Info des Bordeaux</a></li><li><a href="https://www.gdon-bordeaux.fr/">GDON des Bordeaux</a></li></ul></div>
+    <div><h4>Suivre</h4><ul><li><a href="#agenda">Agenda et actualités</a></li><li><a href="#nl">Les lettres d’information</a></li><li><a href="https://www.bordeaux.com/">Bordeaux.com</a></li><li><a href="https://pro.planete-bordeaux.fr/">Espace adhérent</a></li></ul></div>
+   </div>
+   <div class="legal"><span>© 2026 Syndicat des AOC Bordeaux et Bordeaux Supérieur</span><a href="https://www.planete-bordeaux.fr/mentions-legales">Mentions légales</a><a href="https://www.planete-bordeaux.fr/politique-de-confidentialite">Confidentialité</a><a href="https://www.planete-bordeaux.fr/cookies">Gérer les cookies</a></div>
+  </div>
+ </div>
+</footer>
+
+<!-- ================= dock bas fixe ================= -->
+<nav class="dock" aria-label="Les quatre activités">
+ <a class="dk cv" href="#cave" data-k="cave" style="--c:var(--cave)"><span class="o"><svg class="i"><use href="#i-bottle"/></svg><span class="sd" data-dot="cave"></span></span><span class="t"><span class="n">La Cave</span><span class="s" data-short="cave">—</span></span></a>
+ <a class="dk" href="#salles" data-k="location" style="--c:var(--sal)"><span class="o"><svg class="i"><use href="#i-room"/></svg><span class="sd" data-dot="salles"></span></span><span class="t"><span class="n">Salles</span><span class="s" data-short="salles">—</span></span></a>
+ <a class="dk" href="#capsules" data-k="capsules" style="--c:var(--cap)"><span class="o"><svg class="i"><use href="#i-cap"/></svg><span class="sd" data-dot="capsules"></span></span><span class="t"><span class="n">Capsules</span><span class="s" data-short="capsules">—</span></span></a>
+ <a class="dk" href="#syndicat" data-k="syndicat" style="--c:var(--syn)"><span class="o"><svg class="i"><use href="#i-doc"/></svg><span class="sd" data-dot="syndicat"></span></span><span class="t"><span class="n">Syndicat</span><span class="s" data-short="syndicat">—</span></span></a>
+ <a class="dk dv" href="#devis"><span class="o"><svg class="i"><use href="#i-mail"/></svg></span><span class="t"><span class="n">Devis</span><span class="s">salles</span></span></a>
+</nav>
+
+<!-- ================= outils de maquette ================= -->
+<nav class="gab" id="gab" aria-label="Gabarits de la maquette">
+ <button class="cur" type="button" id="gabCur" aria-expanded="false"><span id="gabName">Accueil</span><svg class="i"><use href="#i-chev"/></svg></button>
+ <div class="ls">
+  <div class="tabs"><a href="#accueil" data-g="accueil">Accueil</a><a href="#salles" data-g="salles">Location de salles</a><a href="#article" data-g="article">Article</a></div>
+  <button class="age-again" type="button" id="ageAgain">Revoir la vérification d’âge</button>
+ </div>
+</nav>
+
+<button class="fiche-btn" id="ficheBtn" aria-expanded="false" aria-controls="fiche"><span class="dots" aria-hidden="true"><i style="background:var(--syn)"></i><i style="background:var(--cave)"></i><i style="background:var(--sal)"></i><i style="background:var(--cap)"></i></span>DA 32 · Grand ouvert</button>
+<aside class="fiche" id="fiche" aria-label="Fiche de la direction artistique">
+ <button class="x" id="ficheX" type="button" aria-label="Fermer la fiche"><svg class="i"><use href="#i-x"/></svg></button>
+ <h3>Grand <span class="b">ouvert</span></h3>
+ <p class="sub">Direction artistique 32 · couleur pleine et accueil par intention</p>
+ <h4>L’idée</h4>
+ <p>La version la plus joyeuse des pistes : un site blanc et lumineux qui commence par demander au visiteur ce qu’il vient faire. « Je suis particulier et je viens pour acheter du vin » : les deux mots sont des menus, l’accueil se réorganise, la bonne section remonte avec ses horaires du jour et son bouton. Les trois publics trouvent leur chemin sans espace séparé.</p>
+ <p>Chaque activité habite ensuite une grande section pleine à sa couleur, celle de sa pastille dans le logo, séparée des autres par beaucoup de blanc. Fusion de la piste 20 Pinceau (sections couleur, autocollants ronds), de l’énergie de Michel et Augustin (rebond, ton enjoué, mot d’emphase) et de Coclico (couleur franche, ronds, navigation toujours là), sans leurs excès.</p>
+ <h4>Palette</h4>
+ <div class="pal">
+  <div style="background:#FFFFFF"></div><div style="background:#1E1416"></div><div style="background:#E50041"></div><div style="background:#A80031"></div><div style="background:#FFF0F1"></div>
+  <span>FFFFFF</span><span>1E1416</span><span>E50041</span><span>A80031</span><span>FFF0F1</span>
+  <div style="background:#C2382B"></div><div style="background:#F2A2A8"></div><div style="background:#F6D50D"></div><div style="background:#E0C18C"></div><div style="background:#FBF7F2"></div>
+  <span>Cave</span><span>Salles</span><span>Capsules</span><span>Syndicat</span><span>FBF7F2</span>
+ </div>
+ <p style="margin-top:10px">Le blanc domine. Les quatre couleurs des activités ne sont jamais des filets : ce sont des sections entières, des autocollants, des pastilles. Le rouge de la charte porte les actions et le mot d’emphase. L’en-tête prend une teinte claire de la section traversée.</p>
+ <h4>Typographie</h4>
+ <p><b>Rubik</b> seule (Google Fonts) : 800 en minuscules pour les titres, 400 à 600 pour le texte, 17 px minimum. Les titres sont en deux temps, à la manière des cartouches de beaujolais.com : une ligne franche, puis un cartouche arrondi (rouge sur blanc, blanc sur couleur) légèrement de travers. Aucune police manuscrite.</p>
+ <h4>Mouvement</h4>
+ <ul>
+  <li>L’en-tête change de teinte selon la section traversée (300 ms) : on sait toujours où l’on est</li>
+  <li>Les grands ronds photo montent de 24 px à leur arrivée, une seule fois (400 ms)</li>
+  <li>Boutons et autocollants : léger rebond au survol (×1,04, 200 ms), sans rotation, uniquement à la souris</li>
+  <li>Rien n’est masqué en attendant une animation ; tout reste immobile avec « réduire les animations » ou ?static=1</li>
+ </ul>
+ <h4>Références</h4>
+ <ul>
+  <li>beaujolais.com : titres en cartouches empilés, photos lumineuses</li>
+  <li>coclico.fr : couleur franche, ronds, menu toujours accessible</li>
+  <li>micheletaugustin.com : rebond court, ton chaleureux, mot coloré</li>
+  <li>bordeaux.com : fond blanc, arrondis, photos de gens</li>
+  <li>cotesdurhone.com : barre basse fixe à quatre entrées</li>
+ </ul>
+ <h4>Cahier des charges</h4>
+ <ul>
+  <li>Accueil par intention et par profil (particulier, producteur, professionnel), mémorisé pour la visite suivante</li>
+  <li>Statut d’ouverture en direct des quatre activités : dock, sections, horaires, menu</li>
+  <li>En-tête fixe et dock bas fixe, sur mobile comme sur ordinateur, avec le bouton Devis</li>
+  <li>Location de salles : salles, occasions, formulaire de devis simulé avec confirmation</li>
+  <li>Message sanitaire en bande pleine largeur, contrastée, dans le pied de page et la vérification d’âge</li>
+  <li>Loi Evin : le lieu, les producteurs, les accords mets-vins ; aucun verre levé, aucun vocabulaire de fête</li>
+ </ul>
+ <h4>Photographies</h4>
+ <p>Photos du Syndicat et banques libres, uniquement lumineuses. Données marquées d’un astérisque : fictives, à confirmer.</p>
+</aside>
+
+<!-- ================= recherche ================= -->
+<dialog class="search" id="search" aria-label="Recherche sur le site">
+ <div class="bar"><svg class="i"><use href="#i-search"/></svg><label class="sr" for="q">Rechercher sur le site</label><input type="search" id="q" placeholder="Horaires, salle Merlot, capsules…" autocomplete="off"><button class="ibtn" type="button" id="searchX" aria-label="Fermer la recherche"><svg class="i"><use href="#i-x"/></svg></button></div>
+ <div class="res" id="res"></div>
+</dialog>
+
+<!-- ================= vérification d'âge ================= -->
+<div class="age" id="age" role="dialog" aria-modal="true" aria-labelledby="ageT">
+ <div class="agec" id="agec">
+  <div class="vis"><img src="{{IMG:four_bottles}}" alt="Quatre bouteilles dessinées : rouge, rosé, blanc, crémant"></div>
+  <div class="agin">
+   <div class="q1">
+    <h2 id="ageT">Avez-vous l’âge légal <span class="b">pour consommer de l’alcool ?</span></h2>
+    <p>Ce site parle de vin. Il est réservé aux personnes majeures.</p>
+    <div class="acts"><button class="btn red" type="button" id="ageYes">Oui, j’ai 18 ans ou plus</button><button class="btn ghost" type="button" id="ageNo">Non</button></div>
+   </div>
+   <div class="bye">
+    <h2>À bientôt !</h2>
+    <p>Ce site est réservé aux personnes ayant l’âge légal pour consommer de l’alcool. Vous pouvez joindre Planète Bordeaux au 05 57 97 19 20 pour toute autre question.</p>
+    <div class="acts"><button class="btn ghost" type="button" id="ageBack">Je me suis trompé de réponse</button></div>
+   </div>
+  </div>
+  <p class="san">L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
+ </div>
+</div>
+
+{{SHARED_JS}}
+<script>
+(function(){
+'use strict';
+var PB=window.PB,ACT=PB.ACT;
+var $=function(s,r){return (r||document).querySelector(s);},$$=function(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));};
+var ROOT=document.documentElement,STATIC=ROOT.classList.contains('static');
+var store={get:function(k){try{return localStorage.getItem(k);}catch(e){return null;}},set:function(k,v){try{localStorage.setItem(k,v);}catch(e){}}};
+var sess={get:function(k){try{return sessionStorage.getItem(k);}catch(e){return null;}},set:function(k,v){try{sessionStorage.setItem(k,v);}catch(e){}},del:function(k){try{sessionStorage.removeItem(k);}catch(e){}}};
+
+/* ---------- statuts en direct ---------- */
+var STK={cave:['Cave ouverte','Cave fermée'],salles:['Accueil ouvert','Accueil fermé'],capsules:['Comptoir ouvert','Comptoir fermé'],syndicat:['Bureaux ouverts','Bureaux fermés']};
+function detail(s){if(s.open)return 'jusqu’à '+s.until;if(s.next)return 'ouvre '+(/^\d/.test(s.next)?'à ':'')+s.next;var m=s.txt.split('· ');return (m[1]||'fermé');}
+function renderStatus(){
+ PB.ORDER.forEach(function(id){var s=PB.status(id);
+  $$('[data-st="'+id+'"]').forEach(function(el){el.textContent=s.txt;});
+  $$('[data-short="'+id+'"]').forEach(function(el){el.textContent=s.open?'ouvert':'fermé';});
+  $$('[data-dot="'+id+'"]').forEach(function(el){el.classList.toggle('on',s.open);el.setAttribute('title',s.txt);});
+  $$('[data-stk="'+id+'"]').forEach(function(el){el.innerHTML='<span class="sd'+(s.open?' on':'')+'"></span><b>'+STK[id][s.open?0:1]+'</b><span>'+detail(s)+'</span>';el.setAttribute('aria-label',ACT[id].name+' : '+s.txt);el.setAttribute('role','img');});
+ });
+ renderAnswer(false);
+}
+
+/* ---------- « Je viens pour… » ---------- */
+var PROF={part:'particulier',prod:'producteur adhérent',pro:'professionnel'};
+var INT={vin:'acheter du vin',salle:'louer une salle',caps:'acheter des capsules',doc:'trouver un document',evt:'venir à un événement'};
+var DEF={part:'vin',prod:'doc',pro:'salle'};
+var KEY={vin:'cave',salle:'location',caps:'capsules',doc:'syndicat',evt:'agenda'};
+var ACTOF={vin:'cave',salle:'salles',caps:'capsules',doc:'syndicat',evt:null};
+var NAMEOF={cave:'la Cave',location:'les salles',capsules:'les capsules',syndicat:'le Syndicat',agenda:'l’agenda'};
+var COL={vin:['var(--cave)','#fff','var(--t-cave)','i-bottle'],salle:['var(--sal)','var(--ink)','var(--t-sal)','i-room'],caps:['var(--cap)','var(--ink)','var(--t-cap)','i-cap'],doc:['var(--syn)','var(--ink)','var(--t-syn)','i-doc'],evt:['var(--red)','#fff','var(--t-red)','i-cal']};
+function copy(p,i){
+ var c={
+  vin:{part:['La Cave des Bordeaux, plus de 500 vins à prix producteur','On goûte avant de choisir : la dégustation est gratuite, les cavistes vous conseillent. Sur place uniquement, pas de vente en ligne.',['Préparer ma visite','#venir'],['Voir la Cave','#cave']],
+       prod:['Vous produisez ? Mettez votre vin à la Cave','Dépôt-vente ouvert aux AOP Bordeaux, Bordeaux Supérieur, Crémant et IG Fine Bordeaux : 36 bouteilles par référence, 30 % de commission, casier offert.',['Lire le règlement','https://pro.planete-bordeaux.fr/wp-content/uploads/La-CAVE-des-Bordeaux-_-Nouveau-reglement-interieur_Octobre-2025-1.pdf'],['Voir la Cave','#cave']],
+       pro:['Des coffrets de Bordeaux pour vos clients et équipes','Coffrets et paniers composés par nos cavistes, au prix des producteurs. Commande sur place ou au 05 57 97 19 35.',['Appeler la Cave','tel:+33557971935'],['Voir la Cave','#cave']]},
+  salle:{part:['Cinq salles au milieu des vignes, de 10 à 100 personnes','Mariage, repas de famille, réception : on vous envoie une proposition et les disponibilités sous 48 heures*.',['Demander un devis','#devis'],['Voir les salles','#salles']],
+       prod:['Une salle pour votre réunion de cave ou votre assemblée','Réunions, formations, dégustations de présélection : cinq salles équipées, à deux pas des services du Syndicat.',['Demander un devis','#devis'],['Voir les salles','#salles']],
+       pro:['Séminaires et réunions, jusqu’à 100 personnes','Vidéoprojecteur, Wi-Fi, parking autocars, traiteurs du coin : à 20 minutes de Bordeaux par la RN 89. Devis sous 48 heures*.',['Demander un devis','#devis'],['Voir les salles','#salles']]},
+  caps:{part:['Le service capsules s’adresse aux producteurs','Vous cherchez plutôt du vin ? La Cave des Bordeaux est dans le même bâtiment, avec plus de 500 références.',['Voir les capsules','#capsules'],['Aller à la Cave','#cave']],
+       prod:['Capsules, CRD et BIB, à emporter au comptoir','Pour toutes les AOP. Depuis 2026, munissez-vous de votre numéro d’accises pour tout achat de CRD.',['Voir le comptoir','#capsules'],['Le catalogue (PDF)','https://pro.planete-bordeaux.fr/wp-content/uploads/Catalogue-Capsules-Beychac-V2024-2.pdf']],
+       pro:['Capsules, CRD et BIB, pour toutes les AOP','Négoce, coopérative ou domaine : retrait immédiat au comptoir, capsules personnalisées sur commande. Numéro d’accises obligatoire pour les CRD.',['Voir le comptoir','#capsules'],['Le catalogue (PDF)','https://pro.planete-bordeaux.fr/wp-content/uploads/Catalogue-Capsules-Beychac-V2024-2.pdf']]},
+  doc:{part:['Les documents du Syndicat, en accès libre','Ils s’adressent surtout aux producteurs. Pour les visites, les ateliers et la Cave, tout est dans l’agenda.',['Voir les documents','#syndicat'],['L’agenda','#agenda']],
+       prod:['Cahiers des charges, registres, formulaires 2026','Les documents à jour des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux et de l’IG Fine Bordeaux, en un seul endroit.',['Voir les documents','#syndicat'],['Espace adhérent','https://pro.planete-bordeaux.fr/']],
+       pro:['Chiffres, cahiers des charges, rapport d’activité','Les documents de référence des appellations, pour le négoce, la presse et les partenaires de la filière.',['Voir les documents','#syndicat'],['Rapport 2025','https://pro.planete-bordeaux.fr/news-pro/le-rapport-dactivite-2025']]},
+  evt:{part:['Ateliers, Marché de Noël, rencontres de producteurs','Les prochains rendez-vous ouverts à tous à Beychac, avec les dates et ce qu’il faut savoir pour venir.',['Voir l’agenda','#agenda'],['Préparer ma visite','#venir']],
+       prod:['Réunions de secteur, permanences, Sélection des Bordeaux','Les rendez-vous des adhérents et de la filière, à Beychac et dans les secteurs.',['Voir l’agenda','#agenda'],['L’Info des Bordeaux','https://pro.planete-bordeaux.fr/actus/bordeaux-info/linfo-des-bordeaux-2026']],
+       pro:['Les rendez-vous de la filière à Beychac','Présélections, salons, réunions : l’agenda des prochaines semaines, et des salles si vous organisez le vôtre.',['Voir l’agenda','#agenda'],['Louer une salle','#salles']]}
+ };return c[i][p];}
+var cur={p:'part',i:'vin'};
+function renderAnswer(anim){
+ var a=$('#ans');if(!a)return;var k=copy(cur.p,cur.i),col=COL[cur.i],act=ACTOF[cur.i];
+ function fill(){
+  a.style.setProperty('--at',col[2]);a.style.setProperty('--ac',col[0]);a.style.setProperty('--af',col[1]);
+  $('#ansIc').innerHTML='<svg class="i"><use href="#'+col[3]+'"/></svg>';
+  if(act){var s=PB.status(act);$('#ansSt').textContent=ACT[act].name+' · '+s.txt;$('#ansDot').className='sd'+(s.open?' on':'');$('#ansDot').style.display='';}
+  else{$('#ansSt').textContent='Prochain rendez-vous · lundi 2 novembre';$('#ansDot').style.display='none';}
+  $('#ansT').textContent=k[0];$('#ansP').textContent=k[1];
+  var A=$('#ansA'),B=$('#ansB');A.textContent=k[2][0];A.setAttribute('href',k[2][1]);B.textContent=k[3][0];B.setAttribute('href',k[3][1]);
+  $('#ansN span').textContent='Juste en dessous : '+NAMEOF[KEY[cur.i]]+', remonté'+(KEY[cur.i]==='location'?'es':(KEY[cur.i]==='cave'?'e':''))+' pour vous.';
+ }
+ if(anim&&!STATIC){a.classList.add('swap');setTimeout(function(){fill();a.classList.remove('swap');},150);}else fill();
+}
+var BASE=['cave','location','agenda','capsules','syndicat'];
+function reorder(){var f=$('#flow');if(!f)return;var first=KEY[cur.i];var order=[first].concat(BASE.filter(function(k){return k!==first;}));var n=0;
+ order.forEach(function(k){var el=f.querySelector('[data-key="'+k+'"]');if(!el)return;f.appendChild(el);if(el.classList.contains('panel')){el.classList.toggle('flip',n%2===1);n++;}});}
+function paintPicks(){
+ var pc=COL[cur.i];var iv=$('.pick.int');iv.style.setProperty('--pc',pc[0]);iv.style.setProperty('--pt',pc[1]);
+ $('#pv').textContent=PROF[cur.p];$('#iv').textContent=INT[cur.i];$('#selP').value=cur.p;$('#selI').value=cur.i;}
+function apply(p,i,anim){cur.p=p;cur.i=i;paintPicks();renderAnswer(anim);reorder();store.set('pb32-intent',JSON.stringify(cur));}
+$('#selP').addEventListener('change',function(e){apply(e.target.value,DEF[e.target.value],true);});
+$('#selI').addEventListener('change',function(e){apply(cur.p,e.target.value,true);});
+$$('[data-prof]').forEach(function(b){b.addEventListener('click',function(){var p=b.dataset.prof;apply(p,DEF[p],false);var f=$('#flow');var t=f&&f.firstElementChild;if(t)t.scrollIntoView({behavior:STATIC?'auto':'smooth',block:'start'});});});
+(function(){var s=store.get('pb32-intent');try{s=s&&JSON.parse(s);}catch(e){s=null;}if(s&&PROF[s.p]&&INT[s.i]){cur=s;}apply(cur.p,cur.i,false);})();
+
+/* ---------- gabarits (routage par ancre) ---------- */
+var PAGES=['accueil','salles','article'];var page=null;
+function pageOf(id){if(PAGES.indexOf(id)>=0)return id;var el=id&&document.getElementById(id);var p=el&&el.closest('main.page');return p?p.id:null;}
+function show(pg){if(pg===page)return;page=pg;
+ $$('main.page').forEach(function(m){m.hidden=m.id!==pg;});
+ $$('#gab [data-g]').forEach(function(a){if(a.dataset.g===pg)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
+ $('#gabName').textContent=document.getElementById(pg).dataset.name;
+ $$('.hd nav a').forEach(function(a){a.setAttribute('aria-current',String(a.getAttribute('href')==='#'+pg));});
+ observe();fitB();}
+function route(){var h='';try{h=decodeURIComponent(location.hash.slice(1));}catch(e){}
+ var pg=pageOf(h)||'accueil';var was=page;show(pg);closeMenu();$('#gab').classList.remove('open');$('#gabCur').setAttribute('aria-expanded','false');
+ if(!h||PAGES.indexOf(h)>=0){window.scrollTo({top:0,behavior:'instant'});}
+ else{var el=document.getElementById(h);if(el){if(was!==pg){window.scrollTo({top:0,behavior:'instant'});requestAnimationFrame(function(){el.scrollIntoView({behavior:'instant',block:'start'});});}else{el.scrollIntoView({behavior:STATIC?'auto':'smooth',block:'start'});}}}
+ onScroll();}
+addEventListener('hashchange',route);
+$('#gabCur').addEventListener('click',function(){var g=$('#gab');var o=!g.classList.contains('open');g.classList.toggle('open',o);this.setAttribute('aria-expanded',String(o));});
+
+/* ---------- en-tête : teinte de la section traversée ---------- */
+var hd=$('#hd'),ticking=false;
+function onScroll(){if(ticking)return;ticking=true;requestAnimationFrame(function(){ticking=false;
+ var hh=hd.offsetHeight,t='',pg=document.getElementById(page);
+ $$('[data-tint]',pg).some(function(s){var r=s.getBoundingClientRect();if(r.top<=hh&&r.bottom>hh){t=s.dataset.tint;return true;}return false;});
+ hd.style.setProperty('--tint',t||'#FFFFFF');hd.classList.toggle('sc',scrollY>4&&!t);
+ var mid=innerHeight*.45,on=null;
+ if(page==='accueil'){$$('[data-key]',pg).some(function(s){var r=s.getBoundingClientRect();if(r.top<=mid&&r.bottom>mid){on=s.dataset.key;return true;}return false;});}
+ if(page==='salles')on='location';
+ $$('.dock .dk').forEach(function(d){d.classList.toggle('on',!!on&&d.dataset.k===on);});
+});}
+addEventListener('scroll',onScroll,{passive:true});addEventListener('resize',onScroll);
+
+/* ---------- ronds photo qui montent (une fois) ---------- */
+var io='IntersectionObserver' in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+function observe(){var pg=document.getElementById(page);$$('.rise:not(.in)',pg).forEach(function(el){if(!io||STATIC){el.classList.add('in');return;}var r=el.getBoundingClientRect();if(r.top<innerHeight*.9&&r.bottom>0)el.classList.add('in');else io.observe(el);});}
+
+/* ---------- menu mobile ---------- */
+var burger=$('#burger'),menu=$('#menu');
+function closeMenu(){menu.hidden=true;burger.setAttribute('aria-expanded','false');burger.setAttribute('aria-label','Ouvrir le menu');burger.querySelector('use').setAttribute('href','#i-menu');}
+burger.addEventListener('click',function(){var o=menu.hidden;menu.hidden=!o;burger.setAttribute('aria-expanded',String(o));burger.setAttribute('aria-label',o?'Fermer le menu':'Ouvrir le menu');burger.querySelector('use').setAttribute('href',o?'#i-x':'#i-menu');});
+$$('#menu a').forEach(function(a){a.addEventListener('click',closeMenu);});
+addEventListener('keydown',function(e){if(e.key==='Escape'&&!menu.hidden){closeMenu();burger.focus();}});
+
+/* ---------- recherche ---------- */
+var IDX=[['La Cave des Bordeaux','Horaires, dégustation gratuite, 500+ vins','#cave','var(--cave)'],['Préparer sa visite','Adresse, RN 89 sortie 5, horaires','#venir','var(--red)'],['Mettre son vin à la Cave','Dépôt-vente, 36 bouteilles, 30 % de commission','#cave','var(--cave)'],['Location de salles','Cinq salles de 10 à 100 personnes','#salles','var(--sal)'],['Salle Merlot','217 m², 100 places','#nos-salles','var(--sal)'],['Demander un devis','Formulaire, réponse sous 48 h','#devis','var(--sal)'],['Service capsules','Capsules, CRD, BIB, numéro d’accises','#capsules','var(--cap)'],['Cahiers des charges 2026','Documents et formulaires du Syndicat','#syndicat','var(--syn)'],['L’Info des Bordeaux','La lettre hebdomadaire des adhérents','#syndicat','var(--syn)'],['Agenda','Ateliers, Marché de Noël, permanences','#agenda','var(--red)'],['Octobre à la Cave','Trois cépages en coffret','#article','var(--cave)'],['Lettres d’information','Le mot de la Cave, L’Info des Bordeaux','#nl','var(--red)']];
+var dlg=$('#search'),q=$('#q'),res=$('#res');
+function norm(s){return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');}
+function renderRes(){var v=norm(q.value.trim());var r=IDX.filter(function(x){return !v||norm(x[0]+' '+x[1]).indexOf(v)>=0;});
+ res.innerHTML=r.length?r.map(function(x){return '<a href="'+x[2]+'"><i style="--c:'+x[3]+'"></i><div><b>'+x[0]+'</b><span>'+x[1]+'</span></div></a>';}).join(''):'<p class="empty">Rien trouvé pour « '+q.value.replace(/[<>&"]/g,'')+' ». Essayez « horaires », « salle » ou « capsules ».</p>';}
+function openSearch(){if(!dlg.open){try{dlg.showModal();}catch(e){dlg.setAttribute('open','');}}q.value='';renderRes();q.focus();}
+$$('[data-open-search]').forEach(function(b){b.addEventListener('click',openSearch);});
+$('#searchX').addEventListener('click',function(){dlg.close();});
+q.addEventListener('input',renderRes);
+res.addEventListener('click',function(e){if(e.target.closest('a'))dlg.close();});
+dlg.addEventListener('click',function(e){if(e.target===dlg)dlg.close();});
+addEventListener('keydown',function(e){if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'){e.preventDefault();openSearch();}});
+
+/* ---------- lettres ---------- */
+var nl=$('#nlForm');
+nl.addEventListener('submit',function(e){e.preventDefault();var m=$('#nlMail');var ok=/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(m.value.trim());
+ if(!ok){m.setAttribute('aria-invalid','true');$('#nlErr').textContent='Il manque une adresse e-mail valide, par exemple prenom@domaine.fr.';m.focus();return;}
+ m.removeAttribute('aria-invalid');var n=$$('input[name=l]:checked',nl).length;$('#nlDone').textContent=n>1?'C’est noté pour les deux lettres : un e-mail de confirmation vous attend.':'C’est noté : un e-mail de confirmation vous attend.';nl.classList.add('sent');});
+
+/* ---------- salles : occasions ---------- */
+var FIT={reunion:['sauvignon','cabernet','marinier'],seminaire:['merlot','sauvignon','cabernet'],formation:['cabernet','marinier','sauvignon'],repas:['merlot','degustation'],reception:['merlot','degustation'],mariage:['merlot'],degustation:['degustation']};
+var RN={merlot:'Merlot',sauvignon:'Sauvignon',cabernet:'Cabernet',marinier:'Marinier',degustation:'la salle de dégustation'};
+var OL={reunion:'une réunion',seminaire:'un séminaire',formation:'une formation',repas:'un repas d’entreprise',reception:'une réception',mariage:'un mariage',degustation:'une dégustation privée'};
+var OV={reunion:'Réunion',seminaire:'Séminaire',formation:'Formation',repas:'Repas d’entreprise',reception:'Réception',mariage:'Mariage',degustation:'Dégustation privée'};
+function list(a){a=a.map(function(k){return RN[k];});return a.length>1?a.slice(0,-1).join(', ')+' et '+a[a.length-1]:a[0];}
+$$('#occ button').forEach(function(b){b.addEventListener('click',function(){var on=b.getAttribute('aria-pressed')!=='true';
+ $$('#occ button').forEach(function(x){x.setAttribute('aria-pressed','false');});
+ var o=b.dataset.o,f=on?FIT[o]:null;if(on)b.setAttribute('aria-pressed','true');
+ $$('#rooms .room').forEach(function(r){r.classList.toggle('dim',!!f&&f.indexOf(r.dataset.r)<0);r.classList.toggle('fit',!!f&&f.indexOf(r.dataset.r)>=0);});
+ $('#say').innerHTML=on?'Pour <b>'+OL[o]+'</b> : '+list(f)+(o==='mariage'?', avec le parc pour l’accueil*.':'.')+' <a class="lk" href="#nos-salles">Voir les salles</a>':'Choisissez une occasion : on vous montre les salles qui s’y prêtent.';
+ if(on){var r=$('#qForm input[name=type][value="'+OV[o]+'"]');if(r)r.checked=true;}
+});});
+$$('[data-pick]').forEach(function(b){b.addEventListener('click',function(){$('#qRoom').value=b.dataset.pick;if(location.hash==='#devis')$('#devis').scrollIntoView({behavior:STATIC?'auto':'smooth'});else location.hash='#devis';});});
+
+/* ---------- formulaire de devis ---------- */
+var qf=$('#qForm'),nb=$('#qNb'),qd=$('#qDate');
+(function(){var d=PB.paris();d.setDate(d.getDate()+1);qd.min=d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');})();
+function nbHint(){var v=+nb.value||0;$('#nbHint').textContent=v>100?'Au-delà de 100 personnes, appelez-nous : on étudie ensemble.':v&&v<10?'À partir de 10 personnes.':'De 10 à 100 personnes.';}
+$$('.step button').forEach(function(b){b.addEventListener('click',function(){var v=(+nb.value||0)+(+b.dataset.d);nb.value=Math.max(10,Math.min(120,v));nbHint();});});
+nb.addEventListener('input',nbHint);
+function bad(id,on){var f=$('#'+id);f.classList.toggle('bad',on);var i=f.querySelector('input:not([type=radio]):not([type=checkbox]),select');if(i){if(on)i.setAttribute('aria-invalid','true');else i.removeAttribute('aria-invalid');}return on;}
+qf.addEventListener('submit',function(e){e.preventDefault();
+ var t=qf.querySelector('input[name=type]:checked');var errs=[];
+ if(bad('fType',!t))errs.push('fType');
+ if(bad('fDate',!qd.value||qd.value<qd.min))errs.push('fDate');
+ if(bad('fName',!$('#qName').value.trim()))errs.push('fName');
+ if(bad('fMail',!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test($('#qMail').value.trim())))errs.push('fMail');
+ if(bad('fCons',!$('#qCons').checked))errs.push('fCons');
+ if(errs.length){var f=$('#'+errs[0]).querySelector('input,select');f&&f.focus();return;}
+ var d=new Date(qd.value+'T12:00:00');
+ $('#qRec').innerHTML=[t.value,d.getDate()+' '+PB.MONTHS[d.getMonth()]+' '+d.getFullYear(),nb.value+' personnes',$('#qRoom').value.indexOf('Je ne')===0?'Salle à conseiller':$('#qRoom').value].map(function(x){return '<li>'+x+'</li>';}).join('');
+ $('#qf').classList.add('sent');$('#qOk').focus();});
+$('#qAgain').addEventListener('click',function(){qf.reset();nbHint();$('#qf').classList.remove('sent');$$('.fld.bad',qf).forEach(function(f){f.classList.remove('bad');});qf.querySelector('input').focus();});
+
+/* ---------- partage ---------- */
+(function(){var u=encodeURIComponent(location.href.split('#')[0]+'#article');$('#shFb').href='https://www.facebook.com/sharer/sharer.php?u='+u;$('#shIn').href='https://www.linkedin.com/sharing/share-offsite/?url='+u;$('#shMail').href='mailto:?subject=Octobre%20%C3%A0%20la%20Cave&body='+u;})();
+$('#copyLink').addEventListener('click',function(){var u=location.href.split('#')[0]+'#article';var done=function(){$('#copied').textContent='Lien copié.';setTimeout(function(){$('#copied').textContent='';},2400);};
+ try{navigator.clipboard.writeText(u).then(done,function(){$('#copied').textContent=u;});}catch(e){$('#copied').textContent=u;}});
+
+/* ---------- vérification d'âge ---------- */
+var agec=$('#agec');
+function gateOpen(){agec.classList.remove('no');ROOT.classList.add('gate');setTimeout(function(){$('#ageYes').focus();},30);}
+$('#ageYes').addEventListener('click',function(){sess.set('pb32-age','ok');ROOT.classList.remove('gate');});
+$('#ageNo').addEventListener('click',function(){agec.classList.add('no');$('#ageBack').focus();});
+$('#ageBack').addEventListener('click',function(){agec.classList.remove('no');$('#ageYes').focus();});
+$('#ageAgain').addEventListener('click',function(){sess.del('pb32-age');gateOpen();});
+$('#age').addEventListener('keydown',function(e){if(e.key!=='Tab')return;var f=$$('button',agec).filter(function(b){return b.offsetParent!==null;});if(!f.length)return;var a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement===a){e.preventDefault();z.focus();}else if(!e.shiftKey&&document.activeElement===z){e.preventDefault();a.focus();}});
+if(ROOT.classList.contains('gate'))setTimeout(function(){$('#ageYes').focus();},60);
+
+/* ---------- cartouches sur plusieurs lignes ---------- */
+function fitB(){$$('.tt .b').forEach(function(b){if(b.offsetParent===null)return;b.classList.remove('ml');var lh=parseFloat(getComputedStyle(b).fontSize)*1.5;if(b.offsetHeight>lh)b.classList.add('ml');});}
+var rz;addEventListener('resize',function(){clearTimeout(rz);rz=setTimeout(fitB,120);});
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fitB);
+/* ---------- démarrage ---------- */
+PB.fiche();
+renderStatus();
+setInterval(renderStatus,30000);
+route();
+})();
+</script>
+</body>
+</html>

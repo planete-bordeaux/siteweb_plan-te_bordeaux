@@ -1,0 +1,21 @@
+# Planète Bordeaux — refonte du site (Triaina)
+
+Projet signé. Kick-off le 14 octobre 2026 : voir `kickoff/`.
+
+- `maquettes/` : les directions artistiques en HTML autonome, et le hub `index.html`.
+  - Présentées le 23 septembre : 20 Pinceau, 07 Cartes postales, 16 Institution, 15 Assemblage.
+  - Nouvelles pistes du 16 octobre, nées des retours de Cécile (`kickoff/retours-cliente-2026-10-15.md`) : 27 À déguster, 28 Les pastilles, 29 La tablée, 30 Bons baisers, 31 De la vigne au verre, 32 Grand ouvert. Chacune a trois gabarits (`#accueil`, `#salles`, `#article`), la vérification d'âge et le message sanitaire. Recherche correspondante : `sources/recherche-design-v2.md`.
+- `kickoff/` : compte rendu du call et mail récapitulatif à envoyer au client.
+- `presentation/Triaina-Planete-Bordeaux-quatre-pistes.pdf` : la présentation aux élus (pistes 20, 07, 16, 15). `deck.html` + `assets/` = sa source, `outils/` = scripts de capture et de génération.
+- `sources/` :
+  - `brief-nouvelles-da.md` (cahier des charges commun), `recherche-design.md` (références et directions), `inventaire-site-actuel.md` (contenus, salles, obligations légales) ;
+  - sources des DA (`daNN_src.html`), à construire avec `python3 build.py daNN_src.html ../maquettes/NN-nom.html` ;
+  - le hub : `python3 build_hub.py [dossier]` reconstruit `maquettes/index.html` à partir de `hub20_src.html`, `hub_retours.html` (espace de retours) et `hub_nouvelles.json`.
+- `archives/maquettes-ecartees/` : les 16 DA non retenues de septembre, la synthèse comparative et l'ancien hub à 20 pistes.
+- `archives/nouvelles-da-octobre/` : les 6 DA du 14 octobre (21 à 26), écartées le 16 octobre, avec leurs sources et leurs fiches pour le hub (`sources/hub_nouvelles.json`).
+
+Version en ligne à partager au client (privée, partage depuis le menu Partager de claude.ai) :
+- Hub des 10 pistes avec retours : https://claude.ai/artifact/STrWeU4ub51NgC2PEdtg5J
+  - Pour que Cécile et Annabelle enregistrent leurs avis dans le hub, les inviter par e-mail avec le rôle Éditeur, sans lien public. Avec un autre accès, leurs choix restent sur leur appareil et le bouton « Copier le récapitulatif » permet de les envoyer sur WhatsApp.
+
+Anciennes versions en ligne (20 pistes, non mises à jour) : hub https://claude.ai/artifact/W8UbygytkrYJVAK7CReXpD · synthèse https://claude.ai/artifact/DxUiBnzuY4cquzFZvM1DTV

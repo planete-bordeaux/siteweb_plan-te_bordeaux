@@ -1,0 +1,488 @@
+<style>
+/* ---------- Retours client (verdicts : sémantiques, distincts de l'accent) ---------- */
+:root{--ok:#1F7A4D;--ok-bg:#E3F1E8;--mix:#9A6400;--mix-bg:#F8ECD3;--no:#B3261E;--no-bg:#F8E1DE}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ok:#7FD3A6;--ok-bg:rgba(127,211,166,.14);--mix:#F2C46B;--mix-bg:rgba(242,196,107,.14);--no:#FF9C93;--no-bg:rgba(255,156,147,.14)}}
+:root[data-theme="dark"]{--ok:#7FD3A6;--ok-bg:rgba(127,211,166,.14);--mix:#F2C46B;--mix-bg:rgba(242,196,107,.14);--no:#FF9C93;--no-bg:rgba(255,156,147,.14)}
+.card{grid-row:span 7}
+.rt{padding-block:clamp(28px,3.4vw,48px)}
+.rt-in{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px clamp(32px,5vw,80px);align-items:start}
+@media (max-width:860px){.rt-in{grid-template-columns:minmax(0,1fr)}}
+.rt h2{margin:12px 0 0;font:800 clamp(26px,3.2vw,40px)/1 var(--display);letter-spacing:-.03em;text-wrap:balance}
+.rt-how{margin:14px 0 0;max-width:62ch;font-size:16px;line-height:1.55;text-wrap:pretty}
+.rt-status{display:flex;align-items:flex-start;gap:10px;margin:18px 0 0;font-size:14px;line-height:1.45;color:var(--muted)}
+.rt-status i{flex:none;width:9px;height:9px;margin-top:5px;border-radius:50%;background:var(--muted)}
+.rt-status[data-mode="db"] i{background:var(--ok)}
+.rt-status[data-mode="ro"] i{background:var(--mix)}
+.rt-copyrow{margin-top:18px}
+/* Carnet de notes partagé */
+.nb{display:grid;gap:14px;min-width:0}
+.nb-form{display:grid;gap:10px}
+.nb-row{display:flex;flex-wrap:wrap;gap:10px}
+.nb-row select{flex:1 1 200px;min-width:0;height:46px;margin:0;padding:0 12px;border:0;border-radius:8px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:500 15px/1 var(--body)}
+.nb-row select:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.nb-err{margin:0;font-size:14px;color:var(--no)}
+.nb-list{display:grid;gap:0;margin:0;padding:0;list-style:none;max-height:min(560px,70vh);overflow-y:auto;border-top:1px solid var(--rule)}
+.nb-item{display:grid;grid-template-columns:32px minmax(0,1fr);gap:4px 12px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.nb-item img{width:32px;height:32px;border-radius:50%;grid-row:span 2;background:var(--rule)}
+.nb-meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font-size:13px;color:var(--muted)}
+.nb-meta b{font-size:14px;font-weight:600;color:var(--text)}
+.nb-tag{display:inline-flex;align-items:center;height:22px;padding:0 8px;border-radius:6px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule);font:700 12px/1 var(--display);color:var(--text)}
+.nb-txt{margin:0;font-size:15px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.nb-del{margin-left:auto;height:28px;padding:0 6px;border:0;background:none;color:var(--muted);font:600 13px/1 var(--body);text-decoration:underline;text-underline-offset:3px}
+.nb-del:hover,.nb-del[data-armed]{color:var(--no)}
+.nb-empty{padding:16px 0;font-size:15px;color:var(--muted)}
+.rt textarea,.av-note{display:block;width:100%;min-height:96px;margin:0;padding:12px 14px;border:0;border-radius:8px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:400 16px/1.5 var(--body);resize:vertical}
+.rt textarea:focus-visible,.av-note:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.rt textarea::placeholder,.av-note::placeholder{color:var(--muted);opacity:1}
+.rt-row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px}
+.rt-save{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+.rt-copybox{min-height:160px;font-size:14px}
+.rt-team{grid-column:1 / -1;margin-top:8px}
+.rt-team h3{margin:0 0 12px}
+.rt-scroll{overflow-x:auto}
+.rt-table{width:100%;min-width:560px;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.rt-table th,.rt-table td{padding:10px 12px 10px 0;border-bottom:1px solid var(--rule);text-align:left;vertical-align:top}
+.rt-table th{font:600 12px/1.3 var(--display);letter-spacing:.05em;text-transform:uppercase;color:var(--muted)}
+.rt-table td.c{width:92px}
+.rt-table .nm{font:700 15px/1.2 var(--display)}
+.rt-empty{margin:0;font-size:15px;color:var(--muted)}
+/* Puces de verdict, sur les cartes et dans la fiche */
+.avis{display:flex;flex-direction:column;gap:8px;margin-top:16px}
+.av-row{display:flex;flex-wrap:wrap;gap:6px}
+.vb{display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 12px;border:0;border-radius:8px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:700 13px/1 var(--display);letter-spacing:.01em}
+.vb:hover{box-shadow:inset 0 0 0 1px var(--muted)}
+.vb::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--vc)}
+.vb[data-v="aime"]{--vc:var(--ok);--vbg:var(--ok-bg)}
+.vb[data-v="fusion"]{--vc:var(--mix);--vbg:var(--mix-bg)}
+.vb[data-v="enleve"]{--vc:var(--no);--vbg:var(--no-bg)}
+.vb[aria-pressed="true"]{background:var(--vbg);box-shadow:inset 0 0 0 2px var(--vc);color:var(--text)}
+.av-sum{margin:0;font-size:13px;line-height:1.35;color:var(--muted)}
+.av-sum b{font-weight:600;color:var(--text)}
+.pill{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 9px;border-radius:6px;font:700 12px/1 var(--display);background:var(--vbg,var(--ground));color:var(--text)}
+.pill::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--vc,var(--muted))}
+.pill[data-v="aime"]{--vc:var(--ok);--vbg:var(--ok-bg)}
+.pill[data-v="fusion"]{--vc:var(--mix);--vbg:var(--mix-bg)}
+.pill[data-v="enleve"]{--vc:var(--no);--vbg:var(--no-bg)}
+.gab{display:inline-flex;flex-wrap:wrap;align-items:center;gap:2px 10px;margin-left:6px;font-size:14px;color:var(--muted)}
+.gab a{color:var(--text);font-weight:600;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.gab a:hover{text-decoration-thickness:2px}
+/* Fiche : retours */
+#dr-avis .avis{margin-top:12px}
+.av-list{display:grid;gap:14px;margin:14px 0 0;padding:0;list-style:none}
+.av-list li{display:grid;grid-template-columns:32px minmax(0,1fr);gap:4px 12px}
+.av-list img{width:32px;height:32px;border-radius:50%;grid-row:span 2}
+.av-who{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-weight:600;font-size:14px}
+.av-txt{margin:0;font-size:15px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.av-team{margin-top:26px}
+@media (prefers-reduced-motion: reduce){.vb{transition:none}}
+</style>
+
+<section class="rt" id="retours" aria-labelledby="rt-title">
+  <div class="wrap rt-in">
+    <div>
+      <p class="label">Vos retours</p>
+      <h2 id="rt-title">Dites-nous ce que vous gardez, fusionnez ou enlevez.</h2>
+      <p class="rt-how">Sur chaque piste, choisissez «&nbsp;J’aime&nbsp;», «&nbsp;À fusionner&nbsp;» ou «&nbsp;On enlève&nbsp;». Ouvrez sa fiche pour écrire un commentaire, et notez tout le reste dans le carnet, que toute l’équipe lit. On juge le design seulement&nbsp;: les textes des maquettes seront tous réécrits pour le référencement, et les photos remplacées par la nouvelle photothèque.</p>
+      <p class="rt-status" id="rt-status" data-mode="local" aria-live="polite"><i aria-hidden="true"></i><span id="rt-status-t">Vos choix restent sur cet appareil. Pour les transmettre, copiez le récapitulatif et envoyez-le sur WhatsApp.</span></p>
+      <div class="rt-row rt-copyrow">
+        <button type="button" class="btn-text" id="rt-copy">Copier le récapitulatif de mes retours</button>
+        <span class="rt-save" id="rt-save" aria-live="polite"></span>
+      </div>
+      <textarea class="rt-copybox" id="rt-copybox" aria-label="Récapitulatif de vos retours" readonly hidden></textarea>
+    </div>
+    <div class="nb" aria-labelledby="nb-title">
+      <h3 class="label" id="nb-title">Carnet de notes partagé</h3>
+      <form class="nb-form" id="nb-form" novalidate>
+        <label class="sr" for="nb-text">Votre note</label>
+        <textarea id="nb-text" placeholder="Une fusion à tenter, un site qui vous plaît, une remarque pour l’équipe…" rows="3"></textarea>
+        <div class="nb-row">
+          <label class="sr" for="nb-da">Piste concernée</label>
+          <select id="nb-da"><option value="">Note générale</option></select>
+          <button type="submit" class="btn" id="nb-add">Ajouter la note</button>
+        </div>
+        <p class="nb-err" id="nb-err" hidden>Écrivez quelques mots avant d’ajouter la note.</p>
+      </form>
+      <ol class="nb-list" id="nb-list" aria-live="polite"></ol>
+    </div>
+    <div class="rt-team" id="rt-team" hidden>
+      <h3 class="label">Ce qu’en pense l’équipe</h3>
+      <div class="rt-scroll"><table class="rt-table" id="rt-table"></table></div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  "use strict";
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const ITEMS = D.items.slice().sort(function (a, b) { return a.n - b.n; });
+  const pad = function (n) { return String(n).padStart(2, "0"); };
+  const V = [{ id: "aime", lab: "J’aime" }, { id: "fusion", lab: "À fusionner" }, { id: "enleve", lab: "On enlève" }];
+  const VL = { aime: "J’aime", fusion: "À fusionner", enleve: "On enlève" };
+  const LS = "pb-retours-v1";
+  const $ = function (s) { return document.querySelector(s); };
+
+  let mine = { notes: {}, general: "" };
+  try { const raw = localStorage.getItem(LS); const p = raw && JSON.parse(raw); if (p && p.notes) mine = { notes: p.notes, general: p.general || "" }; } catch (e) { /* stockage indisponible */ }
+  const others = new Map();
+  let mode = "local", db = null, user = null, uid = null, openN = null;
+
+  /* ---- Enregistrement ---- */
+  function saveLocal() { try { localStorage.setItem(LS, JSON.stringify(mine)); } catch (e) { /* sans effet */ } }
+  let writing = false, again = false, timer = 0;
+  const saveEl = $("#rt-save");
+  function saveMsg(t) { saveEl.textContent = t; }
+  function schedule(delay) {
+    saveLocal();
+    if (mode !== "db") { saveMsg("Enregistré sur cet appareil"); return; }
+    saveMsg("Enregistrement…");
+    clearTimeout(timer);
+    timer = setTimeout(flush, delay);
+  }
+  async function flush() {
+    if (writing) { again = true; return; }
+    writing = true;
+    try {
+      await db.doc("retours/" + uid).set({ notes: mine.notes, general: mine.general, at: new Date().toISOString() });
+      saveMsg("Enregistré pour l’équipe");
+    } catch (e) {
+      const c = e && e.code;
+      if (c === "invalid_argument" || c === "not_granted" || c === "revoked") { mode = "ro"; status(); saveMsg("Enregistré sur cet appareil"); }
+      else { saveMsg("Échec de l’enregistrement, nouvel essai…"); setTimeout(flush, 1500 + Math.random() * 1000); }
+    }
+    writing = false;
+    if (again) { again = false; flush(); }
+  }
+
+  /* ---- Statut ---- */
+  async function status() {
+    const el = $("#rt-status");
+    el.dataset.mode = mode;
+    let t;
+    if (mode === "db") {
+      let nm = "";
+      try { nm = (await user.me()).name; } catch (e) { nm = ""; }
+      t = "Vos retours sont enregistrés et visibles par l’équipe Triaina" + (nm ? " (compte : " + nm + ")." : ".");
+    } else if (mode === "ro") {
+      t = "Ce lien est ouvert en lecture seule : vos choix restent sur cet appareil. Copiez le récapitulatif et envoyez-le sur WhatsApp, ou demandez à Triaina un accès Éditeur.";
+    } else {
+      t = "Vos choix restent sur cet appareil. Pour les transmettre, copiez le récapitulatif et envoyez-le sur WhatsApp.";
+    }
+    $("#rt-status-t").textContent = t;
+  }
+
+  /* ---- Comptes ---- */
+  function allDocs() {
+    const arr = [];
+    others.forEach(function (d, id) { arr.push({ id: id, d: d }); });
+    if (mode === "db" && uid) arr.push({ id: uid, d: mine, me: true });
+    return arr;
+  }
+  function tally(n) {
+    const t = { aime: 0, fusion: 0, enleve: 0, c: 0 };
+    allDocs().forEach(function (x) {
+      const o = x.d.notes && x.d.notes[n];
+      if (!o) return;
+      if (t[o.v] !== undefined) t[o.v]++;
+      if (o.t && o.t.trim()) t.c++;
+    });
+    return t;
+  }
+
+  /* ---- Puces ---- */
+  function chipsHTML(n) {
+    const cur = (mine.notes[n] && mine.notes[n].v) || "";
+    return '<div class="av-row" role="group" aria-label="Votre avis sur la DA ' + pad(n) + '">' + V.map(function (v) {
+      return '<button type="button" class="vb" data-n="' + n + '" data-v="' + v.id + '" aria-pressed="' + (cur === v.id) + '">' + v.lab + "</button>";
+    }).join("") + "</div>";
+  }
+  function sumText(n) {
+    if (mode !== "db" || !others.size) return "";
+    const t = tally(n);
+    const parts = [];
+    if (t.aime) parts.push(t.aime + " j’aime");
+    if (t.fusion) parts.push(t.fusion + " à fusionner");
+    if (t.enleve) parts.push(t.enleve + " on enlève");
+    if (t.c) parts.push(t.c + (t.c > 1 ? " commentaires" : " commentaire"));
+    return parts.length ? "Équipe : " + parts.join(" · ") : "";
+  }
+  function paintCard(li) {
+    const n = li.dataset.n;
+    let box = li.querySelector(".avis");
+    if (!box) return;
+    box.innerHTML = chipsHTML(n) + '<p class="av-sum"></p>';
+    box.querySelector(".av-sum").textContent = sumText(n);
+  }
+  function paintCards() { document.querySelectorAll("#grid .card").forEach(paintCard); }
+
+  function setVerdict(n, v) {
+    const o = mine.notes[n] || { v: "", t: "" };
+    o.v = o.v === v ? "" : v;
+    if (!o.v && !o.t) delete mine.notes[n]; else mine.notes[n] = o;
+    schedule(250);
+    paintCards();
+    if (openN === n) paintDrawer(n);
+    paintTeam();
+  }
+  document.addEventListener("click", function (e) {
+    const b = e.target.closest(".vb");
+    if (b) setVerdict(b.dataset.n, b.dataset.v);
+  });
+
+  /* ---- Fiche ---- */
+  async function paintDrawer(n) {
+    const box = $("#dr-avis");
+    if (!box) return;
+    const keepFocus = document.activeElement && document.activeElement.id === "dr-note";
+    if (!keepFocus) {
+      box.innerHTML =
+        '<h3 class="label">Votre avis</h3><div class="avis">' + chipsHTML(n) + "</div>" +
+        '<label class="sr" for="dr-note">Votre commentaire sur cette piste</label>' +
+        '<textarea class="av-note" id="dr-note" placeholder="Ce qui vous plaît, ce qui vous gêne, avec quelle piste la fusionner…"></textarea>' +
+        '<div class="av-team" id="dr-team"></div>';
+      $("#dr-note").value = (mine.notes[n] && mine.notes[n].t) || "";
+    } else {
+      const row = box.querySelector(".avis");
+      if (row) row.innerHTML = chipsHTML(n);
+    }
+    const team = $("#dr-team");
+    const list = [];
+    others.forEach(function (d, id) { const o = d.notes && d.notes[n]; if (o && (o.v || (o.t && o.t.trim()))) list.push({ id: id, o: o }); });
+    const nbNotes = allNotes(n);
+    if (nbNotes.length) {
+      const wrapNb = document.createElement("div"); wrapNb.className = "av-team";
+      wrapNb.innerHTML = '<h3 class="label">Dans le carnet</h3><ol class="nb-list" style="max-height:none"></ol>';
+      box.appendChild(wrapNb);
+      const old = box.querySelectorAll(".av-team.nbx"); old.forEach(function (el) { el.remove(); });
+      wrapNb.classList.add("nbx");
+      renderNotes(wrapNb.querySelector("ol"), nbNotes, false);
+    } else box.querySelectorAll(".av-team.nbx").forEach(function (el) { el.remove(); });
+    if (mode !== "db" || !list.length) { team.innerHTML = ""; return; }
+    let ps = {};
+    try { ps = await user.profiles(list.map(function (x) { return x.id; })); } catch (e) { ps = {}; }
+    if (openN !== n) return;
+    team.innerHTML = '<h3 class="label">Retours de l’équipe</h3><ul class="av-list"></ul>';
+    const ul = team.querySelector("ul");
+    list.forEach(function (x) {
+      const p = ps[x.id] || {};
+      const li = document.createElement("li");
+      const img = document.createElement("img");
+      img.alt = ""; if (p.avatarUrl) img.src = p.avatarUrl;
+      const who = document.createElement("div"); who.className = "av-who";
+      const nm = document.createElement("span"); nm.textContent = p.name || "Une personne";
+      who.appendChild(nm);
+      if (x.o.v) { const pill = document.createElement("span"); pill.className = "pill"; pill.dataset.v = x.o.v; pill.textContent = VL[x.o.v] || ""; who.appendChild(pill); }
+      const txt = document.createElement("p"); txt.className = "av-txt"; txt.textContent = (x.o.t || "").trim();
+      li.appendChild(img); li.appendChild(who); if (txt.textContent) li.appendChild(txt);
+      ul.appendChild(li);
+    });
+  }
+  document.addEventListener("hub:drawer", function (e) { openN = String(e.detail); paintDrawer(openN); });
+  const dlg = $("#drawer");
+  if (dlg) dlg.addEventListener("close", function () { openN = null; });
+  document.addEventListener("input", function (e) {
+    if (e.target.id === "dr-note" && openN) {
+      const o = mine.notes[openN] || { v: "", t: "" };
+      o.t = e.target.value;
+      if (!o.v && !o.t) delete mine.notes[openN]; else mine.notes[openN] = o;
+      schedule(900);
+      paintCards(); paintTeam();
+    }
+  });
+
+  /* ---- Tableau de l'équipe (vu par Triaina) ---- */
+  function paintTeam() {
+    const wrap = $("#rt-team");
+    if (mode !== "db" || !others.size) { wrap.hidden = true; return; }
+    wrap.hidden = false;
+    const rows = ITEMS.map(function (it) {
+      const t = tally(String(it.n));
+      return "<tr><td><span class=\"nm\">DA " + pad(it.n) + " · " + it.name + "</span></td>" +
+        '<td class="c">' + (t.aime ? '<span class="pill" data-v="aime">' + t.aime + "</span>" : "–") + "</td>" +
+        '<td class="c">' + (t.fusion ? '<span class="pill" data-v="fusion">' + t.fusion + "</span>" : "–") + "</td>" +
+        '<td class="c">' + (t.enleve ? '<span class="pill" data-v="enleve">' + t.enleve + "</span>" : "–") + "</td>" +
+        '<td class="c">' + (t.c || "–") + "</td></tr>";
+    }).join("");
+    $("#rt-table").innerHTML = "<thead><tr><th>Piste</th><th>J’aime</th><th>À fusionner</th><th>On enlève</th><th>Commentaires</th></tr></thead><tbody>" + rows + "</tbody>";
+  }
+
+  /* ---- Récapitulatif à copier ---- */
+  function recap() {
+    const lines = ["Retours Planète Bordeaux · directions artistiques", ""];
+    ITEMS.forEach(function (it) {
+      const o = mine.notes[String(it.n)];
+      if (!o || (!o.v && !(o.t && o.t.trim()))) return;
+      lines.push("DA " + pad(it.n) + " " + it.name + " : " + (o.v ? VL[o.v] : "sans avis") + (o.t && o.t.trim() ? " · " + o.t.trim() : ""));
+    });
+    if (lines.length === 2) lines.push("Aucun avis donné pour l’instant.");
+    if (myNotes.length) {
+      lines.push(""); lines.push("Mes notes :");
+      myNotes.forEach(function (x) { lines.push("- " + (x.da ? "DA " + pad(x.da) + " · " : "") + x.t); });
+    } else if (mine.general && mine.general.trim()) { lines.push(""); lines.push("Note générale : " + mine.general.trim()); }
+    return lines.join("\n");
+  }
+  $("#rt-copy").addEventListener("click", function () {
+    const text = recap();
+    const box = $("#rt-copybox");
+    function fallback() { box.hidden = false; box.value = text; box.focus(); box.select(); saveMsg("Sélectionné : copiez-le avec votre clavier ou un appui long."); }
+    try {
+      navigator.clipboard.writeText(text).then(function () { box.hidden = true; saveMsg("Récapitulatif copié"); }, fallback);
+    } catch (e) { fallback(); }
+  });
+
+  /* ---- Carnet de notes partagé ---- */
+  const NB_LS = "pb-carnet-v1";
+  let myNotes = [];
+  try { const raw = localStorage.getItem(NB_LS); const p = raw && JSON.parse(raw); if (Array.isArray(p)) myNotes = p; } catch (e) { /* stockage indisponible */ }
+  const otherNotes = new Map();
+  let nbWriting = false, nbAgain = false;
+  const nameOf = function (n) { const it = ITEMS.find(function (x) { return String(x.n) === String(n); }); return it ? it.name : ""; };
+  function fillDaSelect() {
+    const sel = $("#nb-da");
+    ITEMS.forEach(function (it) {
+      const o = document.createElement("option");
+      o.value = String(it.n); o.textContent = "DA " + pad(it.n) + " · " + it.name;
+      sel.appendChild(o);
+    });
+  }
+  async function nbFlush() {
+    try { localStorage.setItem(NB_LS, JSON.stringify(myNotes)); } catch (e) { /* sans effet */ }
+    if (mode !== "db") return;
+    if (nbWriting) { nbAgain = true; return; }
+    nbWriting = true;
+    try {
+      await db.doc("carnet/" + uid).set({ notes: myNotes, at: new Date().toISOString() });
+    } catch (e) {
+      const c = e && e.code;
+      if (c === "invalid_argument" || c === "not_granted" || c === "revoked") { mode = "ro"; status(); }
+      else setTimeout(nbFlush, 1500 + Math.random() * 1000);
+    }
+    nbWriting = false;
+    if (nbAgain) { nbAgain = false; nbFlush(); }
+  }
+  function allNotes(da) {
+    const arr = myNotes.map(function (x) { return Object.assign({ who: uid, me: true }, x); });
+    otherNotes.forEach(function (list, id) { (list || []).forEach(function (x) { if (x && x.t) arr.push(Object.assign({ who: id, me: false }, x)); }); });
+    return arr.filter(function (x) { return da == null || String(x.da) === String(da); })
+      .sort(function (a, b) { return String(b.at).localeCompare(String(a.at)); });
+  }
+  function fmtDate(iso) {
+    try { return new Date(iso).toLocaleString("fr-FR", { day: "numeric", month: "short", hour: "2-digit", minute: "2-digit" }).replace(":", " h "); }
+    catch (e) { return ""; }
+  }
+  async function renderNotes(ol, notes, withTag) {
+    let ps = {};
+    const ids = notes.filter(function (x) { return x.who; }).map(function (x) { return x.who; });
+    if (user && ids.length) { try { ps = await user.profiles(Array.from(new Set(ids))); } catch (e) { ps = {}; } }
+    ol.innerHTML = "";
+    notes.forEach(function (x) {
+      const p = (x.who && ps[x.who]) || {};
+      const li = document.createElement("li"); li.className = "nb-item";
+      const img = document.createElement("img"); img.alt = ""; if (p.avatarUrl) img.src = p.avatarUrl;
+      const meta = document.createElement("div"); meta.className = "nb-meta";
+      const nm = document.createElement("b"); nm.textContent = x.me ? (p.name ? p.name + " (vous)" : "Vous") : (p.name || "Une personne");
+      const dt = document.createElement("span"); dt.textContent = fmtDate(x.at);
+      meta.appendChild(nm); meta.appendChild(dt);
+      if (withTag && x.da) { const tg = document.createElement("span"); tg.className = "nb-tag"; tg.textContent = "DA " + pad(x.da) + " · " + nameOf(x.da); meta.appendChild(tg); }
+      if (x.me) { const del = document.createElement("button"); del.type = "button"; del.className = "nb-del"; del.dataset.id = x.id; del.textContent = "Supprimer"; meta.appendChild(del); }
+      const txt = document.createElement("p"); txt.className = "nb-txt"; txt.textContent = x.t;
+      li.appendChild(img); li.appendChild(meta); li.appendChild(txt);
+      ol.appendChild(li);
+    });
+  }
+  async function paintNotes() {
+    const ol = $("#nb-list");
+    const notes = allNotes(null);
+    if (!notes.length) {
+      ol.innerHTML = '<li class="nb-empty">Aucune note pour l’instant. Écrivez la première&nbsp;: une fusion à tenter, un site qui vous plaît, une question pour l’équipe.</li>';
+      return;
+    }
+    await renderNotes(ol, notes, true);
+  }
+  $("#nb-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    const ta = $("#nb-text"), t = ta.value.trim();
+    $("#nb-err").hidden = !!t;
+    if (!t) { ta.focus(); return; }
+    myNotes.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), t: t, da: $("#nb-da").value, at: new Date().toISOString() });
+    ta.value = "";
+    nbFlush(); paintNotes();
+    if (openN) paintDrawer(openN);
+    saveMsg(mode === "db" ? "Note ajoutée au carnet" : "Note ajoutée sur cet appareil");
+  });
+  document.addEventListener("click", function (e) {
+    const b = e.target.closest(".nb-del");
+    if (!b) return;
+    if (!b.dataset.armed) { b.dataset.armed = "1"; b.textContent = "Confirmer la suppression"; setTimeout(function () { if (b.isConnected) { delete b.dataset.armed; b.textContent = "Supprimer"; } }, 4000); return; }
+    myNotes = myNotes.filter(function (x) { return x.id !== b.dataset.id; });
+    nbFlush(); paintNotes();
+    if (openN) paintDrawer(openN);
+  });
+
+  /* ---- Démarrage ---- */
+  fillDaSelect();
+  paintCards();
+  paintNotes();
+  status();
+
+  (async function () {
+    if (!window.claude || !window.claude.use) return;
+    try {
+      const pair = await Promise.all([window.claude.use("db"), window.claude.use("user")]);
+      db = pair[0]; user = pair[1];
+      if (!db || !user) return;
+      uid = await user.id();
+      if (!uid) return;
+      let canW = null;
+      try { canW = await user.can("data.write"); } catch (e) { canW = null; }
+      if (canW === false) { mode = "ro"; status(); return; }
+      let first = true;
+      db.collection("retours").onSnapshot(function (snap) {
+        others.clear();
+        let remoteMine = null;
+        snap.docs.forEach(function (d) {
+          if (d.id === uid) remoteMine = d.data();
+          else others.set(d.id, d.data() || {});
+        });
+        if (first) {
+          first = false;
+          mode = "db";
+          if (remoteMine && remoteMine.notes) {
+            const local = mine;
+            mine = { notes: Object.assign({}, remoteMine.notes), general: remoteMine.general || "" };
+            let changed = false;
+            Object.keys(local.notes).forEach(function (k) { if (!mine.notes[k]) { mine.notes[k] = local.notes[k]; changed = true; } });
+            if (!mine.general && local.general) { mine.general = local.general; changed = true; }
+            if (changed) schedule(300);
+          } else if (Object.keys(mine.notes).length || mine.general) {
+            schedule(300);
+          }
+          status();
+        }
+        paintCards(); paintTeam();
+        if (openN) paintDrawer(openN);
+      }, function () { mode = "local"; status(); });
+      let nbFirst = true;
+      db.collection("carnet").onSnapshot(function (snap) {
+        otherNotes.clear();
+        snap.docs.forEach(function (d) {
+          const body = d.data() || {};
+          if (d.id === uid) {
+            if (nbFirst) {
+              const remote = Array.isArray(body.notes) ? body.notes : [];
+              const ids = new Set(remote.map(function (x) { return x.id; }));
+              const extra = myNotes.filter(function (x) { return !ids.has(x.id); });
+              myNotes = remote.concat(extra);
+              if (extra.length) setTimeout(nbFlush, 800);
+            }
+          } else otherNotes.set(d.id, Array.isArray(body.notes) ? body.notes : []);
+        });
+        if (nbFirst && !snap.docs.some(function (d) { return d.id === uid; }) && myNotes.length) setTimeout(nbFlush, 800);
+        nbFirst = false;
+        paintNotes();
+        if (openN) paintDrawer(openN);
+      }, function () { /* le carnet reste local */ });
+    } catch (e) { /* reste en mode local */ }
+  })();
+})();
+</script>
