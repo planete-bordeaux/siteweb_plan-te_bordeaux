@@ -1548,4 +1548,34 @@ function start(){
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',start);else start();
 })();
 </script>
+<!-- bouton-hub -->
+<a class="pb-hub" href="./" aria-label="Revenir à toutes les directions artistiques"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Toutes les pistes</span></a>
+<style>
+.pb-hub{position:fixed;left:0;top:50%;z-index:2147483000;display:flex;align-items:center;gap:6px;height:44px;padding:0 14px 0 8px;border-radius:0 999px 999px 0;background:#140E10;color:#FBFAF7;font:600 14px/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;letter-spacing:0;box-shadow:0 6px 20px rgba(20,14,16,.28);transform:translateY(-50%);transition:padding .2s ease,background-color .2s ease}
+.pb-hub svg{width:18px;height:18px;flex:none}
+.pb-hub:hover{background:#E50041;padding-left:12px}
+.pb-hub:focus-visible{outline:3px solid #E50041;outline-offset:3px}
+@media (max-width:700px){.pb-hub{height:40px;padding:0 10px 0 6px}.pb-hub span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+.pb-hub.docked{top:auto;transform:none;border-radius:999px;height:38px;padding:0 14px 0 10px}
+.pb-hub.docked:hover{padding-left:10px}
+@media (prefers-reduced-motion:reduce){.pb-hub{transition:none}}
+</style>
+<script>
+(function () {
+  /* Se cale juste au-dessus du badge « DA » de la maquette (en bas à gauche) ; sinon reste au bord gauche. */
+  var b = document.querySelector(".pb-hub");
+  function place() {
+    var f = document.getElementById("ficheBtn");
+    var r = f && f.getBoundingClientRect();
+    if (!r || !r.width || getComputedStyle(f).visibility === "hidden") { b.classList.remove("docked"); b.style.left = b.style.bottom = ""; return; }
+    b.classList.add("docked");
+    b.style.left = Math.max(8, Math.round(r.left)) + "px";
+    b.style.bottom = Math.round(window.innerHeight - r.top + 8) + "px";
+  }
+  place();
+  window.addEventListener("resize", place);
+  setInterval(place, 1000);
+})();
+</script>
+<!-- /bouton-hub -->
 </body></html>
