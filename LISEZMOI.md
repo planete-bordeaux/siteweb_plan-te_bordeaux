@@ -21,7 +21,7 @@ Version en ligne à partager au client (privée, partage depuis le menu Partager
 Anciennes versions en ligne (20 pistes, non mises à jour) : hub https://claude.ai/artifact/W8UbygytkrYJVAK7CReXpD · synthèse https://claude.ai/artifact/DxUiBnzuY4cquzFZvM1DTV
 
 Mise en ligne sur Railway : `server.js` (Node 18+, sans dépendance, lancé par `npm start`) sert le dossier `maquettes/` (le hub à la racine du site). Le reste du dépôt (kickoff, sources, archives) n'est pas publié.
-- **Mot de passe** : variable Railway `SITE_PASSWORD`. Le navigateur le demande à l'ouverture (identifiant libre). Sans cette variable, le site est ouvert à tous.
+- **Accès** : pas de mot de passe, le site est ouvert à qui a le lien. On s'identifie en choisissant son nom dans le hub.
 - **Avis et carnet partagés** : chacun choisit son nom (Cécile, Annabelle, Lucas, Swann) ; avis et notes sont enregistrés dans `retours.json`, dans le volume Railway monté (ou `DATA_DIR`, sinon `./data`). Sans volume, les données sont perdues à chaque redéploiement.
 - Les pages ne sont pas indexées (`robots.txt` et en-tête `X-Robots-Tag`).
 - En local : `npm start`, puis http://localhost:3000.

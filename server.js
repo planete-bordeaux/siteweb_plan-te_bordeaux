@@ -1,12 +1,11 @@
 // Serveur des maquettes Planète Bordeaux (Railway).
 // - Sert le dossier maquettes/ (le hub à la racine du site).
 // - Enregistre les avis et le carnet de notes de l'équipe dans un fichier JSON.
-// - Protège tout le site par mot de passe si SITE_PASSWORD est défini.
+// - Pas de mot de passe : chacun choisit son nom dans le hub (Cécile, Annabelle, Lucas, Swann).
 // Aucune dépendance : Node 18 ou plus.
 //
 // Variables d'environnement :
 //   PORT            fourni par Railway
-//   SITE_PASSWORD   mot de passe d'accès (identifiant libre) ; sans lui, le site est ouvert
 //   DATA_DIR        dossier des données ; par défaut le volume Railway monté, sinon ./data
 
 'use strict';
@@ -14,12 +13,10 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
-const crypto = require('crypto');
 
 const ROOT = path.join(__dirname, 'maquettes');
 const DATA_DIR = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, 'data');
 const DATA_FILE = path.join(DATA_DIR, 'retours.json');
-const PASSWORD = process.env.SITE_PASSWORD || '';
 const PEOPLE = ['Cécile', 'Annabelle', 'Lucas', 'Swann'];
 const MAX_BODY = 256 * 1024;
 
@@ -84,16 +81,6 @@ function readBody(req) {
     req.on('error', reject);
   });
 }
-function authorized(req) {
-  if (!PASSWORD) return true;
-  const h = req.headers.authorization || '';
-  if (!h.startsWith('Basic ')) return false;
-  const pass = Buffer.from(h.slice(6), 'base64').toString('utf8').split(':').slice(1).join(':');
-  const a = crypto.createHash('sha256').update(pass).digest();
-  const b = crypto.createHash('sha256').update(PASSWORD).digest();
-  return crypto.timingSafeEqual(a, b);
-}
-
 /* ---------- Fichiers statiques (HTML compressé gardé en mémoire) ---------- */
 const gzCache = new Map();
 function serveFile(req, res, urlPath) {
@@ -138,10 +125,9 @@ async function handleApi(req, res, urlPath) {
 http.createServer((req, res) => {
   const urlPath = (req.url || '/').split('#')[0];
   if (urlPath === '/healthz') return send(res, 200, 'ok');
-  if (!authorized(req)) return send(res, 401, 'Accès réservé à l’équipe Planète Bordeaux et Triaina.', { 'WWW-Authenticate': 'Basic realm="Planete Bordeaux", charset="UTF-8"', 'Content-Type': 'text/plain; charset=utf-8' });
   if (urlPath.startsWith('/api/')) return handleApi(req, res, urlPath).catch((e) => { console.error(e); json(res, 500, { error: 'erreur serveur' }); });
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'Méthode non prise en charge');
   serveFile(req, res, urlPath);
 }).listen(process.env.PORT || 3000, () => {
-  console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + DATA_FILE + (PASSWORD ? ' · protégé par mot de passe' : ' · SANS mot de passe (définir SITE_PASSWORD)'));
+  console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + DATA_FILE);
 });
