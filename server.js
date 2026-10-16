@@ -1,0 +1,147 @@
+// Serveur des maquettes Planète Bordeaux (Railway).
+// - Sert le dossier maquettes/ (le hub à la racine du site).
+// - Enregistre les avis et le carnet de notes de l'équipe dans un fichier JSON.
+// - Protège tout le site par mot de passe si SITE_PASSWORD est défini.
+// Aucune dépendance : Node 18 ou plus.
+//
+// Variables d'environnement :
+//   PORT            fourni par Railway
+//   SITE_PASSWORD   mot de passe d'accès (identifiant libre) ; sans lui, le site est ouvert
+//   DATA_DIR        dossier des données ; par défaut le volume Railway monté, sinon ./data
+
+'use strict';
+const http = require('http');
+const fs = require('fs');
+const path = require('path');
+const zlib = require('zlib');
+const crypto = require('crypto');
+
+const ROOT = path.join(__dirname, 'maquettes');
+const DATA_DIR = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, 'data');
+const DATA_FILE = path.join(DATA_DIR, 'retours.json');
+const PASSWORD = process.env.SITE_PASSWORD || '';
+const PEOPLE = ['Cécile', 'Annabelle', 'Lucas', 'Swann'];
+const MAX_BODY = 256 * 1024;
+
+const TYPES = {
+  '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
+  '.json': 'application/json; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml',
+  '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.pdf': 'application/pdf',
+  '.ico': 'image/x-icon', '.woff2': 'font/woff2'
+};
+
+/* ---------- Données ---------- */
+fs.mkdirSync(DATA_DIR, { recursive: true });
+let data = { retours: {}, carnet: {} };
+try { data = Object.assign(data, JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'))); }
+catch (e) { if (e.code !== 'ENOENT') console.error('Lecture des données impossible :', e.message); }
+
+let saving = Promise.resolve();
+function save() {
+  // Écritures en série, fichier remplacé d'un coup (pas de fichier à moitié écrit).
+  saving = saving.then(() => new Promise((resolve) => {
+    const tmp = DATA_FILE + '.tmp';
+    fs.writeFile(tmp, JSON.stringify(data), (err) => {
+      if (err) { console.error('Écriture impossible :', err.message); return resolve(); }
+      fs.rename(tmp, DATA_FILE, (err2) => { if (err2) console.error('Écriture impossible :', err2.message); resolve(); });
+    });
+  }));
+  return saving;
+}
+
+const str = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
+function cleanVerdicts(notes) {
+  const out = {};
+  if (!notes || typeof notes !== 'object') return out;
+  for (const k of Object.keys(notes).slice(0, 100)) {
+    if (!/^\d{1,3}$/.test(k)) continue;
+    const o = notes[k] || {};
+    const v = ['aime', 'fusion', 'enleve'].includes(o.v) ? o.v : '';
+    const t = str(o.t, 4000);
+    if (v || t) out[k] = { v, t };
+  }
+  return out;
+}
+function cleanNotes(list) {
+  if (!Array.isArray(list)) return [];
+  return list.slice(0, 500).map((x) => ({
+    id: str(x && x.id, 40), t: str(x && x.t, 4000), da: /^\d{1,3}$/.test(String(x && x.da)) ? String(x.da) : '',
+    by: str(x && x.by, 40), at: str(x && x.at, 40) || new Date().toISOString()
+  })).filter((x) => x.id && x.t);
+}
+
+/* ---------- Outils HTTP ---------- */
+function send(res, code, body, headers) {
+  res.writeHead(code, Object.assign({ 'Cache-Control': 'no-store', 'X-Robots-Tag': 'noindex, nofollow' }, headers || {}));
+  res.end(body);
+}
+function json(res, code, obj) { send(res, code, JSON.stringify(obj), { 'Content-Type': 'application/json; charset=utf-8' }); }
+function readBody(req) {
+  return new Promise((resolve, reject) => {
+    let size = 0; const chunks = [];
+    req.on('data', (c) => { size += c.length; if (size > MAX_BODY) { reject(new Error('trop gros')); req.destroy(); } else chunks.push(c); });
+    req.on('end', () => { try { resolve(JSON.parse(Buffer.concat(chunks).toString('utf8') || '{}')); } catch (e) { reject(e); } });
+    req.on('error', reject);
+  });
+}
+function authorized(req) {
+  if (!PASSWORD) return true;
+  const h = req.headers.authorization || '';
+  if (!h.startsWith('Basic ')) return false;
+  const pass = Buffer.from(h.slice(6), 'base64').toString('utf8').split(':').slice(1).join(':');
+  const a = crypto.createHash('sha256').update(pass).digest();
+  const b = crypto.createHash('sha256').update(PASSWORD).digest();
+  return crypto.timingSafeEqual(a, b);
+}
+
+/* ---------- Fichiers statiques (HTML compressé gardé en mémoire) ---------- */
+const gzCache = new Map();
+function serveFile(req, res, urlPath) {
+  let rel;
+  try { rel = decodeURIComponent(urlPath.split('?')[0]); } catch (e) { return send(res, 400, 'Adresse invalide'); }
+  if (rel.endsWith('/')) rel += 'index.html';
+  const file = path.normalize(path.join(ROOT, rel));
+  if (!file.startsWith(ROOT + path.sep)) return send(res, 403, 'Interdit');
+  fs.stat(file, (err, st) => {
+    if (err || !st.isFile()) return send(res, 404, 'Page introuvable', { 'Content-Type': 'text/plain; charset=utf-8' });
+    const type = TYPES[path.extname(file).toLowerCase()] || 'application/octet-stream';
+    const headers = { 'Content-Type': type, 'Cache-Control': type.startsWith('text/html') ? 'no-cache' : 'public, max-age=3600', 'X-Robots-Tag': 'noindex, nofollow' };
+    const gzip = /\bgzip\b/.test(req.headers['accept-encoding'] || '') && /^(text\/|application\/json|image\/svg)/.test(type);
+    if (!gzip) { res.writeHead(200, headers); return fs.createReadStream(file).pipe(res); }
+    const key = file + ':' + st.mtimeMs;
+    const done = (buf) => { res.writeHead(200, Object.assign(headers, { 'Content-Encoding': 'gzip', 'Vary': 'Accept-Encoding' })); res.end(buf); };
+    if (gzCache.has(key)) return done(gzCache.get(key));
+    fs.readFile(file, (e2, raw) => {
+      if (e2) return send(res, 500, 'Erreur');
+      const buf = zlib.gzipSync(raw); gzCache.set(key, buf); done(buf);
+    });
+  });
+}
+
+/* ---------- API ---------- */
+async function handleApi(req, res, urlPath) {
+  const m = urlPath.match(/^\/api\/(state|retours|carnet)(?:\/([^/?]+))?/);
+  if (!m) return json(res, 404, { error: 'introuvable' });
+  if (m[1] === 'state' && req.method === 'GET') return json(res, 200, { ok: true, people: PEOPLE, retours: data.retours, carnet: data.carnet });
+  if (req.method !== 'PUT' || !m[2]) return json(res, 405, { error: 'méthode non prise en charge' });
+  const who = decodeURIComponent(m[2]);
+  if (!PEOPLE.includes(who)) return json(res, 400, { error: 'nom inconnu' });
+  let body;
+  try { body = await readBody(req); } catch (e) { return json(res, 400, { error: 'corps invalide' }); }
+  const at = new Date().toISOString();
+  if (m[1] === 'retours') data.retours[who] = { notes: cleanVerdicts(body.notes), general: str(body.general, 4000), at };
+  else data.carnet[who] = { notes: cleanNotes(body.notes).map((x) => Object.assign(x, { by: who })), at };
+  await save();
+  return json(res, 200, { ok: true, at });
+}
+
+http.createServer((req, res) => {
+  const urlPath = (req.url || '/').split('#')[0];
+  if (urlPath === '/healthz') return send(res, 200, 'ok');
+  if (!authorized(req)) return send(res, 401, 'Accès réservé à l’équipe Planète Bordeaux et Triaina.', { 'WWW-Authenticate': 'Basic realm="Planete Bordeaux", charset="UTF-8"', 'Content-Type': 'text/plain; charset=utf-8' });
+  if (urlPath.startsWith('/api/')) return handleApi(req, res, urlPath).catch((e) => { console.error(e); json(res, 500, { error: 'erreur serveur' }); });
+  if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'Méthode non prise en charge');
+  serveFile(req, res, urlPath);
+}).listen(process.env.PORT || 3000, () => {
+  console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + DATA_FILE + (PASSWORD ? ' · protégé par mot de passe' : ' · SANS mot de passe (définir SITE_PASSWORD)'));
+});

@@ -1088,6 +1088,14 @@ button{cursor:pointer}
   try { const raw = localStorage.getItem(LS); const p = raw && JSON.parse(raw); if (p && p.notes) mine = { notes: p.notes, general: p.general || "" }; } catch (e) { /* stockage indisponible */ }
   const others = new Map();
   let mode = "local", db = null, user = null, uid = null, openN = null;
+  /* « srv » : serveur Railway (avis et carnet partagés, signés par le nom choisi) ; « db » : base claude.ai */
+  const shared = function () { return mode === "db" || mode === "srv"; };
+  const API = "api/";
+  async function api(method, path, body) {
+    const r = await fetch(API + path, { method: method, cache: "no-store", headers: body ? { "Content-Type": "application/json" } : {}, body: body ? JSON.stringify(body) : undefined });
+    if (!r.ok) throw { code: r.status === 400 ? "invalid_argument" : "unavailable" };
+    return r.json();
+  }
 
   /* ---- Enregistrement ---- */
   function saveLocal() { try { localStorage.setItem(LS, JSON.stringify(mine)); } catch (e) { /* sans effet */ } }
@@ -1096,7 +1104,8 @@ button{cursor:pointer}
   function saveMsg(t) { saveEl.textContent = t; }
   function schedule(delay) {
     saveLocal();
-    if (mode !== "db") { saveMsg("Enregistré sur cet appareil"); return; }
+    if (!shared()) { saveMsg("Enregistré sur cet appareil"); return; }
+    if (mode === "srv" && !auteur) { askName(); return; }
     saveMsg("Enregistrement…");
     clearTimeout(timer);
     timer = setTimeout(flush, delay);
@@ -1105,7 +1114,8 @@ button{cursor:pointer}
     if (writing) { again = true; return; }
     writing = true;
     try {
-      await db.doc("retours/" + uid).set({ notes: mine.notes, general: mine.general, by: auteur, at: new Date().toISOString() });
+      if (mode === "srv") await api("PUT", "retours/" + encodeURIComponent(auteur), { notes: mine.notes, general: mine.general });
+      else await db.doc("retours/" + uid).set({ notes: mine.notes, general: mine.general, by: auteur, at: new Date().toISOString() });
       saveMsg("Enregistré pour l’équipe");
     } catch (e) {
       const c = e && e.code;
@@ -1121,7 +1131,9 @@ button{cursor:pointer}
     const el = $("#rt-status");
     el.dataset.mode = mode;
     let t;
-    if (mode === "db") {
+    if (mode === "srv") {
+      t = auteur ? "Vos avis et vos notes sont enregistrés et partagés avec toute l’équipe, signés « " + auteur + " »." : "Choisissez votre nom dans le carnet (« Qui êtes-vous ? ») : vos avis et vos notes seront enregistrés et partagés avec toute l’équipe.";
+    } else if (mode === "db") {
       let nm = "";
       try { nm = (await user.me()).name; } catch (e) { nm = ""; }
       t = "Vos retours sont enregistrés et visibles par l’équipe Triaina" + (nm ? " (compte : " + nm + ")." : ".");
@@ -1137,7 +1149,7 @@ button{cursor:pointer}
   function allDocs() {
     const arr = [];
     others.forEach(function (d, id) { arr.push({ id: id, d: d }); });
-    if (mode === "db" && uid) arr.push({ id: uid, d: mine, me: true });
+    if (shared() && uid) arr.push({ id: uid, d: mine, me: true });
     return arr;
   }
   function tally(n) {
@@ -1159,7 +1171,7 @@ button{cursor:pointer}
     }).join("") + "</div>";
   }
   function sumText(n) {
-    if (mode !== "db" || !others.size) return "";
+    if (!shared() || !others.size) return "";
     const t = tally(n);
     const parts = [];
     if (t.aime) parts.push(t.aime + " j’aime");
@@ -1177,7 +1189,13 @@ button{cursor:pointer}
   }
   function paintCards() { document.querySelectorAll("#grid .card").forEach(paintCard); }
 
+  function askName() {
+    const er = $("#who-err"); er.hidden = false;
+    const w = $("#who"); if (w) w.scrollIntoView({ behavior: "smooth", block: "center" });
+    saveMsg("Choisissez d’abord votre nom");
+  }
   function setVerdict(n, v) {
+    if (mode === "srv" && !auteur) { askName(); return; }
     const o = mine.notes[n] || { v: "", t: "" };
     o.v = o.v === v ? "" : v;
     if (!o.v && !o.t) delete mine.notes[n]; else mine.notes[n] = o;
@@ -1219,7 +1237,7 @@ button{cursor:pointer}
       wrapNb.classList.add("nbx");
       renderNotes(wrapNb.querySelector("ol"), nbNotes, false);
     } else box.querySelectorAll(".av-team.nbx").forEach(function (el) { el.remove(); });
-    if (mode !== "db" || !list.length) { team.innerHTML = ""; return; }
+    if (!shared() || !list.length) { team.innerHTML = ""; return; }
     let ps = {};
     try { ps = await user.profiles(list.map(function (x) { return x.id; })); } catch (e) { ps = {}; }
     if (openN !== n) return;
@@ -1255,7 +1273,7 @@ button{cursor:pointer}
   /* ---- Tableau de l'équipe (vu par Triaina) ---- */
   function paintTeam() {
     const wrap = $("#rt-team");
-    if (mode !== "db" || !others.size) { wrap.hidden = true; return; }
+    if (!shared() || !others.size) { wrap.hidden = true; return; }
     wrap.hidden = false;
     const rows = ITEMS.map(function (it) {
       const t = tally(String(it.n));
@@ -1304,7 +1322,8 @@ button{cursor:pointer}
       auteur = r.value;
       try { localStorage.setItem(WHO_LS, auteur); } catch (e) { /* sans effet */ }
       $("#who-err").hidden = true;
-      if (mode === "db") schedule(300);
+      if (mode === "srv") applyServerState(lastState);
+      else if (mode === "db") schedule(300);
     });
   });
 
@@ -1325,11 +1344,13 @@ button{cursor:pointer}
   }
   async function nbFlush() {
     try { localStorage.setItem(NB_LS, JSON.stringify(myNotes)); } catch (e) { /* sans effet */ }
-    if (mode !== "db") return;
+    if (!shared()) return;
+    if (mode === "srv" && !auteur) return;
     if (nbWriting) { nbAgain = true; return; }
     nbWriting = true;
     try {
-      await db.doc("carnet/" + uid).set({ notes: myNotes, at: new Date().toISOString() });
+      if (mode === "srv") await api("PUT", "carnet/" + encodeURIComponent(auteur), { notes: myNotes });
+      else await db.doc("carnet/" + uid).set({ notes: myNotes, at: new Date().toISOString() });
     } catch (e) {
       const c = e && e.code;
       if (c === "invalid_argument" || c === "not_granted" || c === "revoked") { mode = "ro"; status(); }
@@ -1397,7 +1418,7 @@ button{cursor:pointer}
     ta.value = "";
     nbFlush(); paintNotes();
     if (openN) paintDrawer(openN);
-    saveMsg(mode === "db" ? "Note ajoutée au carnet" : "Note ajoutée sur cet appareil");
+    saveMsg(shared() ? "Note ajoutée au carnet" : "Note ajoutée sur cet appareil");
   });
   document.addEventListener("click", function (e) {
     const b = e.target.closest(".nb-del");
@@ -1414,7 +1435,44 @@ button{cursor:pointer}
   paintNotes();
   status();
 
+  /* ---- Serveur Railway ---- */
+  let lastState = null;
+  function applyServerState(st) {
+    if (!st) return;
+    lastState = st;
+    uid = auteur || null;
+    others.clear(); otherNotes.clear();
+    Object.keys(st.retours || {}).forEach(function (name) {
+      const d = st.retours[name] || {};
+      if (name === auteur) { if (!writing) mine = { notes: Object.assign({}, d.notes || {}), general: d.general || "" }; }
+      else others.set(name, { notes: d.notes || {}, by: name });
+    });
+    if (auteur && !(st.retours || {})[auteur] && !writing) mine = { notes: {}, general: "" };
+    Object.keys(st.carnet || {}).forEach(function (name) {
+      const list = (st.carnet[name] || {}).notes || [];
+      if (name === auteur) { if (!nbWriting) myNotes = list.slice(); }
+      else otherNotes.set(name, list);
+    });
+    if (auteur && !(st.carnet || {})[auteur] && !nbWriting) myNotes = [];
+    status(); paintCards(); paintTeam(); paintNotes();
+    if (openN) paintDrawer(openN);
+  }
+  async function pollServer() {
+    if (writing || nbWriting || (document.activeElement && document.activeElement.id === "dr-note")) return;
+    try { applyServerState(await api("GET", "state")); } catch (e) { /* nouvel essai au prochain passage */ }
+  }
+
   (async function () {
+    try {
+      const st = await api("GET", "state");
+      if (st && st.ok) {
+        mode = "srv";
+        applyServerState(st);
+        setInterval(pollServer, 15000);
+        document.addEventListener("visibilitychange", function () { if (!document.hidden) pollServer(); });
+        return;
+      }
+    } catch (e) { /* pas de serveur : claude.ai ou fichier local */ }
     if (!window.claude || !window.claude.use) return;
     try {
       const pair = await Promise.all([window.claude.use("db"), window.claude.use("user")]);

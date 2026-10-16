@@ -1,0 +1,11 @@
+{
+  "name": "planetebordeaux-maquettes",
+  "private": true,
+  "description": "Maquettes et hub des directions artistiques Planète Bordeaux, avec avis et carnet de notes partagés",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
