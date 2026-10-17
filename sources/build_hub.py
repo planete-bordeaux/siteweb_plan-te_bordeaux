@@ -11,7 +11,11 @@ import json, os, re, sys
 SP = os.path.dirname(os.path.abspath(__file__))
 RETENUES = [20, 7, 16, 15]
 PDF = 'Triaina-Planete-Bordeaux-quatre-pistes.pdf'
-NOMBRES = {4: 'Quatre', 5: 'Cinq', 6: 'Six', 7: 'Sept', 8: 'Huit', 9: 'Neuf', 10: 'Dix', 11: 'Onze', 12: 'Douze'}
+SERIES_NOUVELLES = {
+    'octobre': {'label': 'Nouvelles pistes', 'date': '16 oct.'},
+    'annabelle': {'label': 'D’après vos retours', 'date': '17 oct.'},
+}
+NOMBRES = {2: 'Deux', 3: 'Trois', 4: 'Quatre', 5: 'Cinq', 6: 'Six', 7: 'Sept', 8: 'Huit', 9: 'Neuf', 10: 'Dix', 11: 'Onze', 12: 'Douze', 13: 'Treize', 14: 'Quatorze', 15: 'Quinze'}
 
 
 def rd(name):
@@ -54,7 +58,8 @@ def build(local):
         'synthese': {'url': '', 'local': 'presentation/' + PDF},
         'series': [
             {'id': 'retenues', 'label': 'Pistes présentées', 'range': rng(RETENUES), 'date': '23 sept.'},
-        ] + ([{'id': 'octobre', 'label': 'Nouvelles pistes', 'range': rng([i['n'] for i in nouvelles]), 'date': '16 oct.'}] if nouvelles else []),
+        ] + [dict(SERIES_NOUVELLES[sid], id=sid, range=rng([i['n'] for i in nouvelles if i['serie'] == sid]))
+             for sid in SERIES_NOUVELLES if any(i['serie'] == sid for i in nouvelles)],
         'selection': [],
         'items': items,
     }
@@ -81,9 +86,16 @@ def build(local):
              '    document.dispatchEvent(new CustomEvent("hub:drawer", { detail: it.n }));\n    if (announce) $("#dr-live")')
     # Textes
     s = sub1(s, '<h1>Vingt pistes pour Planète Bordeaux.</h1>', '<h1>%s pistes pour Planète Bordeaux.</h1>' % NOMBRES.get(total, str(total)))
-    intro = ('Les quatre pistes présentées le 23&nbsp;septembre, et six nouvelles pistes nées de vos retours du 15&nbsp;octobre&nbsp;: fond blanc, photos lumineuses, formes arrondies et couleur. '
-             'Chaque nouvelle piste montre trois pages&nbsp;: l’accueil, la location de salles avec sa demande de devis, et un article. ') if nouvelles else \
-            'Les quatre pistes présentées le 23&nbsp;septembre. '
+    n_oct = sum(1 for i in nouvelles if i['serie'] == 'octobre')
+    n_ann = sum(1 for i in nouvelles if i['serie'] == 'annabelle')
+    intro = 'Les quatre pistes présentées le 23&nbsp;septembre'
+    if n_oct:
+        intro += ', %s pistes nées des retours de Cécile du 15&nbsp;octobre' % NOMBRES.get(n_oct, str(n_oct)).lower()
+    if n_ann:
+        intro += ', et %s pistes qui assemblent ce qu’Annabelle a aimé, dans la charte' % NOMBRES.get(n_ann, str(n_ann)).lower()
+    intro += '. '
+    if nouvelles:
+        intro += 'Chaque nouvelle piste montre trois pages&nbsp;: l’accueil, la location de salles avec sa demande de devis, et un article. '
     s = re.sub(r'<p class="intro">.*?</p>',
                '<p class="intro">' + intro +
                'Dans chaque maquette, le bouton «&nbsp;DA&nbsp;» en bas à gauche ouvre sa fiche. Les horaires y sont calculés en direct, à l’heure de Paris.</p>',
