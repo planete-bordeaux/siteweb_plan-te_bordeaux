@@ -18,6 +18,9 @@ const ROOT = path.join(__dirname, 'maquettes');
 const DATA_DIR = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, 'data');
 const DATA_FILE = path.join(DATA_DIR, 'retours.json');
 const PEOPLE = ['Cécile', 'Annabelle', 'Lucas', 'Swann'];
+const TEAM = ['Lucas', 'Swann']; // Triaina : peut changer le statut des demandes et y répondre
+const TYPES_DEMANDE = ['fusion', 'garder', 'retravailler', 'enlever', 'autre'];
+const STATUTS = ['a-traiter', 'en-cours', 'faite', 'ecartee'];
 const MAX_BODY = 256 * 1024;
 
 const TYPES = {
@@ -33,16 +36,20 @@ fs.mkdirSync(DATA_DIR, { recursive: true });
 // de la dernière sauvegarde versionnée (sauvegardes/retours.json), et les navigateurs renvoient le reste.
 const SEED_FILE = path.join(__dirname, 'sauvegardes', 'retours.json');
 const PERSISTENT = !!(process.env.RAILWAY_VOLUME_MOUNT_PATH || process.env.DATA_DIR);
-let data = { retours: {}, carnet: {} };
+let data = { retours: {}, carnet: {}, demandes: [] };
 try { data = Object.assign(data, JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'))); }
 catch (e) {
   if (e.code !== 'ENOENT') console.error('Lecture des données impossible :', e.message);
   try {
-    data = Object.assign({ retours: {}, carnet: {} }, JSON.parse(fs.readFileSync(SEED_FILE, 'utf8')));
+    data = Object.assign({ retours: {}, carnet: {}, demandes: [], supprimes: [] }, JSON.parse(fs.readFileSync(SEED_FILE, 'utf8')));
     fs.writeFileSync(DATA_FILE, JSON.stringify(data));
     console.log('Données reprises de la sauvegarde ' + SEED_FILE);
   } catch (e2) { if (e2.code !== 'ENOENT') console.error('Sauvegarde illisible :', e2.message); }
 }
+
+if (!Array.isArray(data.demandes)) data.demandes = [];
+if (!Array.isArray(data.supprimes)) data.supprimes = []; // identifiants supprimés : jamais réintroduits par une copie
+const supprime = (id) => { if (id && !data.supprimes.includes(id)) { data.supprimes.push(id); if (data.supprimes.length > 5000) data.supprimes = data.supprimes.slice(-5000); } };
 
 let saving = Promise.resolve();
 function save() {
@@ -70,6 +77,47 @@ function cleanVerdicts(notes) {
   }
   return out;
 }
+const cleanDas = (das) => Array.from(new Set((Array.isArray(das) ? das : []).map(String).filter((d) => /^\d{1,3}$/.test(d)))).slice(0, 20);
+const cleanLog = (log) => (Array.isArray(log) ? log : []).slice(-50).map((l) => ({ at: str(l && l.at, 40), by: str(l && l.by, 40), action: str(l && l.action, 200) })).filter((l) => l.at && l.action);
+function cleanDemande(x) {
+  if (!x || typeof x !== 'object') return null;
+  const d = {
+    id: str(x.id, 40), num: Math.max(0, Math.min(99999, parseInt(x.num, 10) || 0)), at: str(x.at, 40), maj: str(x.maj, 40) || str(x.at, 40),
+    by: PEOPLE.includes(x.by) ? x.by : '', type: TYPES_DEMANDE.includes(x.type) ? x.type : 'autre', das: cleanDas(x.das),
+    t: str(x.t, 4000), statut: STATUTS.includes(x.statut) ? x.statut : 'a-traiter', reponse: str(x.reponse, 4000), log: cleanLog(x.log)
+  };
+  return d.id && d.by && d.at ? d : null;
+}
+const nextNum = () => data.demandes.reduce((m, d) => Math.max(m, d.num || 0), 0) + 1;
+const etat = () => ({ ok: true, persistent: PERSISTENT, people: PEOPLE, team: TEAM, retours: data.retours, carnet: data.carnet, demandes: data.demandes, supprimes: data.supprimes });
+
+// Fusion des copies gardées par les navigateurs : rien de ce que le serveur connaît n'est écrasé,
+// ce qu'il a perdu revient (notes par identifiant, demandes par identifiant et date de mise à jour).
+function fusionner(copie) {
+  let change = false;
+  const r = copie && copie.retours, c = copie && copie.carnet, dm = copie && copie.demandes;
+  if (r && typeof r === 'object') for (const who of Object.keys(r)) {
+    if (!PEOPLE.includes(who) || data.retours[who]) continue;
+    const notes = cleanVerdicts(r[who] && r[who].notes);
+    if (Object.keys(notes).length) { data.retours[who] = { notes, general: str(r[who].general, 4000), at: str(r[who].at, 40) || new Date().toISOString() }; change = true; }
+  }
+  if (c && typeof c === 'object') for (const who of Object.keys(c)) {
+    if (!PEOPLE.includes(who)) continue;
+    const mine = (data.carnet[who] && data.carnet[who].notes) || [];
+    const ids = new Set(mine.map((x) => x.id));
+    const extra = cleanNotes(c[who] && c[who].notes).filter((x) => !ids.has(x.id) && !data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
+    if (extra.length) { data.carnet[who] = { notes: mine.concat(extra), at: new Date().toISOString() }; change = true; }
+  }
+  if (Array.isArray(dm)) for (const raw of dm.slice(0, 1000)) {
+    const d = cleanDemande(raw); if (!d || data.supprimes.includes(d.id)) continue;
+    const i = data.demandes.findIndex((x) => x.id === d.id);
+    if (i < 0) { data.demandes.push(d); change = true; }
+    else if (d.maj > (data.demandes[i].maj || '')) { data.demandes[i] = d; change = true; }
+  }
+  if (change) data.demandes.sort((a, b) => (a.num || 0) - (b.num || 0));
+  return change;
+}
+
 function cleanNotes(list) {
   if (!Array.isArray(list)) return [];
   return list.slice(0, 500).map((x) => ({
@@ -128,17 +176,69 @@ function serveFile(req, res, urlPath) {
 
 /* ---------- API ---------- */
 async function handleApi(req, res, urlPath) {
-  const m = urlPath.match(/^\/api\/(state|retours|carnet)(?:\/([^/?]+))?/);
+  const m = urlPath.match(/^\/api\/(state|retours|carnet|demandes|sync)(?:\/([^/?]+))?/);
   if (!m) return json(res, 404, { error: 'introuvable' });
-  if (m[1] === 'state' && req.method === 'GET') return json(res, 200, { ok: true, persistent: PERSISTENT, people: PEOPLE, retours: data.retours, carnet: data.carnet });
+  if (m[1] === 'state' && req.method === 'GET') return json(res, 200, etat());
+  let body;
+  if (req.method !== 'GET') { try { body = await readBody(req); } catch (e) { return json(res, 400, { error: 'corps invalide' }); } }
+  const at = new Date().toISOString();
+
+  // Copies des navigateurs renvoyées après une perte de données
+  if (m[1] === 'sync' && req.method === 'POST') { if (fusionner(body)) await save(); return json(res, 200, etat()); }
+
+  // Journal des demandes
+  if (m[1] === 'demandes') {
+    if (req.method === 'POST' && !m[2]) {
+      const by = body.by, type = body.type, das = cleanDas(body.das), t = str(body.t, 4000).trim();
+      if (!PEOPLE.includes(by)) return json(res, 400, { error: 'nom inconnu' });
+      if (!TYPES_DEMANDE.includes(type)) return json(res, 400, { error: 'type inconnu' });
+      if (type === 'fusion' && das.length < 2) return json(res, 400, { error: 'une fusion demande au moins deux pistes' });
+      if (type !== 'autre' && !das.length) return json(res, 400, { error: 'choisissez au moins une piste' });
+      if (type === 'autre' && !t) return json(res, 400, { error: 'écrivez la demande' });
+      const d = { id: str(body.id, 40) || ('d' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)), num: nextNum(), at, maj: at, by, type, das, t,
+        statut: 'a-traiter', reponse: '', log: [{ at, by, action: 'créée' }] };
+      if (data.demandes.some((x) => x.id === d.id)) return json(res, 200, { ok: true, demande: data.demandes.find((x) => x.id === d.id) });
+      data.demandes.push(d); await save();
+      return json(res, 200, { ok: true, demande: d });
+    }
+    if (req.method === 'PATCH' && m[2]) {
+      const d = data.demandes.find((x) => x.id === decodeURIComponent(m[2]));
+      if (!d) return json(res, 404, { error: 'demande introuvable' });
+      const by = body.by;
+      if (!PEOPLE.includes(by)) return json(res, 400, { error: 'nom inconnu' });
+      const equipe = TEAM.includes(by), auteur = by === d.by;
+      if (body.supprimer) {
+        if (!(auteur && d.statut === 'a-traiter') && !equipe) return json(res, 403, { error: 'suppression réservée à l’auteur (tant que la demande n’est pas traitée) ou à Triaina' });
+        data.demandes = data.demandes.filter((x) => x !== d); supprime(d.id); await save();
+        return json(res, 200, { ok: true });
+      }
+      if (body.statut !== undefined) {
+        if (!STATUTS.includes(body.statut)) return json(res, 400, { error: 'statut inconnu' });
+        if (!equipe) return json(res, 403, { error: 'seule l’équipe Triaina change le statut' });
+        if (body.statut !== d.statut) { d.statut = body.statut; d.log.push({ at, by, action: 'statut : ' + body.statut }); }
+      }
+      if (body.reponse !== undefined) {
+        if (!equipe) return json(res, 403, { error: 'seule l’équipe Triaina répond' });
+        d.reponse = str(body.reponse, 4000); d.log.push({ at, by, action: 'réponse' });
+      }
+      if (body.t !== undefined && auteur && d.statut === 'a-traiter') { d.t = str(body.t, 4000); d.log.push({ at, by, action: 'modifiée' }); }
+      d.log = d.log.slice(-50); d.maj = at; await save();
+      return json(res, 200, { ok: true, demande: d });
+    }
+    return json(res, 405, { error: 'méthode non prise en charge' });
+  }
+
   if (req.method !== 'PUT' || !m[2]) return json(res, 405, { error: 'méthode non prise en charge' });
   const who = decodeURIComponent(m[2]);
   if (!PEOPLE.includes(who)) return json(res, 400, { error: 'nom inconnu' });
-  let body;
-  try { body = await readBody(req); } catch (e) { return json(res, 400, { error: 'corps invalide' }); }
-  const at = new Date().toISOString();
   if (m[1] === 'retours') data.retours[who] = { notes: cleanVerdicts(body.notes), general: str(body.general, 4000), at };
-  else data.carnet[who] = { notes: cleanNotes(body.notes).map((x) => Object.assign(x, { by: who })), at };
+  else {
+    const avant = ((data.carnet[who] && data.carnet[who].notes) || []).map((x) => x.id);
+    const notes = cleanNotes(body.notes).filter((x) => !data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
+    const garde = new Set(notes.map((x) => x.id));
+    avant.filter((id) => !garde.has(id)).forEach(supprime);
+    data.carnet[who] = { notes, at };
+  }
   await save();
   return json(res, 200, { ok: true, at });
 }

@@ -116,9 +116,13 @@ def build(local):
     rt = rd('hub_retours.html')
     sec = re.search(r'<section class="rt".*?</section>', rt, re.S).group(0)
     rest = rt.replace(sec, '')
+    dm = rd('hub_demandes.html')
+    dm_sec = re.search(r'<section class="dm".*?</section>', dm, re.S).group(0)
+    dm_rest = dm.replace(dm_sec, '')
     s = sub1(s, '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n',
-             '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n' + sec + '\n')
+             '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n' + dm_sec + '\n' + sec + '\n')
     s = s.rstrip() + '\n' + rest.strip() + '\n'
+    s = s.rstrip() + '\n' + dm_rest.strip() + '\n'
     s = s.rstrip() + '\n' + rd('hub_triaina.html').strip() + '\n'
     # Aperçu de lien (WhatsApp, iMessage, LinkedIn…). __ORIGIN__ est remplacé par server.js par l'adresse du site.
     og = (

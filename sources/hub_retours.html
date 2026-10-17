@@ -392,16 +392,21 @@
   let auteur = "";
   try { auteur = localStorage.getItem(WHO_LS) || ""; } catch (e) { auteur = ""; }
   if (!PEOPLE[auteur]) auteur = "";
+  function setAuteur(name) {
+    if (!PEOPLE[name] || name === auteur) return;
+    auteur = name;
+    try { localStorage.setItem(WHO_LS, auteur); } catch (e) { /* sans effet */ }
+    document.querySelectorAll('input[name="who"]').forEach(function (r) { r.checked = r.value === auteur; });
+    $("#who-err").hidden = true;
+    if (mode === "srv") applyServerState(lastState);
+    else if (mode === "db") schedule(300);
+    document.dispatchEvent(new CustomEvent("pbhub:auteur", { detail: auteur }));
+  }
   document.querySelectorAll('#who input[name="who"]').forEach(function (r) {
     r.checked = r.value === auteur;
-    r.addEventListener("change", function () {
-      auteur = r.value;
-      try { localStorage.setItem(WHO_LS, auteur); } catch (e) { /* sans effet */ }
-      $("#who-err").hidden = true;
-      if (mode === "srv") applyServerState(lastState);
-      else if (mode === "db") schedule(300);
-    });
+    r.addEventListener("change", function () { setAuteur(r.value); });
   });
+  document.addEventListener("pbhub:setauteur", function (e) { setAuteur(e.detail); });
 
   /* ---- Carnet de notes partagé ---- */
   const NB_LS = "pb-carnet-v1";
@@ -551,6 +556,13 @@
     $("#nb-form").addEventListener("submit", function () { if (on && rec) rec.stop(); say(""); });
   })();
 
+  /* ---- Pont avec le journal des demandes ---- */
+  window.PBHUB = {
+    get auteur() { return auteur; }, get mode() { return mode; }, get state() { return lastState; },
+    get db() { return db; }, people: PEOPLE, api: api, setAuteur: setAuteur,
+    refresh: function () { if (mode === "srv") pollServer(); }
+  };
+
   /* ---- Démarrage ---- */
   fillDaSelect();
   paintCards();
@@ -612,17 +624,45 @@
     if (auteur && !writing && !nbWriting) heal();
     status(); paintCards(); paintTeam(); paintNotes();
     if (openN) paintDrawer(openN);
+    saveCache(st);
+    document.dispatchEvent(new CustomEvent("pbhub:state", { detail: st }));
+  }
+  /* Copie complète de l'état dans ce navigateur (avis, carnet, journal des demandes de tout le monde).
+     Si le serveur en a perdu une partie, elle lui est renvoyée (POST /api/sync, fusion sans écrasement). */
+  const CACHE_LS = "pb-cache-v1";
+  function saveCache(st) {
+    try { localStorage.setItem(CACHE_LS, JSON.stringify({ retours: st.retours || {}, carnet: st.carnet || {}, demandes: st.demandes || [] })); } catch (e) { /* sans effet */ }
+  }
+  function readCache() { try { return JSON.parse(localStorage.getItem(CACHE_LS) || "null"); } catch (e) { return null; } }
+  function manque(cache, st) {
+    if (!cache) return false;
+    const r = st.retours || {}, c = st.carnet || {}, d = st.demandes || [];
+    const sup = new Set(st.supprimes || []);
+    if (Object.keys(cache.retours || {}).some(function (k) { return !r[k] && Object.keys((cache.retours[k] || {}).notes || {}).length; })) return true;
+    if (Object.keys(cache.carnet || {}).some(function (k) {
+      const ids = new Set(((c[k] || {}).notes || []).map(function (x) { return x.id; }));
+      return ((cache.carnet[k] || {}).notes || []).some(function (x) { return !ids.has(x.id) && !sup.has(x.id); });
+    })) return true;
+    const byId = {}; d.forEach(function (x) { byId[x.id] = x; });
+    return (cache.demandes || []).some(function (x) { return !sup.has(x.id) && (!byId[x.id] || String(x.maj || "") > String(byId[x.id].maj || "")); });
   }
   async function pollServer() {
     if (writing || nbWriting || (document.activeElement && document.activeElement.id === "dr-note")) return;
-    try { applyServerState(await api("GET", "state")); } catch (e) { /* nouvel essai au prochain passage */ }
+    try {
+      let st = await api("GET", "state");
+      const cache = readCache();
+      if (manque(cache, st)) st = await api("POST", "sync", cache);
+      applyServerState(st);
+    } catch (e) { /* nouvel essai au prochain passage */ }
   }
 
   (async function () {
     try {
-      const st = await api("GET", "state");
+      let st = await api("GET", "state");
       if (st && st.ok) {
         mode = "srv";
+        const cache = readCache();
+        if (manque(cache, st)) { try { st = await api("POST", "sync", cache); } catch (e) { /* on garde l'état du serveur */ } }
         applyServerState(st);
         setInterval(pollServer, 15000);
         document.addEventListener("visibilitychange", function () { if (!document.hidden) pollServer(); });

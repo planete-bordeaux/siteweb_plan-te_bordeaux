@@ -24,7 +24,8 @@ Anciennes versions en ligne (20 pistes, non mises à jour) : hub https://claude.
 Mise en ligne sur Railway : `server.js` (Node 18+, sans dépendance, lancé par `npm start`) sert le dossier `maquettes/` (le hub à la racine du site). Le reste du dépôt (kickoff, sources, archives) n'est pas publié.
 - **Accès** : pas de mot de passe, le site est ouvert à qui a le lien. On s'identifie en choisissant son nom dans le hub.
 - **Avis et carnet partagés** : chacun choisit son nom (Cécile, Annabelle, Lucas, Swann) ; avis et notes sont enregistrés dans `retours.json`, dans le volume Railway monté (ou `DATA_DIR`, sinon `./data`).
-- **Ne pas perdre les retours** : il faut un **volume Railway** (le serveur le détecte seul ; `/api/state` renvoie `"persistent": true`). Sans volume, le dossier de données est effacé à chaque déploiement : le serveur repart alors de `sauvegardes/retours.json` (copie des retours, à mettre à jour avant chaque push avec la commande ci-dessous), et chaque navigateur renvoie les avis et notes de la personne qu'il a gardés en copie.
+- **Journal des décisions** : en tête du hub, chacun demande de fusionner, garder, retravailler ou enlever des pistes. Les demandes sont numérotées, datées et signées ; Lucas et Swann (Triaina) changent leur statut (à traiter, en cours, faite, écartée) et y répondent.
+- **Mémoire** : un volume Railway est monté sur `/data` depuis le 17 octobre (`/api/state` renvoie `"persistent": true`) : avis, carnet et journal survivent aux déploiements. En secours, le serveur repart de `sauvegardes/retours.json` s'il ne trouve pas ses données, et chaque navigateur garde une copie complète qu'il renvoie si le serveur en a perdu une partie (les éléments supprimés ne reviennent jamais).
   `curl -s https://planetebordeaux-production.up.railway.app/api/state > sauvegardes/retours.json`
 - Les pages ne sont pas indexées (`robots.txt` et en-tête `X-Robots-Tag`).
 - En local : `npm start`, puis http://localhost:3000.

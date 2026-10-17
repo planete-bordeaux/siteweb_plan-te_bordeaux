@@ -1,0 +1,431 @@
+<style>
+/* ---------- Journal des demandes (fusionner, garder, retravailler, enlever) ---------- */
+:root{--st-todo:#9A6400;--st-todo-bg:#FBF0D9;--st-doing:#1D4ED8;--st-doing-bg:#E3ECFF;--st-done:#1F7A4D;--st-done-bg:#E3F1E8;--st-off:#56607A;--st-off-bg:#ECEFF4}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--st-todo:#F2C46B;--st-todo-bg:rgba(242,196,107,.14);--st-doing:#93C5FD;--st-doing-bg:rgba(147,197,253,.14);--st-done:#7FD3A6;--st-done-bg:rgba(127,211,166,.14);--st-off:rgba(234,242,255,.66);--st-off-bg:rgba(234,242,255,.08)}}
+:root[data-theme="dark"]{--st-todo:#F2C46B;--st-todo-bg:rgba(242,196,107,.14);--st-doing:#93C5FD;--st-doing-bg:rgba(147,197,253,.14);--st-done:#7FD3A6;--st-done-bg:rgba(127,211,166,.14);--st-off:rgba(234,242,255,.66);--st-off-bg:rgba(234,242,255,.08)}
+.dm{padding-block:clamp(36px,4.4vw,64px);background:var(--surface);border-bottom:1px solid var(--rule)}
+.dm-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:20px 48px}
+.dm-head h2{margin:12px 0 0;max-width:22ch;font:620 clamp(28px,3.4vw,46px)/1.02 var(--display);letter-spacing:-.035em;text-wrap:balance}
+.dm-how{margin:14px 0 0;max-width:60ch;font-size:16px;line-height:1.55;color:var(--muted)}
+.dm-stats{display:flex;flex-wrap:wrap;gap:8px}
+.dm-stat{display:flex;flex-direction:column;gap:6px;min-width:96px;padding:12px 14px;border-radius:14px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule)}
+.dm-stat b{font:620 30px/1 var(--display);letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.dm-stat span{font-size:13px;color:var(--muted)}
+.dm-grid{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:28px clamp(28px,4vw,64px);margin-top:clamp(24px,3vw,40px);align-items:start}
+@media (max-width:960px){.dm-grid{grid-template-columns:minmax(0,1fr)}}
+.dm-form{display:grid;gap:18px;padding:clamp(18px,2.4vw,28px);border-radius:18px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule)}
+.dm-form fieldset{margin:0;padding:0;border:0;min-width:0}
+.dm-form legend,.dm-lab{display:block;margin-bottom:10px;padding:0;font:650 12px/1.3 var(--body);letter-spacing:.16em;text-transform:uppercase;color:var(--label)}
+.dm-opts{display:flex;flex-wrap:wrap;gap:8px}
+.dm-opt{position:relative;cursor:pointer}
+.dm-opt input{position:absolute;opacity:0;width:1px;height:1px}
+.dm-opt span{display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:8px 14px;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);font:650 14px/1.2 var(--body);color:var(--text)}
+.dm-opt span small{font-weight:500;color:var(--muted)}
+.dm-opt:hover span{box-shadow:inset 0 0 0 1px var(--muted)}
+.dm-opt input:checked + span{background:var(--fill);color:var(--on-fill);box-shadow:none}
+.dm-opt input:checked + span small{color:inherit;opacity:.8}
+.dm-opt input:focus-visible + span{outline:2px solid var(--red);outline-offset:3px}
+.dm-type .dm-opt span i{width:9px;height:9px;border-radius:50%;background:var(--tc)}
+.dm-das .dm-opt span{font-weight:600}
+.dm-das .dm-opt span b{font:700 12px/1 var(--display);opacity:.7}
+.dm-help{margin:8px 0 0;font-size:13px;color:var(--muted)}
+.dm-form textarea{display:block;width:100%;min-height:92px;margin:0;padding:12px 14px;border:0;border-radius:14px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:400 16px/1.5 var(--body);resize:vertical}
+.dm-form textarea:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.dm-sum{margin:0;padding:12px 14px;border-radius:14px;background:var(--surface);font-size:15px;line-height:1.5;box-shadow:inset 0 0 0 1px var(--rule)}
+.dm-sum b{font-weight:700}
+.dm-err{margin:0;font-size:14px;color:var(--no,#B3261E)}
+.dm-ok{margin:0;font-size:14px;color:var(--st-done)}
+.dm-tools{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;margin-bottom:6px}
+.dm-filters{display:flex;flex-wrap:wrap;gap:6px}
+.dm-filters button{height:34px;padding:0 13px;border:0;border-radius:999px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:650 13px/1 var(--body)}
+.dm-filters button[aria-pressed="true"]{background:var(--fill);color:var(--on-fill);box-shadow:none}
+.dm-list{position:relative;margin:0;padding:0 0 0 4px;list-style:none;max-height:min(760px,80vh);overflow-y:auto}
+.dm-item{position:relative;display:grid;grid-template-columns:76px minmax(0,1fr);gap:4px 16px;padding:18px 0;border-top:1px solid var(--rule)}
+.dm-item:first-child{border-top:0}
+.dm-when{display:flex;flex-direction:column;gap:4px;font:600 12px/1.3 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);font-variant-numeric:tabular-nums}
+.dm-when b{font:700 14px/1 ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--text)}
+.dm-body{min-width:0;display:grid;gap:8px}
+.dm-line{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px}
+.dm-who{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.dm-who i{display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--av,#56607A);color:#fff;font:800 11px/1 var(--display);font-style:normal}
+.dm-org{font-size:12px;color:var(--muted)}
+.dm-st{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 10px;border-radius:999px;font:700 12px/1 var(--body);color:var(--sc);background:var(--sb);margin-left:auto}
+.dm-st::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
+.dm-st[data-s="a-traiter"]{--sc:var(--st-todo);--sb:var(--st-todo-bg)}
+.dm-st[data-s="en-cours"]{--sc:var(--st-doing);--sb:var(--st-doing-bg)}
+.dm-st[data-s="faite"]{--sc:var(--st-done);--sb:var(--st-done-bg)}
+.dm-st[data-s="ecartee"]{--sc:var(--st-off);--sb:var(--st-off-bg)}
+.dm-phrase{margin:0;font-size:17px;line-height:1.45;text-wrap:pretty}
+.dm-phrase .ty{font-weight:800}
+.dm-chips{display:flex;flex-wrap:wrap;gap:6px}
+.dm-chip{display:inline-flex;align-items:center;gap:6px;height:28px;padding:0 11px;border-radius:999px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:650 13px/1 var(--body);text-decoration:none}
+.dm-chip:hover{box-shadow:inset 0 0 0 1px var(--muted)}
+.dm-chip b{font:700 11px/1 var(--display);opacity:.7}
+.dm-t{margin:0;padding-left:12px;border-left:2px solid var(--rule);font-size:15px;line-height:1.5;color:var(--text);white-space:pre-wrap;overflow-wrap:anywhere}
+.dm-rep{margin:0;padding:10px 12px;border-radius:12px;background:var(--st-doing-bg);font-size:15px;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere}
+.dm-rep b{display:block;margin-bottom:2px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--st-doing)}
+.dm-log{margin:0;font-size:12px;color:var(--muted)}
+.dm-act{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.dm-act select{height:34px;padding:0 10px;border:0;border-radius:999px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:600 13px/1 var(--body)}
+.dm-act textarea{flex:1 1 100%;min-height:60px;padding:10px 12px;border:0;border-radius:12px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:400 15px/1.45 var(--body)}
+.dm-act button{height:34px;padding:0 12px;border:0;border-radius:999px;background:none;box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:650 13px/1 var(--body)}
+.dm-act button.del{box-shadow:none;color:var(--muted);text-decoration:underline;text-underline-offset:3px}
+.dm-act button.del[data-armed]{color:var(--no,#B3261E)}
+.dm-empty{padding:28px 0;font-size:15px;color:var(--muted)}
+.dm-store{margin:14px 0 0;font-size:13px;color:var(--muted)}
+.dm-cta{height:46px}
+/* Sur les cartes et dans les fiches */
+.dm-cardlink{display:inline-flex;align-items:center;height:46px;padding:0 8px;border:0;background:none;color:var(--text);font:650 15px/1 var(--body);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;cursor:pointer}
+.dm-cardlink:hover{text-decoration-thickness:2px}
+#dr-dem{margin-top:26px}
+#dr-dem .dm-item{grid-template-columns:minmax(0,1fr)}
+#dr-dem .dm-when{flex-direction:row;gap:10px}
+@media (max-width:560px){.dm-item{grid-template-columns:minmax(0,1fr)}.dm-when{flex-direction:row;gap:10px}.dm-st{margin-left:0}}
+@media (prefers-reduced-motion: no-preference){.dm-item.new{animation:dm-in .5s var(--ease)}@keyframes dm-in{from{background:var(--st-doing-bg)}to{background:transparent}}}
+</style>
+
+<section class="dm" id="demandes" aria-labelledby="dm-title">
+  <div class="wrap">
+    <div class="dm-head">
+      <div>
+        <p class="label">Journal des décisions</p>
+        <h2 id="dm-title">Fusionner, garder, retravailler ou enlever&nbsp;: notez vos demandes.</h2>
+        <p class="dm-how">Chaque demande est numérotée, datée et signée. Triaina la passe «&nbsp;en cours&nbsp;» puis «&nbsp;faite&nbsp;», avec une réponse. Tout le monde voit le même journal.</p>
+      </div>
+      <div class="dm-stats" id="dm-stats" aria-live="polite"></div>
+    </div>
+    <div class="dm-grid">
+      <form class="dm-form" id="dm-form" novalidate>
+        <fieldset>
+          <legend>Qui fait la demande&nbsp;?</legend>
+          <div class="dm-opts" id="dm-who"></div>
+        </fieldset>
+        <fieldset class="dm-type">
+          <legend>Que souhaitez-vous&nbsp;?</legend>
+          <div class="dm-opts" id="dm-type"></div>
+        </fieldset>
+        <fieldset class="dm-das">
+          <legend>Pistes concernées</legend>
+          <div class="dm-opts" id="dm-das"></div>
+          <p class="dm-help" id="dm-help">Choisissez une ou plusieurs pistes.</p>
+        </fieldset>
+        <div>
+          <label class="dm-lab" for="dm-text">Précisions</label>
+          <textarea id="dm-text" placeholder="Ex. : l’accueil de la 33 avec les articles de la 35, et le bandeau horaires de la 15."></textarea>
+        </div>
+        <p class="dm-sum" id="dm-sum" aria-live="polite"></p>
+        <p class="dm-err" id="dm-err" hidden></p>
+        <p class="dm-ok" id="dm-ok" hidden></p>
+        <div><button type="submit" class="btn dm-cta" id="dm-send">Ajouter au journal</button></div>
+      </form>
+      <div class="dm-journal">
+        <div class="dm-tools">
+          <h3 class="label">Le journal</h3>
+          <div class="dm-filters" id="dm-filters" role="group" aria-label="Filtrer le journal"></div>
+        </div>
+        <ol class="dm-list" id="dm-list" aria-live="polite"></ol>
+        <p class="dm-store" id="dm-store"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function () {
+  "use strict";
+  const $ = function (s, r) { return (r || document).querySelector(s); };
+  const D = JSON.parse(document.getElementById("data").textContent);
+  const ITEMS = D.items.slice().sort(function (a, b) { return a.n - b.n; });
+  const BY_N = {}; ITEMS.forEach(function (it) { BY_N[String(it.n)] = it; });
+  const pad = function (n) { return String(n).padStart(2, "0"); };
+  const PEOPLE = { "Cécile": { org: "Planète Bordeaux", c: "#C2382B" }, "Annabelle": { org: "Planète Bordeaux", c: "#9A5B12" }, "Lucas": { org: "Triaina", c: "#10263F" }, "Swann": { org: "Triaina", c: "#3F6B2A" } };
+  const TEAM = ["Lucas", "Swann"];
+  const TYPES = [
+    { id: "fusion", lab: "Fusionner", hint: "deux pistes ou plus", c: "#2563EB" },
+    { id: "garder", lab: "Garder", hint: "", c: "#1F7A4D" },
+    { id: "retravailler", lab: "Retravailler", hint: "", c: "#9A6400" },
+    { id: "enlever", lab: "Enlever", hint: "", c: "#B3261E" },
+    { id: "autre", lab: "Autre demande", hint: "", c: "#56607A" }
+  ];
+  const TY = {}; TYPES.forEach(function (t) { TY[t.id] = t; });
+  const STATUTS = { "a-traiter": "À traiter", "en-cours": "En cours", "faite": "Faite", "ecartee": "Écartée" };
+  const LS = "pb-demandes-v1";
+  let demandes = [], filtre = "toutes", lastIds = new Set(), source = "local";
+  const H = function () { return window.PBHUB || null; };
+  const auteur = function () { const h = H(); return (h && h.auteur) || ""; };
+  const mode = function () { const h = H(); return (h && h.mode) || "local"; };
+
+  /* ---- Formulaire ---- */
+  function opt(name, value, html, type) {
+    return '<label class="dm-opt"><input type="' + (type || "radio") + '" name="' + name + '" value="' + value + '"><span>' + html + "</span></label>";
+  }
+  $("#dm-who").innerHTML = Object.keys(PEOPLE).map(function (p) { return opt("dm-who", p, p + " <small>" + PEOPLE[p].org + "</small>"); }).join("");
+  $("#dm-type").innerHTML = TYPES.map(function (t) { return opt("dm-type", t.id, '<i style="--tc:' + t.c + '"></i>' + t.lab); }).join("");
+  $("#dm-das").innerHTML = ITEMS.map(function (it) { return opt("dm-da", String(it.n), "<b>" + pad(it.n) + "</b>" + it.name, "checkbox"); }).join("");
+  function syncWho() { document.querySelectorAll('input[name="dm-who"]').forEach(function (r) { r.checked = r.value === auteur(); }); }
+  document.querySelectorAll('input[name="dm-who"]').forEach(function (r) {
+    r.addEventListener("change", function () { const h = H(); if (h) h.setAuteur(r.value); render(); });
+  });
+  document.addEventListener("pbhub:auteur", function () { syncWho(); render(); });
+
+  const nomDa = function (n) { const it = BY_N[String(n)]; return "la " + pad(n) + (it ? " " + it.name : ""); };
+  const liste = function (arr) { return arr.length <= 1 ? arr.join("") : arr.slice(0, -1).join(", ") + " et " + arr[arr.length - 1]; };
+  function phrase(type, das) {
+    const ds = liste(das.map(nomDa));
+    switch (type) {
+      case "fusion": return ["fusionner", ds];
+      case "garder": return ["garder", ds];
+      case "retravailler": return ["retravailler", ds];
+      case "enlever": return ["enlever", ds];
+      default: return ["", ds];
+    }
+  }
+  function formState() {
+    const t = $('input[name="dm-type"]:checked');
+    return {
+      by: auteur(), type: t ? t.value : "",
+      das: Array.from(document.querySelectorAll('input[name="dm-da"]:checked')).map(function (x) { return x.value; }),
+      t: $("#dm-text").value.trim()
+    };
+  }
+  function summary() {
+    const f = formState(), sum = $("#dm-sum");
+    $("#dm-help").textContent = f.type === "fusion" ? "Choisissez au moins deux pistes à fusionner." : f.type === "autre" ? "Facultatif : rattachez la demande à une ou plusieurs pistes." : "Choisissez une ou plusieurs pistes.";
+    if (!f.type) { sum.textContent = "Choisissez le type de demande et les pistes concernées."; return; }
+    const p = phrase(f.type, f.das);
+    sum.innerHTML = "";
+    const who = document.createElement("b"); who.textContent = f.by || "Vous";
+    sum.appendChild(who);
+    sum.appendChild(document.createTextNode(f.type === "autre" ? " fait une demande" + (f.das.length ? " sur " + p[1] : "") + "." : (f.das.length ? " demande de " + p[0] + " " + p[1] + "." : " demande de " + p[0] + "… (choisissez les pistes)")));
+  }
+  document.querySelectorAll('#dm-form input').forEach(function (i) { i.addEventListener("change", summary); });
+  $("#dm-text").addEventListener("input", summary);
+
+  function error(msg) { const e = $("#dm-err"); e.hidden = !msg; e.textContent = msg || ""; $("#dm-ok").hidden = true; }
+  $("#dm-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    const f = formState();
+    if (!f.by) { error("Choisissez votre nom pour signer la demande."); $('input[name="dm-who"]').focus(); return; }
+    if (!f.type) { error("Choisissez ce que vous souhaitez : fusionner, garder, retravailler, enlever ou autre."); $('input[name="dm-type"]').focus(); return; }
+    if (f.type === "fusion" && f.das.length < 2) { error("Une fusion demande au moins deux pistes."); return; }
+    if (f.type !== "autre" && !f.das.length) { error("Choisissez au moins une piste."); return; }
+    if (f.type === "autre" && !f.t) { error("Écrivez votre demande dans « Précisions »."); $("#dm-text").focus(); return; }
+    error("");
+    const btn = $("#dm-send"); btn.disabled = true;
+    try {
+      await create(f);
+      $("#dm-text").value = "";
+      document.querySelectorAll('input[name="dm-da"]').forEach(function (x) { x.checked = false; });
+      document.querySelectorAll('input[name="dm-type"]').forEach(function (x) { x.checked = false; });
+      summary();
+      const ok = $("#dm-ok"); ok.hidden = false; ok.textContent = "Demande ajoutée au journal.";
+      filtre = "toutes"; render();
+    } catch (err) { error(err && err.msg ? err.msg : "La demande n’a pas pu être enregistrée. Réessayez dans un instant."); }
+    btn.disabled = false;
+  });
+
+  /* ---- Stockage : serveur Railway, base claude.ai, ou cet appareil ---- */
+  const newId = function () { return "d" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6); };
+  function saveLocal() { try { localStorage.setItem(LS, JSON.stringify(demandes)); } catch (e) { /* sans effet */ } }
+  async function create(f) {
+    const at = new Date().toISOString();
+    if (mode() === "srv") {
+      try { const r = await H().api("POST", "demandes", { id: newId(), by: f.by, type: f.type, das: f.das, t: f.t }); upsert(r.demande); }
+      catch (e) { throw { msg: "Le serveur n’a pas accepté la demande. Vérifiez les champs et réessayez." }; }
+      H().refresh(); return;
+    }
+    const d = { id: newId(), num: demandes.reduce(function (m, x) { return Math.max(m, x.num || 0); }, 0) + 1, at: at, maj: at, by: f.by, type: f.type, das: f.das, t: f.t, statut: "a-traiter", reponse: "", log: [{ at: at, by: f.by, action: "créée" }] };
+    if (mode() === "db" && H().db) { await H().db.collection("demandes").doc(d.id).set(d); }
+    upsert(d); saveLocal();
+  }
+  async function patch(d, change) {
+    const by = auteur();
+    if (mode() === "srv") {
+      const r = await H().api("PATCH", "demandes/" + encodeURIComponent(d.id), Object.assign({ by: by }, change));
+      if (change.supprimer) demandes = demandes.filter(function (x) { return x.id !== d.id; }); else upsert(r.demande);
+      H().refresh(); render(); return;
+    }
+    const at = new Date().toISOString();
+    if (change.supprimer) {
+      demandes = demandes.filter(function (x) { return x.id !== d.id; });
+      if (mode() === "db" && H().db) await H().db.collection("demandes").doc(d.id).delete();
+    } else {
+      const n = Object.assign({}, d, { log: (d.log || []).slice() });
+      if (change.statut !== undefined && change.statut !== d.statut) { n.statut = change.statut; n.log.push({ at: at, by: by, action: "statut : " + change.statut }); }
+      if (change.reponse !== undefined) { n.reponse = change.reponse; n.log.push({ at: at, by: by, action: "réponse" }); }
+      n.maj = at;
+      if (mode() === "db" && H().db) await H().db.collection("demandes").doc(d.id).set(n);
+      upsert(n);
+    }
+    saveLocal(); render();
+  }
+  function upsert(d) {
+    if (!d) return;
+    const i = demandes.findIndex(function (x) { return x.id === d.id; });
+    if (i < 0) demandes.push(d); else demandes[i] = d;
+    demandes.sort(function (a, b) { return (a.num || 0) - (b.num || 0); });
+  }
+
+  /* ---- Rendu du journal ---- */
+  function fmt(iso) {
+    try {
+      const d = new Date(iso);
+      return [d.toLocaleDateString("fr-FR", { day: "numeric", month: "short" }), d.toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" }).replace(":", " h ")];
+    } catch (e) { return ["", ""]; }
+  }
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
+  function item(d, compact) {
+    const li = el("li", "dm-item" + (lastIds.size && !lastIds.has(d.id) ? " new" : ""));
+    const when = el("div", "dm-when"); const f = fmt(d.at);
+    when.appendChild(el("b", null, "N° " + String(d.num || 0).padStart(3, "0")));
+    when.appendChild(el("span", null, f[0])); when.appendChild(el("span", null, f[1]));
+    const body = el("div", "dm-body");
+    const line = el("div", "dm-line");
+    const who = el("span", "dm-who"); const av = el("i", null, (d.by || "?").charAt(0)); av.style.setProperty("--av", (PEOPLE[d.by] || {}).c || "#56607A");
+    who.appendChild(av); who.appendChild(document.createTextNode(d.by || "Une personne"));
+    line.appendChild(who);
+    if (PEOPLE[d.by]) line.appendChild(el("span", "dm-org", PEOPLE[d.by].org));
+    const st = el("span", "dm-st", STATUTS[d.statut] || "À traiter"); st.dataset.s = d.statut || "a-traiter"; line.appendChild(st);
+    body.appendChild(line);
+    const ph = el("p", "dm-phrase");
+    const p = phrase(d.type, d.das || []);
+    if (d.type === "autre") { ph.appendChild(el("span", "ty", "Autre demande")); if ((d.das || []).length) ph.appendChild(document.createTextNode(" sur " + p[1])); }
+    else { ph.appendChild(document.createTextNode("Demande de ")); const ty = el("span", "ty", p[0]); ty.style.color = (TY[d.type] || {}).c || ""; ph.appendChild(ty); ph.appendChild(document.createTextNode(" " + p[1])); }
+    ph.appendChild(document.createTextNode("."));
+    body.appendChild(ph);
+    if ((d.das || []).length && !compact) {
+      const ch = el("div", "dm-chips");
+      d.das.forEach(function (n) {
+        const it = BY_N[String(n)]; const a = el("a", "dm-chip");
+        a.href = it && it.local ? it.local : "#grid";
+        a.appendChild(el("b", null, pad(n))); a.appendChild(document.createTextNode(it ? it.name : "Piste " + n));
+        ch.appendChild(a);
+      });
+      body.appendChild(ch);
+    }
+    if (d.t) body.appendChild(el("p", "dm-t", d.t));
+    if (d.reponse) { const r = el("p", "dm-rep"); r.appendChild(el("b", null, "Réponse de Triaina")); r.appendChild(document.createTextNode(d.reponse)); body.appendChild(r); }
+    const log = (d.log || []).filter(function (l) { return l.action !== "créée"; }).map(function (l) {
+      const ff = fmt(l.at); const a = /^statut : /.test(l.action) ? "passée « " + (STATUTS[l.action.slice(9)] || l.action.slice(9)) + " »" : l.action === "réponse" ? "réponse ajoutée" : l.action;
+      return a + " par " + l.by + " le " + ff[0] + " à " + ff[1];
+    });
+    if (log.length) body.appendChild(el("p", "dm-log", log.join(" · ")));
+    // Actions : l'équipe Triaina change le statut et répond ; l'auteur peut retirer sa demande tant qu'elle n'est pas traitée
+    const me = auteur(), equipe = TEAM.indexOf(me) > -1, mien = me && me === d.by;
+    if (!compact && (equipe || (mien && d.statut === "a-traiter"))) {
+      const act = el("div", "dm-act");
+      if (equipe) {
+        const sel = el("select"); sel.setAttribute("aria-label", "Statut de la demande N° " + d.num);
+        Object.keys(STATUTS).forEach(function (k) { const o = el("option", null, STATUTS[k]); o.value = k; if (k === d.statut) o.selected = true; sel.appendChild(o); });
+        sel.addEventListener("change", function () { patch(d, { statut: sel.value }).catch(function () { render(); }); });
+        act.appendChild(sel);
+        const rb = el("button", null, d.reponse ? "Modifier la réponse" : "Répondre"); rb.type = "button";
+        rb.addEventListener("click", function () {
+          if (act.querySelector("textarea")) return;
+          const ta = el("textarea"); ta.value = d.reponse || ""; ta.setAttribute("aria-label", "Réponse de Triaina");
+          const ok = el("button", null, "Enregistrer la réponse"); ok.type = "button";
+          ok.addEventListener("click", function () { patch(d, { reponse: ta.value.trim() }).catch(function () { render(); }); });
+          act.appendChild(ta); act.appendChild(ok); ta.focus();
+        });
+        act.appendChild(rb);
+      }
+      if (equipe || (mien && d.statut === "a-traiter")) {
+        const del = el("button", "del", "Supprimer"); del.type = "button";
+        del.addEventListener("click", function () {
+          if (!del.dataset.armed) { del.dataset.armed = "1"; del.textContent = "Confirmer la suppression"; setTimeout(function () { if (del.isConnected) { delete del.dataset.armed; del.textContent = "Supprimer"; } }, 4000); return; }
+          patch(d, { supprimer: true }).catch(function () { render(); });
+        });
+        act.appendChild(del);
+      }
+      body.appendChild(act);
+    }
+    li.appendChild(when); li.appendChild(body);
+    return li;
+  }
+  function render() {
+    // Stats
+    const c = { "a-traiter": 0, "en-cours": 0, "faite": 0, "ecartee": 0 };
+    demandes.forEach(function (d) { c[d.statut] = (c[d.statut] || 0) + 1; });
+    $("#dm-stats").innerHTML = "";
+    [["a-traiter", "à traiter"], ["en-cours", "en cours"], ["faite", "faites"]].forEach(function (k) {
+      const s = el("div", "dm-stat"); s.appendChild(el("b", null, String(c[k[0]] || 0))); s.appendChild(el("span", null, k[1])); $("#dm-stats").appendChild(s);
+    });
+    // Filtres
+    const F = [["toutes", "Toutes", demandes.length], ["a-traiter", "À traiter", c["a-traiter"]], ["en-cours", "En cours", c["en-cours"]], ["faite", "Faites", c["faite"]], ["ecartee", "Écartées", c["ecartee"]]];
+    $("#dm-filters").innerHTML = "";
+    F.forEach(function (f) {
+      if (f[0] === "ecartee" && !f[2]) return;
+      const b = el("button", null, f[1] + " (" + f[2] + ")"); b.type = "button"; b.setAttribute("aria-pressed", String(filtre === f[0]));
+      b.addEventListener("click", function () { filtre = f[0]; render(); });
+      $("#dm-filters").appendChild(b);
+    });
+    // Journal, la plus récente en haut
+    const ol = $("#dm-list"); ol.innerHTML = "";
+    const shown = demandes.filter(function (d) { return filtre === "toutes" || d.statut === filtre; }).slice().reverse();
+    if (!shown.length) ol.appendChild(el("li", "dm-empty", demandes.length ? "Aucune demande dans ce filtre." : "Aucune demande pour l’instant. Ajoutez la première : une fusion à tenter, une piste à garder ou à enlever."));
+    shown.forEach(function (d) { ol.appendChild(item(d)); });
+    lastIds = new Set(demandes.map(function (d) { return d.id; }));
+    // Mémoire
+    const st = (H() && H().state) || {};
+    $("#dm-store").textContent = mode() === "srv"
+      ? (st.persistent ? "Journal partagé avec toute l’équipe et enregistré durablement." : "Journal partagé. Mémoire du serveur temporaire : chaque navigateur garde une copie pour le restaurer.")
+      : mode() === "db" ? "Journal partagé avec les personnes invitées sur ce lien." : "Journal enregistré sur cet appareil seulement.";
+    paintCards(); paintDrawer();
+    syncWho();
+  }
+
+  /* ---- Cartes et fiches ---- */
+  const concerne = function (n) { return demandes.filter(function (d) { return (d.das || []).indexOf(String(n)) > -1; }); };
+  function paintCards() {
+    document.querySelectorAll("#grid .card").forEach(function (li) {
+      const n = li.dataset.n, acts = li.querySelector(".acts"); if (!acts) return;
+      let b = acts.querySelector(".dm-cardlink");
+      if (!b) {
+        b = el("button", "dm-cardlink"); b.type = "button"; b.dataset.n = n;
+        b.addEventListener("click", function () { preselect(n); });
+        acts.appendChild(b);
+      }
+      const k = concerne(n).filter(function (d) { return d.statut !== "faite" && d.statut !== "ecartee"; }).length;
+      b.textContent = k ? "Demandes (" + k + ")" : "Faire une demande";
+    });
+  }
+  function preselect(n) {
+    document.querySelectorAll('input[name="dm-da"]').forEach(function (x) { x.checked = x.value === String(n); });
+    summary();
+    const dlg = document.getElementById("drawer"); if (dlg && dlg.open) dlg.close();
+    $("#demandes").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
+    setTimeout(function () { const t = $('input[name="dm-type"]'); if (t) t.focus({ preventScroll: true }); }, 400);
+  }
+  let openN = null;
+  function paintDrawer() {
+    const avis = document.getElementById("dr-avis"); if (!avis || !openN) return;
+    let box = document.getElementById("dr-dem");
+    if (!box) { box = el("div"); box.id = "dr-dem"; avis.parentNode.insertBefore(box, avis.nextSibling); }
+    const list = concerne(openN);
+    box.innerHTML = "";
+    box.appendChild(el("h3", "label", "Journal des demandes"));
+    if (list.length) { const ol = el("ol", "dm-list"); ol.style.maxHeight = "none"; list.slice().reverse().forEach(function (d) { ol.appendChild(item(d, true)); }); box.appendChild(ol); }
+    else box.appendChild(el("p", "dm-help", "Aucune demande sur cette piste."));
+    const b = el("button", "dm-cardlink", "Faire une demande sur cette piste"); b.type = "button";
+    b.addEventListener("click", function () { preselect(openN); }); box.appendChild(b);
+  }
+  document.addEventListener("hub:drawer", function (e) { openN = String(e.detail); paintDrawer(); });
+
+  /* ---- Données ---- */
+  try { const raw = localStorage.getItem(LS); const p = raw && JSON.parse(raw); if (Array.isArray(p)) demandes = p; } catch (e) { /* stockage indisponible */ }
+  document.addEventListener("pbhub:state", function (e) {
+    const st = e.detail || {};
+    if (Array.isArray(st.demandes)) { demandes = st.demandes.slice().sort(function (a, b) { return (a.num || 0) - (b.num || 0); }); source = "srv"; render(); }
+  });
+  // claude.ai : collection partagée « demandes »
+  (async function () {
+    for (let i = 0; i < 40 && !(H() && H().mode === "db") && mode() !== "srv"; i++) await new Promise(function (r) { setTimeout(r, 500); });
+    if (mode() !== "db" || !H().db) return;
+    H().db.collection("demandes").onSnapshot(function (snap) {
+      demandes = snap.docs.map(function (d) { return d.data(); }).filter(Boolean).sort(function (a, b) { return (a.num || 0) - (b.num || 0); });
+      render();
+    }, function () { /* reste local */ });
+  })();
+  summary(); render();
+})();
+</script>
