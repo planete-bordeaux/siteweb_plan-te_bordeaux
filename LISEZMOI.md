@@ -6,6 +6,7 @@ Projet signé. Kick-off le 14 octobre 2026 : voir `kickoff/`.
   - Présentées le 23 septembre : 20 Pinceau, 07 Cartes postales, 16 Institution, 15 Assemblage.
   - Nouvelles pistes du 16 octobre, nées des retours de Cécile (`kickoff/retours-cliente-2026-10-15.md`) : 27 À déguster, 28 Les pastilles, 29 La tablée, 30 Bons baisers, 31 De la vigne au verre, 32 Grand ouvert. Chacune a trois gabarits (`#accueil`, `#salles`, `#article`), la vérification d'âge et le message sanitaire. Recherche correspondante : `sources/recherche-design-v2.md`.
   - D'après les retours d'Annabelle du 16 octobre (`kickoff/retours-annabelle-2026-10-16.md`, brief `sources/brief-da-33-35.md`) : 33 Assemblage clair, 34 Pinceau 2, 35 Le Journal. Elles assemblent ce qu'elle a aimé dans les pistes précédentes, dans la charte.
+  - Trois architectures (brief `sources/brief-da-36-38.md`) : 36 Aujourd'hui à Beychac (colonne latérale et fil du jour), 37 La Mosaïque (accueil en tuiles filtrables qui s'ouvrent en panneaux), 38 Une question ? (accueil par la recherche, configurateur de salle, articles en questions et réponses).
 - `kickoff/` : compte rendu du call et mail récapitulatif à envoyer au client.
 - `maquettes/presentation/Triaina-Planete-Bordeaux-quatre-pistes.pdf` : la présentation aux élus (pistes 20, 07, 16, 15), rangée avec les maquettes pour être servie en ligne. Sa source est dans `presentation/` (`deck.html` + `assets/`, et `outils/` pour les scripts de capture et de génération).
 - `sources/` :
@@ -16,7 +17,7 @@ Projet signé. Kick-off le 14 octobre 2026 : voir `kickoff/`.
 - `archives/nouvelles-da-octobre/` : les 6 DA du 14 octobre (21 à 26), écartées le 16 octobre, avec leurs sources et leurs fiches pour le hub (`sources/hub_nouvelles.json`).
 
 Version en ligne à partager au client (privée, partage depuis le menu Partager de claude.ai) :
-- Hub des 13 pistes avec retours : https://claude.ai/artifact/STrWeU4ub51NgC2PEdtg5J
+- Hub des 16 pistes avec retours : https://claude.ai/artifact/STrWeU4ub51NgC2PEdtg5J
   - Pour que Cécile et Annabelle enregistrent leurs avis dans le hub, les inviter par e-mail avec le rôle Éditeur, sans lien public. Avec un autre accès, leurs choix restent sur leur appareil et le bouton « Copier le récapitulatif » permet de les envoyer sur WhatsApp.
 
 Anciennes versions en ligne (20 pistes, non mises à jour) : hub https://claude.ai/artifact/W8UbygytkrYJVAK7CReXpD · synthèse https://claude.ai/artifact/DxUiBnzuY4cquzFZvM1DTV
