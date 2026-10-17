@@ -14,6 +14,7 @@ PDF = 'Triaina-Planete-Bordeaux-quatre-pistes.pdf'
 SERIES_NOUVELLES = {
     'octobre': {'label': 'Nouvelles pistes', 'date': '16 oct.'},
     'annabelle': {'label': 'D’après vos retours', 'date': '17 oct.'},
+    'archi': {'label': 'Trois architectures', 'date': '17 oct.'},
 }
 NOMBRES = {2: 'Deux', 3: 'Trois', 4: 'Quatre', 5: 'Cinq', 6: 'Six', 7: 'Sept', 8: 'Huit', 9: 'Neuf', 10: 'Dix', 11: 'Onze', 12: 'Douze', 13: 'Treize', 14: 'Quatorze', 15: 'Quinze'}
 
@@ -88,11 +89,14 @@ def build(local):
     s = sub1(s, '<h1>Vingt pistes pour Planète Bordeaux.</h1>', '<h1>%s pistes pour Planète Bordeaux.</h1>' % NOMBRES.get(total, str(total)))
     n_oct = sum(1 for i in nouvelles if i['serie'] == 'octobre')
     n_ann = sum(1 for i in nouvelles if i['serie'] == 'annabelle')
+    n_arc = sum(1 for i in nouvelles if i['serie'] == 'archi')
     intro = 'Les quatre pistes présentées le 23&nbsp;septembre'
     if n_oct:
         intro += ', %s pistes nées des retours de Cécile du 15&nbsp;octobre' % NOMBRES.get(n_oct, str(n_oct)).lower()
     if n_ann:
-        intro += ', et %s pistes qui assemblent ce qu’Annabelle a aimé, dans la charte' % NOMBRES.get(n_ann, str(n_ann)).lower()
+        intro += ', %s pistes qui assemblent ce qu’Annabelle a aimé, dans la charte' % NOMBRES.get(n_ann, str(n_ann)).lower()
+    if n_arc:
+        intro += ', et %s pistes qui proposent chacune une autre façon d’organiser le site' % NOMBRES.get(n_arc, str(n_arc)).lower()
     intro += '. '
     if nouvelles:
         intro += 'Chaque nouvelle piste montre trois pages&nbsp;: l’accueil, la location de salles avec sa demande de devis, et un article. '
@@ -115,12 +119,13 @@ def build(local):
     s = sub1(s, '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n',
              '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n' + sec + '\n')
     s = s.rstrip() + '\n' + rest.strip() + '\n'
+    s = s.rstrip() + '\n' + rd('hub_triaina.html').strip() + '\n'
     # Aperçu de lien (WhatsApp, iMessage, LinkedIn…). __ORIGIN__ est remplacé par server.js par l'adresse du site.
     og = (
         '<title>Directions artistiques Planète Bordeaux</title>\n'
         '<meta name="description" content="Les pistes de design du nouveau site de Planète Bordeaux. Donnez votre avis sur chacune et partagez vos idées dans le carnet de l’équipe.">\n'
         '<meta property="og:type" content="website">\n'
-        '<meta property="og:site_name" content="Planète Bordeaux × Triaina">\n'
+        '<meta property="og:site_name" content="Triaina × Planète Bordeaux">\n'
         '<meta property="og:locale" content="fr_FR">\n'
         '<meta property="og:title" content="%s pistes pour Planète Bordeaux">\n'
         '<meta property="og:description" content="Donnez votre avis sur chaque piste et partagez vos idées dans le carnet de l’équipe.">\n'
@@ -135,6 +140,21 @@ def build(local):
         '<meta name="twitter:image" content="__ORIGIN__/og-image.jpg">'
     ) % NOMBRES.get(total, str(total))
     s = sub1(s, '<title>Hub Planète Bordeaux</title>', og)
+
+    # Habillage Triaina (identité triaina.fr) : police, bandeau nuit avec marque et client, signature
+    logo = rd('logo_svg.html').strip()
+    mark = ('<svg class="lk-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="18" y="5" width="4" height="25" rx="1" fill="#2563EB"/>'
+            '<rect x="10" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/><rect x="27" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/></svg>'
+            '<span class="lk-txt"><span class="lk-name">TRIAINA</span><span class="lk-sub">SEO — GEO — MÉDIA</span></span>')
+    s = sub1(s, 'family=Instrument+Sans:wght@400;500;600&family=Syne:wght@600;700;800',
+             'family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700;800')
+    s = sub1(s, '<header class="hd wrap">',
+             '<div class="tri-band">\n<div class="tri-top wrap"><a class="lockup" href="https://www.triaina.fr" target="_blank" rel="noopener" aria-label="Triaina, agence SEO, GEO et média">'
+             + mark + '</a><div class="tri-client"><span>Pour</span>' + logo + '</div></div>\n<header class="hd wrap">')
+    s = sub1(s, '</header>', '</header>\n</div>')
+    s = re.sub(r'<h1>(\w+ pistes pour) Planète Bordeaux\.</h1>', r'<h1>\1 <em>Planète Bordeaux.</em></h1>', s, count=1)
+    i = s.rindex('</footer>'); j = s.rindex('</div>', 0, i)
+    s = s[:j] + '<a class="ft-sign" href="https://www.triaina.fr" target="_blank" rel="noopener">' + mark.replace('fill="#EAF2FF"', 'fill="#EAF2FF"') + '</a>\n  ' + s[j:]
     assert '{{' not in s
     return s
 
@@ -142,10 +162,10 @@ def build(local):
 BOUTON_HUB = """<!-- bouton-hub -->
 <a class="pb-hub" href="./" aria-label="Revenir à toutes les directions artistiques"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Toutes les pistes</span></a>
 <style>
-.pb-hub{position:fixed;left:0;top:50%;z-index:2147483000;display:flex;align-items:center;gap:6px;height:44px;padding:0 14px 0 8px;border-radius:0 999px 999px 0;background:#140E10;color:#FBFAF7;font:600 14px/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;letter-spacing:0;box-shadow:0 6px 20px rgba(20,14,16,.28);transform:translateY(-50%);transition:padding .2s ease,background-color .2s ease}
+.pb-hub{position:fixed;left:0;top:50%;z-index:2147483000;display:flex;align-items:center;gap:6px;height:44px;padding:0 14px 0 8px;border-radius:0 999px 999px 0;background:#0B1428;color:#F1F6FF;font:600 14px/1 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;text-decoration:none;letter-spacing:0;box-shadow:0 6px 20px rgba(20,14,16,.28);transform:translateY(-50%);transition:padding .2s ease,background-color .2s ease}
 .pb-hub svg{width:18px;height:18px;flex:none}
-.pb-hub:hover{background:#E50041;padding-left:12px}
-.pb-hub:focus-visible{outline:3px solid #E50041;outline-offset:3px}
+.pb-hub:hover{background:#2563EB;padding-left:12px}
+.pb-hub:focus-visible{outline:3px solid #2563EB;outline-offset:3px}
 @media (max-width:700px){.pb-hub{height:40px;padding:0 10px 0 6px}.pb-hub span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 .pb-hub.docked{top:auto;transform:none;border-radius:999px;height:38px;padding:0 14px 0 10px}
 .pb-hub.docked:hover{padding-left:10px}

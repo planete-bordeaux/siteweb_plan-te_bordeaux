@@ -1,0 +1,89 @@
+<style>
+/* ==========================================================================
+   Habillage Triaina du hub (identité triaina.fr) : nuit #0B1428, famille bleue
+   autour de #2563EB, Syne pour les titres, Manrope pour le texte, boutons
+   pilule bleus, sur-titre « trois points » (le trident en lumière).
+   Les maquettes clientes gardent la charte Planète Bordeaux.
+   ========================================================================== */
+:root{
+  color-scheme:light;
+  --nuit:#0B1428;--nuit-2:#101A33;--bleu:#2563EB;--bleu-1:#1D4ED8;--bleu-2:#3B82F6;--bleu-3:#60A5FA;--bleu-4:#93C5FD;--bleu-5:#DBEAFE;--bleu-6:#EAF2FF;
+  --ground:#F4F7FD;--surface:#FFFFFF;--text:#0F172A;--muted:#56607A;--rule:rgba(15,23,42,.12);
+  --label:#1D4ED8;--fill:#0B1428;--on-fill:#F1F6FF;--fill-hover:#1D4ED8;--ink:#0B1428;--paper:#FFFFFF;--white:#FFFFFF;
+  --red:#2563EB;--grey:#56607A;
+  --ft-bg:#0B1428;--ft-text:#F1F6FF;--ft-muted:rgba(234,242,255,.66);--ft-label:#93C5FD;--ft-rule:rgba(234,242,255,.12);
+  --scrim:rgba(11,20,40,.62);
+  --display:"Syne",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --ease:cubic-bezier(.22,.8,.2,1);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);
+    --label:#93C5FD;--fill:#2563EB;--on-fill:#FFFFFF;--fill-hover:#3B82F6;--ink:#EAF2FF;--paper:#0B1428;
+    --ft-bg:#0D1730;--scrim:rgba(2,6,20,.7);
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);
+  --label:#93C5FD;--fill:#2563EB;--on-fill:#FFFFFF;--fill-hover:#3B82F6;--ink:#EAF2FF;--paper:#0B1428;
+  --ft-bg:#0D1730;--scrim:rgba(2,6,20,.7);
+}
+body{font-family:var(--body);background:var(--ground);color:var(--text)}
+:focus-visible{outline-color:var(--bleu)}
+
+/* Bandeau nuit : marque Triaina, client, titre */
+.tri-band{background:var(--nuit);color:#F1F6FF;position:relative;overflow:hidden}
+.tri-band::before{content:"";position:absolute;inset:-40% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(37,99,235,.38),rgba(37,99,235,0));pointer-events:none}
+.tri-top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px 0}
+.lockup{display:flex;align-items:center;gap:.7rem;color:#F1F6FF;text-decoration:none;border-radius:8px}
+.lk-mark{width:30px;height:30px;flex:none}
+.lk-txt{display:flex;flex-direction:column;gap:5px}
+.lk-name{font:700 1rem/1 var(--display);letter-spacing:.3em}
+.lk-sub{font:650 .5rem/1 var(--body);letter-spacing:.24em;color:rgba(234,242,255,.66);white-space:nowrap}
+.tri-client{display:flex;align-items:center;gap:12px;font:650 .62rem/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:rgba(234,242,255,.66)}
+.tri-client .logo-svg{height:38px;width:auto;color:#F1F6FF}
+.tri-band .hd{position:relative;color:#F1F6FF}
+.tri-band .hd .label{display:flex;align-items:center;gap:.75rem;font:650 .72rem/1.4 var(--body);letter-spacing:.2em;color:var(--bleu-4)}
+.tri-band .hd .label::before{content:"";flex:none;width:15px;height:11px;filter:drop-shadow(0 0 4px rgba(96,165,250,.9));
+  background:radial-gradient(circle at 2.5px 7.5px,var(--bleu-5) 1.4px,transparent 1.9px),radial-gradient(circle at 7.5px 3px,var(--bleu-3) 1.7px,transparent 2.2px),radial-gradient(circle at 12.5px 7.5px,var(--bleu-5) 1.4px,transparent 1.9px)}
+.tri-band .hd h1{font-weight:620;letter-spacing:-.04em;line-height:.98}
+.tri-band .hd h1 em{font-style:normal;background:linear-gradient(90deg,#93C5FD,#60A5FA 55%,#DBEAFE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tri-band .intro{color:rgba(234,242,255,.8)}
+.tri-band .facts b{font-weight:620;color:#F1F6FF}
+.tri-band .facts span{color:rgba(234,242,255,.66)}
+.tri-band .facts a span{color:#93C5FD}
+.band{grid-template-columns:1fr;height:3px;background:linear-gradient(90deg,#1D4ED8,#60A5FA 45%,#DBEAFE 70%,#2563EB)}
+.band i{display:none}
+
+/* Composants à la Triaina : pilules, bleu, arrondis 10 / 18 px */
+.label{font-family:var(--body);font-weight:650;letter-spacing:.18em}
+.chip{border-radius:999px;font-family:var(--body);font-weight:650}
+.chip[aria-pressed="true"]{background:var(--bleu);color:#fff}
+.field input{border-radius:999px}
+.btn{border-radius:999px;font-family:var(--body);font-weight:650;background:linear-gradient(180deg,#3B7BF5 0%,#2563EB 52%,#1F56D8 100%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 24px -12px rgba(37,99,235,.8);transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.btn:hover{background:linear-gradient(180deg,#4A86F7 0%,#2F6BEE 52%,#2459DB 100%);transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 16px 32px -12px rgba(59,130,246,.95)}
+.btn-text{font-family:var(--body);font-weight:650}
+.shot{border-radius:14px}
+.card h3{font-weight:650;letter-spacing:-.025em}
+.tag{border-radius:999px;font-family:var(--body);font-weight:700;padding:0 10px}
+.tag-n{background:#0B1428;color:#F1F6FF}
+.tag-new{background:var(--bleu);color:#fff}
+.dots i.on{background:var(--bleu)}
+.vb,.nb-mic,.who span,.nb-row select{border-radius:999px;font-family:var(--body)}
+.rt h2{font-weight:620}
+.rt textarea,.av-note{border-radius:14px}
+.nb-tag{border-radius:999px}
+.nb-mic[aria-pressed="true"]{background:var(--bleu)}
+.who input:checked + span{background:var(--bleu);color:#fff}
+.rt-table .nm{font-weight:650}
+#drawer{border-radius:18px 0 0 18px}
+.dr-body h2{font-weight:620}
+.ib{border-radius:999px}
+.ft .label{color:var(--ft-label)}
+.ft-big{font-weight:620}
+.ft-sign{display:flex;align-items:center;gap:.7rem;margin-top:clamp(32px,4vw,52px);color:var(--ft-text);text-decoration:none}
+@media (max-width:640px){.tri-client span{display:none}.tri-client .logo-svg{height:30px}.lk-sub{display:none}}
+@media (prefers-reduced-motion: reduce){.btn{transition:none}}
+</style>
