@@ -169,7 +169,12 @@
   }
 
   /* ---- Enregistrement ---- */
-  function saveLocal() { try { localStorage.setItem(LS, JSON.stringify(mine)); } catch (e) { /* sans effet */ } }
+  function saveLocal() {
+    try {
+      localStorage.setItem(LS, JSON.stringify(mine));
+      if (mode === "srv" && auteur) localStorage.setItem(LS + ":" + auteur, JSON.stringify(mine));
+    } catch (e) { /* sans effet */ }
+  }
   let writing = false, again = false, timer = 0;
   const saveEl = $("#rt-save");
   function saveMsg(t) { saveEl.textContent = t; }
@@ -414,7 +419,10 @@
     });
   }
   async function nbFlush() {
-    try { localStorage.setItem(NB_LS, JSON.stringify(myNotes)); } catch (e) { /* sans effet */ }
+    try {
+      localStorage.setItem(NB_LS, JSON.stringify(myNotes));
+      if (mode === "srv" && auteur) localStorage.setItem(NB_LS + ":" + auteur, JSON.stringify(myNotes));
+    } catch (e) { /* sans effet */ }
     if (!shared()) return;
     if (mode === "srv" && !auteur) return;
     if (nbWriting) { nbAgain = true; return; }
@@ -551,6 +559,39 @@
 
   /* ---- Serveur Railway ---- */
   let lastState = null;
+  /* Si le serveur a perdu des avis ou des notes de la personne (redéploiement sans volume),
+     la copie gardée sur cet appareil les renvoie. Sans doublon : même id, ou même texte sur la même piste. */
+  function readLocal(key) {
+    try {
+      const own = localStorage.getItem(key + ":" + auteur);
+      if (own) return JSON.parse(own);
+      // anciennes copies sans nom : seulement si cet appareil était déjà signé de ce nom
+      if (localStorage.getItem(WHO_LS) === auteur) { const old = localStorage.getItem(key); if (old) return JSON.parse(old); }
+    } catch (e) { /* copie illisible */ }
+    return null;
+  }
+  function heal() {
+    const lr = readLocal(LS);
+    if (lr && lr.notes) {
+      let changed = false;
+      Object.keys(lr.notes).forEach(function (k) {
+        const o = lr.notes[k];
+        if (o && (o.v || (o.t && o.t.trim())) && !mine.notes[k]) { mine.notes[k] = o; changed = true; }
+      });
+      if (!mine.general && lr.general) { mine.general = lr.general; changed = true; }
+      if (changed) schedule(400);
+    }
+    const ln = readLocal(NB_LS);
+    if (Array.isArray(ln) && ln.length) {
+      const ids = new Set(myNotes.map(function (x) { return x.id; }));
+      const sig = new Set(myNotes.map(function (x) { return String(x.da) + "|" + String(x.t).trim(); }));
+      const extra = ln.filter(function (x) { return x && x.t && !ids.has(x.id) && !sig.has(String(x.da) + "|" + String(x.t).trim()); });
+      if (extra.length) {
+        myNotes = myNotes.concat(extra.map(function (x) { return Object.assign({}, x, { by: auteur }); }));
+        setTimeout(nbFlush, 600);
+      }
+    }
+  }
   function applyServerState(st) {
     if (!st) return;
     lastState = st;
@@ -568,6 +609,7 @@
       else otherNotes.set(name, list);
     });
     if (auteur && !(st.carnet || {})[auteur] && !nbWriting) myNotes = [];
+    if (auteur && !writing && !nbWriting) heal();
     status(); paintCards(); paintTeam(); paintNotes();
     if (openN) paintDrawer(openN);
   }

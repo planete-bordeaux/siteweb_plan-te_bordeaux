@@ -29,9 +29,20 @@ const TYPES = {
 
 /* ---------- Données ---------- */
 fs.mkdirSync(DATA_DIR, { recursive: true });
+// Sans volume Railway, le dossier de données est effacé à chaque déploiement : on repart alors
+// de la dernière sauvegarde versionnée (sauvegardes/retours.json), et les navigateurs renvoient le reste.
+const SEED_FILE = path.join(__dirname, 'sauvegardes', 'retours.json');
+const PERSISTENT = !!(process.env.RAILWAY_VOLUME_MOUNT_PATH || process.env.DATA_DIR);
 let data = { retours: {}, carnet: {} };
 try { data = Object.assign(data, JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'))); }
-catch (e) { if (e.code !== 'ENOENT') console.error('Lecture des données impossible :', e.message); }
+catch (e) {
+  if (e.code !== 'ENOENT') console.error('Lecture des données impossible :', e.message);
+  try {
+    data = Object.assign({ retours: {}, carnet: {} }, JSON.parse(fs.readFileSync(SEED_FILE, 'utf8')));
+    fs.writeFileSync(DATA_FILE, JSON.stringify(data));
+    console.log('Données reprises de la sauvegarde ' + SEED_FILE);
+  } catch (e2) { if (e2.code !== 'ENOENT') console.error('Sauvegarde illisible :', e2.message); }
+}
 
 let saving = Promise.resolve();
 function save() {
@@ -119,7 +130,7 @@ function serveFile(req, res, urlPath) {
 async function handleApi(req, res, urlPath) {
   const m = urlPath.match(/^\/api\/(state|retours|carnet)(?:\/([^/?]+))?/);
   if (!m) return json(res, 404, { error: 'introuvable' });
-  if (m[1] === 'state' && req.method === 'GET') return json(res, 200, { ok: true, people: PEOPLE, retours: data.retours, carnet: data.carnet });
+  if (m[1] === 'state' && req.method === 'GET') return json(res, 200, { ok: true, persistent: PERSISTENT, people: PEOPLE, retours: data.retours, carnet: data.carnet });
   if (req.method !== 'PUT' || !m[2]) return json(res, 405, { error: 'méthode non prise en charge' });
   const who = decodeURIComponent(m[2]);
   if (!PEOPLE.includes(who)) return json(res, 400, { error: 'nom inconnu' });
@@ -139,5 +150,5 @@ http.createServer((req, res) => {
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'Méthode non prise en charge');
   serveFile(req, res, urlPath);
 }).listen(process.env.PORT || 3000, () => {
-  console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + DATA_FILE);
+  console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + DATA_FILE + (PERSISTENT ? '' : ' · ATTENTION : pas de volume, les données repartent de la sauvegarde à chaque déploiement'));
 });
