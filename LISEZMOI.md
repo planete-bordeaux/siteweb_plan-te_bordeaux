@@ -3,7 +3,7 @@
 Projet signé. Kick-off le 14 octobre 2026 : voir `kickoff/`.
 
 - `maquettes/` : les directions artistiques en HTML autonome, et le hub `index.html`.
-  - Présentées le 23 septembre : 20 Pinceau, 07 Cartes postales, 16 Institution, 15 Assemblage.
+  - Les pistes présentées le 23 septembre (20 Pinceau, 07 Cartes postales, 16 Institution, 15 Assemblage) ont été retirées du hub le 19 octobre : voir `archives/pistes-presentees-septembre/`.
   - Nouvelles pistes du 16 octobre, nées des retours de Cécile (`kickoff/retours-cliente-2026-10-15.md`) : 27 À déguster, 28 Les pastilles, 29 La tablée, 30 Bons baisers, 31 De la vigne au verre, 32 Grand ouvert. Chacune a trois gabarits (`#accueil`, `#salles`, `#article`), la vérification d'âge et le message sanitaire. Recherche correspondante : `sources/recherche-design-v2.md`.
   - D'après les retours d'Annabelle du 16 octobre (`kickoff/retours-annabelle-2026-10-16.md`, brief `sources/brief-da-33-35.md`) : 33 Assemblage clair, 34 Pinceau 2, 35 Le Journal. Elles assemblent ce qu'elle a aimé dans les pistes précédentes, dans la charte.
   - Avec les contenus du Drive client du 19 octobre (charte BBS V2 de janvier 2026, logos, police EDO SZ, photos, données salles et Cave ; brief `sources/brief-da-39-40.md`) : 39 Toutes les couleurs (la charte appliquée au web) et 40 Ensemble tous singuliers (les visages et le terroir, façon campagne France).
@@ -15,6 +15,7 @@ Projet signé. Kick-off le 14 octobre 2026 : voir `kickoff/`.
   - sources des DA (`daNN_src.html`), à construire avec `python3 build.py daNN_src.html ../maquettes/NN-nom.html` ;
   - le hub : `python3 build_hub.py [dossier]` reconstruit `maquettes/index.html` à partir de `hub20_src.html`, `hub_retours.html` (espace de retours) et `hub_nouvelles.json`.
 - `archives/maquettes-ecartees/` : les 16 DA non retenues de septembre, la synthèse comparative et l'ancien hub à 20 pistes.
+- `archives/pistes-presentees-septembre/` : les 4 pistes présentées aux élus le 23 septembre, retirées le 19 octobre (leur présentation PDF reste dans `maquettes/presentation/`).
 - `archives/da-36-38-architectures/` : les DA 36 à 38 (trois architectures), écartées le 17 octobre, avec leurs sources et leur brief.
 - `archives/nouvelles-da-octobre/` : les 6 DA du 14 octobre (21 à 26), écartées le 16 octobre, avec leurs sources et leurs fiches pour le hub (`sources/hub_nouvelles.json`).
 

@@ -9,7 +9,7 @@ hub_nouvelles.json (fiches des nouvelles DA, aperçus en data URI), images.json 
 import json, os, re, sys
 
 SP = os.path.dirname(os.path.abspath(__file__))
-RETENUES = [20, 7, 16, 15]
+RETENUES = []  # 20, 07, 16 et 15 (présentées le 23 sept.) archivées le 19 oct., à la demande de Lucas
 PDF = 'Triaina-Planete-Bordeaux-quatre-pistes.pdf'
 SERIES_NOUVELLES = {
     'octobre': {'label': 'Nouvelles pistes', 'date': '16 oct.'},
@@ -58,9 +58,9 @@ def build(local):
     data = {
         'updated': '16 octobre 2026',
         'synthese': {'url': '', 'local': 'presentation/' + PDF},
-        'series': [
+        'series': ([
             {'id': 'retenues', 'label': 'Pistes présentées', 'range': rng(RETENUES), 'date': '23 sept.'},
-        ] + [dict(SERIES_NOUVELLES[sid], id=sid, range=rng([i['n'] for i in nouvelles if i['serie'] == sid]))
+        ] if RETENUES else []) + [dict(SERIES_NOUVELLES[sid], id=sid, range=rng([i['n'] for i in nouvelles if i['serie'] == sid]))
              for sid in SERIES_NOUVELLES if any(i['serie'] == sid for i in nouvelles)],
         'selection': [],
         'items': items,
@@ -92,16 +92,17 @@ def build(local):
     n_ann = sum(1 for i in nouvelles if i['serie'] == 'annabelle')
     n_arc = sum(1 for i in nouvelles if i['serie'] == 'archi')
     n_drv = sum(1 for i in nouvelles if i['serie'] == 'drive')
-    intro = 'Les quatre pistes présentées le 23&nbsp;septembre'
+    morceaux = ['les quatre pistes présentées le 23&nbsp;septembre'] if RETENUES else []
     if n_oct:
-        intro += ', %s pistes nées des retours de Cécile du 15&nbsp;octobre' % NOMBRES.get(n_oct, str(n_oct)).lower()
+        morceaux.append('%s pistes nées des retours de Cécile du 15&nbsp;octobre' % NOMBRES.get(n_oct, str(n_oct)).lower())
     if n_ann:
-        intro += ', %s pistes qui assemblent ce qu’Annabelle a aimé, dans la charte' % NOMBRES.get(n_ann, str(n_ann)).lower()
+        morceaux.append('%s pistes qui assemblent, dans la charte, ce qu’Annabelle a aimé' % NOMBRES.get(n_ann, str(n_ann)).lower())
     if n_arc:
-        intro += ', %s pistes qui proposent chacune une autre façon d’organiser le site' % NOMBRES.get(n_arc, str(n_arc)).lower()
+        morceaux.append('%s pistes qui proposent chacune une autre façon d’organiser le site' % NOMBRES.get(n_arc, str(n_arc)).lower())
     if n_drv:
-        intro += ', et %s pistes construites avec votre charte officielle, vos logos et vos photos' % NOMBRES.get(n_drv, str(n_drv)).lower()
-    intro += '. '
+        morceaux.append('%s pistes construites avec votre charte officielle, vos logos et vos photos' % NOMBRES.get(n_drv, str(n_drv)).lower())
+    intro = (', '.join(morceaux[:-1]) + ' et ' + morceaux[-1] if len(morceaux) > 1 else morceaux[0]) + '. '
+    intro = intro[0].upper() + intro[1:]
     if nouvelles:
         intro += 'Chaque nouvelle piste montre trois pages&nbsp;: l’accueil, la location de salles avec sa demande de devis, et un article. '
     s = re.sub(r'<p class="intro">.*?</p>',
@@ -111,6 +112,9 @@ def build(local):
     s = sub1(s, '<b>1</b><span>synthèse</span>', '<b>1</b><span>présentation</span>')
     s = sub1(s, '<p class="label">La synthèse</p>', '<p class="label">La présentation</p>')
     s = sub1(s, '<span>Synthèse, comparatifs et recommandation</span>', '<span>Les quatre pistes présentées aux élus (PDF)</span>')
+    if not RETENUES:  # sans les pistes présentées, plus de lien vers leur présentation PDF
+        s = re.sub(r'\s*<li><a class="js-syn".*?</li>', '', s, count=1, flags=re.S)
+        s = re.sub(r'\s*<p class="label">La présentation</p>\s*<p class="ft-big">.*?</p>', '', s, count=1, flags=re.S)
     s = sub1(s, '<label class="switch" for="hide-out">', '<label class="switch" for="hide-out" hidden>')
     s = re.sub(r'(<p>Photographies&nbsp;:[^<]*?)&#8239;; images générées seulement dans la DA&nbsp;14\.', r'\1. Le client nous a confié tous les droits sur ses images pour ces maquettes.', s)
     s = re.sub(r'\s*<p id="local-note" hidden>.*?</p>', '', s, flags=re.S)
