@@ -15,6 +15,7 @@ SERIES_NOUVELLES = {
     'octobre': {'label': 'Nouvelles pistes', 'date': '16 oct.'},
     'annabelle': {'label': 'D’après vos retours', 'date': '17 oct.'},
     'archi': {'label': 'Trois architectures', 'date': '17 oct.'},
+    'drive': {'label': 'Avec vos contenus', 'date': '19 oct.'},
 }
 NOMBRES = {2: 'Deux', 3: 'Trois', 4: 'Quatre', 5: 'Cinq', 6: 'Six', 7: 'Sept', 8: 'Huit', 9: 'Neuf', 10: 'Dix', 11: 'Onze', 12: 'Douze', 13: 'Treize', 14: 'Quatorze', 15: 'Quinze', 16: 'Seize', 17: 'Dix-sept', 18: 'Dix-huit', 19: 'Dix-neuf', 20: 'Vingt'}
 
@@ -90,13 +91,16 @@ def build(local):
     n_oct = sum(1 for i in nouvelles if i['serie'] == 'octobre')
     n_ann = sum(1 for i in nouvelles if i['serie'] == 'annabelle')
     n_arc = sum(1 for i in nouvelles if i['serie'] == 'archi')
+    n_drv = sum(1 for i in nouvelles if i['serie'] == 'drive')
     intro = 'Les quatre pistes présentées le 23&nbsp;septembre'
     if n_oct:
         intro += ', %s pistes nées des retours de Cécile du 15&nbsp;octobre' % NOMBRES.get(n_oct, str(n_oct)).lower()
     if n_ann:
         intro += ', %s pistes qui assemblent ce qu’Annabelle a aimé, dans la charte' % NOMBRES.get(n_ann, str(n_ann)).lower()
     if n_arc:
-        intro += ', et %s pistes qui proposent chacune une autre façon d’organiser le site' % NOMBRES.get(n_arc, str(n_arc)).lower()
+        intro += ', %s pistes qui proposent chacune une autre façon d’organiser le site' % NOMBRES.get(n_arc, str(n_arc)).lower()
+    if n_drv:
+        intro += ', et %s pistes construites avec votre charte officielle, vos logos et vos photos' % NOMBRES.get(n_drv, str(n_drv)).lower()
     intro += '. '
     if nouvelles:
         intro += 'Chaque nouvelle piste montre trois pages&nbsp;: l’accueil, la location de salles avec sa demande de devis, et un article. '

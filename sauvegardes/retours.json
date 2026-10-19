@@ -1,9 +1,88 @@
 {
  "retours": {
   "Annabelle": {
-   "notes": {},
+   "notes": {
+    "7": {
+     "v": "enleve",
+     "t": ""
+    },
+    "15": {
+     "v": "aime",
+     "t": ""
+    },
+    "16": {
+     "v": "fusion",
+     "t": "Le hero"
+    },
+    "20": {
+     "v": "fusion",
+     "t": ""
+    },
+    "27": {
+     "v": "fusion",
+     "t": ""
+    },
+    "28": {
+     "v": "fusion",
+     "t": ""
+    },
+    "29": {
+     "v": "fusion",
+     "t": ""
+    },
+    "30": {
+     "v": "enleve",
+     "t": ""
+    },
+    "31": {
+     "v": "fusion",
+     "t": ""
+    }
+   },
    "general": "",
-   "at": "2026-10-17T14:25:11.090Z"
+   "at": "2026-10-19T12:13:14.829Z"
+  },
+  "Cécile": {
+   "notes": {
+    "7": {
+     "v": "enleve",
+     "t": ""
+    },
+    "15": {
+     "v": "aime",
+     "t": ""
+    },
+    "16": {
+     "v": "fusion",
+     "t": "Le hero"
+    },
+    "20": {
+     "v": "fusion",
+     "t": ""
+    },
+    "27": {
+     "v": "fusion",
+     "t": ""
+    },
+    "28": {
+     "v": "fusion",
+     "t": ""
+    },
+    "29": {
+     "v": "fusion",
+     "t": ""
+    },
+    "30": {
+     "v": "enleve",
+     "t": ""
+    },
+    "31": {
+     "v": "fusion",
+     "t": ""
+    }
+   },
+   "general": "",
+   "at": "2026-10-19T12:17:42.835Z"
   }
  },
  "carnet": {
@@ -85,11 +164,102 @@
      "da": "15",
      "by": "Annabelle",
      "at": "2026-10-16T12:35:00.000Z"
+    },
+    {
+     "id": "mvf8ubxhpt860",
+     "t": "On reconnaît bien l'ADN de bordeaux.com (positif) \n- Le bandeau horaires est trop imposant je préfère celui de la DA 35 vert universel compréhension rapide\n- Les boutons et étiquettes agenda c'est top !\n- Les titres sont trop gras sur toute la maquette c'est la typo qui veut ça je sais mais sur les chiffres notamment ça rend la lecture compliquée\n- J'aime bien le changement de couleur des titres en passant le curseur ça dynamise sans trop en faire, idem sur les boutons\n- Menu \"vous êtes\" avec les catégories/cible facilite bien la navigation pareil pour animation soulignage en couleur global\n- Bloc Cave bien voyant c'est top\n- Location : très bien, hiérarchie globale, curseur et récap/salle + matériel dispo formulaire de devis simple et rapide. Le filtre grisant sur les photos des salles selon nb de pax permet de se repérer facilement. Moins fan en revanche des contours noirs sur les récap des salles.\n- Article : Très joli, c'est propre simple mais travaillé avec sa fantaisie juste ce qu'il faut. Légère réserve sur le rose en transparence sur le surlignage et le bloc >En pratique \n- Footer + bloc Sortie 5 + Souscription news : RAS",
+     "da": "33",
+     "by": "Annabelle",
+     "at": "2026-10-19T12:41:47.237Z"
     }
    ],
-   "at": "2026-10-17T09:30:58.711Z"
+   "at": "2026-10-19T12:42:39.674Z"
+  },
+  "Cécile": {
+   "notes": [
+    {
+     "id": "mvayb4eu55y9e",
+     "t": "J'aime beaucoup la disposition de l'accueil  et les boutons rectangulaires + bandeau horaires des 4 pôles dès qu'on arrive, c'est sobre et bien clair à naviguer.",
+     "da": "15",
+     "by": "Cécile",
+     "at": "2026-10-16T12:35:50.166Z"
+    },
+    {
+     "id": "mvayd399f0zpg",
+     "t": "Too much, pas adaptée mais c'est marrant",
+     "da": "7",
+     "by": "Cécile",
+     "at": "2026-10-16T12:37:21.981Z"
+    },
+    {
+     "id": "mvayol34a71su",
+     "t": "Toujours point positif sur le bandeau horaires par contre la disposition vue semaine fait un peu trop document interne jsp si c'est clair mais un peu \"Outlook\", c'était dans le but de faire une vue d'ensemble de la semaine ? J'aime bien la disposition du hero mais ça fait un peu lourd visuellement beaucoup d'infos.",
+     "da": "16",
+     "by": "Cécile",
+     "at": "2026-10-16T12:46:18.304Z"
+    },
+    {
+     "id": "mvayunbd1lp8i",
+     "t": "Carrousel photos à bords arrondis très sympa ! Bonne mise en avant de la cave avec le color block qui captive directement l'oeil. Footer bien hiérarchisé. Système d'étiquettes de catégorie comme CIVB pour l'agenda et autres qui fonctionne bien.",
+     "da": "20",
+     "by": "Cécile",
+     "at": "2026-10-16T12:51:01.129Z"
+    },
+    {
+     "id": "mvayw0e9anz2x",
+     "t": "Par contre j'accroche pas trop avec les badges horaires ronds..",
+     "da": "20",
+     "by": "Cécile",
+     "at": "2026-10-16T12:52:04.737Z"
+    },
+    {
+     "id": "mvb1aw8m1jza6",
+     "t": "J'aime bien les articles et l'agenda c'est fluide. Niveau fonts et le bleu qui sont hors charte ça colle bien mais on risque de perdre l'ID de marque.  Les bords arrondis rendent le site plus amical mais l'arrondi est un peu trop intense presque enfantin. Par contre j'aime bien les étiquettes ouvert/fermé en live.",
+     "da": "27",
+     "by": "Cécile",
+     "at": "2026-10-16T13:59:38.422Z"
+    },
+    {
+     "id": "mvb1i2ekkshnz",
+     "t": "J'aime bien la page +18 à l'arrivée peut-être avec cercles colorés moins gros mais c'est joli en échelle typo et taille sur écran ordi. J'aime bien bandeau mention sanitaire l'abus... et le menu flottant en revanche trop de courbes de cercles et d'arrondis on s'y perd.",
+     "da": "28",
+     "by": "Cécile",
+     "at": "2026-10-16T14:05:13.004Z"
+    },
+    {
+     "id": "mvb1lumzzj4mo",
+     "t": "Espace \"vous serez combien\" avec les curseurs pour loc de salles et devis sans engagement. Pour les articles agenda c'est pratique d'avoir le bloc \"En pratique\" avec infos clés bien lisibles j'aime bcp.",
+     "da": "28",
+     "by": "Cécile",
+     "at": "2026-10-16T14:08:09.563Z"
+    },
+    {
+     "id": "mvb1za2pu6utm",
+     "t": "Pas convaincue des choix typographiques, le bloc \"vous êtes...\" est bien pensé mais est-ce qu'il serait pas + utile de mettre cette partie dans le menu principal et en sous-menu. J'aime bien le layout \"Highlight\" + agenda + actualités dans un bloc  sur la page quand on arrive. Les articles sont bien pensés avec redirections pour en consulter davantage. Idem les blocs Sortie 5 + newsletter sont hyper clair je trouve c'est top.  Moins fan de la partie location salles.",
+     "da": "29",
+     "by": "Cécile",
+     "at": "2026-10-16T14:18:36.097Z"
+    },
+    {
+     "id": "mvb263x4n26y4",
+     "t": "C'est intense... Le style est trop assumé et clash avec la charte\nOn voit bien qu'on n'est pas limités en créativité au moins. La location de salle est bien pensée sur la partie détails des espaces avec nb places selon configurations assises banquet cocktails etc + blocs matériel dispo.",
+     "da": "30",
+     "by": "Cécile",
+     "at": "2026-10-16T14:23:54.712Z"
+    },
+    {
+     "id": "mvb2faouh1z3l",
+     "t": "Bandeau +18 pas mal sauf  l'arche un peu trendy studio pilates à mon goût à part ça très joli. La carte producteurs c'est top (sans les arches) !! Les grilles photos bento se déclinent très bien globalement sur toutes les maquettes. Je trouve la partie loc de salles moins fluide que la DA 30. Les articles c'est vraiment beau et clair avec l'effet surlignage si décliné à la charte. Ça fait très éditorial et ça donne envie de lire ce qu'il y a d'écrit (et c'est rare).",
+     "da": "31",
+     "by": "Cécile",
+     "at": "2026-10-16T14:31:03.390Z"
+    }
+   ],
+   "at": "2026-10-19T12:17:43.064Z"
   }
  },
  "demandes": [],
- "supprimes": []
+ "supprimes": [
+  "mvf86v39ofmxi"
+ ]
 }

@@ -5,10 +5,17 @@ LOGO=open(os.path.join(SP,'logo_svg.html')).read()
 GI=json.load(open(os.path.join(SP,'gironde.json')))
 SH=open(os.path.join(SP,'shared.js')).read()
 BR=json.load(open(os.path.join(SP,'brush.json'))) if os.path.exists(os.path.join(SP,'brush.json')) else {}
+# Photos et visuels du client (Drive du 19 octobre 2026), en versions web : clés « c_… »
+CI=os.path.join(SP,'images_client.json')
+if os.path.exists(CI): IM.update(json.load(open(CI)))
+# Police d'accent de la charte (EDO SZ), embarquée en data URI : {{EDO_FONT_FACE}}
+EDO=os.path.join(SP,'edo_font_face.css')
+EDO_CSS=open(EDO).read() if os.path.exists(EDO) else ''
 def build(src,dst):
     s=open(os.path.join(SP,src),encoding='utf-8').read()
     s=s.replace('{{SHARED_JS}}','<script>'+SH+'</script>')
     s=s.replace('{{LOGO_SVG}}',LOGO)
+    s=s.replace('{{EDO_FONT_FACE}}',EDO_CSS)
     s=s.replace('{{GIRONDE_PATHS}}',GI['paths']).replace('{{GIRONDE_VB}}',GI['vb'])
     miss=set()
     def img(m):
