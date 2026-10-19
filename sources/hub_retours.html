@@ -103,7 +103,7 @@
     <div>
       <p class="label">Vos retours</p>
       <h2 id="rt-title">Dites-nous ce que vous gardez, fusionnez ou enlevez.</h2>
-      <p class="rt-how">Sur chaque piste, choisissez «&nbsp;J’aime&nbsp;», «&nbsp;À fusionner&nbsp;» ou «&nbsp;On enlève&nbsp;». Ouvrez sa fiche pour écrire un commentaire, et notez tout le reste dans le carnet, que toute l’équipe lit. On juge le design seulement&nbsp;: les textes des maquettes seront tous réécrits pour le référencement, et les photos remplacées par la nouvelle photothèque.</p>
+      <p class="rt-how">Sur chaque piste, choisissez «&nbsp;J’aime&nbsp;», «&nbsp;À fusionner&nbsp;» ou «&nbsp;On enlève&nbsp;». «&nbsp;À fusionner&nbsp;» vous demande avec quelles pistes et ce que vous gardez de chacune, puis l’inscrit au journal des décisions. Ouvrez sa fiche pour écrire un commentaire, et notez tout le reste dans le carnet, que toute l’équipe lit. On juge le design seulement&nbsp;: les textes des maquettes seront tous réécrits pour le référencement, et les photos remplacées par la nouvelle photothèque.</p>
       <p class="rt-status" id="rt-status" data-mode="local" aria-live="polite"><i aria-hidden="true"></i><span id="rt-status-t">Vos choix restent sur cet appareil. Pour les transmettre, copiez le récapitulatif et envoyez-le sur WhatsApp.</span></p>
       <div class="rt-row rt-copyrow">
         <button type="button" class="btn-text" id="rt-copy">Copier le récapitulatif de mes retours</button>
@@ -260,20 +260,20 @@
     const n = li.dataset.n;
     let box = li.querySelector(".avis");
     if (!box) return;
-    box.innerHTML = chipsHTML(n) + '<p class="av-sum"></p>';
+    box.innerHTML = chipsHTML(n) + '<p class="av-sum"></p><p class="fz-on" hidden></p>';
     box.querySelector(".av-sum").textContent = sumText(n);
   }
-  function paintCards() { document.querySelectorAll("#grid .card").forEach(paintCard); }
+  function paintCards() { document.querySelectorAll("#grid .card").forEach(paintCard); document.dispatchEvent(new Event("pbhub:painted")); }
 
   function askName() {
     const er = $("#who-err"); er.hidden = false;
     const w = $("#who"); if (w) w.scrollIntoView({ behavior: "smooth", block: "center" });
     saveMsg("Choisissez d’abord votre nom");
   }
-  function setVerdict(n, v) {
+  function setVerdict(n, v, force) {
     if (mode === "srv" && !auteur) { askName(); return; }
     const o = mine.notes[n] || { v: "", t: "" };
-    o.v = o.v === v ? "" : v;
+    o.v = force ? v : (o.v === v ? "" : v);
     if (!o.v && !o.t) delete mine.notes[n]; else mine.notes[n] = o;
     schedule(250);
     paintCards();
@@ -282,7 +282,10 @@
   }
   document.addEventListener("click", function (e) {
     const b = e.target.closest(".vb");
-    if (b) setVerdict(b.dataset.n, b.dataset.v);
+    if (!b) return;
+    // « À fusionner » ouvre la fenêtre « Fusionner avec… » (hub_demandes) : le choix est enregistré à l'envoi de la demande
+    if (b.dataset.v === "fusion" && b.getAttribute("aria-pressed") !== "true" && window.PBFZ) { window.PBFZ.open(b.dataset.n); return; }
+    setVerdict(b.dataset.n, b.dataset.v);
   });
 
   /* ---- Fiche ---- */
@@ -301,6 +304,7 @@
       const row = box.querySelector(".avis");
       if (row) row.innerHTML = chipsHTML(n);
     }
+    document.dispatchEvent(new Event("pbhub:painted"));
     const team = $("#dr-team");
     const list = [];
     others.forEach(function (d, id) { const o = d.notes && d.notes[n]; if (o && (o.v || (o.t && o.t.trim()))) list.push({ id: id, o: o }); });
@@ -559,7 +563,7 @@
   /* ---- Pont avec le journal des demandes ---- */
   window.PBHUB = {
     get auteur() { return auteur; }, get mode() { return mode; }, get state() { return lastState; },
-    get db() { return db; }, people: PEOPLE, api: api, setAuteur: setAuteur,
+    get db() { return db; }, people: PEOPLE, api: api, setAuteur: setAuteur, setVerdict: setVerdict,
     refresh: function () { if (mode === "srv") pollServer(); }
   };
 

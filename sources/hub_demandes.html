@@ -82,6 +82,55 @@
 #dr-dem .dm-when{flex-direction:row;gap:10px}
 @media (max-width:560px){.dm-item{grid-template-columns:minmax(0,1fr)}.dm-when{flex-direction:row;gap:10px}.dm-st{margin-left:0}}
 @media (prefers-reduced-motion: no-preference){.dm-item.new{animation:dm-in .5s var(--ease)}@keyframes dm-in{from{background:var(--st-doing-bg)}to{background:transparent}}}
+/* ---------- Fenêtre « Fusionner avec… » (ouverte par la puce « À fusionner ») ---------- */
+.fz-on{display:flex;align-items:flex-start;gap:6px;margin:0;font-size:13px;line-height:1.35;color:var(--mix,#9A6400);font-weight:600}
+.fz-on svg{flex:none;width:14px;height:14px;margin-top:1px}
+html:has(#fz[open]){overflow:hidden}
+#fz{width:min(900px,calc(100vw - 32px));max-width:none;max-height:min(880px,calc(100dvh - 32px));margin:auto;padding:0;border:0;border-radius:20px;background:var(--surface);color:var(--text);box-shadow:0 30px 80px rgba(11,20,40,.35);overflow:hidden}
+#fz::backdrop{background:var(--scrim,rgba(11,20,40,.55))}
+#fz[open]{display:flex;flex-direction:column}
+@media (prefers-reduced-motion: no-preference){#fz[open]{animation:fz-in .28s var(--ease,ease-out)}@keyframes fz-in{from{opacity:0;transform:translateY(14px) scale(.985)}}}
+.fz{display:flex;flex-direction:column;min-height:0;margin:0}
+.fz-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;padding:22px clamp(18px,3vw,30px) 14px;border-bottom:1px solid var(--rule)}
+.fz-top h2{margin:8px 0 0;font:650 clamp(22px,2.6vw,30px)/1.08 var(--display);letter-spacing:-.025em;text-wrap:balance}
+.fz-top h2 b{font-weight:800}
+.fz-x{flex:none;display:grid;place-items:center;width:40px;height:40px;border:0;border-radius:50%;background:var(--ground);color:var(--text);cursor:pointer}
+.fz-x svg{width:16px;height:16px}
+.fz-body{display:grid;gap:22px;padding:20px clamp(18px,3vw,30px);overflow-y:auto;overscroll-behavior:contain}
+.fz-body fieldset{margin:0;padding:0;border:0;min-width:0}
+.fz-step{display:flex;align-items:center;gap:10px;margin:0 0 12px;padding:0;font:650 15px/1.3 var(--body);color:var(--text)}
+.fz-step i{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--fill);color:var(--on-fill);font:700 12px/1 var(--body);font-style:normal}
+.fz-step small{font-weight:500;color:var(--muted)}
+.fz-das{display:grid;grid-template-columns:repeat(auto-fill,minmax(122px,1fr));gap:8px}
+.fz-da{position:relative;display:grid;gap:6px;padding:6px 6px 10px;border:0;border-radius:14px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);text-align:left;font:600 13px/1.25 var(--body);cursor:pointer}
+.fz-da:hover{box-shadow:inset 0 0 0 1px var(--muted)}
+.fz-da img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:9px;background:var(--rule)}
+.fz-da span{padding:0 4px}
+.fz-da b{font:800 12px/1 var(--display);opacity:.7;margin-right:4px}
+.fz-da[aria-pressed="true"]{background:var(--surface);box-shadow:inset 0 0 0 2px var(--fill)}
+.fz-da[aria-pressed="true"]::after{content:"";position:absolute;top:12px;right:12px;width:24px;height:24px;border-radius:50%;background:var(--fill) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M3.5 8.5 6.5 11.5 12.5 4.5' fill='none' stroke='white' stroke-width='2'/%3E%3C/svg%3E") center/14px no-repeat;box-shadow:0 0 0 2px var(--surface)}
+.fz-da:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.fz-parts{display:grid;gap:12px}
+.fz-part{display:grid;gap:10px;padding:14px;border-radius:14px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule)}
+.fz-part h4{margin:0;font:650 15px/1.2 var(--body)}
+.fz-part h4 b{font:800 13px/1 var(--display);opacity:.7;margin-right:6px}
+.fz-tags{display:flex;flex-wrap:wrap;gap:6px}
+.fz-tag{height:34px;padding:0 12px;border:0;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:600 13px/1 var(--body);cursor:pointer}
+.fz-tag:hover{box-shadow:inset 0 0 0 1px var(--muted)}
+.fz-tag[aria-pressed="true"]{background:var(--fill);color:var(--on-fill);box-shadow:none}
+.fz-part input{width:100%;height:40px;padding:0 12px;border:0;border-radius:10px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:400 15px/1 var(--body)}
+.fz-body textarea{display:block;width:100%;min-height:76px;margin:0;padding:12px 14px;border:0;border-radius:14px;background:var(--ground);box-shadow:inset 0 0 0 1px var(--rule);color:var(--text);font:400 16px/1.5 var(--body);resize:vertical}
+.fz-part input:focus-visible,.fz-body textarea:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.fz-empty{margin:0;font-size:14px;color:var(--muted)}
+.fz-foot{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:14px clamp(18px,3vw,30px) 18px;border-top:1px solid var(--rule);background:var(--surface)}
+.fz-foot .dm-sum{flex:1 1 280px;padding:0;background:none;box-shadow:none;font-size:14px;color:var(--muted)}
+.fz-foot .dm-sum b{color:var(--text)}
+.fz-btns{display:flex;gap:8px;margin-left:auto}
+@media (max-width:600px){
+  #fz{width:100vw;max-height:94dvh;margin:auto 0 0;border-radius:20px 20px 0 0}
+  .fz-das{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .fz-btns{width:100%}.fz-btns .btn{flex:1}
+}
 </style>
 
 <section class="dm" id="demandes" aria-labelledby="dm-title">
@@ -90,7 +139,7 @@
       <div>
         <p class="label">Journal des décisions</p>
         <h2 id="dm-title">Fusionner, garder, retravailler ou enlever&nbsp;: notez vos demandes.</h2>
-        <p class="dm-how">Chaque demande est numérotée, datée et signée. Triaina la passe «&nbsp;en cours&nbsp;» puis «&nbsp;faite&nbsp;», avec une réponse. Tout le monde voit le même journal.</p>
+        <p class="dm-how">Pour une fusion, le plus simple&nbsp;: cliquez «&nbsp;À fusionner&nbsp;» directement sur la piste, choisissez avec quoi et ce que vous gardez. Chaque demande est numérotée, datée et signée. Triaina la passe «&nbsp;en cours&nbsp;» puis «&nbsp;faite&nbsp;», avec une réponse. Tout le monde voit le même journal.</p>
       </div>
       <div class="dm-stats" id="dm-stats" aria-live="polite"></div>
     </div>
@@ -129,6 +178,41 @@
     </div>
   </div>
 </section>
+
+<dialog id="fz" aria-labelledby="fz-title">
+  <form class="fz" id="fz-form" novalidate>
+    <div class="fz-top">
+      <div><p class="label">Demande de fusion</p><h2 id="fz-title"></h2></div>
+      <button type="button" class="fz-x" id="fz-x" aria-label="Fermer"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M3 3l10 10M13 3 3 13" stroke="currentColor" stroke-width="1.8"/></svg></button>
+    </div>
+    <div class="fz-body">
+      <fieldset id="fz-whobox" hidden>
+        <legend class="fz-step"><i>·</i>Qui êtes-vous&nbsp;?</legend>
+        <div class="dm-opts" id="fz-who"></div>
+      </fieldset>
+      <fieldset>
+        <legend class="fz-step"><i>1</i>Avec quelle piste&nbsp;? <small>une ou plusieurs</small></legend>
+        <div class="fz-das" id="fz-das"></div>
+      </fieldset>
+      <fieldset>
+        <legend class="fz-step"><i>2</i>Que garde-t-on de chacune&nbsp;? <small>facultatif</small></legend>
+        <div class="fz-parts" id="fz-parts"></div>
+      </fieldset>
+      <div>
+        <label class="fz-step" for="fz-text"><i>3</i>Une précision&nbsp;? <small>facultatif</small></label>
+        <textarea id="fz-text" placeholder="Ex. : garder l’ambiance claire de la première, mais avec les photos en grand de l’autre."></textarea>
+      </div>
+    </div>
+    <div class="fz-foot">
+      <p class="dm-sum" id="fz-sum" aria-live="polite"></p>
+      <p class="dm-err" id="fz-err" hidden></p>
+      <div class="fz-btns">
+        <button type="button" class="btn-text" id="fz-cancel">Annuler</button>
+        <button type="submit" class="btn" id="fz-send">Ajouter au journal</button>
+      </div>
+    </div>
+  </form>
+</dialog>
 
 <script>
 (function () {
@@ -370,7 +454,7 @@
     $("#dm-store").textContent = mode() === "srv"
       ? (st.persistent ? "Journal partagé avec toute l’équipe et enregistré durablement." : "Journal partagé. Mémoire du serveur temporaire : chaque navigateur garde une copie pour le restaurer.")
       : mode() === "db" ? "Journal partagé avec les personnes invitées sur ce lien." : "Journal enregistré sur cet appareil seulement.";
-    paintCards(); paintDrawer();
+    paintCards(); paintDrawer(); paintFz();
     syncWho();
   }
 
@@ -410,6 +494,123 @@
     b.addEventListener("click", function () { preselect(openN); }); box.appendChild(b);
   }
   document.addEventListener("hub:drawer", function (e) { openN = String(e.detail); paintDrawer(); });
+
+
+  /* ---- « Fusionner avec… » : ouverte par la puce « À fusionner » d'une carte ou d'une fiche ---- */
+  const FZ_TAGS = ["La base, l’ensemble", "L’accueil (haut de page)", "Le menu", "Le bandeau horaires", "Les couleurs", "La typo", "Les boutons", "Les photos", "Le bloc Cave", "La page salles", "L’agenda, les actus", "L’article", "Le pied de page"];
+  const fzDlg = $("#fz");
+  let fzN = null, fzSel = [], fzGarde = {};
+  const thumb = function (n) { const li = document.querySelector('#grid .card[data-n="' + n + '"] .media img'); return li ? li.getAttribute("src") : ""; };
+  const lc = function (t) { return t.charAt(0).toLowerCase() + t.slice(1); };
+  function fzWho() {
+    const box = $("#fz-whobox"); box.hidden = !!auteur();
+    $("#fz-who").innerHTML = Object.keys(PEOPLE).map(function (p) { return opt("fz-who", p, p + " <small>" + PEOPLE[p].org + "</small>"); }).join("");
+    document.querySelectorAll('input[name="fz-who"]').forEach(function (r) {
+      r.addEventListener("change", function () { const h = H(); if (h) h.setAuteur(r.value); fzSum(); });
+    });
+  }
+  function fzDas() {
+    const box = $("#fz-das"); box.innerHTML = "";
+    ITEMS.forEach(function (it) {
+      const n = String(it.n); if (n === fzN) return;
+      const b = el("button", "fz-da"); b.type = "button"; b.dataset.n = n; b.setAttribute("aria-pressed", String(fzSel.indexOf(n) > -1));
+      const src = thumb(n);
+      if (src) { const im = el("img"); im.src = src; im.alt = ""; im.loading = "lazy"; b.appendChild(im); }
+      const t = el("span"); t.appendChild(el("b", null, pad(n))); t.appendChild(document.createTextNode(it.name)); b.appendChild(t);
+      b.addEventListener("click", function () {
+        const i = fzSel.indexOf(n);
+        if (i > -1) fzSel.splice(i, 1); else fzSel.push(n);
+        b.setAttribute("aria-pressed", String(i < 0));
+        fzParts(); fzSum();
+      });
+      box.appendChild(b);
+    });
+  }
+  function fzParts() {
+    const box = $("#fz-parts"); box.innerHTML = "";
+    if (!fzSel.length) { box.appendChild(el("p", "fz-empty", "Choisissez d’abord une piste ci-dessus.")); return; }
+    [fzN].concat(fzSel).forEach(function (n) {
+      const it = BY_N[n] || {}; const g = fzGarde[n] || (fzGarde[n] = { tags: [], autre: "" });
+      const part = el("div", "fz-part");
+      const h = el("h4"); h.appendChild(el("b", null, pad(n))); h.appendChild(document.createTextNode("De la " + pad(n) + " " + (it.name || "") + ", on garde…")); part.appendChild(h);
+      const tags = el("div", "fz-tags"); tags.setAttribute("role", "group"); tags.setAttribute("aria-label", "Ce qu’on garde de la " + pad(n));
+      FZ_TAGS.forEach(function (tg) {
+        const b = el("button", "fz-tag", tg); b.type = "button"; b.setAttribute("aria-pressed", String(g.tags.indexOf(tg) > -1));
+        b.addEventListener("click", function () {
+          const i = g.tags.indexOf(tg); if (i > -1) g.tags.splice(i, 1); else g.tags.push(tg);
+          b.setAttribute("aria-pressed", String(i < 0)); fzSum();
+        });
+        tags.appendChild(b);
+      });
+      part.appendChild(tags);
+      const inp = el("input"); inp.type = "text"; inp.value = g.autre; inp.placeholder = "Autre chose ? Ex. : le carrousel de photos";
+      inp.setAttribute("aria-label", "Autre élément gardé de la " + pad(n));
+      inp.addEventListener("input", function () { g.autre = inp.value; fzSum(); });
+      part.appendChild(inp);
+      box.appendChild(part);
+    });
+  }
+  function fzLignes() {
+    return [fzN].concat(fzSel).map(function (n) {
+      const g = fzGarde[n] || { tags: [], autre: "" };
+      const quoi = g.tags.map(function (t, i) { return lc(t); }).concat(g.autre.trim() ? [g.autre.trim()] : []);
+      return quoi.length ? "De la " + pad(n) + " " + ((BY_N[n] || {}).name || "") + " : " + liste(quoi) + "." : "";
+    }).filter(Boolean);
+  }
+  function fzSum() {
+    const sum = $("#fz-sum"); sum.innerHTML = "";
+    const who = el("b", null, auteur() || "Vous"); sum.appendChild(who);
+    if (!fzSel.length) { sum.appendChild(document.createTextNode(" : choisissez la ou les pistes à fusionner avec la " + pad(fzN) + ".")); return; }
+    sum.appendChild(document.createTextNode(" demande de fusionner " + liste([fzN].concat(fzSel).map(function (n) { return "la " + pad(n); })) + "."));
+    const g = fzLignes().length; if (g) sum.appendChild(document.createTextNode(" " + g + (g > 1 ? " pistes précisées." : " piste précisée.")));
+  }
+  function fzErr(m) { const e = $("#fz-err"); e.hidden = !m; e.textContent = m || ""; }
+  function fzOpen(n) {
+    fzN = String(n); fzSel = []; fzGarde = {}; fzErr("");
+    const it = BY_N[fzN] || {};
+    const t = $("#fz-title"); t.innerHTML = ""; t.appendChild(document.createTextNode("Fusionner la ")); t.appendChild(el("b", null, pad(fzN) + " " + (it.name || ""))); t.appendChild(document.createTextNode(" avec…"));
+    $("#fz-text").value = "";
+    fzWho(); fzDas(); fzParts(); fzSum();
+    fzDlg.showModal();
+    const first = fzDlg.querySelector(auteur() ? ".fz-da" : 'input[name="fz-who"]'); if (first) first.focus({ preventScroll: true });
+    const bd = fzDlg.querySelector(".fz-body"); if (bd) bd.scrollTop = 0;
+  }
+  window.PBFZ = { open: fzOpen };
+  $("#fz-x").addEventListener("click", function () { fzDlg.close(); });
+  $("#fz-cancel").addEventListener("click", function () { fzDlg.close(); });
+  fzDlg.addEventListener("click", function (e) { if (e.target === fzDlg) fzDlg.close(); });
+  $("#fz-form").addEventListener("submit", async function (e) {
+    e.preventDefault();
+    if (!auteur()) { fzErr("Choisissez votre nom pour signer la demande."); const r = $('input[name="fz-who"]'); if (r) r.focus(); return; }
+    if (!fzSel.length) { fzErr("Choisissez au moins une piste avec laquelle fusionner."); const b = fzDlg.querySelector(".fz-da"); if (b) b.focus(); return; }
+    fzErr("");
+    const prec = $("#fz-text").value.trim();
+    const t = fzLignes().concat(prec ? [(fzLignes().length ? "\n" : "") + prec] : []).join("\n");
+    const btn = $("#fz-send"); btn.disabled = true;
+    try {
+      await create({ by: auteur(), type: "fusion", das: [fzN].concat(fzSel), t: t });
+      const h = H(); if (h && h.setVerdict) h.setVerdict(fzN, "fusion", true);
+      fzDlg.close(); filtre = "toutes"; render();
+    } catch (err) { fzErr(err && err.msg ? err.msg : "La demande n’a pas pu être enregistrée. Réessayez dans un instant."); }
+    btn.disabled = false;
+  });
+  const FZ_ICON = '<svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M2 4h4l4 8h4M2 12h4l1.2-2.4M10 4h4M12 2l2 2-2 2M12 10l2 2-2 2" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>';
+  function paintFz() {
+    document.querySelectorAll(".avis").forEach(function (box) {
+      const li = box.closest(".card"); const n = li ? li.dataset.n : openN; if (!n) return;
+      let p = box.querySelector(".fz-on");
+      if (!p) { p = el("p", "fz-on"); p.hidden = true; box.appendChild(p); }
+      const list = concerne(n).filter(function (d) { return d.type === "fusion" && d.statut !== "ecartee"; });
+      if (!list.length) { p.hidden = true; p.innerHTML = ""; return; }
+      p.hidden = false; p.innerHTML = FZ_ICON;
+      const s = el("span", null, list.map(function (d) {
+        const autres = (d.das || []).filter(function (x) { return x !== String(n); }).map(function (x) { return "la " + pad(x); });
+        return "Fusion avec " + liste(autres) + " (N° " + String(d.num || 0).padStart(3, "0") + ", " + d.by + (d.statut === "faite" ? ", faite" : "") + ")";
+      }).join(" · "));
+      p.appendChild(s);
+    });
+  }
+  document.addEventListener("pbhub:painted", paintFz);
 
   /* ---- Données ---- */
   try { const raw = localStorage.getItem(LS); const p = raw && JSON.parse(raw); if (Array.isArray(p)) demandes = p; } catch (e) { /* stockage indisponible */ }
