@@ -1435,7 +1435,9 @@ button{cursor:pointer}
   try { const raw = localStorage.getItem(NB_LS); const p = raw && JSON.parse(raw); if (Array.isArray(p)) myNotes = p; } catch (e) { /* stockage indisponible */ }
   const otherNotes = new Map();
   let nbWriting = false, nbAgain = false;
-  const nameOf = function (n) { const it = ITEMS.find(function (x) { return String(x.n) === String(n); }); return it ? it.name : ""; };
+  // Pistes retirées du hub : leurs notes restent dans le carnet, avec leur nom
+  const ARCHIVEES = { 7: "Cartes postales", 15: "Assemblage", 16: "Institution", 20: "Pinceau" };
+  const nameOf = function (n) { const it = ITEMS.find(function (x) { return String(x.n) === String(n); }); return it ? it.name : ARCHIVEES[Number(n)] ? ARCHIVEES[Number(n)] + " (retirée)" : ""; };
   function fillDaSelect() {
     const sel = $("#nb-da");
     ITEMS.forEach(function (it) {
