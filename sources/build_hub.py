@@ -16,6 +16,8 @@ SERIES_NOUVELLES = {
     'annabelle': {'label': 'D’après vos retours', 'date': '17 oct.'},
     'archi': {'label': 'Trois architectures', 'date': '17 oct.'},
     'drive': {'label': 'Avec vos contenus', 'date': '19 oct.'},
+    'fusions': {'label': 'Vos fusions', 'date': '20 oct.'},
+    'retours20': {'label': 'Trois nouvelles pistes', 'date': '20 oct.'},
 }
 NOMBRES = {2: 'Deux', 3: 'Trois', 4: 'Quatre', 5: 'Cinq', 6: 'Six', 7: 'Sept', 8: 'Huit', 9: 'Neuf', 10: 'Dix', 11: 'Onze', 12: 'Douze', 13: 'Treize', 14: 'Quatorze', 15: 'Quinze', 16: 'Seize', 17: 'Dix-sept', 18: 'Dix-huit', 19: 'Dix-neuf', 20: 'Vingt'}
 
@@ -92,6 +94,8 @@ def build(local):
     n_ann = sum(1 for i in nouvelles if i['serie'] == 'annabelle')
     n_arc = sum(1 for i in nouvelles if i['serie'] == 'archi')
     n_drv = sum(1 for i in nouvelles if i['serie'] == 'drive')
+    n_fus = sum(1 for i in nouvelles if i['serie'] == 'fusions')
+    n_syn = sum(1 for i in nouvelles if i['serie'] == 'retours20')
     morceaux = ['les quatre pistes présentées le 23&nbsp;septembre'] if RETENUES else []
     if n_oct:
         morceaux.append('%s pistes nées des retours de Cécile du 15&nbsp;octobre' % NOMBRES.get(n_oct, str(n_oct)).lower())
@@ -101,6 +105,10 @@ def build(local):
         morceaux.append('%s pistes qui proposent chacune une autre façon d’organiser le site' % NOMBRES.get(n_arc, str(n_arc)).lower())
     if n_drv:
         morceaux.append('%s pistes construites avec votre charte officielle, vos logos et vos photos' % NOMBRES.get(n_drv, str(n_drv)).lower())
+    if n_fus:
+        morceaux.append('une fusion demandée dans le journal' if n_fus == 1 else '%s fusions demandées dans le journal' % NOMBRES.get(n_fus, str(n_fus)).lower())
+    if n_syn:
+        morceaux.append('%s nouvelles pistes qui reprennent l’ensemble de vos retours du 20&nbsp;octobre' % NOMBRES.get(n_syn, str(n_syn)).lower())
     intro = (', '.join(morceaux[:-1]) + ' et ' + morceaux[-1] if len(morceaux) > 1 else morceaux[0]) + '. '
     intro = intro[0].upper() + intro[1:]
     if nouvelles:

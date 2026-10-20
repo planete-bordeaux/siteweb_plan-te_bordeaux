@@ -75,14 +75,48 @@
     "30": {
      "v": "enleve",
      "t": ""
+    }
+   },
+   "general": "",
+   "at": "2026-10-19T17:51:51.951Z"
+  },
+  "Lucas": {
+   "notes": {
+    "7": {
+     "v": "enleve",
+     "t": ""
     },
-    "31": {
+    "15": {
+     "v": "aime",
+     "t": ""
+    },
+    "16": {
      "v": "fusion",
+     "t": "Le hero"
+    },
+    "20": {
+     "v": "fusion",
+     "t": ""
+    },
+    "27": {
+     "v": "fusion",
+     "t": ""
+    },
+    "28": {
+     "v": "fusion",
+     "t": ""
+    },
+    "29": {
+     "v": "fusion",
+     "t": ""
+    },
+    "30": {
+     "v": "enleve",
      "t": ""
     }
    },
    "general": "",
-   "at": "2026-10-19T12:17:42.835Z"
+   "at": "2026-10-19T17:52:00.436Z"
   }
  },
  "carnet": {
@@ -171,9 +205,30 @@
      "da": "33",
      "by": "Annabelle",
      "at": "2026-10-19T12:41:47.237Z"
+    },
+    {
+     "id": "mvgcgrbd3wtb5",
+     "t": "- Bannière horaire comme sur la DA33 trop imposant + garder le vert/rouge pour indiquer ouverture en live\n- L'animation pinceau pourquoi pas mais si on part là dessus partir sur moins large\n- Les graisses de typo sont bcp mieux sur cette version ça ressemble à notre charte\n- Location : un peu trop rose à mon goût..  le reste c'est ok\n- Agenda : très bien simple efficace mais à la charte",
+     "da": "34",
+     "by": "Annabelle",
+     "at": "2026-10-20T07:10:58.633Z"
+    },
+    {
+     "id": "mvgct6j4rmyvq",
+     "t": "J'aime beaucoup la DA dans son ensemble !\n- La \"carte\" avec les domaines c'est top\n- Petite réserve sur le \"Quatre portes, une adresse\" je sais pas si c'est vraiment utile de le mettre à ce niveau \n- Toujours un peu trop de rose pour moi (on peut essayer de le mettre + transparent si jamais) mais le reste ok \n- Article : RAS très joli si on garde type scale de la DA34\n- Menus vous êtes... très clair !",
+     "da": "35",
+     "by": "Annabelle",
+     "at": "2026-10-20T07:20:38.224Z"
+    },
+    {
+     "id": "mvgecl54sonqd",
+     "t": "- Horaires même remarque trop imposant et détaillé \n- Galerie bento + titre fonctionne bien à la charte \n- Crédit photo : sans fond blanc pour qu'il soit moins visible \n- Agenda je rejoins Cécile il est peut-être sobre mais donne moins envie \n- Les couleurs / AOP avec les bouteilles dans le bloc cave \n- J'aime moins le pinceau beige ça contraste peu avec le noir \n- Le bloc portrait + quote du Président très bien. \"Au service des vignerons\" voir si il a sa place à ce niveau ou plutôt dans sous-menu Service du Syndicat mais c'est top\n- Bloc sortie 5 : je préfère les versions carte + aplat couleur\n- Location : préférence pour DA35 c'est un peu trop strict \n- Article : bloc pratique trop noir qui alourdi, je mettrais pas la bouteille sur la bannière et je garderais les boutons links sur 'Pratique'. Je préfère le surlignage jaune moins répétitif et moins lourd que le rose \n- \"ceux qui font nos vins\" c'est top !!",
+     "da": "39",
+     "by": "Annabelle",
+     "at": "2026-10-20T08:03:43.240Z"
     }
    ],
-   "at": "2026-10-19T12:42:39.674Z"
+   "at": "2026-10-20T08:03:43.327Z"
   },
   "Cécile": {
    "notes": [
@@ -260,13 +315,168 @@
      "da": "7",
      "by": "Cécile",
      "at": "2026-10-19T13:00:38.636Z"
+    },
+    {
+     "id": "mvfrwybuz77np",
+     "t": "- J'aime la présentation de plusieurs photos, coins arrondis, avec de la couleur, de la lumière. Et la façon de présenter les titres sur fond blanc/couleur.\n- J'aime bien la partie salles à réserver, sur fond beige, avec présentation des tailles des salles et le lien clair vers \"demander un devis\"\n- Les tonalités sont sympa, peut-être trop pales. les pointes de rouges sont utiles. il manque des pointes de jaunes ou roses pour dynamiser un peu\n- Il manque le nom \"Planète Bordeaux\" dans le menu, on ne sait pas sur quel site on est.\n- Supprimer le bouton \"demander un devis\" du menu. ce bouton doit être associé à la page \"les salles\", pas dans le menu Planete Bordeaux.\n- j'aime bien la page article",
+     "da": "27",
+     "by": "Cécile",
+     "at": "2026-10-19T21:35:42.282Z"
+    },
+    {
+     "id": "mvfs2zkezm3xg",
+     "t": "- Je n'aime pas la présentation des horaires, partie \"je passe quand\" et dans les différentes page.\n- Je n'aime pas non plus la présentation en pastille\n- J'aime bien par contre le contenu de la partie \"demande de devis, location de salle\". J'ajouterai des photos miniatures des salles lors du choix",
+     "da": "28",
+     "by": "Cécile",
+     "at": "2026-10-19T21:40:23.822Z"
+    },
+    {
+     "id": "mvfsnfoqmo0eq",
+     "t": "- j'aime beaucoup le bandeau sous le sommaire, avec la date et les horaires du jour pour les 4 activités. Si on a ça, pas besoin de rappeler les horaires sur chaque photo ou contenu du site\n- J'aime la présentation des photos, coins arrondis et différentes tailles de photos. Très beau\n- Il manque le nom Planete Bordeaux dans le menu : on ne sait pas où on est\n- Il manque également une page d'introduction, pour comprendre que les 4 activités sont sous le même site Planète Bordeaux. Elle existe sous l'article \"4 maisons, une seule adresse\", mais qui arrive après l'information de la cave. ça devrait arriver avant, être la page d'accueil, qui redirige vers les 4 activités \"1 maison, 4 activités\"\n- Je ne suis pas fan de la police d'écriture des titres, mais j'aime les rajouts de texte avec les petites flèches et style \"écriture  la main\"\n-  Les couleurs des blocs activités sont trop pastel. Le site manque de peps\n- l'idée du bouton espace adhérent est intéressant, mais j'y verrai plutôt un bouton \"On vous guide\", qui donne accès à une orientation selon \"particulier, professionnel, producteur\". \n- La présentation des photos pour les locations de salle est sympa. L'idée d'un curseur est dynamique, mais n'a pas d'intérêt ici pour choisir le nombre de personnes\n- J'aime bien la présentation des articles",
+     "da": "29",
+     "by": "Cécile",
+     "at": "2026-10-19T21:56:17.834Z"
+    },
+    {
+     "id": "mvfstty0g1hwy",
+     "t": "-  J'aime le fait d'avoir de la couleur, des parties écrit sur fond de couleur qui s'alternent avec des parties sur fond blanc.\n- l'écriture des titre sur fond coloré est agréable, mais trop arrondie.\n- Les titres sont trop grands\n- Je n'aime pas la présentation des articles",
+     "da": "32",
+     "by": "Cécile",
+     "at": "2026-10-19T22:01:16.248Z"
+    },
+    {
+     "id": "mvfsycj14psup",
+     "t": "- Je n'aime pas la police des titres. \n- le style de bandeau avec les photos à sélectionner (dans une journée à Beychac) est bien. Ne pas garder pour décrire une journée, mais peut-être utiliser pour autre chose\n- Moins emballée par cette DA",
+     "da": "33",
+     "by": "Cécile",
+     "at": "2026-10-19T22:04:46.957Z"
+    },
+    {
+     "id": "mvftbjn9te9tm",
+     "t": "- J'aime bien  le fond coloré, dans le titre, derrière le mot bordeaux, qui s'anime\n- j'aime bien le bandeau de photos, qu'on peut faire glisser de droite à gauche, avec des photos à l'alignement décalé, les angles arrondis et la petite étiquette de légende sur la photo. c'est chouette\n- Partie \"une seule activité, un seul toit\" : le fond coloré 4 couleurs derrière \"un seul toit\" est moche. A retirer. Le fond de couleur derrière les légendes sur les photos ne sont pas beaux. Et on ne distingue pas les 4 activités. Je n'aime pas trop le rendu de cette partie\n- Mettre la cave sur un bandeau fond rouge est sympa, ça ressort.\n- la partie de présentation des salles est très belle, avec le quinconces de photos + le formulaire de demande de devis intégré\n-  La page Louer une salle à Beychac ne m'attire pas : trop de contenus, trop de boutons.",
+     "da": "34",
+     "by": "Cécile",
+     "at": "2026-10-19T22:15:02.709Z"
+    },
+    {
+     "id": "mvftrkmuazrdk",
+     "t": "- l'idée de la page \"vous êtes\" dans le menu, est intéressant, mais avec beaucoup trop de contenu qui s'affiche. A mettre sous forme de bouton rouge rouge, à la place de demander un devis. En arriver sur une page dédiée.\n- Faire des pages plus petites, bien séparées, pour comprendre de quelle activité on parle\n- J'aime la présentation des photos\n- Pas trop d'avis sur le côté esthétique de cette DA : ni pour ni contre. Trop \"regulier\", \"sombre\" peut-être",
+     "da": "35",
+     "by": "Cécile",
+     "at": "2026-10-19T22:27:30.486Z"
+    },
+    {
+     "id": "mvfu1ytwrwrqo",
+     "t": "- J'aime bien le rendu visuel du message réglementaire, mais je préfère quand c'est sous forme de vignette qui s'affiche, pas de page entière.\n-  J'aime la présence de des bouteilles \"graphiques\" de temps en temps, inclinées dans différents sens, et le mot couleur en police Edo.\n- j'aime bien la présentation des vins par couleur \"Une couleur par famille\" mais le nom des AOC n'est pas assez lisible (peut-être faut-il juste rajouter des puces)\n-  J'aime bien la présentation d'un article, sauf le noir derrière le bloc \"en pratique\"",
+     "da": "39",
+     "by": "Cécile",
+     "at": "2026-10-19T22:35:35.444Z"
+    },
+    {
+     "id": "mvfuirfcniqxf",
+     "t": "- J'aime la façon d'écrire le titre (taille, typo, couleur), et la disposition des photos sur la page d'ouverture.\n- Je n'aime pas le sommaire trop sobre, sur la droite\n-  J'aime beaucoup la partie \"Couleur de vin\", permettant d'associer les AOP à leur couleur respective\n- j'aime bien le bandeau footer sur fond beige\n- Je n'aime pas trop la présentation pour nous trouver. Je préfère quand il y a une carte\n- Je n'aime pas trop la présentation des salles",
+     "da": "39",
+     "by": "Cécile",
+     "at": "2026-10-19T22:48:39.000Z"
     }
    ],
-   "at": "2026-10-19T13:00:38.745Z"
+   "at": "2026-10-19T22:48:39.176Z"
   }
  },
- "demandes": [],
+ "demandes": [
+  {
+   "id": "dmvfrhrpn3gnv",
+   "num": 1,
+   "at": "2026-10-19T21:23:54.040Z",
+   "maj": "2026-10-19T21:23:54.040Z",
+   "by": "Cécile",
+   "type": "enlever",
+   "das": [
+    "31"
+   ],
+   "t": "L'aspect \"arche\" sur les photos ne me plait pas. Style pas assez chaleureux, trop cérémonial.",
+   "statut": "a-traiter",
+   "reponse": "",
+   "log": [
+    {
+     "at": "2026-10-19T21:23:54.040Z",
+     "by": "Cécile",
+     "action": "créée"
+    }
+   ]
+  },
+  {
+   "id": "dmvfsk9x5xr1y",
+   "num": 2,
+   "at": "2026-10-19T21:53:50.570Z",
+   "maj": "2026-10-19T21:53:50.570Z",
+   "by": "Cécile",
+   "type": "enlever",
+   "das": [
+    "30"
+   ],
+   "t": "Le couleur bleue et l'aspect cartes postales ne nous correspond pas",
+   "statut": "a-traiter",
+   "reponse": "",
+   "log": [
+    {
+     "at": "2026-10-19T21:53:50.570Z",
+     "by": "Cécile",
+     "action": "créée"
+    }
+   ]
+  },
+  {
+   "id": "dmvfuqh2yrau1",
+   "num": 3,
+   "at": "2026-10-19T22:54:39.026Z",
+   "maj": "2026-10-19T22:54:39.026Z",
+   "by": "Cécile",
+   "type": "autre",
+   "das": [
+    "27",
+    "29",
+    "35",
+    "39",
+    "40"
+   ],
+   "t": "Garder :\n-\tle message réglementaire dans le style de la D39 mais pas en pleine page, sous forme de vignette comme la D29\n-\tle bandeau fin avec les horaires en dynamique comme sur la D29\n-\tla présentation des photos en angles arrondis, en décalés, différentes tailles, plus ou moins glissant de droite à gauche (du D29, D27 et D35)\n-\tla présence de bouteilles ‘graphique », par-ci par-là, en incliné, comme en D39\n-\tLa présence de quelques mots en police Edo comme en D39\n-\tUne partie qui détaille les AOP par couleur, comme dans la D40 ou D39\nAjouter :\n-\tL’identité Planète Bordeaux dans le menu pour savoir sur quel site on est\n-\tUn page d’accueil claire sur « 1 lieu, 4 activités », qui présente les 4 activités et permet d’y aller\n-\tUn bouton rouge « Qui êtes vous ? » ou « vous êtes… » qui renvoie à une page : particuliers, professionnels, producteurs\n\nSupprimer :\n-\tL’onglet « demander un devis » dans le menu\n-\tL’onglet « espace adhérent » dans le menu",
+   "statut": "a-traiter",
+   "reponse": "",
+   "log": [
+    {
+     "at": "2026-10-19T22:54:39.026Z",
+     "by": "Cécile",
+     "action": "créée"
+    }
+   ]
+  },
+  {
+   "id": "dmvgcipndwoy6",
+   "num": 4,
+   "at": "2026-10-20T07:12:29.870Z",
+   "maj": "2026-10-20T07:12:29.870Z",
+   "by": "Annabelle",
+   "type": "fusion",
+   "das": [
+    "34",
+    "35"
+   ],
+   "t": "Tester en prenant les paramètres des typographies graisse/taille de la DA34 mais les surlignages bien propres de la DA35",
+   "statut": "a-traiter",
+   "reponse": "",
+   "log": [
+    {
+     "at": "2026-10-20T07:12:29.870Z",
+     "by": "Annabelle",
+     "action": "créée"
+    }
+   ]
+  }
+ ],
  "supprimes": [
-  "mvf86v39ofmxi"
+  "mvf86v39ofmxi",
+  "mvfsix2knuejw",
+  "dmvgci8235on8"
  ]
 }

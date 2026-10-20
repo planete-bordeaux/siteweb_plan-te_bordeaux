@@ -419,7 +419,7 @@
   const otherNotes = new Map();
   let nbWriting = false, nbAgain = false;
   // Pistes retirées du hub : leurs notes restent dans le carnet, avec leur nom
-  const ARCHIVEES = { 7: "Cartes postales", 15: "Assemblage", 16: "Institution", 20: "Pinceau" };
+  const ARCHIVEES = { 7: "Cartes postales", 15: "Assemblage", 16: "Institution", 20: "Pinceau", 30: "Bons baisers", 31: "De la vigne au verre" };
   const nameOf = function (n) { const it = ITEMS.find(function (x) { return String(x.n) === String(n); }); return it ? it.name : ARCHIVEES[Number(n)] ? ARCHIVEES[Number(n)] + " (retirée)" : ""; };
   function fillDaSelect() {
     const sel = $("#nb-da");
