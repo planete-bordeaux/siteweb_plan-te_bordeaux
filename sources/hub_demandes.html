@@ -222,7 +222,8 @@ html:has(#fz[open]){overflow:hidden}
   const ITEMS = D.items.slice().sort(function (a, b) { return a.n - b.n; });
   const BY_N = {}; ITEMS.forEach(function (it) { BY_N[String(it.n)] = it; });
   const pad = function (n) { return String(n).padStart(2, "0"); };
-  const PEOPLE = { "Cécile": { org: "Planète Bordeaux", c: "#C2382B" }, "Annabelle": { org: "Planète Bordeaux", c: "#9A5B12" }, "Lucas": { org: "Triaina", c: "#10263F" }, "Swann": { org: "Triaina", c: "#3F6B2A" } };
+  // Prénoms et couleurs fournis par le module de retours (4 noms d'office + prénoms ajoutés)
+  const personne = function (n) { const h = window.PBHUB; return h && h.person ? h.person(n) : { org: "", c: "#56607A" }; };
   const TEAM = ["Lucas", "Swann"];
   const TYPES = [
     { id: "fusion", lab: "Fusionner", hint: "deux pistes ou plus", c: "#2563EB" },
@@ -243,14 +244,12 @@ html:has(#fz[open]){overflow:hidden}
   function opt(name, value, html, type) {
     return '<label class="dm-opt"><input type="' + (type || "radio") + '" name="' + name + '" value="' + value + '"><span>' + html + "</span></label>";
   }
-  $("#dm-who").innerHTML = Object.keys(PEOPLE).map(function (p) { return opt("dm-who", p, p + " <small>" + PEOPLE[p].org + "</small>"); }).join("");
+  if (H() && H().renderWho) H().renderWho($("#dm-who"), "dm-who", "dm-opt");
   $("#dm-type").innerHTML = TYPES.map(function (t) { return opt("dm-type", t.id, '<i style="--tc:' + t.c + '"></i>' + t.lab); }).join("");
   $("#dm-das").innerHTML = ITEMS.map(function (it) { return opt("dm-da", String(it.n), "<b>" + pad(it.n) + "</b>" + it.name, "checkbox"); }).join("");
   function syncWho() { document.querySelectorAll('input[name="dm-who"]').forEach(function (r) { r.checked = r.value === auteur(); }); }
-  document.querySelectorAll('input[name="dm-who"]').forEach(function (r) {
-    r.addEventListener("change", function () { const h = H(); if (h) h.setAuteur(r.value); render(); });
-  });
-  document.addEventListener("pbhub:auteur", function () { syncWho(); render(); });
+
+  document.addEventListener("pbhub:auteur", function () { syncWho(); render(); if (fzDlg && fzDlg.open) fzSum(); });
 
   const nomDa = function (n) { const it = BY_N[String(n)]; return "la " + pad(n) + (it ? " " + it.name : ""); };
   const liste = function (arr) { return arr.length <= 1 ? arr.join("") : arr.slice(0, -1).join(", ") + " et " + arr[arr.length - 1]; };
@@ -289,7 +288,7 @@ html:has(#fz[open]){overflow:hidden}
   $("#dm-form").addEventListener("submit", async function (e) {
     e.preventDefault();
     const f = formState();
-    if (!f.by) { error("Choisissez votre nom pour signer la demande."); $('input[name="dm-who"]').focus(); return; }
+    if (!f.by) { error("Choisissez votre nom, ou ajoutez votre prénom, pour signer la demande."); $('input[name="dm-who"]').focus(); return; }
     if (!f.type) { error("Choisissez ce que vous souhaitez : fusionner, garder, retravailler, enlever ou autre."); $('input[name="dm-type"]').focus(); return; }
     if (f.type === "fusion" && f.das.length < 2) { error("Une fusion demande au moins deux pistes."); return; }
     if (f.type !== "autre" && !f.das.length) { error("Choisissez au moins une piste."); return; }
@@ -365,10 +364,10 @@ html:has(#fz[open]){overflow:hidden}
     when.appendChild(el("span", null, f[0])); when.appendChild(el("span", null, f[1]));
     const body = el("div", "dm-body");
     const line = el("div", "dm-line");
-    const who = el("span", "dm-who"); const av = el("i", null, (d.by || "?").charAt(0)); av.style.setProperty("--av", (PEOPLE[d.by] || {}).c || "#56607A");
+    const who = el("span", "dm-who"); const av = el("i", null, (d.by || "?").charAt(0)); av.style.setProperty("--av", personne(d.by).c || "#56607A");
     who.appendChild(av); who.appendChild(document.createTextNode(d.by || "Une personne"));
     line.appendChild(who);
-    if (PEOPLE[d.by]) line.appendChild(el("span", "dm-org", PEOPLE[d.by].org));
+    if (d.by && personne(d.by).org) line.appendChild(el("span", "dm-org", personne(d.by).org));
     const st = el("span", "dm-st", STATUTS[d.statut] || "À traiter"); st.dataset.s = d.statut || "a-traiter"; line.appendChild(st);
     body.appendChild(line);
     const ph = el("p", "dm-phrase");
@@ -504,10 +503,7 @@ html:has(#fz[open]){overflow:hidden}
   const lc = function (t) { return t.charAt(0).toLowerCase() + t.slice(1); };
   function fzWho() {
     const box = $("#fz-whobox"); box.hidden = !!auteur();
-    $("#fz-who").innerHTML = Object.keys(PEOPLE).map(function (p) { return opt("fz-who", p, p + " <small>" + PEOPLE[p].org + "</small>"); }).join("");
-    document.querySelectorAll('input[name="fz-who"]').forEach(function (r) {
-      r.addEventListener("change", function () { const h = H(); if (h) h.setAuteur(r.value); fzSum(); });
-    });
+    if (H() && H().renderWho) H().renderWho($("#fz-who"), "fz-who", "dm-opt");
   }
   function fzDas() {
     const box = $("#fz-das"); box.innerHTML = "";
@@ -581,7 +577,7 @@ html:has(#fz[open]){overflow:hidden}
   fzDlg.addEventListener("click", function (e) { if (e.target === fzDlg) fzDlg.close(); });
   $("#fz-form").addEventListener("submit", async function (e) {
     e.preventDefault();
-    if (!auteur()) { fzErr("Choisissez votre nom pour signer la demande."); const r = $('input[name="fz-who"]'); if (r) r.focus(); return; }
+    if (!auteur()) { fzErr("Choisissez votre nom, ou ajoutez votre prénom, pour signer la demande."); const r = $('input[name="fz-who"]'); if (r) r.focus(); return; }
     if (!fzSel.length) { fzErr("Choisissez au moins une piste avec laquelle fusionner."); const b = fzDlg.querySelector(".fz-da"); if (b) b.focus(); return; }
     fzErr("");
     const prec = $("#fz-text").value.trim();

@@ -1,7 +1,8 @@
 // Serveur des maquettes Planète Bordeaux (Railway).
 // - Sert le dossier maquettes/ (le hub à la racine du site).
 // - Enregistre les avis et le carnet de notes de l'équipe dans un fichier JSON.
-// - Pas de mot de passe : chacun choisit son nom dans le hub (Cécile, Annabelle, Lucas, Swann).
+// - Pas de mot de passe : chacun choisit son nom dans le hub (Cécile, Annabelle, Lucas, Swann)
+//   ou écrit son prénom : toute personne à qui l'on partage le lien peut donner son avis.
 // Aucune dépendance : Node 18 ou plus.
 //
 // Variables d'environnement :
@@ -17,7 +18,8 @@ const zlib = require('zlib');
 const ROOT = path.join(__dirname, 'maquettes');
 const DATA_DIR = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, 'data');
 const DATA_FILE = path.join(DATA_DIR, 'retours.json');
-const PEOPLE = ['Cécile', 'Annabelle', 'Lucas', 'Swann'];
+const PEOPLE = ['Cécile', 'Annabelle', 'Lucas', 'Swann']; // proposés d'office ; d'autres prénoms sont acceptés
+const MAX_PEOPLE = 300;
 const TEAM = ['Lucas', 'Swann']; // Triaina : peut changer le statut des demandes et y répondre
 const TYPES_DEMANDE = ['fusion', 'garder', 'retravailler', 'enlever', 'autre'];
 const STATUTS = ['a-traiter', 'en-cours', 'faite', 'ecartee'];
@@ -65,6 +67,25 @@ function save() {
 }
 
 const str = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
+// Prénoms : les 4 noms d'office, plus tous ceux déjà utilisés dans les données
+function connus() {
+  const set = new Set(PEOPLE);
+  Object.keys(data.retours || {}).forEach((n) => set.add(n));
+  Object.keys(data.carnet || {}).forEach((n) => set.add(n));
+  (data.demandes || []).forEach((d) => d.by && set.add(d.by));
+  return Array.from(set);
+}
+// Un prénom valide (lettres, espaces, tirets, apostrophes ; 2 à 30 caractères), ramené à l'orthographe
+// déjà connue (« lucas » devient « Lucas »). Renvoie '' si le nom est refusé.
+function nom(v) {
+  if (typeof v !== 'string') return '';
+  const n = v.normalize('NFC').replace(/\s+/g, ' ').trim();
+  if (n.length < 2 || n.length > 30 || !/^\p{L}[\p{L}\p{M} '’.-]*$/u.test(n)) return '';
+  const tous = connus();
+  const deja = tous.find((x) => x.toLocaleLowerCase('fr') === n.toLocaleLowerCase('fr'));
+  if (deja) return deja;
+  return tous.length < MAX_PEOPLE ? n.charAt(0).toLocaleUpperCase('fr') + n.slice(1) : '';
+}
 function cleanVerdicts(notes) {
   const out = {};
   if (!notes || typeof notes !== 'object') return out;
@@ -73,7 +94,9 @@ function cleanVerdicts(notes) {
     const o = notes[k] || {};
     const v = ['aime', 'fusion', 'enleve'].includes(o.v) ? o.v : '';
     const t = str(o.t, 4000);
-    if (v || t) out[k] = { v, t };
+    const r = parseInt(o.r, 10);
+    const note = r >= 1 && r <= 5 ? r : 0; // note de 1 à 5
+    if (v || t || note) out[k] = note ? { v, t, r: note } : { v, t };
   }
   return out;
 }
@@ -83,26 +106,30 @@ function cleanDemande(x) {
   if (!x || typeof x !== 'object') return null;
   const d = {
     id: str(x.id, 40), num: Math.max(0, Math.min(99999, parseInt(x.num, 10) || 0)), at: str(x.at, 40), maj: str(x.maj, 40) || str(x.at, 40),
-    by: PEOPLE.includes(x.by) ? x.by : '', type: TYPES_DEMANDE.includes(x.type) ? x.type : 'autre', das: cleanDas(x.das),
+    by: nom(x.by), type: TYPES_DEMANDE.includes(x.type) ? x.type : 'autre', das: cleanDas(x.das),
     t: str(x.t, 4000), statut: STATUTS.includes(x.statut) ? x.statut : 'a-traiter', reponse: str(x.reponse, 4000), log: cleanLog(x.log)
   };
   return d.id && d.by && d.at ? d : null;
 }
 const nextNum = () => data.demandes.reduce((m, d) => Math.max(m, d.num || 0), 0) + 1;
-const etat = () => ({ ok: true, persistent: PERSISTENT, people: PEOPLE, team: TEAM, retours: data.retours, carnet: data.carnet, demandes: data.demandes, supprimes: data.supprimes });
+const etat = () => ({ ok: true, persistent: PERSISTENT, people: connus(), team: TEAM, retours: data.retours, carnet: data.carnet, demandes: data.demandes, supprimes: data.supprimes });
 
 // Fusion des copies gardées par les navigateurs : rien de ce que le serveur connaît n'est écrasé,
 // ce qu'il a perdu revient (notes par identifiant, demandes par identifiant et date de mise à jour).
 function fusionner(copie) {
   let change = false;
   const r = copie && copie.retours, c = copie && copie.carnet, dm = copie && copie.demandes;
-  if (r && typeof r === 'object') for (const who of Object.keys(r)) {
-    if (!PEOPLE.includes(who) || data.retours[who]) continue;
+  if (r && typeof r === 'object') for (const raw of Object.keys(r)) {
+    const who = nom(raw);
+    if (!who || data.retours[who]) continue;
+    r[who] = r[who] || r[raw];
     const notes = cleanVerdicts(r[who] && r[who].notes);
     if (Object.keys(notes).length) { data.retours[who] = { notes, general: str(r[who].general, 4000), at: str(r[who].at, 40) || new Date().toISOString() }; change = true; }
   }
-  if (c && typeof c === 'object') for (const who of Object.keys(c)) {
-    if (!PEOPLE.includes(who)) continue;
+  if (c && typeof c === 'object') for (const raw of Object.keys(c)) {
+    const who = nom(raw);
+    if (!who) continue;
+    c[who] = c[who] || c[raw];
     const mine = (data.carnet[who] && data.carnet[who].notes) || [];
     const ids = new Set(mine.map((x) => x.id));
     const extra = cleanNotes(c[who] && c[who].notes).filter((x) => !ids.has(x.id) && !data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
@@ -189,8 +216,8 @@ async function handleApi(req, res, urlPath) {
   // Journal des demandes
   if (m[1] === 'demandes') {
     if (req.method === 'POST' && !m[2]) {
-      const by = body.by, type = body.type, das = cleanDas(body.das), t = str(body.t, 4000).trim();
-      if (!PEOPLE.includes(by)) return json(res, 400, { error: 'nom inconnu' });
+      const by = nom(body.by), type = body.type, das = cleanDas(body.das), t = str(body.t, 4000).trim();
+      if (!by) return json(res, 400, { error: 'prénom invalide' });
       if (!TYPES_DEMANDE.includes(type)) return json(res, 400, { error: 'type inconnu' });
       if (type === 'fusion' && das.length < 2) return json(res, 400, { error: 'une fusion demande au moins deux pistes' });
       if (type !== 'autre' && !das.length) return json(res, 400, { error: 'choisissez au moins une piste' });
@@ -204,8 +231,8 @@ async function handleApi(req, res, urlPath) {
     if (req.method === 'PATCH' && m[2]) {
       const d = data.demandes.find((x) => x.id === decodeURIComponent(m[2]));
       if (!d) return json(res, 404, { error: 'demande introuvable' });
-      const by = body.by;
-      if (!PEOPLE.includes(by)) return json(res, 400, { error: 'nom inconnu' });
+      const by = nom(body.by);
+      if (!by) return json(res, 400, { error: 'prénom invalide' });
       const equipe = TEAM.includes(by), auteur = by === d.by;
       if (body.supprimer) {
         if (!(auteur && d.statut === 'a-traiter') && !equipe) return json(res, 403, { error: 'suppression réservée à l’auteur (tant que la demande n’est pas traitée) ou à Triaina' });
@@ -229,8 +256,9 @@ async function handleApi(req, res, urlPath) {
   }
 
   if (req.method !== 'PUT' || !m[2]) return json(res, 405, { error: 'méthode non prise en charge' });
-  const who = decodeURIComponent(m[2]);
-  if (!PEOPLE.includes(who)) return json(res, 400, { error: 'nom inconnu' });
+  let who;
+  try { who = nom(decodeURIComponent(m[2])); } catch (e) { who = ''; }
+  if (!who) return json(res, 400, { error: 'prénom invalide' });
   if (m[1] === 'retours') data.retours[who] = { notes: cleanVerdicts(body.notes), general: str(body.general, 4000), at };
   else {
     const avant = ((data.carnet[who] && data.carnet[who].notes) || []).map((x) => x.id);
@@ -240,7 +268,7 @@ async function handleApi(req, res, urlPath) {
     data.carnet[who] = { notes, at };
   }
   await save();
-  return json(res, 200, { ok: true, at });
+  return json(res, 200, { ok: true, at, who });
 }
 
 http.createServer((req, res) => {

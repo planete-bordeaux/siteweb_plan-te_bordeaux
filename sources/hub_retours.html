@@ -1,6 +1,6 @@
 <style>
 /* ---------- Retours client (verdicts : sémantiques, distincts de l'accent) ---------- */
-:root{--ok:#1F7A4D;--ok-bg:#E3F1E8;--mix:#9A6400;--mix-bg:#F8ECD3;--no:#B3261E;--no-bg:#F8E1DE}
+:root{--ok:#1F7A4D;--ok-bg:#E3F1E8;--mix:#9A6400;--mix-bg:#F8ECD3;--no:#B3261E;--no-bg:#F8E1DE;--star:#E3A008}
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--ok:#7FD3A6;--ok-bg:rgba(127,211,166,.14);--mix:#F2C46B;--mix-bg:rgba(242,196,107,.14);--no:#FF9C93;--no-bg:rgba(255,156,147,.14)}}
 :root[data-theme="dark"]{--ok:#7FD3A6;--ok-bg:rgba(127,211,166,.14);--mix:#F2C46B;--mix-bg:rgba(242,196,107,.14);--no:#FF9C93;--no-bg:rgba(255,156,147,.14)}
 .card{grid-row:span 7}
@@ -21,13 +21,41 @@
 .who legend{padding:0;margin-bottom:8px;font-size:15px;font-weight:600}
 .who-row{display:flex;flex-wrap:wrap;gap:8px}
 .who label{position:relative;cursor:pointer}
-.who input{position:absolute;opacity:0;width:1px;height:1px}
-.who span{display:inline-flex;align-items:baseline;gap:6px;height:38px;padding:0 14px;align-items:center;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);font:700 14px/1 var(--display)}
-.who small{font:500 12px/1 var(--body);color:var(--muted)}
-.who label:hover span{box-shadow:inset 0 0 0 1px var(--muted)}
-.who input:checked + span{background:var(--fill);color:var(--on-fill);box-shadow:none}
-.who input:checked + span small{color:inherit;opacity:.75}
-.who input:focus-visible + span{outline:2px solid var(--red);outline-offset:3px}
+.who label input{position:absolute;opacity:0;width:1px;height:1px}
+.who label > span{display:inline-flex;align-items:baseline;gap:6px;height:38px;padding:0 14px;align-items:center;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--rule);font:700 14px/1 var(--display)}
+.who label small{font:500 12px/1 var(--body);color:var(--muted)}
+.who label:hover > span{box-shadow:inset 0 0 0 1px var(--muted)}
+.who label input:checked + span{background:var(--fill);color:var(--on-fill);box-shadow:none}
+.who label input:checked + span small{color:inherit;opacity:.75}
+.who label input:focus-visible + span{outline:2px solid var(--red);outline-offset:3px}
+/* Autre prénom : toute personne à qui l'on partage le lien peut signer */
+.who-other{display:inline-flex;flex-wrap:wrap;align-items:center;gap:8px}
+.who-add{height:38px;padding:0 14px;border:1px dashed var(--muted);border-radius:999px;background:none;color:var(--text);font:650 14px/1 var(--body);cursor:pointer}
+.who-add:hover{border-color:var(--text)}
+.who-new{display:inline-flex;gap:6px}
+.who-new[hidden]{display:none}
+.who-new input{width:min(200px,52vw);height:38px;padding:0 14px;border:0;border-radius:999px;background:var(--surface);box-shadow:inset 0 0 0 1px var(--muted);color:var(--text);font:600 15px/1 var(--body)}
+.who-new input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.who-ok{height:38px;padding:0 14px;border:0;border-radius:999px;background:var(--fill);color:var(--on-fill);font:700 14px/1 var(--body);cursor:pointer}
+.who-msg{flex-basis:100%;font-size:13px;color:var(--no)}
+.who-msg:empty{display:none}
+/* Note de 1 à 5 */
+.av-stars{display:flex;flex-wrap:wrap;align-items:center;gap:2px}
+.av-stars-l{margin-right:8px;font-size:13px;font-weight:600;color:var(--muted)}
+.av-stars .st{display:grid;place-items:center;width:34px;height:34px;padding:0;border:0;border-radius:8px;background:none;color:var(--rule);cursor:pointer}
+.av-stars .st svg{width:24px;height:24px;fill:currentColor;stroke:var(--muted);stroke-width:1.2;stroke-linejoin:round;transition:transform .15s var(--ease,ease)}
+.av-stars .st[data-on]{color:var(--star)}
+.av-stars .st[data-on] svg{stroke:var(--star)}
+.av-stars:hover .st{color:var(--rule)}
+.av-stars:hover .st:hover,.av-stars:hover .st:has(~ .st:hover){color:var(--star)}
+.av-stars .st:hover svg{transform:scale(1.12)}
+.av-stars .st:focus-visible{outline:2px solid var(--red);outline-offset:1px}
+.av-stars-v{margin-left:8px;font:700 14px/1 var(--display);font-variant-numeric:tabular-nums}
+.av-moy{display:inline-flex;align-items:center;gap:4px;font-weight:600;color:var(--text)}
+.av-moy::before{content:"★";color:var(--star)}
+.pill.r::before{display:none}
+.pill.r{--vbg:var(--ground)}
+@media (prefers-reduced-motion: reduce){.av-stars .st svg{transition:none}}
 .nb-av{grid-row:span 2;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--av,#6B5F5B);color:#fff;font:800 13px/1 var(--display)}
 .nb-org{font-size:12px;color:var(--muted)}
 .nb-row{display:flex;flex-wrap:wrap;gap:10px}
@@ -103,7 +131,7 @@
     <div>
       <p class="label">Vos retours</p>
       <h2 id="rt-title">Dites-nous ce que vous gardez, fusionnez ou enlevez.</h2>
-      <p class="rt-how">Sur chaque piste, choisissez «&nbsp;J’aime&nbsp;», «&nbsp;À fusionner&nbsp;» ou «&nbsp;On enlève&nbsp;». «&nbsp;À fusionner&nbsp;» vous demande avec quelles pistes et ce que vous gardez de chacune, puis l’inscrit au journal des décisions. Ouvrez sa fiche pour écrire un commentaire, et notez tout le reste dans le carnet, que toute l’équipe lit. On juge le design seulement&nbsp;: les textes des maquettes seront tous réécrits pour le référencement, et les photos remplacées par la nouvelle photothèque.</p>
+      <p class="rt-how">Sur chaque piste, choisissez «&nbsp;J’aime&nbsp;», «&nbsp;À fusionner&nbsp;» ou «&nbsp;On enlève&nbsp;». «&nbsp;À fusionner&nbsp;» vous demande avec quelles pistes et ce que vous gardez de chacune, puis l’inscrit au journal des décisions. Donnez aussi une note de 1 à 5 étoiles à chaque piste. Ouvrez sa fiche pour écrire un commentaire, et notez tout le reste dans le carnet, que toute l’équipe lit. On juge le design seulement&nbsp;: les textes des maquettes seront tous réécrits pour le référencement, et les photos remplacées par la nouvelle photothèque.</p>
       <p class="rt-status" id="rt-status" data-mode="local" aria-live="polite"><i aria-hidden="true"></i><span id="rt-status-t">Vos choix restent sur cet appareil. Pour les transmettre, copiez le récapitulatif et envoyez-le sur WhatsApp.</span></p>
       <div class="rt-row rt-copyrow">
         <button type="button" class="btn-text" id="rt-copy">Copier le récapitulatif de mes retours</button>
@@ -115,13 +143,8 @@
       <h3 class="label" id="nb-title">Carnet de notes partagé</h3>
       <fieldset class="who" id="who">
         <legend>Qui êtes-vous&nbsp;?</legend>
-        <div class="who-row">
-          <label><input type="radio" name="who" value="Cécile"><span>Cécile <small>Planète Bordeaux</small></span></label>
-          <label><input type="radio" name="who" value="Annabelle"><span>Annabelle <small>Planète Bordeaux</small></span></label>
-          <label><input type="radio" name="who" value="Lucas"><span>Lucas <small>Triaina</small></span></label>
-          <label><input type="radio" name="who" value="Swann"><span>Swann <small>Triaina</small></span></label>
-        </div>
-        <p class="nb-err" id="who-err" hidden>Choisissez votre nom pour signer vos notes.</p>
+        <div class="who-row" id="who-row"></div>
+        <p class="nb-err" id="who-err" hidden>Choisissez votre nom, ou ajoutez votre prénom, pour signer vos notes.</p>
       </fieldset>
       <form class="nb-form" id="nb-form" novalidate>
         <label class="sr" for="nb-text">Votre note</label>
@@ -159,6 +182,7 @@
   try { const raw = localStorage.getItem(LS); const p = raw && JSON.parse(raw); if (p && p.notes) mine = { notes: p.notes, general: p.general || "" }; } catch (e) { /* stockage indisponible */ }
   const others = new Map();
   let mode = "local", db = null, user = null, uid = null, openN = null;
+  let lastState = null;
   /* « srv » : serveur Railway (avis et carnet partagés, signés par le nom choisi) ; « db » : base claude.ai */
   const shared = function () { return mode === "db" || mode === "srv"; };
   const API = "api/";
@@ -229,27 +253,35 @@
     return arr;
   }
   function tally(n) {
-    const t = { aime: 0, fusion: 0, enleve: 0, c: 0 };
+    const t = { aime: 0, fusion: 0, enleve: 0, c: 0, rs: 0, rn: 0 };
     allDocs().forEach(function (x) {
       const o = x.d.notes && x.d.notes[n];
       if (!o) return;
       if (t[o.v] !== undefined) t[o.v]++;
+      if (o.r >= 1 && o.r <= 5) { t.rs += Number(o.r); t.rn++; }
       if (o.t && o.t.trim()) t.c++;
     });
     return t;
   }
 
   /* ---- Puces ---- */
+  const STAR = '<svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M10 1.9l2.5 5.1 5.6.8-4 3.9.9 5.6L10 14.6l-5 2.7.9-5.6-4-3.9 5.6-.8z"/></svg>';
   function chipsHTML(n) {
     const cur = (mine.notes[n] && mine.notes[n].v) || "";
+    const r = (mine.notes[n] && mine.notes[n].r) || 0;
+    let stars = '<div class="av-stars" role="group" aria-label="Votre note sur 5 pour la DA ' + pad(n) + '"><span class="av-stars-l">Votre note</span>';
+    for (let i = 1; i <= 5; i++) stars += '<button type="button" class="st" data-n="' + n + '" data-r="' + i + '" aria-pressed="' + (r === i) + '" aria-label="' + i + (i > 1 ? " étoiles" : " étoile") + ' sur 5"' + (i <= r ? " data-on" : "") + ">" + STAR + "</button>";
+    stars += '<span class="av-stars-v">' + (r ? r + "/5" : "") + "</span></div>";
     return '<div class="av-row" role="group" aria-label="Votre avis sur la DA ' + pad(n) + '">' + V.map(function (v) {
       return '<button type="button" class="vb" data-n="' + n + '" data-v="' + v.id + '" aria-pressed="' + (cur === v.id) + '">' + v.lab + "</button>";
-    }).join("") + "</div>";
+    }).join("") + "</div>" + stars;
   }
+  const moyFr = function (t) { return t.rn ? (Math.round(t.rs / t.rn * 10) / 10).toLocaleString("fr-FR") : ""; };
   function sumText(n) {
     if (!shared() || !others.size) return "";
     const t = tally(n);
     const parts = [];
+    if (t.rn) parts.push("★ " + moyFr(t) + "/5 (" + t.rn + (t.rn > 1 ? " notes" : " note") + ")");
     if (t.aime) parts.push(t.aime + " j’aime");
     if (t.fusion) parts.push(t.fusion + " à fusionner");
     if (t.enleve) parts.push(t.enleve + " on enlève");
@@ -274,7 +306,7 @@
     if (mode === "srv" && !auteur) { askName(); return; }
     const o = mine.notes[n] || { v: "", t: "" };
     o.v = force ? v : (o.v === v ? "" : v);
-    if (!o.v && !o.t) delete mine.notes[n]; else mine.notes[n] = o;
+    if (!o.v && !o.t && !o.r) delete mine.notes[n]; else mine.notes[n] = o;
     schedule(250);
     paintCards();
     if (openN === n) paintDrawer(n);
@@ -286,6 +318,21 @@
     // « À fusionner » ouvre la fenêtre « Fusionner avec… » (hub_demandes) : le choix est enregistré à l'envoi de la demande
     if (b.dataset.v === "fusion" && b.getAttribute("aria-pressed") !== "true" && window.PBFZ) { window.PBFZ.open(b.dataset.n); return; }
     setVerdict(b.dataset.n, b.dataset.v);
+  });
+  function setRating(n, r) {
+    if (mode === "srv" && !auteur) { askName(); return; }
+    const o = mine.notes[n] || { v: "", t: "" };
+    r = Number(r);
+    if (o.r === r) delete o.r; else o.r = r;
+    if (!o.v && !o.t && !o.r) delete mine.notes[n]; else mine.notes[n] = o;
+    schedule(250);
+    paintCards();
+    if (openN === n) paintDrawer(n);
+    paintTeam();
+  }
+  document.addEventListener("click", function (e) {
+    const b = e.target.closest(".av-stars .st");
+    if (b) setRating(b.dataset.n, b.dataset.r);
   });
 
   /* ---- Fiche ---- */
@@ -307,7 +354,7 @@
     document.dispatchEvent(new Event("pbhub:painted"));
     const team = $("#dr-team");
     const list = [];
-    others.forEach(function (d, id) { const o = d.notes && d.notes[n]; if (o && (o.v || (o.t && o.t.trim()))) list.push({ id: id, o: o }); });
+    others.forEach(function (d, id) { const o = d.notes && d.notes[n]; if (o && (o.v || o.r || (o.t && o.t.trim()))) list.push({ id: id, o: o }); });
     const nbNotes = allNotes(n);
     if (nbNotes.length) {
       const wrapNb = document.createElement("div"); wrapNb.className = "av-team";
@@ -332,6 +379,7 @@
       const nm = document.createElement("span"); nm.textContent = (others.get(x.id) || {}).by || p.name || "Une personne";
       who.appendChild(nm);
       if (x.o.v) { const pill = document.createElement("span"); pill.className = "pill"; pill.dataset.v = x.o.v; pill.textContent = VL[x.o.v] || ""; who.appendChild(pill); }
+      if (x.o.r) { const pr = document.createElement("span"); pr.className = "pill r"; pr.textContent = "★ " + x.o.r + "/5"; who.appendChild(pr); }
       const txt = document.createElement("p"); txt.className = "av-txt"; txt.textContent = (x.o.t || "").trim();
       li.appendChild(img); li.appendChild(who); if (txt.textContent) li.appendChild(txt);
       ul.appendChild(li);
@@ -344,7 +392,7 @@
     if (e.target.id === "dr-note" && openN) {
       const o = mine.notes[openN] || { v: "", t: "" };
       o.t = e.target.value;
-      if (!o.v && !o.t) delete mine.notes[openN]; else mine.notes[openN] = o;
+      if (!o.v && !o.t && !o.r) delete mine.notes[openN]; else mine.notes[openN] = o;
       schedule(900);
       paintCards(); paintTeam();
     }
@@ -355,15 +403,19 @@
     const wrap = $("#rt-team");
     if (!shared() || !others.size) { wrap.hidden = true; return; }
     wrap.hidden = false;
-    const rows = ITEMS.map(function (it) {
-      const t = tally(String(it.n));
+    const rows = ITEMS.map(function (it) { return { it: it, t: tally(String(it.n)) }; }).sort(function (a, b) {
+      const ma = a.t.rn ? a.t.rs / a.t.rn : -1, mb = b.t.rn ? b.t.rs / b.t.rn : -1;
+      return mb - ma || a.it.n - b.it.n;
+    }).map(function (x) {
+      const it = x.it, t = x.t;
       return "<tr><td><span class=\"nm\">DA " + pad(it.n) + " · " + it.name + "</span></td>" +
+        '<td class="c">' + (t.rn ? '<span class="av-moy">' + moyFr(t) + "</span> <small>(" + t.rn + ")</small>" : "–") + "</td>" +
         '<td class="c">' + (t.aime ? '<span class="pill" data-v="aime">' + t.aime + "</span>" : "–") + "</td>" +
         '<td class="c">' + (t.fusion ? '<span class="pill" data-v="fusion">' + t.fusion + "</span>" : "–") + "</td>" +
         '<td class="c">' + (t.enleve ? '<span class="pill" data-v="enleve">' + t.enleve + "</span>" : "–") + "</td>" +
         '<td class="c">' + (t.c || "–") + "</td></tr>";
     }).join("");
-    $("#rt-table").innerHTML = "<thead><tr><th>Piste</th><th>J’aime</th><th>À fusionner</th><th>On enlève</th><th>Commentaires</th></tr></thead><tbody>" + rows + "</tbody>";
+    $("#rt-table").innerHTML = "<thead><tr><th>Piste</th><th>Note /5</th><th>J’aime</th><th>À fusionner</th><th>On enlève</th><th>Commentaires</th></tr></thead><tbody>" + rows + "</tbody>";
   }
 
   /* ---- Récapitulatif à copier ---- */
@@ -371,8 +423,8 @@
     const lines = ["Retours Planète Bordeaux · directions artistiques" + (auteur ? " · " + auteur : ""), ""];
     ITEMS.forEach(function (it) {
       const o = mine.notes[String(it.n)];
-      if (!o || (!o.v && !(o.t && o.t.trim()))) return;
-      lines.push("DA " + pad(it.n) + " " + it.name + " : " + (o.v ? VL[o.v] : "sans avis") + (o.t && o.t.trim() ? " · " + o.t.trim() : ""));
+      if (!o || (!o.v && !o.r && !(o.t && o.t.trim()))) return;
+      lines.push("DA " + pad(it.n) + " " + it.name + " : " + (o.v ? VL[o.v] : "sans avis") + (o.r ? " · " + o.r + "/5" : "") + (o.t && o.t.trim() ? " · " + o.t.trim() : ""));
     });
     if (lines.length === 2) lines.push("Aucun avis donné pour l’instant.");
     if (myNotes.length) {
@@ -390,26 +442,100 @@
     } catch (e) { fallback(); }
   });
 
-  /* ---- Auteur choisi (Lucas, Cécile, Annabelle, Swann) ---- */
+  /* ---- Auteur : les 4 noms d'office, ou n'importe quel prénom (lien partagé à d'autres personnes) ---- */
   const PEOPLE = { "Cécile": { org: "Planète Bordeaux", c: "#C2382B" }, "Annabelle": { org: "Planète Bordeaux", c: "#9A5B12" }, "Lucas": { org: "Triaina", c: "#10263F" }, "Swann": { org: "Triaina", c: "#3F6B2A" } };
-  const WHO_LS = "pb-auteur";
+  const INVITE_C = ["#6D4C9F", "#2F6F73", "#8C5A2B", "#4F5D95", "#A33B5A", "#3C7A3C", "#7A5C1E", "#5B6B7A"];
+  const WHO_LS = "pb-auteur", NOMS_LS = "pb-noms";
+  function personOf(name) {
+    if (PEOPLE[name]) return PEOPLE[name];
+    let h = 0; for (let i = 0; i < String(name).length; i++) h = (h * 31 + String(name).charCodeAt(i)) >>> 0;
+    return { org: "Invité", c: INVITE_C[h % INVITE_C.length] };
+  }
+  let nomsAjoutes = [];
+  try { const raw = JSON.parse(localStorage.getItem(NOMS_LS) || "[]"); if (Array.isArray(raw)) nomsAjoutes = raw.filter(function (x) { return typeof x === "string"; }); } catch (e) { nomsAjoutes = []; }
+  // Tous les prénoms connus : les 4 d'office, puis ceux du serveur et de cet appareil, par ordre alphabétique
+  function peopleList() {
+    const set = new Set();
+    const st = lastState || {};
+    (st.people || []).forEach(function (n) { set.add(n); });
+    Object.keys(st.retours || {}).forEach(function (n) { set.add(n); });
+    Object.keys(st.carnet || {}).forEach(function (n) { set.add(n); });
+    (st.demandes || []).forEach(function (d) { if (d.by) set.add(d.by); });
+    nomsAjoutes.forEach(function (n) { set.add(n); });
+    if (auteur) set.add(auteur);
+    Object.keys(PEOPLE).forEach(function (n) { set.delete(n); });
+    return Object.keys(PEOPLE).concat(Array.from(set).sort(function (a, b) { return a.localeCompare(b, "fr"); }));
+  }
+  // Même règle que le serveur : lettres, espaces, tirets, apostrophes, 2 à 30 caractères ; orthographe déjà connue reprise
+  function nomValide(v) {
+    const n = String(v || "").normalize("NFC").replace(/\s+/g, " ").trim();
+    if (n.length < 2 || n.length > 30 || !/^\p{L}[\p{L}\p{M} '’.-]*$/u.test(n)) return "";
+    const deja = peopleList().find(function (x) { return x.toLocaleLowerCase("fr") === n.toLocaleLowerCase("fr"); });
+    return deja || n.charAt(0).toLocaleUpperCase("fr") + n.slice(1);
+  }
   let auteur = "";
   try { auteur = localStorage.getItem(WHO_LS) || ""; } catch (e) { auteur = ""; }
-  if (!PEOPLE[auteur]) auteur = "";
+  auteur = /^\p{L}[\p{L}\p{M} '’.-]{1,29}$/u.test(auteur) ? auteur : "";
   function setAuteur(name) {
-    if (!PEOPLE[name] || name === auteur) return;
-    auteur = name;
+    const n = nomValide(name);
+    if (!n) return false;
+    if (n === auteur) return true;
+    auteur = n;
     try { localStorage.setItem(WHO_LS, auteur); } catch (e) { /* sans effet */ }
-    document.querySelectorAll('input[name="who"]').forEach(function (r) { r.checked = r.value === auteur; });
+    if (!PEOPLE[n] && nomsAjoutes.indexOf(n) < 0) {
+      nomsAjoutes.push(n);
+      try { localStorage.setItem(NOMS_LS, JSON.stringify(nomsAjoutes.slice(-30))); } catch (e) { /* sans effet */ }
+    }
+    refreshWho();
     $("#who-err").hidden = true;
     if (mode === "srv") applyServerState(lastState);
     else if (mode === "db") schedule(300);
     document.dispatchEvent(new CustomEvent("pbhub:auteur", { detail: auteur }));
+    return true;
   }
-  document.querySelectorAll('#who input[name="who"]').forEach(function (r) {
-    r.checked = r.value === auteur;
-    r.addEventListener("change", function () { setAuteur(r.value); });
-  });
+  /* Choix du nom, réutilisé par le carnet, le journal et la fenêtre de fusion :
+     une puce par prénom connu, puis « + Autre prénom » qui ouvre un champ. */
+  const pickers = [];
+  function renderWho(box, group, cls) {
+    if (!box) return;
+    if (!pickers.some(function (p) { return p.box === box; })) pickers.push({ box: box, group: group, cls: cls || "" });
+    if (box.contains(document.activeElement) && document.activeElement.tagName === "INPUT" && document.activeElement.type === "text") return;
+    box.innerHTML = "";
+    peopleList().forEach(function (n) {
+      const p = personOf(n);
+      const lab = document.createElement("label"); if (cls) lab.className = cls;
+      const inp = document.createElement("input"); inp.type = "radio"; inp.name = group; inp.value = n; inp.checked = n === auteur;
+      inp.addEventListener("change", function () { setAuteur(n); });
+      const sp = document.createElement("span"); sp.appendChild(document.createTextNode(n + " "));
+      const sm = document.createElement("small"); sm.textContent = p.org; sp.appendChild(sm);
+      lab.appendChild(inp); lab.appendChild(sp); box.appendChild(lab);
+    });
+    const other = document.createElement("div"); other.className = "who-other";
+    const add = document.createElement("button"); add.type = "button"; add.className = "who-add"; add.textContent = "+ Autre prénom";
+    const wrap = document.createElement("span"); wrap.className = "who-new"; wrap.hidden = true;
+    const field = document.createElement("input"); field.type = "text"; field.maxLength = 30; field.autocomplete = "given-name"; field.placeholder = "Votre prénom"; field.setAttribute("aria-label", "Votre prénom");
+    const ok = document.createElement("button"); ok.type = "button"; ok.className = "who-ok"; ok.textContent = "C’est moi";
+    const msg = document.createElement("span"); msg.className = "who-msg"; msg.setAttribute("role", "status");
+    wrap.appendChild(field); wrap.appendChild(ok);
+    other.appendChild(add); other.appendChild(wrap); other.appendChild(msg);
+    box.appendChild(other);
+    add.addEventListener("click", function () { add.hidden = true; wrap.hidden = false; field.focus(); });
+    function valider() {
+      if (setAuteur(field.value)) { msg.textContent = ""; field.blur(); refreshWho(); }
+      else msg.textContent = "Écrivez un prénom de 2 à 30 lettres (tirets, apostrophes et espaces acceptés).";
+    }
+    ok.addEventListener("click", valider);
+    field.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); valider(); } if (e.key === "Escape") { wrap.hidden = true; add.hidden = false; add.focus(); } });
+  }
+  let derniereListe = "";
+  function refreshWho(force) {
+    const liste = peopleList().join("|") + "#" + auteur;
+    if (!force && liste === derniereListe) return;
+    derniereListe = liste;
+    pickers.forEach(function (p) { renderWho(p.box, p.group, p.cls); });
+    document.dispatchEvent(new CustomEvent("pbhub:people", { detail: peopleList() }));
+  }
+  renderWho($("#who-row"), "who", "");
   document.addEventListener("pbhub:setauteur", function (e) { setAuteur(e.detail); });
 
   /* ---- Carnet de notes partagé ---- */
@@ -419,7 +545,7 @@
   const otherNotes = new Map();
   let nbWriting = false, nbAgain = false;
   // Pistes retirées du hub : leurs notes restent dans le carnet, avec leur nom
-  const ARCHIVEES = { 7: "Cartes postales", 15: "Assemblage", 16: "Institution", 20: "Pinceau", 30: "Bons baisers", 31: "De la vigne au verre" };
+  const ARCHIVEES = { 7: "Cartes postales", 15: "Assemblage", 16: "Institution", 20: "Pinceau", 27: "À déguster", 28: "Les pastilles", 29: "La tablée", 30: "Bons baisers", 31: "De la vigne au verre", 32: "Grand ouvert" };
   const nameOf = function (n) { const it = ITEMS.find(function (x) { return String(x.n) === String(n); }); return it ? it.name : ARCHIVEES[Number(n)] ? ARCHIVEES[Number(n)] + " (retirée)" : ""; };
   function fillDaSelect() {
     const sel = $("#nb-da");
@@ -468,7 +594,7 @@
       const p = (x.who && ps[x.who]) || {};
       const li = document.createElement("li"); li.className = "nb-item";
       const who = x.by || p.name || (x.me ? "Vous" : "Une personne");
-      const person = PEOPLE[x.by];
+      const person = x.by ? personOf(x.by) : null;
       let img;
       if (person || !p.avatarUrl) {
         img = document.createElement("span"); img.className = "nb-av"; img.setAttribute("aria-hidden", "true");
@@ -565,7 +691,8 @@
   /* ---- Pont avec le journal des demandes ---- */
   window.PBHUB = {
     get auteur() { return auteur; }, get mode() { return mode; }, get state() { return lastState; },
-    get db() { return db; }, people: PEOPLE, api: api, setAuteur: setAuteur, setVerdict: setVerdict,
+    get db() { return db; }, get people() { return peopleList(); }, person: personOf, renderWho: renderWho,
+    api: api, setAuteur: setAuteur, setVerdict: setVerdict,
     refresh: function () { if (mode === "srv") pollServer(); }
   };
 
@@ -576,7 +703,6 @@
   status();
 
   /* ---- Serveur Railway ---- */
-  let lastState = null;
   /* Si le serveur a perdu des avis ou des notes de la personne (redéploiement sans volume),
      la copie gardée sur cet appareil les renvoie. Sans doublon : même id, ou même texte sur la même piste. */
   function readLocal(key) {
@@ -594,7 +720,7 @@
       let changed = false;
       Object.keys(lr.notes).forEach(function (k) {
         const o = lr.notes[k];
-        if (o && (o.v || (o.t && o.t.trim())) && !mine.notes[k]) { mine.notes[k] = o; changed = true; }
+        if (o && (o.v || o.r || (o.t && o.t.trim())) && !mine.notes[k]) { mine.notes[k] = o; changed = true; }
       });
       if (!mine.general && lr.general) { mine.general = lr.general; changed = true; }
       if (changed) schedule(400);
@@ -628,7 +754,7 @@
     });
     if (auteur && !(st.carnet || {})[auteur] && !nbWriting) myNotes = [];
     if (auteur && !writing && !nbWriting) heal();
-    status(); paintCards(); paintTeam(); paintNotes();
+    status(); paintCards(); paintTeam(); paintNotes(); refreshWho();
     if (openN) paintDrawer(openN);
     saveCache(st);
     document.dispatchEvent(new CustomEvent("pbhub:state", { detail: st }));

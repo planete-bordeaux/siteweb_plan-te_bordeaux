@@ -99,11 +99,11 @@
      "t": ""
     },
     "27": {
-     "v": "fusion",
+     "v": "enleve",
      "t": ""
     },
     "28": {
-     "v": "fusion",
+     "v": "enleve",
      "t": ""
     },
     "29": {
@@ -116,7 +116,7 @@
     }
    },
    "general": "",
-   "at": "2026-10-19T17:52:00.436Z"
+   "at": "2026-10-22T14:47:06.502Z"
   }
  },
  "carnet": {
@@ -226,9 +226,44 @@
      "da": "39",
      "by": "Annabelle",
      "at": "2026-10-20T08:03:43.240Z"
+    },
+    {
+     "id": "mvjleezz8k3k9",
+     "t": "+18 : Trop chargé condensé manque d'espace négatif (préférence sur une pleine page mais je crois que Cécile préfère en bloc centré) je trouve plus esthétique ce que tu avais fait sur DA40  (avec texte moins gros pour que ça rentre sans scroller et sans badge couleurs)\nHome : j'aime bcp le bandeau horaires, galerie horizontale sympa, j'aime bien la partie 4 activités mais je le verrais plus sur chaque menu comme le highlight de la page principale du menu quand on survole image raccourci à gauche et toutes les sous -catégories à droite en texte seul. \nAgenda : j'aime bien aussi mais je crois que je préférais la version à 3 highlight, 3/4 event et 3/4 actualités\nCave : c'est cool juste jaune sur rouge ça contraste pas bien et ça rappelle un peu l'URSS\nMap adhérents top\nPrésident : à voir si il sera ok d'être en aussi gros en home page mais moi j'aime bien\nSalles : moins fan beige jaune rouge un peu vieillot idem bloc beige et jaune pas fan \nActualités sympa mais à réunir avec agenda \nMap RN89 je préférais anciennes versions plus petites plus simples\nFooter trop beige fais vieux",
+     "da": "41",
+     "by": "Annabelle",
+     "at": "2026-10-22T13:44:24.431Z"
+    },
+    {
+     "id": "mvjloq0qrrovc",
+     "t": "+18 : Trop chargé condensé manque d'espace \nPas convaincue home page hormis la partie bouteilles 4 couleurs et la galerie qui est en défilement auto\nJ'ai du mal avec le jaune et le beige globalement je trouve pas ça harmonieux \nPas fan des texte handwritting avec les flèches \nLocation salles les versions passées étaient plus lisibles et claire \nArticles c'est cool sauf le jaune et beige toujours... Sinon titres disposition nickel\nle @ photographe très bien voyant mais discret top \n\"vous êtes\" pourquoi pas",
+     "da": "42",
+     "by": "Annabelle",
+     "at": "2026-10-22T13:52:25.274Z"
+    },
+    {
+     "id": "mvjlzk2myjng7",
+     "t": "Beaucoup trop de couleurs, pas du tout fan du hero \nCave : le bloc producteurs en superposition à la photo c'est cool mais j'y mettrais pas cette info aussi voyante disposition des texte est nickel juste ce jaune..\nSalles : très bien sans le beige, \narticles : idem",
+     "da": "43",
+     "by": "Annabelle",
+     "at": "2026-10-22T14:00:50.782Z"
+    },
+    {
+     "id": "mvjm6tnyu42lc",
+     "t": "Bento des 4 activités bonne idée \ncave Producteurs:mettre son vin.... c'est parfait discret mais là \nHome globalement très joli, une fois de plus trop de jaune et beige \nSalles ok \nArticle j'aime bcp le rytme des blocs rend dynamique envie de lire mais En pratique je laisserai sur la droite",
+     "da": "44",
+     "by": "Annabelle",
+     "at": "2026-10-22T14:06:29.806Z"
+    },
+    {
+     "id": "mvjmfexki3lou",
+     "t": "Cave j'aime bien aussi les photos donnent envie \nAgenda très bien \nAdhérents maps trop chargée on sait pas quoi lire et ce qu'on lit\nLa map en hero trop fonctionnelle manque de \"beau\" c'est trop littéral de présenter le bâtiment je trouve\nSalles et articles : trop chargé manque d'air de clarté",
+     "da": "45",
+     "by": "Annabelle",
+     "at": "2026-10-22T14:13:10.616Z"
     }
    ],
-   "at": "2026-10-20T08:03:43.327Z"
+   "at": "2026-10-22T14:13:10.742Z"
   },
   "Cécile": {
    "notes": [
@@ -381,6 +416,18 @@
     }
    ],
    "at": "2026-10-19T22:48:39.176Z"
+  },
+  "Lucas": {
+   "notes": [
+    {
+     "id": "mvjkp1y4zod4j",
+     "t": "TEST",
+     "da": "",
+     "by": "Lucas",
+     "at": "2026-10-22T13:24:41.116Z"
+    }
+   ],
+   "at": "2026-10-22T13:24:41.204Z"
   }
  },
  "demandes": [
@@ -510,6 +557,29 @@
      "at": "2026-10-22T09:04:45.524Z",
      "by": "Lucas",
      "action": "réponse"
+    }
+   ]
+  },
+  {
+   "id": "dmvjnetic905v",
+   "num": 5,
+   "at": "2026-10-22T14:40:42.579Z",
+   "maj": "2026-10-22T14:40:42.579Z",
+   "by": "Annabelle",
+   "type": "garder",
+   "das": [
+    "35",
+    "39",
+    "40"
+   ],
+   "t": "Mes préférées jusqu'ici je les trouve bien claires (en terme de design et de mise en page) modernes et pas trop chargées",
+   "statut": "a-traiter",
+   "reponse": "",
+   "log": [
+    {
+     "at": "2026-10-22T14:40:42.579Z",
+     "by": "Annabelle",
+     "action": "créée"
     }
    ]
   }
