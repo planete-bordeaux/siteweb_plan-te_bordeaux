@@ -388,20 +388,30 @@
    "id": "dmvfrhrpn3gnv",
    "num": 1,
    "at": "2026-10-19T21:23:54.040Z",
-   "maj": "2026-10-19T21:23:54.040Z",
+   "maj": "2026-10-22T09:04:44.918Z",
    "by": "Cécile",
    "type": "enlever",
    "das": [
     "31"
    ],
    "t": "L'aspect \"arche\" sur les photos ne me plait pas. Style pas assez chaleureux, trop cérémonial.",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait : la 31 De la vigne au verre est retirée du hub. Vos notes sur cette piste restent visibles dans le carnet.",
    "log": [
     {
      "at": "2026-10-19T21:23:54.040Z",
      "by": "Cécile",
      "action": "créée"
+    },
+    {
+     "at": "2026-10-22T09:04:44.918Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-10-22T09:04:44.918Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
@@ -409,20 +419,30 @@
    "id": "dmvfsk9x5xr1y",
    "num": 2,
    "at": "2026-10-19T21:53:50.570Z",
-   "maj": "2026-10-19T21:53:50.570Z",
+   "maj": "2026-10-22T09:04:45.122Z",
    "by": "Cécile",
    "type": "enlever",
    "das": [
     "30"
    ],
    "t": "Le couleur bleue et l'aspect cartes postales ne nous correspond pas",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait : la 30 Bons baisers est retirée du hub. Vos notes sur cette piste restent visibles dans le carnet.",
    "log": [
     {
      "at": "2026-10-19T21:53:50.570Z",
      "by": "Cécile",
      "action": "créée"
+    },
+    {
+     "at": "2026-10-22T09:04:45.122Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-10-22T09:04:45.122Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
@@ -430,7 +450,7 @@
    "id": "dmvfuqh2yrau1",
    "num": 3,
    "at": "2026-10-19T22:54:39.026Z",
-   "maj": "2026-10-19T22:54:39.026Z",
+   "maj": "2026-10-22T09:04:45.327Z",
    "by": "Cécile",
    "type": "autre",
    "das": [
@@ -441,13 +461,23 @@
     "40"
    ],
    "t": "Garder :\n-\tle message réglementaire dans le style de la D39 mais pas en pleine page, sous forme de vignette comme la D29\n-\tle bandeau fin avec les horaires en dynamique comme sur la D29\n-\tla présentation des photos en angles arrondis, en décalés, différentes tailles, plus ou moins glissant de droite à gauche (du D29, D27 et D35)\n-\tla présence de bouteilles ‘graphique », par-ci par-là, en incliné, comme en D39\n-\tLa présence de quelques mots en police Edo comme en D39\n-\tUne partie qui détaille les AOP par couleur, comme dans la D40 ou D39\nAjouter :\n-\tL’identité Planète Bordeaux dans le menu pour savoir sur quel site on est\n-\tUn page d’accueil claire sur « 1 lieu, 4 activités », qui présente les 4 activités et permet d’y aller\n-\tUn bouton rouge « Qui êtes vous ? » ou « vous êtes… » qui renvoie à une page : particuliers, professionnels, producteurs\n\nSupprimer :\n-\tL’onglet « demander un devis » dans le menu\n-\tL’onglet « espace adhérent » dans le menu",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait : c'est la nouvelle DA 42 « Un lieu, quatre activités », qui reprend votre liste point par point. Les DA 41, 43, 44 et 45 appliquent aussi ces règles : nom Planète Bordeaux dans le menu, accueil « 1 lieu, 4 activités », bouton rouge « Vous êtes… », ni devis ni espace adhérent dans le menu.",
    "log": [
     {
      "at": "2026-10-19T22:54:39.026Z",
      "by": "Cécile",
      "action": "créée"
+    },
+    {
+     "at": "2026-10-22T09:04:45.327Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-10-22T09:04:45.327Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
@@ -455,7 +485,7 @@
    "id": "dmvgcipndwoy6",
    "num": 4,
    "at": "2026-10-20T07:12:29.870Z",
-   "maj": "2026-10-20T07:12:29.870Z",
+   "maj": "2026-10-22T09:04:45.524Z",
    "by": "Annabelle",
    "type": "fusion",
    "das": [
@@ -463,13 +493,23 @@
     "35"
    ],
    "t": "Tester en prenant les paramètres des typographies graisse/taille de la DA34 mais les surlignages bien propres de la DA35",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait : c'est la nouvelle DA 41 « Le Journal en couleurs » : la 35 avec les graisses et les tailles de typo de la 34, et un surlignage jaune bien net.",
    "log": [
     {
      "at": "2026-10-20T07:12:29.870Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-10-22T09:04:45.524Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-10-22T09:04:45.524Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   }
