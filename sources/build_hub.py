@@ -18,6 +18,9 @@ SERIES_NOUVELLES = {
     'drive': {'label': 'Avec vos contenus', 'date': '19 oct.'},
     'fusions': {'label': 'Vos fusions', 'date': '20 oct.'},
     'retours20': {'label': 'Trois nouvelles pistes', 'date': '20 oct.'},
+    'cecile': {'label': 'Pour Cécile', 'date': '26 oct.'},
+    'annabelle2': {'label': 'Pour Annabelle', 'date': '26 oct.'},
+    'michemin': {'label': 'À mi-chemin', 'date': '26 oct.'},
 }
 NOMBRES = {2: 'Deux', 3: 'Trois', 4: 'Quatre', 5: 'Cinq', 6: 'Six', 7: 'Sept', 8: 'Huit', 9: 'Neuf', 10: 'Dix', 11: 'Onze', 12: 'Douze', 13: 'Treize', 14: 'Quatorze', 15: 'Quinze', 16: 'Seize', 17: 'Dix-sept', 18: 'Dix-huit', 19: 'Dix-neuf', 20: 'Vingt'}
 
@@ -96,6 +99,9 @@ def build(local):
     n_drv = sum(1 for i in nouvelles if i['serie'] == 'drive')
     n_fus = sum(1 for i in nouvelles if i['serie'] == 'fusions')
     n_syn = sum(1 for i in nouvelles if i['serie'] == 'retours20')
+    n_cec = sum(1 for i in nouvelles if i['serie'] == 'cecile')
+    n_an2 = sum(1 for i in nouvelles if i['serie'] == 'annabelle2')
+    n_mic = sum(1 for i in nouvelles if i['serie'] == 'michemin')
     morceaux = ['les quatre pistes présentées le 23&nbsp;septembre'] if RETENUES else []
     if n_oct:
         morceaux.append('%s pistes nées des retours de Cécile du 15&nbsp;octobre' % NOMBRES.get(n_oct, str(n_oct)).lower())
@@ -109,6 +115,10 @@ def build(local):
         morceaux.append('une fusion demandée dans le journal' if n_fus == 1 else '%s fusions demandées dans le journal' % NOMBRES.get(n_fus, str(n_fus)).lower())
     if n_syn:
         morceaux.append('%s nouvelles pistes qui reprennent l’ensemble de vos retours du 20&nbsp;octobre' % NOMBRES.get(n_syn, str(n_syn)).lower())
+    if n_cec or n_an2:
+        morceaux.append('%s pistes pour Cécile et %s pour Annabelle, chacune selon ses goûts' % (NOMBRES.get(n_cec, str(n_cec)).lower(), NOMBRES.get(n_an2, str(n_an2)).lower()))
+    if n_mic:
+        morceaux.append('%s fusions à mi-chemin entre vos deux regards' % NOMBRES.get(n_mic, str(n_mic)).lower())
     intro = (', '.join(morceaux[:-1]) + ' et ' + morceaux[-1] if len(morceaux) > 1 else morceaux[0]) + '. '
     intro = intro[0].upper() + intro[1:]
     if nouvelles:
