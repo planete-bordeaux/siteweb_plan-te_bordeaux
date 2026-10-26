@@ -266,13 +266,17 @@ async function handleApi(req, res, urlPath) {
   let who;
   try { who = nom(S, decodeURIComponent(m[2])); } catch (e) { who = ''; }
   if (!who) return json(res, 400, { error: 'prénom invalide' });
-  if (m[1] === 'retours') S.data.retours[who] = { notes: cleanVerdicts(body.notes), general: str(body.general, 4000), at };
+  if (m[1] === 'retours') {
+    const notes = cleanVerdicts(body.notes), general = str(body.general, 4000);
+    // Une personne qui a tout retiré ne garde pas de fiche vide
+    if (Object.keys(notes).length || general.trim()) S.data.retours[who] = { notes, general, at }; else delete S.data.retours[who];
+  }
   else {
     const avant = ((S.data.carnet[who] && S.data.carnet[who].notes) || []).map((x) => x.id);
     const notes = cleanNotes(body.notes).filter((x) => !S.data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
     const garde = new Set(notes.map((x) => x.id));
     avant.filter((id) => !garde.has(id)).forEach((id) => supprime(S, id));
-    S.data.carnet[who] = { notes, at };
+    if (notes.length) S.data.carnet[who] = { notes, at }; else delete S.data.carnet[who];
   }
   await save(S);
   return json(res, 200, { ok: true, at, who });
