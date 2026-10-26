@@ -1,35 +1,8 @@
 {
- "retours": {
-  "Test Triaina": {
-   "notes": {
-    "40": {
-     "v": "enleve",
-     "t": ""
-    },
-    "46": {
-     "v": "aime",
-     "t": "Commentaire de test dans la fiche",
-     "r": 4
-    }
-   },
-   "general": "",
-   "at": "2026-10-26T15:10:58.891Z"
-  }
- },
- "carnet": {
-  "Test Triaina": {
-   "notes": [
-    {
-     "id": "mvpe95rfqi7ys",
-     "t": "Remarque de test",
-     "da": "",
-     "by": "Test Triaina",
-     "at": "2026-10-26T15:10:58.923Z"
-    }
-   ],
-   "at": "2026-10-26T15:10:59.030Z"
-  }
- },
+ "retours": {},
+ "carnet": {},
  "demandes": [],
- "supprimes": []
+ "supprimes": [
+  "mvpe95rfqi7ys"
+ ]
 }
