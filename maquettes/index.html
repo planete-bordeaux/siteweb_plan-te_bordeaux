@@ -444,7 +444,7 @@ button{cursor:pointer}
 </dialog>
 
 <script type="application/json" id="data">{
- "updated": "16 octobre 2026",
+ "updated": "26 octobre 2026",
  "synthese": {
   "url": "",
   "local": "presentation/Triaina-Planete-Bordeaux-quatre-pistes.pdf"
@@ -1352,9 +1352,16 @@ button{cursor:pointer}
   const D = JSON.parse(document.getElementById("data").textContent);
   const ITEMS = D.items.slice().sort(function (a, b) { return a.n - b.n; });
   const pad = function (n) { return String(n).padStart(2, "0"); };
-  const V = [{ id: "aime", lab: "J’aime" }, { id: "fusion", lab: "À fusionner" }, { id: "enleve", lab: "On enlève" }];
-  const VL = { aime: "J’aime", fusion: "À fusionner", enleve: "On enlève" };
-  const LS = "pb-retours-v1";
+  /* Lien de partage (/avis/) : la sélection finale soumise à l'entourage. Chacun écrit son prénom ;
+     on ne voit que ses propres avis, sauf avec ?resultats dans l'adresse (vue de Triaina). */
+  const SHARE = !!window.PB_SHARE;
+  const PRIVE = SHARE && !/[?&]resultats\b/.test(location.search);
+  const NS = SHARE ? "pb-avis" : "pb";
+  try { if (SHARE) sessionStorage.setItem("pb-retour", "avis/"); else sessionStorage.removeItem("pb-retour"); } catch (e) { /* sans effet */ }
+  const V = SHARE ? [{ id: "aime", lab: "J’aime" }, { id: "enleve", lab: "J’aime pas" }]
+    : [{ id: "aime", lab: "J’aime" }, { id: "fusion", lab: "À fusionner" }, { id: "enleve", lab: "On enlève" }];
+  const VL = SHARE ? { aime: "J’aime", fusion: "À fusionner", enleve: "J’aime pas" } : { aime: "J’aime", fusion: "À fusionner", enleve: "On enlève" };
+  const LS = NS + "-retours-v1";
   const $ = function (s) { return document.querySelector(s); };
 
   let mine = { notes: {}, general: "" };
@@ -1395,7 +1402,7 @@ button{cursor:pointer}
     try {
       if (mode === "srv") await api("PUT", "retours/" + encodeURIComponent(auteur), { notes: mine.notes, general: mine.general });
       else await db.doc("retours/" + uid).set({ notes: mine.notes, general: mine.general, by: auteur, at: new Date().toISOString() });
-      saveMsg("Enregistré pour l’équipe");
+      saveMsg(SHARE ? "Enregistré, merci !" : "Enregistré pour l’équipe");
     } catch (e) {
       const c = e && e.code;
       if (c === "invalid_argument" || c === "not_granted" || c === "revoked") { mode = "ro"; status(); saveMsg("Enregistré sur cet appareil"); }
@@ -1410,7 +1417,9 @@ button{cursor:pointer}
     const el = $("#rt-status");
     el.dataset.mode = mode;
     let t;
-    if (mode === "srv") {
+    if (mode === "srv" && SHARE) {
+      t = auteur ? "Vos notes et vos remarques sont enregistrées, signées « " + auteur + " ». Vous pouvez les modifier à tout moment." : "Écrivez votre prénom dans « Vos remarques » : vos notes et vos remarques seront enregistrées à votre nom.";
+    } else if (mode === "srv") {
       t = auteur ? "Vos avis et vos notes sont enregistrés et partagés avec toute l’équipe, signés « " + auteur + " »." : "Choisissez votre nom dans le carnet (« Qui êtes-vous ? ») : vos avis et vos notes seront enregistrés et partagés avec toute l’équipe.";
     } else if (mode === "db") {
       let nm = "";
@@ -1457,15 +1466,15 @@ button{cursor:pointer}
   }
   const moyFr = function (t) { return t.rn ? (Math.round(t.rs / t.rn * 10) / 10).toLocaleString("fr-FR") : ""; };
   function sumText(n) {
-    if (!shared() || !others.size) return "";
+    if (PRIVE || !shared() || !others.size) return "";
     const t = tally(n);
     const parts = [];
     if (t.rn) parts.push("★ " + moyFr(t) + "/5 (" + t.rn + (t.rn > 1 ? " notes" : " note") + ")");
     if (t.aime) parts.push(t.aime + " j’aime");
     if (t.fusion) parts.push(t.fusion + " à fusionner");
-    if (t.enleve) parts.push(t.enleve + " on enlève");
+    if (t.enleve) parts.push(t.enleve + (SHARE ? " j’aime pas" : " on enlève"));
     if (t.c) parts.push(t.c + (t.c > 1 ? " commentaires" : " commentaire"));
-    return parts.length ? "Équipe : " + parts.join(" · ") : "";
+    return parts.length ? (SHARE ? "Tous les avis : " : "Équipe : ") + parts.join(" · ") : "";
   }
   function paintCard(li) {
     const n = li.dataset.n;
@@ -1533,7 +1542,7 @@ button{cursor:pointer}
     document.dispatchEvent(new Event("pbhub:painted"));
     const team = $("#dr-team");
     const list = [];
-    others.forEach(function (d, id) { const o = d.notes && d.notes[n]; if (o && (o.v || o.r || (o.t && o.t.trim()))) list.push({ id: id, o: o }); });
+    if (!PRIVE) others.forEach(function (d, id) { const o = d.notes && d.notes[n]; if (o && (o.v || o.r || (o.t && o.t.trim()))) list.push({ id: id, o: o }); });
     const nbNotes = allNotes(n);
     if (nbNotes.length) {
       const wrapNb = document.createElement("div"); wrapNb.className = "av-team";
@@ -1547,7 +1556,7 @@ button{cursor:pointer}
     let ps = {};
     try { ps = await user.profiles(list.map(function (x) { return x.id; })); } catch (e) { ps = {}; }
     if (openN !== n) return;
-    team.innerHTML = '<h3 class="label">Retours de l’équipe</h3><ul class="av-list"></ul>';
+    team.innerHTML = '<h3 class="label">' + (SHARE ? "Les autres avis" : "Retours de l’équipe") + '</h3><ul class="av-list"></ul>';
     const ul = team.querySelector("ul");
     list.forEach(function (x) {
       const p = ps[x.id] || {};
@@ -1580,7 +1589,7 @@ button{cursor:pointer}
   /* ---- Tableau de l'équipe (vu par Triaina) ---- */
   function paintTeam() {
     const wrap = $("#rt-team");
-    if (!shared() || !others.size) { wrap.hidden = true; return; }
+    if (PRIVE || !shared() || !others.size) { wrap.hidden = true; return; }
     wrap.hidden = false;
     const rows = ITEMS.map(function (it) { return { it: it, t: tally(String(it.n)) }; }).sort(function (a, b) {
       const ma = a.t.rn ? a.t.rs / a.t.rn : -1, mb = b.t.rn ? b.t.rs / b.t.rn : -1;
@@ -1590,11 +1599,11 @@ button{cursor:pointer}
       return "<tr><td><span class=\"nm\">DA " + pad(it.n) + " · " + it.name + "</span></td>" +
         '<td class="c">' + (t.rn ? '<span class="av-moy">' + moyFr(t) + "</span> <small>(" + t.rn + ")</small>" : "–") + "</td>" +
         '<td class="c">' + (t.aime ? '<span class="pill" data-v="aime">' + t.aime + "</span>" : "–") + "</td>" +
-        '<td class="c">' + (t.fusion ? '<span class="pill" data-v="fusion">' + t.fusion + "</span>" : "–") + "</td>" +
+        (SHARE ? "" : '<td class="c">' + (t.fusion ? '<span class="pill" data-v="fusion">' + t.fusion + "</span>" : "–") + "</td>") +
         '<td class="c">' + (t.enleve ? '<span class="pill" data-v="enleve">' + t.enleve + "</span>" : "–") + "</td>" +
         '<td class="c">' + (t.c || "–") + "</td></tr>";
     }).join("");
-    $("#rt-table").innerHTML = "<thead><tr><th>Piste</th><th>Note /5</th><th>J’aime</th><th>À fusionner</th><th>On enlève</th><th>Commentaires</th></tr></thead><tbody>" + rows + "</tbody>";
+    $("#rt-table").innerHTML = "<thead><tr><th>Piste</th><th>Note /5</th><th>J’aime</th>" + (SHARE ? "<th>J’aime pas</th>" : "<th>À fusionner</th><th>On enlève</th>") + "<th>Commentaires</th></tr></thead><tbody>" + rows + "</tbody>";
   }
 
   /* ---- Récapitulatif à copier ---- */
@@ -1622,20 +1631,21 @@ button{cursor:pointer}
   });
 
   /* ---- Auteur : les 4 noms d'office, ou n'importe quel prénom (lien partagé à d'autres personnes) ---- */
-  const PEOPLE = { "Cécile": { org: "Planète Bordeaux", c: "#C2382B" }, "Annabelle": { org: "Planète Bordeaux", c: "#9A5B12" }, "Lucas": { org: "Triaina", c: "#10263F" }, "Swann": { org: "Triaina", c: "#3F6B2A" } };
+  const PEOPLE = SHARE ? {} : { "Cécile": { org: "Planète Bordeaux", c: "#C2382B" }, "Annabelle": { org: "Planète Bordeaux", c: "#9A5B12" }, "Lucas": { org: "Triaina", c: "#10263F" }, "Swann": { org: "Triaina", c: "#3F6B2A" } };
   const INVITE_C = ["#6D4C9F", "#2F6F73", "#8C5A2B", "#4F5D95", "#A33B5A", "#3C7A3C", "#7A5C1E", "#5B6B7A"];
-  const WHO_LS = "pb-auteur", NOMS_LS = "pb-noms";
+  const WHO_LS = NS + "-auteur", NOMS_LS = NS + "-noms";
   function personOf(name) {
     if (PEOPLE[name]) return PEOPLE[name];
     let h = 0; for (let i = 0; i < String(name).length; i++) h = (h * 31 + String(name).charCodeAt(i)) >>> 0;
-    return { org: "Invité", c: INVITE_C[h % INVITE_C.length] };
+    return { org: SHARE ? "" : "Invité", c: INVITE_C[h % INVITE_C.length] };
   }
   let nomsAjoutes = [];
   try { const raw = JSON.parse(localStorage.getItem(NOMS_LS) || "[]"); if (Array.isArray(raw)) nomsAjoutes = raw.filter(function (x) { return typeof x === "string"; }); } catch (e) { nomsAjoutes = []; }
   // Tous les prénoms connus : les 4 d'office, puis ceux du serveur et de cet appareil, par ordre alphabétique
   function peopleList() {
     const set = new Set();
-    const st = lastState || {};
+    // Lien de partage : seulement les prénoms utilisés sur cet appareil (chacun le sien)
+    const st = SHARE ? {} : (lastState || {});
     (st.people || []).forEach(function (n) { set.add(n); });
     Object.keys(st.retours || {}).forEach(function (n) { set.add(n); });
     Object.keys(st.carnet || {}).forEach(function (n) { set.add(n); });
@@ -1655,9 +1665,16 @@ button{cursor:pointer}
   let auteur = "";
   try { auteur = localStorage.getItem(WHO_LS) || ""; } catch (e) { auteur = ""; }
   auteur = /^\p{L}[\p{L}\p{M} '’.-]{1,29}$/u.test(auteur) ? auteur : "";
+  // Lien de partage : un prénom déjà pris par quelqu'un d'autre doit être complété (ex. « Marie D. »)
+  function dejaPris(n) {
+    if (!SHARE || !lastState || nomsAjoutes.indexOf(n) > -1 || n === auteur) return false;
+    const k = n.toLocaleLowerCase("fr");
+    return Object.keys(lastState.retours || {}).concat(Object.keys(lastState.carnet || {})).some(function (x) { return x.toLocaleLowerCase("fr") === k; });
+  }
   function setAuteur(name) {
     const n = nomValide(name);
     if (!n) return false;
+    if (dejaPris(n)) return "pris";
     if (n === auteur) return true;
     auteur = n;
     try { localStorage.setItem(WHO_LS, auteur); } catch (e) { /* sans effet */ }
@@ -1690,9 +1707,9 @@ button{cursor:pointer}
       lab.appendChild(inp); lab.appendChild(sp); box.appendChild(lab);
     });
     const other = document.createElement("div"); other.className = "who-other";
-    const add = document.createElement("button"); add.type = "button"; add.className = "who-add"; add.textContent = "+ Autre prénom";
+    const add = document.createElement("button"); add.type = "button"; add.className = "who-add"; add.textContent = SHARE ? (peopleList().length ? "+ Un autre prénom" : "+ Écrire mon prénom") : "+ Autre prénom";
     const wrap = document.createElement("span"); wrap.className = "who-new"; wrap.hidden = true;
-    const field = document.createElement("input"); field.type = "text"; field.maxLength = 30; field.autocomplete = "given-name"; field.placeholder = "Votre prénom"; field.setAttribute("aria-label", "Votre prénom");
+    const field = document.createElement("input"); field.type = "text"; field.maxLength = 30; field.autocomplete = "given-name"; field.placeholder = SHARE ? "Prénom et initiale" : "Votre prénom"; field.setAttribute("aria-label", "Votre prénom");
     const ok = document.createElement("button"); ok.type = "button"; ok.className = "who-ok"; ok.textContent = "C’est moi";
     const msg = document.createElement("span"); msg.className = "who-msg"; msg.setAttribute("role", "status");
     wrap.appendChild(field); wrap.appendChild(ok);
@@ -1700,7 +1717,9 @@ button{cursor:pointer}
     box.appendChild(other);
     add.addEventListener("click", function () { add.hidden = true; wrap.hidden = false; field.focus(); });
     function valider() {
-      if (setAuteur(field.value)) { msg.textContent = ""; field.blur(); refreshWho(); }
+      const r = setAuteur(field.value);
+      if (r === "pris") msg.textContent = "Ce prénom est déjà pris par quelqu’un d’autre : ajoutez l’initiale de votre nom, par exemple « " + nomValide(field.value).split(" ")[0] + " D. ».";
+      else if (r) { msg.textContent = ""; field.blur(); refreshWho(); }
       else msg.textContent = "Écrivez un prénom de 2 à 30 lettres (tirets, apostrophes et espaces acceptés).";
     }
     ok.addEventListener("click", valider);
@@ -1718,7 +1737,7 @@ button{cursor:pointer}
   document.addEventListener("pbhub:setauteur", function (e) { setAuteur(e.detail); });
 
   /* ---- Carnet de notes partagé ---- */
-  const NB_LS = "pb-carnet-v1";
+  const NB_LS = NS + "-carnet-v1";
   let myNotes = [];
   try { const raw = localStorage.getItem(NB_LS); const p = raw && JSON.parse(raw); if (Array.isArray(p)) myNotes = p; } catch (e) { /* stockage indisponible */ }
   const otherNotes = new Map();
@@ -1756,7 +1775,7 @@ button{cursor:pointer}
   }
   function allNotes(da) {
     const arr = myNotes.map(function (x) { return Object.assign({ who: uid, me: true }, x); });
-    otherNotes.forEach(function (list, id) { (list || []).forEach(function (x) { if (x && x.t) arr.push(Object.assign({ who: id, me: false }, x)); }); });
+    if (!PRIVE) otherNotes.forEach(function (list, id) { (list || []).forEach(function (x) { if (x && x.t) arr.push(Object.assign({ who: id, me: false }, x)); }); });
     return arr.filter(function (x) { return da == null || String(x.da) === String(da); })
       .sort(function (a, b) { return String(b.at).localeCompare(String(a.at)); });
   }
@@ -1797,7 +1816,7 @@ button{cursor:pointer}
     const ol = $("#nb-list");
     const notes = allNotes(null);
     if (!notes.length) {
-      ol.innerHTML = '<li class="nb-empty">Aucune note pour l’instant. Écrivez la première&nbsp;: une fusion à tenter, un site qui vous plaît, une question pour l’équipe.</li>';
+      ol.innerHTML = SHARE ? '<li class="nb-empty">Aucune remarque pour l’instant. Dites-nous ce qui vous plaît ou ce qui vous gêne, piste par piste ou en général.</li>' : '<li class="nb-empty">Aucune note pour l’instant. Écrivez la première&nbsp;: une fusion à tenter, un site qui vous plaît, une question pour l’équipe.</li>';
       return;
     }
     await renderNotes(ol, notes, true);
@@ -1940,7 +1959,7 @@ button{cursor:pointer}
   }
   /* Copie complète de l'état dans ce navigateur (avis, carnet, journal des demandes de tout le monde).
      Si le serveur en a perdu une partie, elle lui est renvoyée (POST /api/sync, fusion sans écrasement). */
-  const CACHE_LS = "pb-cache-v1";
+  const CACHE_LS = NS + "-cache-v1";
   function saveCache(st) {
     try { localStorage.setItem(CACHE_LS, JSON.stringify({ retours: st.retours || {}, carnet: st.carnet || {}, demandes: st.demandes || [] })); } catch (e) { /* sans effet */ }
   }

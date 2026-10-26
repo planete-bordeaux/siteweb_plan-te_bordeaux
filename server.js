@@ -1,6 +1,7 @@
 // Serveur des maquettes Planète Bordeaux (Railway).
 // - Sert le dossier maquettes/ (le hub à la racine du site).
 // - Enregistre les avis et le carnet de notes de l'équipe dans un fichier JSON.
+// - Sert aussi le lien de partage /avis/ (sélection finale soumise à l'entourage), avec ses propres données (avis.json).
 // - Pas de mot de passe : chacun choisit son nom dans le hub (Cécile, Annabelle, Lucas, Swann)
 //   ou écrit son prénom : toute personne à qui l'on partage le lien peut donner son avis.
 // Aucune dépendance : Node 18 ou plus.
@@ -17,7 +18,6 @@ const zlib = require('zlib');
 
 const ROOT = path.join(__dirname, 'maquettes');
 const DATA_DIR = process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, 'data');
-const DATA_FILE = path.join(DATA_DIR, 'retours.json');
 const PEOPLE = ['Cécile', 'Annabelle', 'Lucas', 'Swann']; // proposés d'office ; d'autres prénoms sont acceptés
 const MAX_PEOPLE = 300;
 const TEAM = ['Lucas', 'Swann']; // Triaina : peut changer le statut des demandes et y répondre
@@ -34,54 +34,59 @@ const TYPES = {
 
 /* ---------- Données ---------- */
 fs.mkdirSync(DATA_DIR, { recursive: true });
-// Sans volume Railway, le dossier de données est effacé à chaque déploiement : on repart alors
-// de la dernière sauvegarde versionnée (sauvegardes/retours.json), et les navigateurs renvoient le reste.
-const SEED_FILE = path.join(__dirname, 'sauvegardes', 'retours.json');
 const PERSISTENT = !!(process.env.RAILWAY_VOLUME_MOUNT_PATH || process.env.DATA_DIR);
-let data = { retours: {}, carnet: {}, demandes: [] };
-try { data = Object.assign(data, JSON.parse(fs.readFileSync(DATA_FILE, 'utf8'))); }
-catch (e) {
-  if (e.code !== 'ENOENT') console.error('Lecture des données impossible :', e.message);
-  try {
-    data = Object.assign({ retours: {}, carnet: {}, demandes: [], supprimes: [] }, JSON.parse(fs.readFileSync(SEED_FILE, 'utf8')));
-    fs.writeFileSync(DATA_FILE, JSON.stringify(data));
-    console.log('Données reprises de la sauvegarde ' + SEED_FILE);
-  } catch (e2) { if (e2.code !== 'ENOENT') console.error('Sauvegarde illisible :', e2.message); }
+// Deux jeux de données séparés :
+// - « main » : le hub de travail avec le client (/), avis, carnet et journal des demandes ;
+// - « avis » : le lien de partage (/avis/), où l'entourage donne son avis sur la sélection finale.
+// Sans volume Railway, le dossier de données est effacé à chaque déploiement : on repart alors
+// de la dernière sauvegarde versionnée (sauvegardes/…), et les navigateurs renvoient le reste.
+function ouvrir(fichier, people) {
+  const file = path.join(DATA_DIR, fichier), seedFile = path.join(__dirname, 'sauvegardes', fichier);
+  let data = { retours: {}, carnet: {}, demandes: [], supprimes: [] };
+  try { data = Object.assign(data, JSON.parse(fs.readFileSync(file, 'utf8'))); }
+  catch (e) {
+    if (e.code !== 'ENOENT') console.error('Lecture des données impossible :', e.message);
+    try {
+      data = Object.assign(data, JSON.parse(fs.readFileSync(seedFile, 'utf8')));
+      fs.writeFileSync(file, JSON.stringify(data));
+      console.log('Données reprises de la sauvegarde ' + seedFile);
+    } catch (e2) { if (e2.code !== 'ENOENT') console.error('Sauvegarde illisible :', e2.message); }
+  }
+  if (!Array.isArray(data.demandes)) data.demandes = [];
+  if (!Array.isArray(data.supprimes)) data.supprimes = []; // identifiants supprimés : jamais réintroduits par une copie
+  return { file, people, data, saving: Promise.resolve() };
 }
+const STORES = { main: ouvrir('retours.json', PEOPLE), avis: ouvrir('avis.json', []) };
+const supprime = (S, id) => { if (id && !S.data.supprimes.includes(id)) { S.data.supprimes.push(id); if (S.data.supprimes.length > 5000) S.data.supprimes = S.data.supprimes.slice(-5000); } };
 
-if (!Array.isArray(data.demandes)) data.demandes = [];
-if (!Array.isArray(data.supprimes)) data.supprimes = []; // identifiants supprimés : jamais réintroduits par une copie
-const supprime = (id) => { if (id && !data.supprimes.includes(id)) { data.supprimes.push(id); if (data.supprimes.length > 5000) data.supprimes = data.supprimes.slice(-5000); } };
-
-let saving = Promise.resolve();
-function save() {
+function save(S) {
   // Écritures en série, fichier remplacé d'un coup (pas de fichier à moitié écrit).
-  saving = saving.then(() => new Promise((resolve) => {
-    const tmp = DATA_FILE + '.tmp';
-    fs.writeFile(tmp, JSON.stringify(data), (err) => {
+  S.saving = S.saving.then(() => new Promise((resolve) => {
+    const tmp = S.file + '.tmp';
+    fs.writeFile(tmp, JSON.stringify(S.data), (err) => {
       if (err) { console.error('Écriture impossible :', err.message); return resolve(); }
-      fs.rename(tmp, DATA_FILE, (err2) => { if (err2) console.error('Écriture impossible :', err2.message); resolve(); });
+      fs.rename(tmp, S.file, (err2) => { if (err2) console.error('Écriture impossible :', err2.message); resolve(); });
     });
   }));
-  return saving;
+  return S.saving;
 }
 
 const str = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
-// Prénoms : les 4 noms d'office, plus tous ceux déjà utilisés dans les données
-function connus() {
-  const set = new Set(PEOPLE);
-  Object.keys(data.retours || {}).forEach((n) => set.add(n));
-  Object.keys(data.carnet || {}).forEach((n) => set.add(n));
-  (data.demandes || []).forEach((d) => d.by && set.add(d.by));
+// Prénoms : les noms d'office du jeu de données (aucun pour le lien de partage), plus tous ceux déjà utilisés dans les données
+function connus(S) {
+  const set = new Set(S.people);
+  Object.keys(S.data.retours || {}).forEach((n) => set.add(n));
+  Object.keys(S.data.carnet || {}).forEach((n) => set.add(n));
+  (S.data.demandes || []).forEach((d) => d.by && set.add(d.by));
   return Array.from(set);
 }
 // Un prénom valide (lettres, espaces, tirets, apostrophes ; 2 à 30 caractères), ramené à l'orthographe
 // déjà connue (« lucas » devient « Lucas »). Renvoie '' si le nom est refusé.
-function nom(v) {
+function nom(S, v) {
   if (typeof v !== 'string') return '';
   const n = v.normalize('NFC').replace(/\s+/g, ' ').trim();
   if (n.length < 2 || n.length > 30 || !/^\p{L}[\p{L}\p{M} '’.-]*$/u.test(n)) return '';
-  const tous = connus();
+  const tous = connus(S);
   const deja = tous.find((x) => x.toLocaleLowerCase('fr') === n.toLocaleLowerCase('fr'));
   if (deja) return deja;
   return tous.length < MAX_PEOPLE ? n.charAt(0).toLocaleUpperCase('fr') + n.slice(1) : '';
@@ -102,46 +107,46 @@ function cleanVerdicts(notes) {
 }
 const cleanDas = (das) => Array.from(new Set((Array.isArray(das) ? das : []).map(String).filter((d) => /^\d{1,3}$/.test(d)))).slice(0, 20);
 const cleanLog = (log) => (Array.isArray(log) ? log : []).slice(-50).map((l) => ({ at: str(l && l.at, 40), by: str(l && l.by, 40), action: str(l && l.action, 200) })).filter((l) => l.at && l.action);
-function cleanDemande(x) {
+function cleanDemande(S, x) {
   if (!x || typeof x !== 'object') return null;
   const d = {
     id: str(x.id, 40), num: Math.max(0, Math.min(99999, parseInt(x.num, 10) || 0)), at: str(x.at, 40), maj: str(x.maj, 40) || str(x.at, 40),
-    by: nom(x.by), type: TYPES_DEMANDE.includes(x.type) ? x.type : 'autre', das: cleanDas(x.das),
+    by: nom(S, x.by), type: TYPES_DEMANDE.includes(x.type) ? x.type : 'autre', das: cleanDas(x.das),
     t: str(x.t, 4000), statut: STATUTS.includes(x.statut) ? x.statut : 'a-traiter', reponse: str(x.reponse, 4000), log: cleanLog(x.log)
   };
   return d.id && d.by && d.at ? d : null;
 }
-const nextNum = () => data.demandes.reduce((m, d) => Math.max(m, d.num || 0), 0) + 1;
-const etat = () => ({ ok: true, persistent: PERSISTENT, people: connus(), team: TEAM, retours: data.retours, carnet: data.carnet, demandes: data.demandes, supprimes: data.supprimes });
+const nextNum = (S) => S.data.demandes.reduce((m, d) => Math.max(m, d.num || 0), 0) + 1;
+const etat = (S) => ({ ok: true, persistent: PERSISTENT, people: connus(S), team: TEAM, retours: S.data.retours, carnet: S.data.carnet, demandes: S.data.demandes, supprimes: S.data.supprimes });
 
 // Fusion des copies gardées par les navigateurs : rien de ce que le serveur connaît n'est écrasé,
 // ce qu'il a perdu revient (notes par identifiant, demandes par identifiant et date de mise à jour).
-function fusionner(copie) {
+function fusionner(S, copie) {
   let change = false;
   const r = copie && copie.retours, c = copie && copie.carnet, dm = copie && copie.demandes;
   if (r && typeof r === 'object') for (const raw of Object.keys(r)) {
-    const who = nom(raw);
-    if (!who || data.retours[who]) continue;
+    const who = nom(S, raw);
+    if (!who || S.data.retours[who]) continue;
     r[who] = r[who] || r[raw];
     const notes = cleanVerdicts(r[who] && r[who].notes);
-    if (Object.keys(notes).length) { data.retours[who] = { notes, general: str(r[who].general, 4000), at: str(r[who].at, 40) || new Date().toISOString() }; change = true; }
+    if (Object.keys(notes).length) { S.data.retours[who] = { notes, general: str(r[who].general, 4000), at: str(r[who].at, 40) || new Date().toISOString() }; change = true; }
   }
   if (c && typeof c === 'object') for (const raw of Object.keys(c)) {
-    const who = nom(raw);
+    const who = nom(S, raw);
     if (!who) continue;
     c[who] = c[who] || c[raw];
-    const mine = (data.carnet[who] && data.carnet[who].notes) || [];
+    const mine = (S.data.carnet[who] && S.data.carnet[who].notes) || [];
     const ids = new Set(mine.map((x) => x.id));
-    const extra = cleanNotes(c[who] && c[who].notes).filter((x) => !ids.has(x.id) && !data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
-    if (extra.length) { data.carnet[who] = { notes: mine.concat(extra), at: new Date().toISOString() }; change = true; }
+    const extra = cleanNotes(c[who] && c[who].notes).filter((x) => !ids.has(x.id) && !S.data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
+    if (extra.length) { S.data.carnet[who] = { notes: mine.concat(extra), at: new Date().toISOString() }; change = true; }
   }
   if (Array.isArray(dm)) for (const raw of dm.slice(0, 1000)) {
-    const d = cleanDemande(raw); if (!d || data.supprimes.includes(d.id)) continue;
-    const i = data.demandes.findIndex((x) => x.id === d.id);
-    if (i < 0) { data.demandes.push(d); change = true; }
-    else if (d.maj > (data.demandes[i].maj || '')) { data.demandes[i] = d; change = true; }
+    const d = cleanDemande(S, raw); if (!d || S.data.supprimes.includes(d.id)) continue;
+    const i = S.data.demandes.findIndex((x) => x.id === d.id);
+    if (i < 0) { S.data.demandes.push(d); change = true; }
+    else if (d.maj > (S.data.demandes[i].maj || '')) { S.data.demandes[i] = d; change = true; }
   }
-  if (change) data.demandes.sort((a, b) => (a.num || 0) - (b.num || 0));
+  if (change) S.data.demandes.sort((a, b) => (a.num || 0) - (b.num || 0));
   return change;
 }
 
@@ -203,40 +208,42 @@ function serveFile(req, res, urlPath) {
 
 /* ---------- API ---------- */
 async function handleApi(req, res, urlPath) {
-  const m = urlPath.match(/^\/api\/(state|retours|carnet|demandes|sync)(?:\/([^/?]+))?/);
-  if (!m) return json(res, 404, { error: 'introuvable' });
-  if (m[1] === 'state' && req.method === 'GET') return json(res, 200, etat());
+  const mm = urlPath.match(/^\/(avis\/)?api\/(state|retours|carnet|demandes|sync)(?:\/([^/?]+))?/);
+  if (!mm) return json(res, 404, { error: 'introuvable' });
+  const S = STORES[mm[1] ? 'avis' : 'main'];
+  const m = [mm[0], mm[2], mm[3]];
+  if (m[1] === 'state' && req.method === 'GET') return json(res, 200, etat(S));
   let body;
   if (req.method !== 'GET') { try { body = await readBody(req); } catch (e) { return json(res, 400, { error: 'corps invalide' }); } }
   const at = new Date().toISOString();
 
   // Copies des navigateurs renvoyées après une perte de données
-  if (m[1] === 'sync' && req.method === 'POST') { if (fusionner(body)) await save(); return json(res, 200, etat()); }
+  if (m[1] === 'sync' && req.method === 'POST') { if (fusionner(S, body)) await save(S); return json(res, 200, etat(S)); }
 
   // Journal des demandes
   if (m[1] === 'demandes') {
     if (req.method === 'POST' && !m[2]) {
-      const by = nom(body.by), type = body.type, das = cleanDas(body.das), t = str(body.t, 4000).trim();
+      const by = nom(S, body.by), type = body.type, das = cleanDas(body.das), t = str(body.t, 4000).trim();
       if (!by) return json(res, 400, { error: 'prénom invalide' });
       if (!TYPES_DEMANDE.includes(type)) return json(res, 400, { error: 'type inconnu' });
       if (type === 'fusion' && das.length < 2) return json(res, 400, { error: 'une fusion demande au moins deux pistes' });
       if (type !== 'autre' && !das.length) return json(res, 400, { error: 'choisissez au moins une piste' });
       if (type === 'autre' && !t) return json(res, 400, { error: 'écrivez la demande' });
-      const d = { id: str(body.id, 40) || ('d' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)), num: nextNum(), at, maj: at, by, type, das, t,
+      const d = { id: str(body.id, 40) || ('d' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6)), num: nextNum(S), at, maj: at, by, type, das, t,
         statut: 'a-traiter', reponse: '', log: [{ at, by, action: 'créée' }] };
-      if (data.demandes.some((x) => x.id === d.id)) return json(res, 200, { ok: true, demande: data.demandes.find((x) => x.id === d.id) });
-      data.demandes.push(d); await save();
+      if (S.data.demandes.some((x) => x.id === d.id)) return json(res, 200, { ok: true, demande: S.data.demandes.find((x) => x.id === d.id) });
+      S.data.demandes.push(d); await save(S);
       return json(res, 200, { ok: true, demande: d });
     }
     if (req.method === 'PATCH' && m[2]) {
-      const d = data.demandes.find((x) => x.id === decodeURIComponent(m[2]));
+      const d = S.data.demandes.find((x) => x.id === decodeURIComponent(m[2]));
       if (!d) return json(res, 404, { error: 'demande introuvable' });
-      const by = nom(body.by);
+      const by = nom(S, body.by);
       if (!by) return json(res, 400, { error: 'prénom invalide' });
       const equipe = TEAM.includes(by), auteur = by === d.by;
       if (body.supprimer) {
         if (!(auteur && d.statut === 'a-traiter') && !equipe) return json(res, 403, { error: 'suppression réservée à l’auteur (tant que la demande n’est pas traitée) ou à Triaina' });
-        data.demandes = data.demandes.filter((x) => x !== d); supprime(d.id); await save();
+        S.data.demandes = S.data.demandes.filter((x) => x !== d); supprime(S, d.id); await save(S);
         return json(res, 200, { ok: true });
       }
       if (body.statut !== undefined) {
@@ -249,7 +256,7 @@ async function handleApi(req, res, urlPath) {
         d.reponse = str(body.reponse, 4000); d.log.push({ at, by, action: 'réponse' });
       }
       if (body.t !== undefined && auteur && d.statut === 'a-traiter') { d.t = str(body.t, 4000); d.log.push({ at, by, action: 'modifiée' }); }
-      d.log = d.log.slice(-50); d.maj = at; await save();
+      d.log = d.log.slice(-50); d.maj = at; await save(S);
       return json(res, 200, { ok: true, demande: d });
     }
     return json(res, 405, { error: 'méthode non prise en charge' });
@@ -257,26 +264,27 @@ async function handleApi(req, res, urlPath) {
 
   if (req.method !== 'PUT' || !m[2]) return json(res, 405, { error: 'méthode non prise en charge' });
   let who;
-  try { who = nom(decodeURIComponent(m[2])); } catch (e) { who = ''; }
+  try { who = nom(S, decodeURIComponent(m[2])); } catch (e) { who = ''; }
   if (!who) return json(res, 400, { error: 'prénom invalide' });
-  if (m[1] === 'retours') data.retours[who] = { notes: cleanVerdicts(body.notes), general: str(body.general, 4000), at };
+  if (m[1] === 'retours') S.data.retours[who] = { notes: cleanVerdicts(body.notes), general: str(body.general, 4000), at };
   else {
-    const avant = ((data.carnet[who] && data.carnet[who].notes) || []).map((x) => x.id);
-    const notes = cleanNotes(body.notes).filter((x) => !data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
+    const avant = ((S.data.carnet[who] && S.data.carnet[who].notes) || []).map((x) => x.id);
+    const notes = cleanNotes(body.notes).filter((x) => !S.data.supprimes.includes(x.id)).map((x) => Object.assign(x, { by: who }));
     const garde = new Set(notes.map((x) => x.id));
-    avant.filter((id) => !garde.has(id)).forEach(supprime);
-    data.carnet[who] = { notes, at };
+    avant.filter((id) => !garde.has(id)).forEach((id) => supprime(S, id));
+    S.data.carnet[who] = { notes, at };
   }
-  await save();
+  await save(S);
   return json(res, 200, { ok: true, at, who });
 }
 
 http.createServer((req, res) => {
   const urlPath = (req.url || '/').split('#')[0];
   if (urlPath === '/healthz') return send(res, 200, 'ok');
-  if (urlPath.startsWith('/api/')) return handleApi(req, res, urlPath).catch((e) => { console.error(e); json(res, 500, { error: 'erreur serveur' }); });
+  if (urlPath === '/avis') { res.writeHead(301, { Location: '/avis/' }); return res.end(); }
+  if (urlPath.startsWith('/api/') || urlPath.startsWith('/avis/api/')) return handleApi(req, res, urlPath).catch((e) => { console.error(e); json(res, 500, { error: 'erreur serveur' }); });
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'Méthode non prise en charge');
   serveFile(req, res, urlPath);
 }).listen(process.env.PORT || 3000, () => {
-  console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + DATA_FILE + (PERSISTENT ? '' : ' · ATTENTION : pas de volume, les données repartent de la sauvegarde à chaque déploiement'));
+  console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + STORES.main.file + ' et ' + STORES.avis.file + (PERSISTENT ? '' : ' · ATTENTION : pas de volume, les données repartent de la sauvegarde à chaque déploiement'));
 });

@@ -1639,6 +1639,12 @@ addEventListener('load',()=>{topIfTpl();requestAnimationFrame(topIfTpl);});
 (function () {
   /* Se cale juste au-dessus du badge « DA » de la maquette (en bas à gauche) ; sinon reste au bord gauche. */
   var b = document.querySelector(".pb-hub");
+  /* Venu du lien de partage (/avis/) : le bouton y ramène */
+  try {
+    if (/[?&]avis/.test(location.search)) sessionStorage.setItem("pb-retour", "avis/");
+    var r = sessionStorage.getItem("pb-retour");
+    if (r) { b.href = r; b.querySelector("span").textContent = "Les pistes à noter"; }
+  } catch (e) { /* sans effet */ }
   function place() {
     var f = document.getElementById("ficheBtn");
     var r = f && f.getBoundingClientRect();

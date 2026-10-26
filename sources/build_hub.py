@@ -9,6 +9,7 @@ hub_nouvelles.json (fiches des nouvelles DA, aperçus en data URI), images.json 
 import json, os, re, sys
 
 SP = os.path.dirname(os.path.abspath(__file__))
+PARTAGE = [40, 44, 46, 47, 48, 50]  # sélection finale soumise à l'entourage, sur le lien /avis/
 RETENUES = []  # 20, 07, 16 et 15 (présentées le 23 sept.) archivées le 19 oct., à la demande de Lucas
 PDF = 'Triaina-Planete-Bordeaux-quatre-pistes.pdf'
 SERIES_NOUVELLES = {
@@ -34,7 +35,7 @@ def sub1(s, old, new):
     return s.replace(old, new)
 
 
-def build(local):
+def build(local, share=False):
     src = rd('hub20_src.html')
     images = json.load(open(os.path.join(SP, 'images.json')))
     m = re.search(r'(<script type="application/json" id="data">)(.*?)(</script>)', src, re.S)
@@ -53,6 +54,10 @@ def build(local):
         it.setdefault('serie', 'octobre')
         it.setdefault('status', 'nouvelle')
         it.setdefault('gabarits', True)
+    if share:  # lien de partage : la sélection seule, dans l'ordre choisi, liens vers les maquettes du dossier parent
+        par_n = {int(it['n']): it for it in nouvelles}
+        nouvelles = [dict(par_n[n], serie='partage', status='', local='../' + par_n[n]['local'] + '?avis') for n in PARTAGE if n in par_n]
+        retenues = []
     items = retenues + nouvelles
     total = len(items)
 
@@ -61,9 +66,9 @@ def build(local):
         return ', '.join('%02d' % n for n in ns) if len(ns) <= 4 else '%02d–%02d' % (ns[0], ns[-1])
 
     data = {
-        'updated': '16 octobre 2026',
+        'updated': '26 octobre 2026',
         'synthese': {'url': '', 'local': 'presentation/' + PDF},
-        'series': ([
+        'series': [{'id': 'partage', 'label': 'La sélection finale', 'range': rng(PARTAGE), 'date': ''}] if share else ([
             {'id': 'retenues', 'label': 'Pistes présentées', 'range': rng(RETENUES), 'date': '23 sept.'},
         ] if RETENUES else []) + [dict(SERIES_NOUVELLES[sid], id=sid, range=rng([i['n'] for i in nouvelles if i['serie'] == sid]))
              for sid in SERIES_NOUVELLES if any(i['serie'] == sid for i in nouvelles)],
@@ -92,7 +97,10 @@ def build(local):
     s = sub1(s, '    if (announce) $("#dr-live")',
              '    document.dispatchEvent(new CustomEvent("hub:drawer", { detail: it.n }));\n    if (announce) $("#dr-live")')
     # Textes
-    s = sub1(s, '<h1>Vingt pistes pour Planète Bordeaux.</h1>', '<h1>%s pistes pour Planète Bordeaux.</h1>' % NOMBRES.get(total, str(total)))
+    if share:
+        s = sub1(s, '<h1>Vingt pistes pour Planète Bordeaux.</h1>', '<h1>%s pistes, <em>votre avis.</em></h1>' % NOMBRES.get(total, str(total)))
+    else:
+        s = sub1(s, '<h1>Vingt pistes pour Planète Bordeaux.</h1>', '<h1>%s pistes pour Planète Bordeaux.</h1>' % NOMBRES.get(total, str(total)))
     n_oct = sum(1 for i in nouvelles if i['serie'] == 'octobre')
     n_ann = sum(1 for i in nouvelles if i['serie'] == 'annabelle')
     n_arc = sum(1 for i in nouvelles if i['serie'] == 'archi')
@@ -119,8 +127,11 @@ def build(local):
         morceaux.append('%s pistes pour Cécile et %s pour Annabelle, chacune selon ses goûts' % (NOMBRES.get(n_cec, str(n_cec)).lower(), NOMBRES.get(n_an2, str(n_an2)).lower()))
     if n_mic:
         morceaux.append('%s fusions à mi-chemin entre vos deux regards' % NOMBRES.get(n_mic, str(n_mic)).lower())
-    intro = (', '.join(morceaux[:-1]) + ' et ' + morceaux[-1] if len(morceaux) > 1 else morceaux[0]) + '. '
-    intro = intro[0].upper() + intro[1:]
+    intro = ((', '.join(morceaux[:-1]) + ' et ' + morceaux[-1] if len(morceaux) > 1 else morceaux[0]) + '. ') if morceaux else ''
+    intro = intro[:1].upper() + intro[1:]
+    if share:
+        intro = ('Nous préparons le nouveau site de Planète Bordeaux, la maison des vins de Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, à Beychac-et-Caillau. '
+                 'Voici les %s pistes de design encore en lice, et votre avis compte&nbsp;: ouvrez chacune, donnez-lui une note de 1 à 5 étoiles, dites si vous l’aimez ou pas, et laissez-nous un mot. ' % NOMBRES.get(total, str(total)).lower())
     if nouvelles:
         intro += 'Chaque nouvelle piste montre trois pages&nbsp;: l’accueil, la location de salles avec sa demande de devis, et un article. '
     s = re.sub(r'<p class="intro">.*?</p>',
@@ -145,10 +156,34 @@ def build(local):
     dm = rd('hub_demandes.html')
     dm_sec = re.search(r'<section class="dm".*?</section>', dm, re.S).group(0)
     dm_rest = dm.replace(dm_sec, '')
-    s = sub1(s, '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n',
-             '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n' + dm_sec + '\n' + sec + '\n')
-    s = s.rstrip() + '\n' + rest.strip() + '\n'
-    s = s.rstrip() + '\n' + dm_rest.strip() + '\n'
+    if share:  # en-tête : pas de compteur de séries, un libellé pour l'entourage
+        s = re.sub(r'\s*<li><b id="f-se">.*?</li>', '', s, count=1, flags=re.S)
+        s = sub1(s, '  $("#f-se").textContent = D.series.length;\n', '')
+        s = sub1(s, '"Refonte planete-bordeaux.fr · directions artistiques · mise à jour du " + D.updated', '"Refonte planete-bordeaux.fr · votre avis sur la sélection finale"')
+        s = sub1(s, '<span>maquettes</span>', '<span>pistes à noter</span>')
+    if share:  # lien de partage : pas de journal des décisions, des textes pour l'entourage
+        for a, b in [
+            ('<p class="label">Vos retours</p>', '<p class="label">Votre avis</p>'),
+            ('Dites-nous ce que vous gardez, fusionnez ou enlevez.', 'Dites-nous ce que vous en pensez.'),
+            ('<h3 class="label" id="nb-title">Carnet de notes partagé</h3>', '<h3 class="label" id="nb-title">Vos remarques</h3>'),
+            ('<legend>Qui êtes-vous&nbsp;?</legend>', '<legend>Votre prénom</legend>'),
+            ('placeholder="Une fusion à tenter, un site qui vous plaît, une remarque pour l’équipe…"', 'placeholder="Ce que vous aimez, ce qui vous gêne, une idée…"'),
+            ('<h3 class="label">Ce qu’en pense l’équipe</h3>', '<h3 class="label">Les avis déjà donnés</h3>'),
+            ('Choisissez votre nom, ou ajoutez votre prénom, pour signer vos notes.', 'Écrivez votre prénom pour signer vos avis.'),
+        ]:
+            sec = sub1(sec, a, b)
+        sec = re.sub(r'<p class="rt-how">.*?</p>',
+                     '<p class="rt-how">Pour chaque piste&nbsp;: une note de 1 à 5 étoiles, «&nbsp;J’aime&nbsp;» ou «&nbsp;J’aime pas&nbsp;», et si vous voulez un commentaire dans sa fiche. '
+                     'Écrivez aussi vos remarques générales à droite. Ne jugez que le design&nbsp;: les textes et les photos seront retravaillés. Vos avis sont enregistrés à votre prénom, et vous seul les voyez ici.</p>',
+                     sec, count=1, flags=re.S)
+        s = sub1(s, '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n',
+                 '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n' + sec + '\n')
+        s = s.rstrip() + '\n<script>window.PB_SHARE = true;</script>\n' + rest.strip() + '\n'
+    else:
+        s = sub1(s, '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n',
+                 '<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>\n' + dm_sec + '\n' + sec + '\n')
+        s = s.rstrip() + '\n' + rest.strip() + '\n'
+        s = s.rstrip() + '\n' + dm_rest.strip() + '\n'
     s = s.rstrip() + '\n' + rd('hub_triaina.html').strip() + '\n'
     # Aperçu de lien (WhatsApp, iMessage, LinkedIn…). __ORIGIN__ est remplacé par server.js par l'adresse du site.
     og = (
@@ -169,6 +204,14 @@ def build(local):
         '<meta name="twitter:card" content="summary_large_image">\n'
         '<meta name="twitter:image" content="__ORIGIN__/og-image.jpg">'
     ) % NOMBRES.get(total, str(total))
+    if share:
+        og = (og.replace('<title>Directions artistiques Planète Bordeaux</title>', '<title>Votre avis · Planète Bordeaux</title>')
+                .replace('Les pistes de design du nouveau site de Planète Bordeaux. Donnez votre avis sur chacune et partagez vos idées dans le carnet de l’équipe.',
+                         'Six pistes de design pour le nouveau site de Planète Bordeaux : notez-les de 1 à 5 et dites-nous ce que vous en pensez.')
+                .replace('<meta property="og:title" content="%s pistes pour Planète Bordeaux">' % NOMBRES.get(total, str(total)),
+                         '<meta property="og:title" content="Votre avis sur %s pistes pour Planète Bordeaux">' % NOMBRES.get(total, str(total)).lower())
+                .replace('Donnez votre avis sur chaque piste et partagez vos idées dans le carnet de l’équipe.', 'Notez chaque piste de 1 à 5, dites ce que vous aimez ou pas : deux minutes suffisent.')
+                .replace('__ORIGIN__/"', '__ORIGIN__/avis/"').replace('__ORIGIN__/og-image.jpg', '__ORIGIN__/og-avis.jpg'))
     s = sub1(s, '<title>Hub Planète Bordeaux</title>', og)
 
     # Habillage Triaina (identité triaina.fr) : police, bandeau nuit avec marque et client, signature
@@ -205,6 +248,12 @@ BOUTON_HUB = """<!-- bouton-hub -->
 (function () {
   /* Se cale juste au-dessus du badge « DA » de la maquette (en bas à gauche) ; sinon reste au bord gauche. */
   var b = document.querySelector(".pb-hub");
+  /* Venu du lien de partage (/avis/) : le bouton y ramène */
+  try {
+    if (/[?&]avis\b/.test(location.search)) sessionStorage.setItem("pb-retour", "avis/");
+    var r = sessionStorage.getItem("pb-retour");
+    if (r) { b.href = r; b.querySelector("span").textContent = "Les pistes à noter"; }
+  } catch (e) { /* sans effet */ }
   function place() {
     var f = document.getElementById("ficheBtn");
     var r = f && f.getBoundingClientRect();
@@ -240,16 +289,22 @@ def ajoute_bouton_hub():
 
 if __name__ == '__main__':
     ajoute_bouton_hub()
+    def document(loc):
+        # Titre, balises meta et feuilles de style de tête vont dans <head> (indispensable pour les aperçus de lien)
+        m = re.match(r'(?:\s*(?:<title>.*?</title>|<meta[^>]*>|<link[^>]*>))+', loc, re.S)
+        top, rest = (m.group(0), loc[m.end():]) if m else ('', loc)
+        top = re.sub(r'<meta charset="utf-8">|<meta name="viewport"[^>]*>', '', top)
+        head = ('<!doctype html><html lang="fr"><head><meta charset="utf-8">'
+                '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">' + top + '\n</head><body>\n')
+        return head + rest + '\n</body></html>'
     loc = build(True)
-    # Titre, balises meta et feuilles de style de tête vont dans <head> (indispensable pour les aperçus de lien)
-    m = re.match(r'(?:\s*(?:<title>.*?</title>|<meta[^>]*>|<link[^>]*>))+', loc, re.S)
-    top, rest = (m.group(0), loc[m.end():]) if m else ('', loc)
-    top = re.sub(r'<meta charset="utf-8">|<meta name="viewport"[^>]*>', '', top)
-    head = ('<!doctype html><html lang="fr"><head><meta charset="utf-8">'
-            '<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">' + top + '\n</head><body>\n')
-    out = os.path.join(SP, '..', 'maquettes', 'index.html')
-    open(out, 'w', encoding='utf-8').write(head + rest + '\n</body></html>')
+    open(os.path.join(SP, '..', 'maquettes', 'index.html'), 'w', encoding='utf-8').write(document(loc))
     print('maquettes/index.html', round(len(loc) / 1024), 'KB')
+    # Lien de partage : /avis/ (sélection finale, données séparées)
+    os.makedirs(os.path.join(SP, '..', 'maquettes', 'avis'), exist_ok=True)
+    avis = build(True, share=True)
+    open(os.path.join(SP, '..', 'maquettes', 'avis', 'index.html'), 'w', encoding='utf-8').write(document(avis))
+    print('maquettes/avis/index.html', round(len(avis) / 1024), 'KB')
     if len(sys.argv) > 1:
         os.makedirs(sys.argv[1], exist_ok=True)
         pub = build(False)
