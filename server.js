@@ -54,6 +54,7 @@ function ouvrir(fichier, people) {
   }
   if (!Array.isArray(data.demandes)) data.demandes = [];
   if (!Array.isArray(data.supprimes)) data.supprimes = []; // identifiants supprimés : jamais réintroduits par une copie
+  if (!data.vides || typeof data.vides !== 'object') data.vides = {}; // fiches d'avis vidées (prénom → date) : pas ressuscitées par une copie plus ancienne
   return { file, people, data, saving: Promise.resolve() };
 }
 const STORES = { main: ouvrir('retours.json', PEOPLE), avis: ouvrir('avis.json', []) };
@@ -117,7 +118,7 @@ function cleanDemande(S, x) {
   return d.id && d.by && d.at ? d : null;
 }
 const nextNum = (S) => S.data.demandes.reduce((m, d) => Math.max(m, d.num || 0), 0) + 1;
-const etat = (S) => ({ ok: true, persistent: PERSISTENT, people: connus(S), team: TEAM, retours: S.data.retours, carnet: S.data.carnet, demandes: S.data.demandes, supprimes: S.data.supprimes });
+const etat = (S) => ({ ok: true, persistent: PERSISTENT, people: connus(S), team: TEAM, retours: S.data.retours, carnet: S.data.carnet, demandes: S.data.demandes, supprimes: S.data.supprimes, vides: S.data.vides });
 
 // Fusion des copies gardées par les navigateurs : rien de ce que le serveur connaît n'est écrasé,
 // ce qu'il a perdu revient (notes par identifiant, demandes par identifiant et date de mise à jour).
@@ -128,6 +129,8 @@ function fusionner(S, copie) {
     const who = nom(S, raw);
     if (!who || S.data.retours[who]) continue;
     r[who] = r[who] || r[raw];
+    const vide = S.data.vides[who];
+    if (vide && !(str(r[who] && r[who].at, 40) > vide)) continue; // vidée depuis : la copie est périmée
     const notes = cleanVerdicts(r[who] && r[who].notes);
     if (Object.keys(notes).length) { S.data.retours[who] = { notes, general: str(r[who].general, 4000), at: str(r[who].at, 40) || new Date().toISOString() }; change = true; }
   }
@@ -269,7 +272,8 @@ async function handleApi(req, res, urlPath) {
   if (m[1] === 'retours') {
     const notes = cleanVerdicts(body.notes), general = str(body.general, 4000);
     // Une personne qui a tout retiré ne garde pas de fiche vide
-    if (Object.keys(notes).length || general.trim()) S.data.retours[who] = { notes, general, at }; else delete S.data.retours[who];
+    if (Object.keys(notes).length || general.trim()) { S.data.retours[who] = { notes, general, at }; delete S.data.vides[who]; }
+    else { delete S.data.retours[who]; S.data.vides[who] = at; }
   }
   else {
     const avant = ((S.data.carnet[who] && S.data.carnet[who].notes) || []).map((x) => x.id);

@@ -821,7 +821,11 @@
     if (!cache) return false;
     const r = st.retours || {}, c = st.carnet || {}, d = st.demandes || [];
     const sup = new Set(st.supprimes || []);
-    if (Object.keys(cache.retours || {}).some(function (k) { return !r[k] && Object.keys((cache.retours[k] || {}).notes || {}).length; })) return true;
+    const vides = st.vides || {};
+    if (Object.keys(cache.retours || {}).some(function (k) {
+      const x = cache.retours[k] || {};
+      return !r[k] && Object.keys(x.notes || {}).length && !(vides[k] && !(String(x.at || "") > vides[k]));
+    })) return true;
     if (Object.keys(cache.carnet || {}).some(function (k) {
       const ids = new Set(((c[k] || {}).notes || []).map(function (x) { return x.id; }));
       return ((cache.carnet[k] || {}).notes || []).some(function (x) { return !ids.has(x.id) && !sup.has(x.id); });
