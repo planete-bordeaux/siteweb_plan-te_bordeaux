@@ -207,12 +207,17 @@
     } catch (e) { /* sans effet */ }
   }
   let writing = false, again = false, timer = 0;
+  /* Modifications pas encore confirmées par le serveur : tant qu'il en reste, l'état reçu du serveur
+     ne remplace pas les avis de la personne (sinon un clic rapide pouvait être effacé par la synchronisation). */
+  let rev = 0, savedRev = 0;
+  const enAttente = function () { return writing || rev > savedRev; };
   const saveEl = $("#rt-save");
   function saveMsg(t) { saveEl.textContent = t; }
   function schedule(delay) {
     saveLocal();
     if (!shared()) { saveMsg("Enregistré sur cet appareil"); return; }
-    if (mode === "srv" && !auteur) { askName(); return; }
+    if (mode === "srv" && !auteur && !askName()) return;
+    rev++;
     saveMsg("Enregistrement…");
     clearTimeout(timer);
     timer = setTimeout(flush, delay);
@@ -220,9 +225,11 @@
   async function flush() {
     if (writing) { again = true; return; }
     writing = true;
+    const r = rev;
     try {
       if (mode === "srv") await api("PUT", "retours/" + encodeURIComponent(auteur), { notes: mine.notes, general: mine.general });
       else await db.doc("retours/" + uid).set({ notes: mine.notes, general: mine.general, by: auteur, at: new Date().toISOString() });
+      savedRev = Math.max(savedRev, r);
       saveMsg(SHARE ? "Enregistré, merci !" : "Enregistré pour l’équipe");
     } catch (e) {
       const c = e && e.code;
@@ -306,13 +313,22 @@
   }
   function paintCards() { document.querySelectorAll("#grid .card").forEach(paintCard); document.dispatchEvent(new Event("pbhub:painted")); }
 
+  /* Un prénom écrit dans le champ mais pas encore validé (« C’est moi ») est pris tel quel */
+  function prenomEnAttente() {
+    const fields = Array.from(document.querySelectorAll(".who-new input")).filter(function (f) { return f.value.trim(); });
+    for (let i = 0; i < fields.length; i++) { if (fields[i]._valider && fields[i]._valider()) return true; }
+    return false;
+  }
   function askName() {
+    if (prenomEnAttente()) return true;
     const er = $("#who-err"); er.hidden = false;
     const w = $("#who"); if (w) w.scrollIntoView({ behavior: "smooth", block: "center" });
-    saveMsg("Choisissez d’abord votre nom");
+    saveMsg(SHARE ? "Écrivez d’abord votre prénom" : "Choisissez d’abord votre nom");
+    const f = document.querySelector("#who .who-new input"); if (f && !f.closest("[hidden]")) f.focus();
+    return false;
   }
   function setVerdict(n, v, force) {
-    if (mode === "srv" && !auteur) { askName(); return; }
+    if (mode === "srv" && !auteur && !askName()) return;
     const o = mine.notes[n] || { v: "", t: "" };
     o.v = force ? v : (o.v === v ? "" : v);
     if (!o.v && !o.t && !o.r) delete mine.notes[n]; else mine.notes[n] = o;
@@ -329,7 +345,7 @@
     setVerdict(b.dataset.n, b.dataset.v);
   });
   function setRating(n, r) {
-    if (mode === "srv" && !auteur) { askName(); return; }
+    if (mode === "srv" && !auteur && !askName()) return;
     const o = mine.notes[n] || { v: "", t: "" };
     r = Number(r);
     if (o.r === r) delete o.r; else o.r = r;
@@ -537,12 +553,18 @@
     other.appendChild(add); other.appendChild(wrap); other.appendChild(msg);
     box.appendChild(other);
     add.addEventListener("click", function () { add.hidden = true; wrap.hidden = false; field.focus(); });
+    // Lien de partage, personne encore connue sur cet appareil : le champ du prénom est ouvert d’emblée
+    if (SHARE && !peopleList().length) { add.hidden = true; wrap.hidden = false; }
     function valider() {
       const r = setAuteur(field.value);
       if (r === "pris") msg.textContent = "Ce prénom est déjà pris par quelqu’un d’autre : ajoutez l’initiale de votre nom, par exemple « " + nomValide(field.value).split(" ")[0] + " D. ».";
-      else if (r) { msg.textContent = ""; field.blur(); refreshWho(); }
+      else if (r) { msg.textContent = ""; field.value = ""; refreshWho(); return true; }
       else msg.textContent = "Écrivez un prénom de 2 à 30 lettres (tirets, apostrophes et espaces acceptés).";
+      return false;
     }
+    field._valider = valider;
+    // Quitter le champ suffit : pas besoin de cliquer « C’est moi »
+    field.addEventListener("change", function () { if (field.value.trim()) valider(); });
     ok.addEventListener("click", valider);
     field.addEventListener("keydown", function (e) { if (e.key === "Enter") { e.preventDefault(); valider(); } if (e.key === "Escape") { wrap.hidden = true; add.hidden = false; add.focus(); } });
   }
@@ -574,7 +596,10 @@
       sel.appendChild(o);
     });
   }
-  async function nbFlush() {
+  let nbRev = 0, nbSavedRev = 0;
+  const nbEnAttente = function () { return nbWriting || nbRev > nbSavedRev; };
+  async function nbFlush(relance) {
+    if (!relance) nbRev++;
     try {
       localStorage.setItem(NB_LS, JSON.stringify(myNotes));
       if (mode === "srv" && auteur) localStorage.setItem(NB_LS + ":" + auteur, JSON.stringify(myNotes));
@@ -583,16 +608,18 @@
     if (mode === "srv" && !auteur) return;
     if (nbWriting) { nbAgain = true; return; }
     nbWriting = true;
+    const r = nbRev;
     try {
       if (mode === "srv") await api("PUT", "carnet/" + encodeURIComponent(auteur), { notes: myNotes });
       else await db.doc("carnet/" + uid).set({ notes: myNotes, at: new Date().toISOString() });
+      nbSavedRev = Math.max(nbSavedRev, r);
     } catch (e) {
       const c = e && e.code;
       if (c === "invalid_argument" || c === "not_granted" || c === "revoked") { mode = "ro"; status(); }
-      else setTimeout(nbFlush, 1500 + Math.random() * 1000);
+      else setTimeout(function () { nbFlush(true); }, 1500 + Math.random() * 1000);
     }
     nbWriting = false;
-    if (nbAgain) { nbAgain = false; nbFlush(); }
+    if (nbAgain) { nbAgain = false; nbFlush(true); }
   }
   function allNotes(da) {
     const arr = myNotes.map(function (x) { return Object.assign({ who: uid, me: true }, x); });
@@ -645,8 +672,13 @@
   $("#nb-form").addEventListener("submit", function (e) {
     e.preventDefault();
     const ta = $("#nb-text"), t = ta.value.trim();
-    $("#who-err").hidden = !!auteur;
-    if (!auteur) { const r = document.querySelector('#who input[name="who"]'); if (r) r.focus(); return; }
+    if (!auteur && !prenomEnAttente()) {
+      $("#who-err").hidden = false;
+      const r = document.querySelector('#who .who-new input:not([hidden])') || document.querySelector('#who input[name="who"]');
+      if (r && !r.closest("[hidden]")) r.focus();
+      return;
+    }
+    $("#who-err").hidden = true;
     $("#nb-err").hidden = !!t;
     if (!t) { ta.focus(); return; }
     myNotes.push({ id: Date.now().toString(36) + Math.random().toString(36).slice(2, 7), t: t, da: $("#nb-da").value, by: auteur, at: new Date().toISOString() });
@@ -762,17 +794,17 @@
     others.clear(); otherNotes.clear();
     Object.keys(st.retours || {}).forEach(function (name) {
       const d = st.retours[name] || {};
-      if (name === auteur) { if (!writing) mine = { notes: Object.assign({}, d.notes || {}), general: d.general || "" }; }
+      if (name === auteur) { if (!enAttente()) mine = { notes: Object.assign({}, d.notes || {}), general: d.general || "" }; }
       else others.set(name, { notes: d.notes || {}, by: name });
     });
-    if (auteur && !(st.retours || {})[auteur] && !writing) mine = { notes: {}, general: "" };
+    if (auteur && !(st.retours || {})[auteur] && !enAttente()) mine = { notes: {}, general: "" };
     Object.keys(st.carnet || {}).forEach(function (name) {
       const list = (st.carnet[name] || {}).notes || [];
-      if (name === auteur) { if (!nbWriting) myNotes = list.slice(); }
+      if (name === auteur) { if (!nbEnAttente()) myNotes = list.slice(); }
       else otherNotes.set(name, list);
     });
-    if (auteur && !(st.carnet || {})[auteur] && !nbWriting) myNotes = [];
-    if (auteur && !writing && !nbWriting) heal();
+    if (auteur && !(st.carnet || {})[auteur] && !nbEnAttente()) myNotes = [];
+    if (auteur && !enAttente() && !nbEnAttente()) heal();
     status(); paintCards(); paintTeam(); paintNotes(); refreshWho();
     if (openN) paintDrawer(openN);
     saveCache(st);
@@ -798,7 +830,7 @@
     return (cache.demandes || []).some(function (x) { return !sup.has(x.id) && (!byId[x.id] || String(x.maj || "") > String(byId[x.id].maj || "")); });
   }
   async function pollServer() {
-    if (writing || nbWriting || (document.activeElement && document.activeElement.id === "dr-note")) return;
+    if (enAttente() || nbEnAttente() || (document.activeElement && document.activeElement.id === "dr-note")) return;
     try {
       let st = await api("GET", "state");
       const cache = readCache();
