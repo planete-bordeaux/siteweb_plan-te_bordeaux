@@ -1,0 +1,17 @@
+/* DA 40 · newsletters e-mail publiées sur le site : le HTML de l'e-mail est intact, posé sur un fond et un cadre DA très légers. */
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body.pb40-mail{margin:0;background:#FBF5EC;color:#020203;font:400 16px/1.5 'Instrument Sans',Arial,Helvetica,sans-serif;overflow-x:hidden}
+.mb-band{height:8px;background:linear-gradient(90deg,#E0BF8A 0 25%,#F6D522 25% 50%,#BF1818 50% 75%,#EF8B94 75%)}
+.mb-wrap{padding:clamp(12px,3vw,40px) clamp(8px,2vw,24px)}
+.mb-frame{max-width:860px;margin:0 auto;background:#fff;border-radius:10px;box-shadow:0 24px 60px -30px rgba(2,2,3,.25);overflow:hidden}
+.mb-frame [data-email-body]{background-color:transparent!important}
+/* les tableaux de l'e-mail (808 px) s'adaptent à l'écran sans débordement */
+.mb-frame table{max-width:100%!important}
+.mb-frame td{max-width:100vw}
+.mb-frame img{max-width:100%;height:auto}
+@media (max-width:860px){
+ .mb-frame table[width],.mb-frame td[width]{width:auto!important}
+ .mb-frame table{width:100%!important}
+ .mb-frame td{word-break:break-word}
+}

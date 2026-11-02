@@ -1,0 +1,198 @@
+{
+"/actualites/home-tasting": {
+"status": 301,
+"to": "/en/actualites/home-tasting-an-oenologue-in-your-very-home"
+},
+"/actualites/oscars-bordeaux-de-lete-2017-2": {
+"status": 301,
+"to": "/actualites/oscars-bordeaux-de-lete-2017"
+},
+"/ambassadeurs/clara-web-ambassadeurs": {
+"status": 301,
+"to": "/ambassadeurs/clara-web-ambassadeurs"
+},
+"/boutique": {
+"status": 301,
+"to": "/boutique"
+},
+"/boutique/article-1520-chateau-de-lisennes.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-2383-cuvee-de-chapput.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-3807-chateau-recougne.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-3993-marquis-de-genissac.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-3999-chateau-dhaurets.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-4173-chateau-saincrit-fougue.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-4179-chateau-de-parenchere-cuvee-raphael.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5152-chateau-penin-natur.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5430-dolmen.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5604-chateau-lescart-eden.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5616-chateau-de-bouillerot-cep-dantan.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5893-chateau-lapeyre-cuvee-burdigala.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5914-chateau-fleur-haut-gaussens-la-bergeronnette.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5918-chateau-cajus-cuvee-des-anges.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5949-chateau-linsoumise-chai-45.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5972-costes-du-chateau-feret-lambert.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5977-chateau-de-bel-cuvee-bel-en-blanc.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-5989-chateau-turcaud.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6027-le-fougueux-chateau-couronneau.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6045-chateau-recougne-cuvee-carmenere.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6121-chateau-belle-garde.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6128-chateau-la-tuilerie-du-puy-cuvee-vintage.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6162-jaillance-cuvee-icone.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6186-celene-cuvee-gaia.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6349-chateau-de-lussac-le-blanc.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/article-6394-de-luze-cremant-blanc.html": {
+"status": 301,
+"to": "/"
+},
+"/boutique/recherche.php": {
+"status": 301,
+"to": "/"
+},
+"/category/accueil": {
+"status": 302,
+"to": "/accueil/bordeaux-claret"
+},
+"/category/ambassadeurs": {
+"status": 302,
+"to": ""
+},
+"/category/non-classe": {
+"status": 302,
+"to": "/non-classe/biba-top-5-des-meilleurs-vins-a-moins-de-5-euros"
+},
+"/category/oenotourisme": {
+"status": 302,
+"to": ""
+},
+"/category/presse": {
+"status": 302,
+"to": ""
+},
+"/category/syndicat": {
+"status": 302,
+"to": "/syndicat/nos-appellations"
+},
+"/category/syndicat/presentation": {
+"status": 302,
+"to": ""
+},
+"/en/category/oenotourism": {
+"status": 302,
+"to": ""
+},
+"/en/category/oenotourism/oenotourism-en": {
+"status": 302,
+"to": ""
+},
+"/en/category/press-area": {
+"status": 302,
+"to": "/en/press-area/photo-library"
+},
+"/en/category/uncategorized": {
+"status": 302,
+"to": "/en/uncategorized/cote-chateaux-tutiac"
+},
+"/en/category/who-are-we": {
+"status": 302,
+"to": "/en/who-are-we/partners"
+},
+"/en/category/who-are-we/presentation-en": {
+"status": 302,
+"to": ""
+},
+"/en/who-are-we/presentation-en/history": {
+"status": 301,
+"to": "/en/who-are-we/history"
+},
+"/en/who-are-we/presentation-en/our-appellations": {
+"status": 301,
+"to": "/en/who-are-we/our-appellations"
+},
+"/jaimemesvignes": {
+"status": 301,
+"to": "/jaimemesvignes-2017"
+},
+"/syndicat/presentation/histoire": {
+"status": 301,
+"to": "/syndicat/histoire"
+},
+"/syndicat/presentation/nos-appellations": {
+"status": 301,
+"to": "/syndicat/nos-appellations"
+}
+}

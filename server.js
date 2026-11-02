@@ -29,7 +29,7 @@ const TYPES = {
   '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.txt': 'text/plain; charset=utf-8', '.svg': 'image/svg+xml',
   '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.pdf': 'application/pdf',
-  '.ico': 'image/x-icon', '.woff2': 'font/woff2'
+  '.ico': 'image/x-icon', '.woff2': 'font/woff2', '.woff': 'font/woff', '.ttf': 'font/ttf'
 };
 
 /* ---------- Données ---------- */
@@ -209,6 +209,58 @@ function serveFile(req, res, urlPath) {
   });
 }
 
+/* ---------- Recopies iso du site actuel (/da46/…, /da40/…) ----------
+   Mêmes adresses que www.planete-bordeaux.fr, sous un préfixe par DA :
+   - chemins sans extension ni barre finale : /da46/actualites/xxx sert da46/actualites/xxx/index.html ;
+   - adresses avec paramètres (ex. /actualites?ft=98&fs=) : fichier index--<paramètres>.html à côté ;
+   - redirections du site actuel reproduites (da46/_redirects.json) ;
+   - médias (wp-content/…) : mêmes chemins, renvoyés vers les fichiers du site actuel. */
+const ISO = /^\/(da46|da40)(?=[/?]|$)/;
+const redirCache = new Map();
+function redirections(site) {
+  const f = path.join(ROOT, site, '_redirects.json');
+  try {
+    const st = fs.statSync(f), c = redirCache.get(site);
+    if (c && c.mtime === st.mtimeMs) return c.map;
+    const map = JSON.parse(fs.readFileSync(f, 'utf8'));
+    redirCache.set(site, { mtime: st.mtimeMs, map }); return map;
+  } catch (e) { return {}; }
+}
+function qslug(q) { return q.replace(/[^a-zA-Z0-9=&_-]/g, '').replace(/[=&]/g, '-'); }
+function serveIso(req, res, urlPath) {
+  const site = urlPath.match(ISO)[1];
+  const i = urlPath.indexOf('?'); const p0 = i < 0 ? urlPath : urlPath.slice(0, i); const q = i < 0 ? '' : urlPath.slice(i + 1);
+  let rest;
+  try { rest = decodeURIComponent(p0.slice(site.length + 1)) || '/'; } catch (e) { return send(res, 400, 'Adresse invalide'); }
+  if (p0 === '/' + site) { res.writeHead(301, { Location: '/' + site + '/' + (q ? '?' + q : '') }); return res.end(); }
+  // Médias : mêmes chemins que le site actuel ; le fichier est servi par www.planete-bordeaux.fr (1 Go, trop lourd pour le dépôt)
+  if (rest.startsWith('/wp-content/')) { res.writeHead(302, { Location: 'https://www.planete-bordeaux.fr' + encodeURI(rest) + (q ? '?' + q : ''), 'Cache-Control': 'public, max-age=86400' }); return res.end(); }
+  const red = redirections(site);
+  const key = rest.replace(/\/+$/, '') || '/';
+  const r = red[key + (q ? '?' + q : '')] || red[key];
+  if (r) {
+    // r.to vide : le site actuel répond 302 sans destination (catégories vides) ; reproduit tel quel
+    if (!r.to) { res.writeHead(r.status || 302, { 'Content-Length': 0 }); return res.end(); }
+    res.writeHead(r.status || 301, { Location: /^https?:/.test(r.to) ? r.to : '/' + site + (r.to === '/' ? '/' : r.to) }); return res.end();
+  }
+  // barre finale : comme WordPress, on renvoie vers l'adresse sans barre
+  if (rest !== '/' && rest.endsWith('/')) { res.writeHead(301, { Location: '/' + site + encodeURI(key) + (q ? '?' + q : '') }); return res.end(); }
+  const base = path.join(ROOT, site);
+  const dir = path.normalize(path.join(base, rest));
+  if (dir !== base && !dir.startsWith(base + path.sep)) return send(res, 403, 'Interdit');
+  const essais = [];
+  if (q) essais.push(path.join(dir, 'index--' + qslug(q) + '.html'));
+  if (path.extname(rest)) essais.push(dir);
+  essais.push(path.join(dir, 'index.html'));
+  const trouve = essais.find((f) => { try { return fs.statSync(f).isFile(); } catch (e) { return false; } });
+  if (!trouve) {
+    const f404 = path.join(base, '404', 'index.html');
+    if (fs.existsSync(f404)) { res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }); return res.end(req.method === 'HEAD' ? undefined : fs.readFileSync(f404)); }
+    return send(res, 404, 'Page introuvable', { 'Content-Type': 'text/plain; charset=utf-8' });
+  }
+  serveFile(req, res, '/' + path.relative(ROOT, trouve).split(path.sep).map(encodeURIComponent).join('/'));
+}
+
 /* ---------- API ---------- */
 async function handleApi(req, res, urlPath) {
   const mm = urlPath.match(/^\/(avis\/)?api\/(state|retours|carnet|demandes|sync)(?:\/([^/?]+))?/);
@@ -292,6 +344,7 @@ http.createServer((req, res) => {
   if (urlPath === '/avis') { res.writeHead(301, { Location: '/avis/' }); return res.end(); }
   if (urlPath.startsWith('/api/') || urlPath.startsWith('/avis/api/')) return handleApi(req, res, urlPath).catch((e) => { console.error(e); json(res, 500, { error: 'erreur serveur' }); });
   if (req.method !== 'GET' && req.method !== 'HEAD') return send(res, 405, 'Méthode non prise en charge');
+  if (ISO.test(urlPath)) return serveIso(req, res, urlPath);
   serveFile(req, res, urlPath);
 }).listen(process.env.PORT || 3000, () => {
   console.log('Maquettes servies sur le port ' + (process.env.PORT || 3000) + ' · données : ' + STORES.main.file + ' et ' + STORES.avis.file + (PERSISTENT ? '' : ' · ATTENTION : pas de volume, les données repartent de la sauvegarde à chaque déploiement'));

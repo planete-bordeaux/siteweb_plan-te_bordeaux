@@ -1,0 +1,115 @@
+# Recopie iso du site actuel dans les DA 46 et 40
+
+Demande de Lucas (2 novembre 2026) : reprendre **tout** le site officiel www.planete-bordeaux.fr dans la DA 46 et dans la DA 40. Le but est d'être **iso SEO et iso GEO** : mêmes adresses, même `<head>`, mêmes textes, mêmes titres, mêmes liens, mêmes images. **On ne modifie pas le contenu. On garde la DA** (typographies, couleurs, composants, mise en page, comportement mobile). Quand un type de page n'existe pas dans la DA, on **crée le gabarit** dans l'esprit de la DA, et on le **signale** à Lucas.
+
+## Ce qui est déjà prêt (ne pas modifier)
+
+- `ressources-client/site-actuel/` (gitignoré) : le crawl complet.
+  - `pages.json` : 1 073 adresses, dont 980 pages en ligne (200), 49 redirections et 44 erreurs 404.
+  - `chrome.json` : le menu principal, l'en-tête et le pied de page actuels, en FR et en EN.
+  - `html/` : le HTML brut, si besoin.
+  - `index.json` : la table « adresse → fichier ».
+- `presentation/outils/recopie/extract.py` : l'extraction du crawl vers `pages.json`.
+- `presentation/outils/recopie/iso_core.py` : le noyau commun.
+  - `load()`, `head_iso(page, site)`, `html_lang(page)`, `rewrite(html, site)` (`{{B}}` devient `/da46`).
+  - `out_file` / `write(site, path, html)` : l'emplacement des fichiers.
+  - `write_redirects(site, pages)` et `clean_site(site)`.
+- `presentation/outils/recopie/check_iso.py` : **le juge**. `python3 presentation/outils/recopie/check_iso.py da46 [--verbose] [--tpl recette] [--path /contact]`. Objectif : **980/980** et 0 redirection manquante. S'il te semble y avoir un bug dans le juge, signale-le, ne l'assouplis pas.
+- `server.js` : le serveur sert `/da46/...` et `/da40/...` avec les mêmes chemins que le site actuel.
+  - Les adresses sont sans barre finale ; celles qui en ont une renvoient en 301 vers l'adresse sans barre.
+  - Les fichiers sont dans `maquettes/da46/<chemin>/index.html`.
+  - Les adresses à paramètres vont dans `index--<paramètres>.html`.
+  - Les redirections sont lues dans `_redirects.json` ; une page 404 est servie depuis `404/index.html`.
+  - `/da46/wp-content/...` renvoie vers le fichier du site actuel : les médias pèsent 1 Go, on ne les copie pas.
+  - Pour tester en local : `PORT=<port libre> DATA_DIR=<dossier du scratchpad> node server.js`, puis ouvrir `http://127.0.0.1:<port>/da46/`.
+
+## Structure d'une page dans `pages.json`
+
+- `url`, `path` (avec `?paramètres`), `status`, `lang` (fr/en), `tpl` (gabarit du site actuel), `head`.
+- `crumb` : le fil d'Ariane, liste de `{label, href}`, plus `crumb_text`.
+- `blocks` : une liste de `{id, cls, html}`. Ce sont les blocs de contenu du `<body>` actuel, hors en-tête, menu, fil d'Ariane et pied de page. Le HTML est nettoyé :
+  - pas de scripts ni de styles inline ;
+  - une image de fond devient `data-bg` ;
+  - un lien interne devient `{{B}}/chemin` ;
+  - les doublons « mobile » sont déjà retirés.
+- `body_html` : uniquement pour les 301 newsletters e-mail (`tpl: email`). C'est le corps complet de l'e-mail.
+
+Les gabarits du site actuel (`tpl`), avec le nombre de pages :
+
+| tpl | pages | exemple |
+|---|---|---|
+| email | 301 | /transactions-du-9-au-13-septembre-2019 (newsletters publiées telles quelles, sans en-tête ni pied du site) |
+| actualite | 242 | /actualites/bordeaux-sups-got-talents (inclut la revue de presse /non-classe/…) |
+| recette | 176 | /accords-mets-vins/acras-bordelais-et-bordeaux-blanc (carrousel photos, personnes, ingrédients, préparation, « Quel vin choisir ? ») |
+| page | 94 | pages simples, souvent avec menu de gauche (#left-nav) |
+| page-titre | 60 | page avec bandeau titre (#main-image), ex. /syndicat/histoire (frise), /syndicat/partenaires |
+| vigneron | 44 | /vies-vignerons/... (vidéo YouTube intégrée) |
+| cepage | 24 | /cepages/cabernet-franc (« Le saviez-vous ? », autres cépages) |
+| liste | 20 | /actualites, /accords-mets-vins, /vies-vignerons, /cepages, pagination /page/2, filtres ?ft= |
+| concours | 8 | pages de concours avec formulaire de vote |
+| accueil | 2 | / et /en |
+| contact | 2 | /contact, /en/contact (texte + formulaire) |
+| millesimes | 2 | /millesimes (frise des années) |
+| page-art | 2 | /syndicat/nos-appellations |
+| auteur, evenement, lexique | 1 chacun | /author/wpdev, /lexique-mots-vin (glossaire A-Z) |
+
+## Règles iso (vérifiées par le juge)
+
+1. **Head.** Il vient de `C.head_iso(page, site)`, sans y toucher, avec `<html lang="{C.html_lang(page)}">`.
+   - Tu peux ajouter : `charset`, `viewport`, `theme-color`, la feuille de style et les polices de la DA, le favicon et tes scripts.
+   - Tu ne dois **pas** ajouter d'autre `<meta name/property>`, de canonical, de hreflang ni de JSON-LD.
+   - Le `<title>` reste celui du site actuel, même vide (l'accueil a un `<title>` vide aujourd'hui : on le reproduit, Lucas en sera informé).
+2. **Contenu.** Tout le contenu des `blocks` (ou de `body_html`) doit se retrouver dans des éléments marqués `data-iso`.
+   - Ce qui doit être identique :
+     - les mêmes mots, autant de fois ;
+     - les mêmes titres h1 à h6, dans le même ordre et aux mêmes niveaux ;
+     - les mêmes liens `<a href>`, autant de fois ;
+     - les mêmes images, avec le même `src` (`/da46/wp-content/uploads/…`) et le même `alt` ;
+     - les mêmes `data-bg`, gardés sur un élément ; tu les affiches en CSS ou en JS ;
+     - les mêmes iframes.
+   - Ce que tu peux faire : réorganiser, déplacer, envelopper, changer les balises qui ne sont pas des titres, enlever les classes Bootstrap, ajouter `loading="lazy"`, des classes ou des attributs ARIA.
+   - Ce que tu ne dois pas faire : supprimer, réécrire ou ajouter du texte, des titres ou des liens à l'intérieur de `data-iso`.
+   - Les libellés propres à la DA vont **hors** de `data-iso`, ou dans un élément `data-iso-skip` (par exemple « Lire plus » en doublon, ou les boutons de carrousel).
+3. **Hors contenu : seulement l'habillage de la DA**, avec le contenu de l'habillage actuel.
+   - **En-tête.** Le menu actuel de la langue de la page (`chrome[lang].menu`, libellés et liens exacts, sous-menus compris), plus les outils actuels :
+     - « Cave des 1001 Châteaux » (lien `//boutique`) ;
+     - FR / EN, qui pointent vers les hreflang de la page ;
+     - « Visiter le site pro » vers https://pro.planete-bordeaux.fr/ ;
+     - la recherche.
+   - **Pied de page.** Le contenu du pied actuel (`chrome[lang].footer_html`), mis en forme DA :
+     - le texte de présentation ;
+     - les rubriques h4 « à propos », « suivez-nous », « newsletter » et « Les mots du vin » ;
+     - les liens légaux, les réseaux sociaux et le formulaire newsletter ;
+     - la mention Loi Evin.
+   - Le juge vérifie que chaque lien du menu et du pied est présent sur chaque page.
+   - **N'invente aucun contenu** : pas d'horaires, de location de salles, de capsules, de bandeau « vous êtes », d'agenda ni de chiffres de la DA, puisque rien de tout ça n'existe sur le site actuel.
+   - Pas de titres h1 à h6 hors `data-iso`, sauf les h4 du pied actuel.
+   - On garde la **porte d'âge** de la DA : c'est de l'interface, pas du contenu.
+   - On retire les outils de maquette : sélecteur de gabarits, fiche « DA » et bouton de la fiche.
+4. **Newsletters e-mail (301 pages).** Aujourd'hui elles s'affichent sans menu ni pied de site. Garde le HTML de l'e-mail intact dans `data-iso`, sur un fond et un cadre DA très légers, sans menu ajouté. Le juge ne vérifie pas la navigation sur ces pages.
+5. **Formulaires** (contact, newsletter, vote, filtres) : mêmes champs et mêmes libellés.
+   - Ils ne doivent rien envoyer au site actuel : à l'envoi, affiche un message « maquette ».
+   - Les filtres des listes (`#filter`) doivent filtrer en JavaScript quand c'est possible.
+6. **Performance.** Une feuille de style et un script partagés dans `maquettes/<site>/_da/`.
+   - Les images propres à la DA (logo, textures…) sont exportées en fichiers dans `_da/img/` : les sources utilisent des `{{IMG:clé}}` en data URI (`sources/images.json`, `images_client.json`, `brush.json`).
+   - La police EDO SZ (`sources/edo_font_face.css`) devient un fichier `.woff2` dans `_da/`.
+   - Pas de data URI lourde dans les 980 pages.
+7. **Responsive** desktop 1440 et mobile 390, sans débordement horizontal.
+   - Outils : `presentation/outils/cdp/cdp.mjs` (Chrome headless, `launch()`). Inspire-toi de `check.mjs` pour écrire ton propre script de captures.
+   - Tes scripts et captures vont dans ton dossier de travail ou dans le scratchpad.
+8. **404.** Crée `maquettes/<site>/404/index.html` dans la DA, avec le texte de la page 404 actuelle (récupère-le avec `curl https://www.planete-bordeaux.fr/nimporte-quoi`).
+
+## Livrables par DA
+
+- `presentation/outils/recopie/build_da46.py` (ou `build_da40.py`) : il régénère tout `maquettes/da46/` en une commande.
+  - Il appelle `C.clean_site`, `C.write_redirects`, écrit les `_da/` et toutes les pages.
+  - Il doit tourner en moins de 2 minutes.
+- `python3 presentation/outils/recopie/check_iso.py da46` doit donner **980/980**.
+- Des captures desktop et mobile d'au moins une page par gabarit, vérifiées à l'œil.
+- Un compte rendu court :
+  - les gabarits repris de la DA (accueil, article…) ;
+  - les **gabarits nouveaux** que tu as dû créer, avec une phrase sur le parti pris de chacun ;
+  - les points non iso, s'il en reste, et pourquoi ;
+  - les anomalies du site actuel remarquées (title vide, liens morts…).
+
+Ne fais ni commit ni push. Ne modifie ni `server.js`, ni `extract.py`, ni `iso_core.py`, ni `check_iso.py`, ni les fichiers de l'autre DA.

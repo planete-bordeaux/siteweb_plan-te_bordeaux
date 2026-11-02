@@ -1,0 +1,91 @@
+# Noyau commun des recopies iso (DA 46 et DA 40).
+# Les gabarits de chaque DA (build_da46.py, build_da40.py) ne s'occupent que de la mise en page :
+# le <head> SEO, l'emplacement des fichiers, les redirections et le plan du site viennent d'ici, à l'identique du site actuel.
+import json, os, re, html
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+PROJ = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
+DATA = os.path.join(PROJ, 'ressources-client', 'site-actuel')
+LIVE = 'https://www.planete-bordeaux.fr'
+
+def load():
+    pages = json.load(open(os.path.join(DATA, 'pages.json'), encoding='utf-8'))
+    chrome = json.load(open(os.path.join(DATA, 'chrome.json'), encoding='utf-8'))
+    return pages, chrome
+
+def site_dir(site):
+    return os.path.join(PROJ, 'maquettes', site)
+
+def base(site):
+    return '/' + site
+
+def rewrite(s, site):
+    """{{B}} -> /da46 (liens internes et médias)."""
+    return s.replace('{{B}}', base(site)) if s else s
+
+def qslug(q):
+    return re.sub(r'[=&]', '-', re.sub(r'[^a-zA-Z0-9=&_-]', '', q))
+
+def out_file(site, path):
+    """Chemin du fichier HTML pour une adresse du site actuel (mêmes règles que server.js)."""
+    p, _, q = path.partition('?')
+    p = p.strip('/')
+    d = os.path.join(site_dir(site), *[x for x in p.split('/') if x])
+    return os.path.join(d, ('index--' + qslug(q) + '.html') if q else 'index.html')
+
+def abs_live_to_site(u, site):
+    """https://www.planete-bordeaux.fr/x -> __ORIGIN__/da46/x (le serveur remplace __ORIGIN__ par l'adresse de la maquette)."""
+    if not u: return u
+    if u.startswith(LIVE):
+        rest = u[len(LIVE):] or '/'
+        return '__ORIGIN__' + base(site) + (rest if rest != '/' else '/')
+    return u
+
+def esc(s):
+    return html.escape(s or '', quote=True)
+
+def head_iso(page, site):
+    """Balises SEO du site actuel, à l'identique : title, metas, canonical, hreflang, JSON-LD.
+    Seules les adresses absolues du site actuel sont transposées vers la maquette (__ORIGIN__/da46/...)."""
+    h = page['head']
+    out = []
+    t = h.get('title')
+    out.append('<title>%s</title>' % esc(t) if t is not None else '')
+    for m in h.get('metas', []):
+        out.append('<meta %s="%s" content="%s">' % (m['attr'], esc(m['key']), esc(abs_live_to_site(m['content'], site))))
+    if h.get('canonical'):
+        out.append('<link rel="canonical" href="%s">' % esc(abs_live_to_site(h['canonical'], site)))
+    for a in h.get('alternates', []):
+        out.append('<link rel="alternate" hreflang="%s" href="%s">' % (esc(a['hreflang']), esc(abs_live_to_site(a['href'], site))))
+    for j in h.get('jsonld', []):
+        out.append('<script type="application/ld+json">%s</script>' % j.replace(LIVE, '__ORIGIN__' + base(site)))
+    return '\n'.join(x for x in out if x)
+
+def html_lang(page):
+    return (page.get('head') or {}).get('html_lang') or ('en' if page.get('lang') == 'en' else 'fr')
+
+def write(site, path, content):
+    f = out_file(site, path)
+    os.makedirs(os.path.dirname(f), exist_ok=True)
+    open(f, 'w', encoding='utf-8').write(content)
+    return f
+
+def write_redirects(site, pages):
+    """Redirections du site actuel (301/302), reproduites par server.js."""
+    red = {}
+    for p in pages:
+        if p['status'] in (301, 302, 303, 307, 308):
+            to = p.get('to') or ''
+            if to and to.startswith(LIVE): to = to[len(LIVE):] or '/'
+            if to and to != '/' and to.endswith('/') and not to.startswith('http'): to = to.rstrip('/')
+            red[p['path']] = {'status': p['status'], 'to': to}
+    os.makedirs(site_dir(site), exist_ok=True)
+    json.dump(red, open(os.path.join(site_dir(site), '_redirects.json'), 'w'), ensure_ascii=False, indent=0)
+    return red
+
+def clean_site(site):
+    """Vide le dossier de sortie (sauf les ressources _da/ si on le demande)."""
+    import shutil
+    d = site_dir(site)
+    if os.path.isdir(d): shutil.rmtree(d)
+    os.makedirs(d)
