@@ -113,3 +113,26 @@ Les gabarits du site actuel (`tpl`), avec le nombre de pages :
   - les anomalies du site actuel remarquées (title vide, liens morts…).
 
 Ne fais ni commit ni push. Ne modifie ni `server.js`, ni `extract.py`, ni `iso_core.py`, ni `check_iso.py`, ni les fichiers de l'autre DA.
+
+---
+
+## V2 — retour de Lucas du 2 novembre au soir : « ça ne va pas du tout »
+
+Ses mots : « il faut la DA 46 et la DA 40, il faut qu'il y ait toutes les pages maintenant. La homepage, tu gardes le design, pas besoin d'être iso. Les utilisateurs sur DA 46 et DA 40 doivent trouver toutes les pages avec le bon design en fonction de la DA. »
+
+En clair : quand on ouvre la DA 46 (ou la 40), on doit être **dans la DA**, et pouvoir cliquer partout et tomber sur de vraies pages, toutes au design de la DA. On n'habille plus l'ancienne arborescence.
+
+1. **L'accueil `/daNN/`, c'est l'accueil de la maquette de la DA**, tel quel : mêmes sections, mêmes textes, mêmes photos, mêmes animations. On retire seulement les outils de maquette (sélecteur de gabarits, fiche DA). Il n'est plus contrôlé en iso, sauf le `<head>`, qu'on garde. Tous les liens de l'accueil mènent à de vraies pages, plus à des `#ancres` de gabarit.
+2. **L'en-tête, le menu, le menu mobile, la recherche, la porte d'âge et le pied de page sont ceux de la DA, sur toutes les pages** (l'accueil comme les 979 autres). Plus de menu de l'ancien site. Les entrées du menu de la DA mènent à des pages :
+   - **Le Syndicat** → nouvelle page `/le-syndicat`, au design de la DA, tirée de la section Syndicat de la maquette. Elle renvoie vers les pages actuelles `/syndicat/histoire`, `/syndicat/partenaires` et `/syndicat/nos-appellations`.
+   - **La Cave** → nouvelle page `/la-cave-des-bordeaux`, tirée de la section Cave de la maquette.
+   - **Les salles** → `/location-de-salles` : le gabarit Salles de la maquette, en page réelle (espaces, matériel, devis avec message « maquette »).
+   - **Capsules** → `/service-capsules`, tirée de la section Capsules de la maquette.
+   - **Agenda / actualités** → `/actualites` (la liste actuelle).
+   - **Vous êtes…** → `/vous-etes` : le gabarit « Vous êtes » de la DA 46 ; pour la DA 40, les profils de son accueil.
+   - Les « Nous trouver », « Newsletter »… de l'accueil restent des ancres de l'accueil (`/daNN/#trouver`).
+3. **Tout le contenu du site actuel reste accessible et reste iso** : actualités, recettes, cépages, millésimes, vignerons, lexique, contact, pages légales, pages du syndicat, newsletters. On les relie depuis le menu de la DA (sous-menus ou méga-menu, si la DA s'y prête, avec les rubriques actuelles « Nos Bordeaux », « Actualités », « Contact »…), depuis les sections de l'accueil qui en parlent (couleurs et cépages, producteurs et vies de vignerons, actus…) et depuis le pied de page (rubriques du pied actuel : à propos, contact, mentions, plan du site, lexique, réseaux, newsletter). **Aucune page ne doit être orpheline** : une personne qui part de l'accueil doit pouvoir atteindre chaque rubrique en deux ou trois clics.
+4. **Les pages en anglais** gardent leur contenu. L'en-tête de la DA y est traduit en anglais et mène aux pages anglaises quand elles existent, sinon aux pages françaises.
+5. **Le design doit être celui de la DA, de façon évidente**, sur chaque gabarit. Il ne doit pas y avoir de grands blancs : les animations d'apparition ne doivent jamais cacher du contenu, même sans défilement, sans IntersectionObserver ou dans une capture d'écran pleine page. Vérifie avec des **captures pleine page** (pas seulement le haut de l'écran) en 1440 et en 390.
+6. **Retour au hub** : comme dans les maquettes, garde le petit bouton de retour vers les pistes (`?avis` ou `sessionStorage pb-retour` mène à `../avis/`, sinon au hub).
+7. **Le juge** (`check_iso.py`) a été mis à jour. `/` est hors iso (seul le `<head>` est vérifié) et le menu de l'ancien site n'est plus imposé. Il vérifie en plus que chaque page a un `<header>` et un `<footer>`. Les 979 autres pages doivent toujours être iso sur le contenu (`data-iso`). Les nouvelles pages de la DA (`/le-syndicat`, etc.) n'existent pas sur le site actuel : elles ne sont pas contrôlées, mais elles sont listées dans le plan du site de la DA et dans la recherche.

@@ -93,9 +93,8 @@ def clean(root, lazy_after=1):
             if t.has_attr(a) and t.name not in ('table', 'td', 'tr', 'th'): del t[a]
         if t.name == 'img':
             n_img += 1
-            if n_img > lazy_after: t['loading'] = 'lazy'
-            if t.has_attr('fetchpriority') and n_img > lazy_after: del t['fetchpriority']
-            t['decoding'] = 'async'
+            if t.has_attr('loading'): del t['loading']   # pas de chargement paresseux : rien ne doit rester blanc
+            if t.has_attr('decoding'): del t['decoding']
             if '/wp-content/themes/' in (t.get('src') or ''): t['class'] = (t.get('class') or []) + ['theme-ico']
         elif t.name == 'iframe':
             t['loading'] = 'lazy'
@@ -194,22 +193,52 @@ def page_title(p):
         if m: return re.sub(r'\s+', ' ', soup(m.group(1)).get_text(' ')).strip()
     return p['path']
 
-# ------------------------------------------------------------------ en-tête, menu, pied
-SVG = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h13M13 6l6 6-6 6"/></symbol>
-<symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 12H6M11 6l-6 6 6 6"/></symbol>
-<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4.2-4.2"/></symbol>
-<symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-<symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
-<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
-<symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
+# ------------------------------------------------------------------ la maquette DA 46 (source de l'habillage et de l'accueil)
+# assets_da46/da46_maquette.html = maquettes/46-le-journal-plus-leger.html dont les images en data URI sont devenues des fichiers
+# (assets_da46/img/). On en tire la feuille de style, les pictos, l'en-tête, le pied, la porte d'âge, l'accueil et les gabarits.
+DA_SRC = open(os.path.join(ASSETS, 'da46_maquette.html'), encoding='utf-8').read().replace('{{B}}', B)
+DA = BeautifulSoup(DA_SRC, 'html.parser')
+DA_CSS = DA.find('style').string
+IMG_EXT = {os.path.splitext(f)[0]: f for f in os.listdir(os.path.join(ASSETS, 'img'))}
+
+def da(sel):
+    """Copie fraîche d'un élément de la maquette, images remises en fichiers."""
+    el = DA.select_one(sel)
+    s = soup(str(el)).find(True)
+    for i in s.select('img[data-img]'):
+        k = i['data-img']; del i['data-img']
+        i['src'] = '%s/_da/img/%s' % (B, IMG_EXT.get(k, k + '.webp'))
+    return s
+
+# adresses réelles des ancres de la maquette
+def U(path):
+    return B + path
+
+DA_LINKS = {
+    '#accueil': '/', '#cave': '/la-cave-des-bordeaux', '#cave-pro': '/la-cave-des-bordeaux#cave-pro', '#couleurs': '/la-cave-des-bordeaux#couleurs',
+    '#salles': '/location-de-salles', '#devis': '/location-de-salles#devis', '#espaces': '/location-de-salles#espaces',
+    '#syndicat': '/le-syndicat', '#adherents': '/le-syndicat#adherents', '#capsules': '/service-capsules', '#vous-etes': '/vous-etes',
+    '#article': '/actualites', '#agenda': '/actualites', '#actus': '/actualites', '#producteurs': '/vies-vignerons',
+    '#trouver': '/#trouver', '#lettres': '/#lettres', '#pied': '#pied', '#materiel': '/location-de-salles#materiel',
+}
+
+def relink(el, keep=(), extra=None):
+    """Remplace les #ancres de gabarit de la maquette par de vraies pages. keep : ancres présentes sur la page même."""
+    for a in el.find_all('a', href=True):
+        h = a['href']
+        if not h.startswith('#'): continue
+        if h in keep: continue
+        if extra and h in extra: a['href'] = U(extra[h]) if extra[h].startswith('/') else extra[h]; continue
+        t = DA_LINKS.get(h)
+        if t is None: continue
+        a['href'] = t if t.startswith('#') else U(t)
+    return el
+
+SVG_EXTRA = '''<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
 <symbol id="i-cave" viewBox="0 0 24 24"><path d="M8 3h8l-.6 6.2A3.4 3.4 0 0 1 12 12.4 3.4 3.4 0 0 1 8.6 9.2z"/><path d="M12 12.4V20M8.5 20h7"/></symbol>
-<symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="1.5"/><path d="M4 10h16M8.5 3v4M15.5 3v4"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.4"/></symbol>
-<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
 <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
-<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
-</svg>'''
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>'''
+SVG = str(DA.select_one('body > svg')).replace('</svg>', SVG_EXTRA + '</svg>')
 
 def ico(name, cls='ico'):
     return '<svg class="%s" aria-hidden="true"><use href="#i-%s"/></svg>' % (cls, name)
@@ -220,49 +249,61 @@ def lang_links(p):
     en = alts.get('en') or B + '/en'
     return fr, en
 
+# ---- menu de la DA, relié aux pages réelles (FR / EN). Chaque entrée : (libellé, adresse, couleur, sous-menu)
+NAV = {
+ 'fr': [
+  ('Le Syndicat', '/le-syndicat', 'var(--syn)', [('Le Syndicat', '/le-syndicat'), ('Histoire', '/syndicat/histoire'), ('Nos partenaires', '/syndicat/partenaires'), ('Nos appellations', '/syndicat/nos-appellations'), ('Contact', '/contact')]),
+  ('La Cave', '/la-cave-des-bordeaux', 'var(--cave)', [('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Les couleurs et les AOP', '/la-cave-des-bordeaux#couleurs'), ('Mettre son vin à la Cave', '/la-cave-des-bordeaux#cave-pro'), ('Cave des 1001 Châteaux', '/boutique')]),
+  ('Les salles', '/location-de-salles', 'var(--sal)', [('Location de salles', '/location-de-salles'), ('Le détail des espaces', '/location-de-salles#espaces'), ('Le matériel', '/location-de-salles#materiel'), ('Demander un devis', '/location-de-salles#devis')]),
+  ('Capsules', '/service-capsules', 'var(--cap)', []),
+  ('Nos Bordeaux', '/cepages', '', [('Cépages', '/cepages'), ('Millésimes', '/millesimes'), ('Accords Mets et Vins', '/accords-mets-vins'), ('Nos vies de vignerons', '/vies-vignerons'), ('Les mots du vin', '/lexique-mots-vin'), ('DECOUVERTES', '/actualites?ft=98&fs=')]),
+  ('Agenda & actus', '/actualites', '', [('Actualités', '/actualites'), ('Agenda', '/agenda'), ('Contact', '/contact')]),
+ ],
+ 'en': [
+  ('The Syndicate', '/le-syndicat', 'var(--syn)', [('The Syndicate', '/le-syndicat'), ('History', '/en/who-are-we/history'), ('Partners', '/en/who-are-we/partners'), ('Our appellations', '/en/who-are-we/our-appellations'), ('Contact', '/en/contact')]),
+  ('La Cave', '/la-cave-des-bordeaux', 'var(--cave)', [('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Colours and appellations', '/la-cave-des-bordeaux#couleurs'), ('Cave des 1001 Châteaux', '/boutique')]),
+  ('Venues', '/location-de-salles', 'var(--sal)', [('Room hire', '/location-de-salles'), ('Our spaces', '/location-de-salles#espaces'), ('Ask for a quote', '/location-de-salles#devis')]),
+  ('Capsules', '/service-capsules', 'var(--cap)', []),
+  ('Our Bordeaux', '/en/cepages', '', [('Grape varieties', '/en/cepages'), ('Vintages', '/en/millesimes'), ('Food and wine pairing', '/en/accords-mets-vins'), ('Winegrowers', '/en/vies-vignerons'), ('Wine glossary', '/lexique-mots-vin')]),
+  ('News', '/en/actualites', '', [('News', '/en/actualites'), ('Agenda', '/en/agenda'), ('Contact', '/en/contact')]),
+ ]}
+VOUS = {'fr': 'Vous êtes… ?', 'en': 'Who are you?'}
+
 def header(p, lang):
-    ui = UI[lang]; ch = CHROME[lang]
+    ui = UI[lang]
+    cur = p.get('path', '/').split('?')[0]
     home = B + ('/en' if lang == 'en' else '/')
-    cur = p.get('path', '').split('?')[0]
-    def is_cur(href):
-        h = C.rewrite(href, SITE)[len(B):] or '/'
-        h = h.split('?')[0]
-        return h != '/' and (cur == h or cur.startswith(h + '/'))
+    def on(href):
+        h = href.split('#')[0].split('?')[0]
+        return h != '/' and (cur == h or cur.startswith(h.rstrip('/') + '/'))
     nav, mnav = [], []
-    for i, it in enumerate(ch['menu']):
-        href = esc(C.rewrite(it['href'], SITE)); lab = esc(it['label'])
-        sq = '<i class="sq" style="--c:%s"></i>' % MENU_SQ[i % 4]
-        kids = it.get('children') or []
-        on = ' aria-current="page"' if is_cur(it['href']) or any(is_cur(k['href']) for k in kids if '?' not in k['href']) else ''
+    for lab, href, col, kids in NAV[lang]:
+        sq = '<i class="sq" style="--c:%s"></i>' % col if col else ''
+        cu = ' aria-current="page"' if (on(href) or any(on(k[1]) for k in kids if '?' not in k[1] and '#' not in k[1])) else ''
         if kids:
-            sub = ''.join('<li><a href="%s">%s</a></li>' % (esc(C.rewrite(k['href'], SITE)), esc(k['label'])) for k in kids)
+            sub = ''.join('<li><a href="%s">%s</a></li>' % (esc(U(h)), esc(l)) for l, h in kids)
             nav.append('<div class="nv has-sub"><a class="nv-a" href="%s"%s>%s%s</a><button class="dd" type="button" aria-expanded="false" aria-label="%s : %s">%s</button><ul class="sub">%s</ul></div>'
-                       % (href, on, sq, lab, ui['sub'], lab, ico('down'), sub))
-            msub = ''.join('<li><a href="%s">%s</a></li>' % (esc(C.rewrite(k['href'], SITE)), esc(k['label'])) for k in kids)
-            mnav.append('<div class="m-it"><a class="m-a" href="%s">%s%s</a><ul class="m-sub">%s</ul></div>' % (href, sq, lab, msub))
+                       % (esc(U(href)), cu, sq, esc(lab), ui['sub'], esc(lab), ico('down'), sub))
+            mnav.append('<div class="m-it"><a class="m-a" href="%s">%s%s</a><ul class="m-sub">%s</ul></div>' % (esc(U(href)), sq, esc(lab), sub))
         else:
-            nav.append('<div class="nv"><a class="nv-a" href="%s"%s>%s%s</a></div>' % (href, on, sq, lab))
-            mnav.append('<div class="m-it"><a class="m-a" href="%s">%s%s</a></div>' % (href, sq, lab))
-    # outils actuels : Cave des 1001 Châteaux, FR / EN, site pro, recherche
-    hs = soup(ch['header_html'])
-    cave = hs.select_one('#menu-nos-sites a')
-    cave_h, cave_l = (esc(C.rewrite(cave['href'], SITE)), esc(cave.get_text(strip=True))) if cave else (B + '/boutique', 'Cave des 1001 Châteaux')
-    pro = hs.select_one('#push-gp a')
-    pro_h = esc(pro['href']) if pro else 'https://pro.planete-bordeaux.fr/'
-    pro_l = esc(pro.get_text(' ', strip=True)) if pro else ui['pro']
+            nav.append('<div class="nv"><a class="nv-a" href="%s"%s>%s%s</a></div>' % (esc(U(href)), cu, sq, esc(lab)))
+            mnav.append('<div class="m-it"><a class="m-a" href="%s">%s%s</a></div>' % (esc(U(href)), sq, esc(lab)))
     fr, en = lang_links(p)
     lng = '<span class="lng" role="group" aria-label="%s"><a href="%s" hreflang="fr" lang="fr"%s>FR</a><a href="%s" hreflang="en" lang="en"%s>EN</a></span>' % (
         ui['lang'], esc(fr), ' aria-current="true"' if lang == 'fr' else '', esc(en), ' aria-current="true"' if lang == 'en' else '')
+    vous = U('/vous-etes')
+    sub_nm = 'Beychac-et-Caillau'
+    hours = hours_band(lang)
+    contact = U('/en/contact' if lang == 'en' else '/contact')
     return f'''<a class="sr skip" href="#contenu">{ui['skip']}</a>
 <header class="hdr" id="hdr">
  <div class="wrap">
-  <a class="brand" href="{home}" aria-label="{ui['home']}"><img class="lg-bbs" src="{B}/_da/img/c_logo_bbs.webp" alt="" width="1400" height="672"><span class="nm"><b>Planète Bordeaux</b></span></a>
+  <a class="brand" href="{home}" aria-label="{ui['home']}"><img class="lg-bbs" src="{B}/_da/img/{IMG_EXT['c_logo_bbs']}" alt="" width="1400" height="672"><span class="nm"><b>Planète Bordeaux</b><small>{sub_nm}</small></span></a>
   <nav class="nav" aria-label="{ui['nav']}">{''.join(nav)}</nav>
   <div class="tools">
-   <a class="tl tl-cave" href="{cave_h}">{ico('cave')}<span>{cave_l}</span></a>
    {lng}
    <button class="ib" id="srchBtn" type="button" aria-label="{ui['search']}" aria-expanded="false" aria-controls="srch">{ico('search')}</button>
-   <a class="btn red sm vbtn" href="{pro_h}">{pro_l}</a>
+   <a class="btn red sm vbtn" href="{vous}">{VOUS[lang]}</a>
    <button class="ib burger" id="burger" type="button" aria-label="{ui['menu_open']}" data-open="{ui['menu_open']}" data-close="{ui['menu_close']}" aria-expanded="false" aria-controls="mnav">{ico('menu')}</button>
   </div>
  </div>
@@ -275,80 +316,86 @@ def header(p, lang):
 </div>
 <nav class="mnav" id="mnav" aria-label="{ui['nav']}">
  {''.join(mnav)}
- <div class="m-tools">
-  <a class="btn red" href="{pro_h}">{pro_l} {ico('ext')}</a>
-  <a class="btn line" href="{cave_h}">{ico('cave')}{cave_l}</a>
-  <button class="btn line" type="button" id="mSearch">{ico('search')}{ui['search']}</button>
-  {lng}
- </div>
-</nav>'''
+ <a class="btn red" href="{vous}">{VOUS[lang]} {ico('arrow')}</a>
+ <button class="btn line" type="button" id="mSearch" style="margin-top:10px">{ico('search')}{ui['search']}</button>
+ <div class="m-tools">{lng}<a class="small" href="{contact}">{'Contact' if lang == 'fr' else 'Contact'}</a><a class="small" href="{U('/#trouver')}">{'Nous trouver · RN 89, sortie 5' if lang == 'fr' else 'Find us · RN 89, exit 5'}</a></div>
+</nav>
+{hours}'''
+
+def hours_band(lang):
+    h = da('section.hours')
+    for a in h.find_all('a', href=True):
+        a['href'] = U(DA_LINKS.get(a['href'], '/'))
+    if lang == 'en':
+        lo = h.select_one('.day .lo')
+        if lo: lo.string = 'Today · '
+        for b, t in zip(h.select('.hc b.f'), ['La Cave', 'Venues', 'The Syndicate', 'Capsules']): b.string = t
+        h['aria-label'] = 'Open today, live'
+    return str(h)
+
+FOOT = {
+ 'fr': dict(cave=[('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Les couleurs et les AOP', '/la-cave-des-bordeaux#couleurs'), ('Mettre son vin à la Cave', '/la-cave-des-bordeaux#cave-pro'), ('Cave des 1001 Châteaux', '/boutique')],
+   cols=[('Le lieu', [('Location de salles', '/location-de-salles'), ('Demande de devis', '/location-de-salles#devis'), ('Agenda et actualités', '/actualites'), ('Nous trouver', '/#trouver'), ('Contact', '/contact'), ('Vous êtes… ?', '/vous-etes')]),
+         ('Nos Bordeaux', [('Cépages', '/cepages'), ('Millésimes', '/millesimes'), ('Accords Mets et Vins', '/accords-mets-vins'), ('Nos vies de vignerons', '/vies-vignerons'), ('Les mots du vin', '/lexique-mots-vin')]),
+         ('Producteurs', [('Le Syndicat', '/le-syndicat'), ('Histoire', '/syndicat/histoire'), ('Nos appellations', '/syndicat/nos-appellations'), ('Nos partenaires', '/syndicat/partenaires'), ('Service capsules', '/service-capsules')]),
+         ('Suivre', [('Newsletter', '/#lettres'), ('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts'), ('Twitter', 'https://twitter.com/planetebordeaux'), ('Instagram', 'https://www.instagram.com/planeteBordeaux/'), ('Pinterest', 'https://fr.pinterest.com/planetebordeaux/')])],
+   adh='Visiter le site pro', legal=[('Toutes les pages', '/toutes-les-pages'), ('Mentions légales', '/mentions-legales'), ('Plan du site', '/plan-site'), ('Cookies', '/cookies'), ('Politique de confidentialité', '/politique-de-confidentialite')],
+   addr='Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux<br>1, route de Pasquina · 33750 Beychac-et-Caillau<br>RN 89, sortie 5'),
+ 'en': dict(cave=[('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Colours and appellations', '/la-cave-des-bordeaux#couleurs'), ('Cave des 1001 Châteaux', '/boutique')],
+   cols=[('The place', [('Room hire', '/location-de-salles'), ('Ask for a quote', '/location-de-salles#devis'), ('News', '/en/actualites'), ('Find us', '/#trouver'), ('Contact', '/en/contact'), ('Who are you?', '/vous-etes')]),
+         ('Our Bordeaux', [('Grape varieties', '/en/cepages'), ('Vintages', '/en/millesimes'), ('Food and wine pairing', '/en/accords-mets-vins'), ('Winegrowers', '/en/vies-vignerons'), ('Wine glossary', '/lexique-mots-vin')]),
+         ('Producers', [('The Syndicate', '/le-syndicat'), ('History', '/en/who-are-we/history'), ('Our appellations', '/en/who-are-we/our-appellations'), ('Partners', '/en/who-are-we/partners'), ('Capsule service', '/service-capsules')]),
+         ('Follow', [('Newsletter', '/#lettres'), ('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts'), ('Twitter', 'https://twitter.com/planetebordeaux'), ('Instagram', 'https://www.instagram.com/planeteBordeaux/'), ('Pinterest', 'https://fr.pinterest.com/planetebordeaux/')])],
+   adh='Visit the pro website', legal=[('All pages', '/toutes-les-pages'), ('Terms of use', '/en/legal-notice'), ('Cookies', '/en/cookies'), ('Contact', '/en/contact'), ('Site map', '/plan-site')],
+   addr='Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux<br>1, route de Pasquina · 33750 Beychac-et-Caillau<br>RN 89, exit 5'),
+}
 
 def footer(lang):
-    ui = UI[lang]
-    f = soup(C.rewrite(CHROME[lang]['footer_html'], SITE))
-    logo_a = f.select_one('.logo a')
-    home = esc(logo_a['href']) if logo_a else B + '/'
-    txt = f.select_one('.logo p')
-    cols = []
-    about = f.select_one('.about')
-    if about:
-        cols.append('<div><h4>%s</h4><ul>%s</ul></div>' % (esc(about.h4.get_text()), ''.join(
-            '<li><a href="%s">%s</a></li>' % (esc(a['href']), esc(a.get_text(strip=True))) for a in about.find_all('a', href=True))))
-    soc = f.select_one('.social')
-    if soc:
-        cols.append('<div><h4>%s</h4><ul>%s</ul></div>' % (esc(soc.h4.get_text()), ''.join(
-            '<li><a href="%s" target="_blank" rel="noopener">%s</a></li>' % (esc(a['href']), esc(a.get_text(strip=True))) for a in soc.find_all('a', href=True))))
-    nl = f.select_one('.newsletter')
-    if nl:
-        h4s = nl.find_all('h4')
-        ok = nl.select_one('.message.success p'); bad = nl.select_one('.message.alert p')
-        inp = nl.select_one('input#newsletter_email')
-        ph = esc(inp.get('placeholder', '')) if inp else ''
-        btn = nl.find('button')
-        form = f'''<form class="fnl" novalidate data-nl>
-     <div class="row"><label class="sr" for="nlm">{h4s[0].get_text()}</label><input id="nlm" name="newsletter_email" type="email" placeholder="{ph}" autocomplete="email" required><button class="btn red sm" type="submit">{esc(btn.get_text(strip=True)) if btn else 'OK'}</button></div>
-     <p class="msg ok" role="status" hidden>{ico('check')}<span>{esc(ok.get_text(strip=True)) if ok else ''}</span></p>
-     <p class="msg bad" role="alert" hidden>{esc(bad.get_text(strip=True)) if bad else ''}</p>
-     <p class="msg mq" hidden>{ui['maquette']}</p>
-    </form>'''
-        cols.append('<div><h4>%s</h4>%s</div>' % (esc(h4s[0].get_text()), form))
-        if len(h4s) > 1:
-            a = h4s[1].find_next('a', href=True)
-            cols.append('<div><h4>%s</h4><a class="lk" href="%s"%s>%s %s</a></div>' % (
-                esc(h4s[1].get_text()), esc(a['href']), ' target="%s"' % esc(a['target']) if a.get('target') else '', esc(a.get_text(' ', strip=True)), ico('arrow')))
-    legal = ' '.join(p.get_text(' ', strip=True) for p in f.select('.legal p') if p.get_text(strip=True))
+    ui = UI[lang]; F = FOOT[lang]
+    home = B + ('/en' if lang == 'en' else '/')
+    def L(h): return h if h.startswith('http') else U(h)
+    def li(items): return ''.join('<li><a href="%s"%s>%s</a></li>' % (esc(L(h)), ' target="_blank" rel="noopener"' if h.startswith('http') else '', esc(l)) for l, h in items)
+    cols = ['<div><img class="cavelogo" src="%s/_da/img/%s" alt="La Cave des Bordeaux" width="600" height="160"><ul>%s</ul></div>' % (B, IMG_EXT['c_logo_cave_h'], li(F['cave']))]
+    for t, items in F['cols']:
+        extra = ''
+        if t in ('Suivre', 'Follow'):
+            extra = '<a class="adh" href="https://pro.planete-bordeaux.fr/">%s%s</a>' % (ico('user'), F['adh'])
+        cols.append('<div><h4>%s</h4><ul>%s</ul>%s</div>' % (esc(t), li(items), extra))
+    legal = ' · '.join('<a href="%s">%s</a>' % (esc(U(h)), esc(l)) for l, h in F['legal'])
+    tels = ('<span><b>Accueil et salles</b> · 05 57 97 19 20</span><span><b>La Cave</b> · 05 57 97 19 35</span><span><b>Capsules</b> · 05 57 97 19 33</span>' if lang == 'fr'
+            else '<span><b>Reception and venues</b> · 05 57 97 19 20</span><span><b>La Cave</b> · 05 57 97 19 35</span><span><b>Capsules</b> · 05 57 97 19 33</span>')
+    note = 'Données marquées * fictives, à valider' if lang == 'fr' else 'Data marked * are placeholders'
     return f'''<footer class="ftr" id="pied">
  <div class="fband" aria-hidden="true"><i style="--c:var(--creme)"></i><i style="--c:var(--jaune)"></i><i style="--c:var(--rouge)"></i><i style="--c:var(--rose)"></i></div>
  <div class="wrap cols">
-  <div class="fbrand">
-   <a class="brand" href="{home}" aria-label="{ui['home']}"><img class="lg-bbs" src="{B}/_da/img/c_logo_bbs.webp" alt="" width="1400" height="672" loading="lazy"><span class="nm"><b>Planète Bordeaux</b></span></a>
-   <p class="ftxt">{esc(txt.get_text(' ', strip=True)) if txt else ''}</p>
+  <div>
+   <a class="brand" href="{home}" aria-label="{ui['home']}"><img class="lg-bbs" src="{B}/_da/img/{IMG_EXT['c_logo_bbs']}" alt="" width="1400" height="672"><span class="nm"><b>Planète Bordeaux</b><small>Beychac-et-Caillau</small></span></a>
+   <address>{F['addr']}</address>
+   <p class="tel">{tels}</p>
   </div>
-  <div class="fcols">{''.join(cols)}</div>
+  <div class="fcols f5">{''.join(cols)}</div>
  </div>
- <div class="health" role="note"><div class="wrap"><p>{esc(legal)}</p></div></div>
- <div class="wrap legal"></div>
+ <div class="health" role="note"><div class="wrap"><p>{UI[lang]['g_san']}</p></div></div>
+ <div class="wrap legal"><span>© 2026 Planète Bordeaux · {legal}</span><span>{note}</span></div>
 </footer>'''
 
 def gate(lang):
     ui = UI[lang]
-    return f'''<div class="gate" id="gate" role="dialog" aria-modal="true" aria-labelledby="gateT">
- <div class="gcardx">
-  <div class="bots" aria-hidden="true"><i class="bt bt-rouge b1"></i><i class="bt bt-rose b2"></i><i class="bt bt-blanc b3"></i><i class="bt bt-cremant b4"></i></div>
-  <div class="in">
-   <div class="gbrand"><img src="{B}/_da/img/c_logo_bbs.webp" alt="Bordeaux, Bordeaux Supérieur" width="1400" height="672"><b>Planète Bordeaux</b></div>
-   <div class="yes"><p class="gt" id="gateT">{ui['g_q']}</p><p class="q">{ui['g_p']}</p>
-    <div class="btns"><button class="btn red" id="ageYes" type="button">{ui['g_yes']}</button><button class="btn line" id="ageNo" type="button">{ui['g_no']}</button></div></div>
-   <div class="no"><p class="gt">{ui['g_bye']}</p><p class="q">{ui['g_bye_p']}</p><div class="btns"><button class="btn line" id="ageBack" type="button">{ui['g_back']}</button></div></div>
-   <p class="san">{ui['g_san']}</p>
-  </div>
- </div>
-</div>'''
+    g = da('#gate')
+    for h in g.find_all('h2'): h.name = 'p'; addc(h, 'gt')
+    if lang == 'en':
+        yes = g.select_one('.yes'); no = g.select_one('.no')
+        yes.select_one('.gt').string = ui['g_q']; yes.select_one('.q').string = ui['g_p']
+        g.select_one('#ageYes').string = ui['g_yes']; g.select_one('#ageNo').string = ui['g_no']
+        no.select_one('.gt').string = ui['g_bye']; no.select_one('.q').string = ui['g_bye_p']; g.select_one('#ageBack').string = ui['g_back']
+    return str(g)
+
+HUB = '''<a class="pb-hub" href="/" aria-label="Revenir à toutes les directions artistiques"><svg viewBox="0 0 16 16" aria-hidden="true" focusable="false"><path d="M10 3 5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Toutes les pistes</span></a>'''
 
 VER = ''
-def shell(p, main, tpl, lang, chrome=True, extra_cls=''):
-    head = C.head_iso(p, SITE)
-    lang_attr = C.html_lang(p)
+def shell(p, main, tpl, lang, chrome=True, extra_cls='', head=None):
+    head = C.head_iso(p, SITE) if head is None else head
+    lang_attr = C.html_lang(p) if 'head' in p and p['head'] is not None else lang
     body_cls = 't-%s %s' % (tpl, extra_cls)
     parts = [f'''<!doctype html>
 <html lang="{esc(lang_attr)}">
@@ -359,8 +406,9 @@ def shell(p, main, tpl, lang, chrome=True, extra_cls=''):
 {head}
 <link rel="icon" href="{B}/_da/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;family=Syne:wght@600;700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&amp;family=Syne:wght@600;700&amp;family=Caveat:wght@700&amp;display=swap">
 <link rel="stylesheet" href="{B}/_da/da46.css?v={VER}">
+<script src="{B}/_da/shared.js?v={VER}" defer></script>
 <script src="{B}/_da/da46.js?v={VER}" defer></script>
 </head>
 <body class="{body_cls.strip()}" data-lang="{lang}" data-base="{B}">
@@ -372,33 +420,33 @@ def shell(p, main, tpl, lang, chrome=True, extra_cls=''):
     if chrome:
         parts.append(footer(lang))
     parts.append(gate(lang))
+    parts.append(HUB)
     parts.append('</body>\n</html>\n')
     return '\n'.join(parts)
 
-# ------------------------------------------------------------------ fil d'Ariane (hors contenu : le site actuel n'en a presque jamais)
-RUB = [('/actualites', 2, None), ('/agenda', 2, None), ('/non-classe', 2, None), ('/accords-mets-vins', 1, 2), ('/cepages', 1, 0),
-       ('/millesimes', 1, 1), ('/vies-vignerons', 1, 3), ('/syndicat', 0, None), ('/who-are-we', 0, None), ('/contact', 3, None)]
+# ------------------------------------------------------------------ fil d'Ariane (hors contenu), relié aux rubriques du menu de la DA
+RUB = [('/actualites', 5), ('/agenda', 5), ('/non-classe', 5), ('/accords-mets-vins', 4), ('/cepages', 4), ('/millesimes', 4),
+       ('/vies-vignerons', 4), ('/lexique-mots-vin', 4), ('/recipemeal', 4), ('/syndicat', 0), ('/who-are-we', 0), ('/category/syndicat', 0)]
 
-def crumb(p, lang):
-    ui = UI[lang]; ch = CHROME[lang]
+def crumb(p, lang, here=None):
+    ui = UI[lang]
     home = B + ('/en' if lang == 'en' else '/')
-    items = [('<a href="%s">Planète Bordeaux</a>' % home)]
+    items = ['<a href="%s">%s</a>' % (home, 'Accueil' if lang == 'fr' else 'Home')]
     if p.get('crumb'):
-        items = []
-        for c in p['crumb']:
+        for c in p['crumb'][1:]:
             if c.get('href'): items.append('<a href="%s">%s</a>' % (esc(C.rewrite(c['href'], SITE)), esc(c['label'])))
             else: items.append('<span>%s</span>' % esc(c['label']))
-        return '<nav class="crumb" aria-label="%s">%s</nav>' % (ui['crumb'], '<span aria-hidden="true">/</span>'.join(items))
-    path = re.sub(r'^/en(?=/|$)', '', p['path'].split('?')[0])
-    for pre, mi, ci in RUB:
-        if path == pre or path.startswith(pre + '/'):
-            it = ch['menu'][mi]
-            if ci is not None and it.get('children'): it = it['children'][ci]
-            href = C.rewrite(it['href'], SITE)
-            if href.split('?')[0] != B + p['path'].split('?')[0]:
-                items.append('<a href="%s">%s</a>' % (esc(href), esc(it['label'])))
-            break
+    else:
+        path = re.sub(r'^/en(?=/|$)', '', p['path'].split('?')[0])
+        for pre, mi in RUB:
+            if path == pre or path.startswith(pre + '/'):
+                lab, href, col, kids = NAV[lang][mi]
+                if U(href) != B + p['path'].split('?')[0]:
+                    items.append('<a href="%s">%s</a>' % (esc(U(href)), esc(lab)))
+                break
+    if here: items.append('<span aria-current="page">%s</span>' % esc(here))
     return '<nav class="crumb" aria-label="%s">%s</nav>' % (ui['crumb'], '<span aria-hidden="true">/</span>'.join(items))
+
 
 # ------------------------------------------------------------------ blocs
 def blocks(p):
@@ -440,7 +488,7 @@ def cross(el, lang, cls='rel'):
     clean(el)
     h = el.find(['h2', 'h3'])
     items = el.select('.default-item')
-    grid = mk('div', 'related')
+    grid = mk('div', 'xrel')
     for it in items:
         grid.append(it.extract())
     if h:
@@ -483,7 +531,7 @@ def tpl_article(p, lang, bl):
         if x is not None: x.extract()
     rest = si.get_text(strip=True) or si.find(['img', 'iframe', 'a'])
     rest_html = inner(si) if rest else ''
-    body = '<div class="abody%s">%s%s</div>' % (' has-aside' if aside else '', str(content) + rest_html, aside)
+    body = '<div class="abd%s">%s%s</div>' % (' has-aside' if aside else '', str(content) + rest_html, aside)
     main = ('<main id="contenu" class="art"><div class="wrap%s">%s<article class="a-main" data-iso>%s%s%s</article></div>%s</main>'
             % ('' if aside else ' narrow', crumb(p, lang), head, hero, body, cross(cc, lang)))
     return main
@@ -504,10 +552,10 @@ def tpl_recette(p, lang, bl):
     metas = intro.select_one('.metas') if intro else None
     if metas:
         for m in metas.find_all('div', recursive=False):
-            addc(m, 'mt')
+            addc(m, 'rm')
             ps = m.find_all('p', recursive=False)
             if ps: addc(ps[0], 'k')
-        addc(metas, 'cfg')
+        addc(metas, 'rmeta')
     ins = si.select_one('#instructions')
     rec = ins.select_one('.recipe') if ins else None
     mak = ins.select_one('.making') if ins else None
@@ -621,6 +669,10 @@ def tpl_page(p, lang, bl):
     for i, c, s, r in bl:
         if i not in ('main-image', 'single-content', 'art'):
             parts.append(region(strip_wrapper(r), 'section', 'wrap blk'))
+    if p['path'] == '/plan-site':
+        # hors contenu : les pages propres à la maquette de la DA, absentes du site actuel
+        lis = ''.join('<li><a href="%s">%s %s</a></li>' % (U(h), esc(t), ico('arrow')) for h, t, fn in DA_PAGES)
+        parts.append('<section class="da-plan"><div class="wrap"><span class="kick red">Maquette DA 46</span><p class="t3" style="font-family:var(--fd);font-weight:700">Les pages de la nouvelle maquette</p><ul><li><a href="%s/">Accueil %s</a></li>%s</ul></div></section>' % (B, ico('arrow'), lis))
     return '<main id="contenu" class="page">%s%s</main>' % (top, ''.join(parts))
 
 # ------------------------------------------------------------------ gabarit : listes avec filtres et pagination
@@ -807,9 +859,6 @@ def tpl_email(p, lang):
     body = C.rewrite(p['body_html'], SITE)
     s = soup(body)
     n = 0
-    for im in s.find_all('img'):
-        n += 1
-        if n > 2: im['loading'] = 'lazy'
     main = ('<main id="contenu" class="mail"><div class="mail-top" aria-hidden="true"><i style="--c:var(--creme)"></i><i style="--c:var(--jaune)"></i><i style="--c:var(--rouge)"></i><i style="--c:var(--rose)"></i></div>'
             '<div class="mail-frame"><div class="mail-in" data-iso>%s</div></div></main>' % str(s))
     return main
@@ -829,6 +878,198 @@ def page_404():
     main = '<main id="contenu" class="page p404"><div class="wrap">%s</div>%s</main>' % (crumb(p, 'fr'), left_page(sc, 'fr'))
     return shell(p, main, 'page', 'fr', extra_cls='t-404')
 
+# ------------------------------------------------------------------ pages de la DA (V2) : l'accueil de la maquette et cinq pages nouvelles
+def da_head(title, desc):
+    return '<title>%s</title>\n<meta name="description" content="%s">' % (esc(title), esc(desc))
+
+def promote(sec, sel='h2', cls='t1s'):
+    """Le titre de section devient le titre de la page (h1)."""
+    h = sec.select_one(sel)
+    if h is not None:
+        h.name = 'h1'; h['class'] = [c for c in (h.get('class') or []) if c != 't2'] + [cls]
+    return h
+
+def mk_links(items, cls='btn line sm'):
+    return ''.join('<a class="%s" href="%s">%s %s</a>' % (cls, esc(U(h)), esc(l), ico('arrow')) for l, h in items)
+
+def home_main():
+    m = da('main#accueil')
+    del m['hidden']; m['id'] = 'contenu'; del m['data-tpl']; addc(m, 'da-home')
+    keep = ('#agenda', '#actus', '#couleurs', '#producteurs', '#trouver', '#lettres', '#activites', '#pied')
+    # liens dirigés avant la règle générale
+    for a in m.select('a.evc'): a['href'] = U('/actualites')
+    f = m.select_one('a.feat')
+    if f: f['href'] = U('/actualites/bordeaux-claret')
+    for a in m.select('a.lk.more'): a['href'] = U('/actualites')
+    nh = m.select_one('#actus a.lk')
+    if nh: nh['href'] = U('/actualites')
+    for a in m.select('.who a[data-vous]'):
+        a['href'] = U('/vous-etes#pf-' + a['data-vous'])
+    for a in m.select('.fam a.fm'): a['href'] = U('/syndicat/nos-appellations')
+    for a in m.select('#cave .btns a'): a['href'] = U('/contact')
+    for a in m.select('#trouver .btns a'): a['href'] = U('/contact')
+    sl = m.select('#syndicat .slinks a')
+    for a, h in zip(sl, ['/syndicat/nos-appellations', '/#lettres', '/contact', '/le-syndicat']): a['href'] = U(h)
+    for a in m.select('.capband .lks a'): a['href'] = U('/service-capsules')
+    conf = m.select_one('.conf a.lk')
+    if conf: conf['href'] = U('/actualites')
+    relink(m, keep=keep)
+    # ancres de l'accueil : vers les sections de cette page
+    for a in m.find_all('a', href=True):
+        if a['href'] == U('/#trouver'): a['href'] = '#trouver'
+        if a['href'] == U('/#lettres'): a['href'] = '#lettres'
+    # les sections qui parlent du contenu du site actuel y mènent
+    fb = m.select_one('#couleurs .fine-b')
+    if fb is not None:
+        fb.insert_after(soup('<div class="btns da-more">%s</div>' % mk_links([('Les cépages', '/cepages'), ('Les millésimes', '/millesimes'), ('Accords mets et vins', '/accords-mets-vins'), ('Nos appellations', '/syndicat/nos-appellations')])).find(True))
+    nt = m.select_one('#producteurs .note')
+    if nt is not None:
+        nt.insert_after(soup('<div class="btns da-more">%s</div>' % mk_links([('Nos vies de vignerons', '/vies-vignerons'), ('Histoire du Syndicat', '/syndicat/histoire')])).find(True))
+    an = m.select_one('#agenda .note')
+    if an is not None:
+        an.insert_before(soup('<div class="btns da-more" style="margin-top:28px">%s</div>' % mk_links([('Toutes les actualités', '/actualites'), ('Découvertes', '/actualites?ft=98&fs='), ('Agenda', '/agenda')])).find(True))
+    sy = m.select_one('#syndicat .slinks')
+    if sy is not None:
+        for lab, sub, h in [('Histoire', 'De 1936 à aujourd’hui', '/syndicat/histoire'), ('Nos partenaires', 'Ils travaillent avec nous', '/syndicat/partenaires')]:
+            sy.append(soup('<a href="%s"><span>%s<span>%s</span></span>%s</a>' % (U(h), lab, sub, ico('arrow'))).find(True))
+    ok = m.select_one('.nl .ok')
+    if ok is not None: ok.append(soup('<span class="mq"> Maquette&nbsp;: rien n’a été envoyé.</span>').find(True))
+    return str(m)
+
+def page_wrap(main_inner, cls):
+    return '<main id="contenu" class="dap %s">%s</main>' % (cls, main_inner)
+
+def p_syndicat():
+    s = da('section#syndicat'); del s['id']; s['id'] = 'syndicat'
+    h = promote(s); relink(s, keep=('#adherents',))
+    for a, hh in zip(s.select('.slinks a'), ['/syndicat/nos-appellations', '/#lettres', '/contact', '/le-syndicat#adherents']): a['href'] = U(hh)
+    sy = s.select_one('.slinks')
+    for lab, sub, hh in [('Histoire', 'De 1936 à aujourd’hui', '/syndicat/histoire'), ('Nos partenaires', 'Ils travaillent avec nous', '/syndicat/partenaires'), ('Nos appellations', 'Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux', '/syndicat/nos-appellations')]:
+        sy.append(soup('<a href="%s"><span>%s<span>%s</span></span>%s</a>' % (U(hh), lab, sub, ico('arrow'))).find(True))
+    s.insert(0, soup('<div class="wrap">%s</div>' % crumb_da('Le Syndicat')).find(True))
+    addc(s, 'dap-top')
+    pres = da('#producteurs .pres'); conf = da('#producteurs .conf')
+    relink(pres); relink(conf, extra={'#agenda': '/actualites'})
+    cards = related_cards([('Histoire', '/syndicat/histoire', 'c_inst_planete_bordeaux', 'De 1936 à aujourd’hui'),
+                           ('Nos partenaires', '/syndicat/partenaires', 'c_confrerie_22_gaye', 'Ils nous font confiance'),
+                           ('Nos appellations', '/syndicat/nos-appellations', 'c_vignoble_01_raisin', '3 AOP, 1 IG, 4 couleurs')], 'Qui sommes-nous', 'Le Syndicat, <span class="hl">en détail</span>')
+    cap = da('section#capsules'); relink(cap)
+    for a in cap.select('.lks a'): a['href'] = U('/service-capsules')
+    main = str(s) + '<section class="sec" style="padding-top:0"><div class="wrap">%s%s</div></section>' % (str(pres), str(conf)) + cards + str(cap)
+    return page_wrap(main, 'p-syndicat'), da_head('Le Syndicat · Planète Bordeaux', 'Le Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux : ses services, ses adhérents en Gironde, son histoire et ses partenaires.')
+
+def related_cards(items, kick, title):
+    cards = ''.join('<a href="%s"><span class="ph"><img src="%s/_da/img/%s" alt=""></span><span class="meta"><span>%s</span></span><h3>%s</h3></a>'
+                    % (esc(U(h)), B, IMG_EXT.get(k, k), esc(sub), esc(l)) for l, h, k, sub in items)
+    return ('<section class="sec" style="padding-top:0"><div class="wrap"><div class="sh"><div style="display:grid"><span class="kick">%s</span><h2 class="t2">%s</h2></div></div><div class="related">%s</div></div></section>'
+            % (esc(kick), title, cards))
+
+def crumb_da(here, mid=None):
+    items = ['<a href="%s/">Accueil</a>' % B]
+    if mid: items.append('<a href="%s">%s</a>' % (esc(U(mid[1])), esc(mid[0])))
+    items.append('<span aria-current="page">%s</span>' % esc(here))
+    return '<nav class="crumb" aria-label="Fil d’Ariane">%s</nav>' % '<span aria-hidden="true">/</span>'.join(items)
+
+def p_cave():
+    c = da('section#cave'); promote(c)
+    relink(c, keep=('#cave-pro',))
+    for a in c.select('.btns a'): a['href'] = U('/contact')
+    for a in c.select('.cpro a'): a['href'] = U('/le-syndicat')
+    c.select_one('.wrap').insert(0, soup(crumb_da('La Cave des Bordeaux')).find(True))
+    addc(c, 'dap-top')
+    col = da('section#couleurs'); relink(col)
+    for a in col.select('a.fm'): a['href'] = U('/syndicat/nos-appellations')
+    fb = col.select_one('.fine-b')
+    fb.insert_after(soup('<div class="btns da-more">%s</div>' % mk_links([('Les cépages', '/cepages'), ('Accords mets et vins', '/accords-mets-vins'), ('Les millésimes', '/millesimes'), ('Cave des 1001 Châteaux', '/boutique')])).find(True))
+    tr = da('section#trouver'); relink(tr)
+    for a in tr.select('.btns a'): a['href'] = U('/contact')
+    return page_wrap(str(c) + str(col) + str(tr), 'p-cave'), da_head('La Cave des Bordeaux · Planète Bordeaux', 'La Cave des Bordeaux à Beychac-et-Caillau : plus de 500 vins des producteurs au prix du domaine, dégustation gratuite, ateliers et toutes les couleurs des Bordeaux.')
+
+def p_salles():
+    m = da('main#salles'); del m['hidden']; del m['data-tpl']; m['id'] = 'contenu'; addc(m, 'dap', 'p-salles')
+    cr = m.select_one('.crumb'); cr.replace_with(soup(crumb_da('Location de salles')).find(True))
+    relink(m, keep=('#devis', '#espaces', '#materiel'))
+    db = m.select_one('#doneBox')
+    if db is not None: db.append(soup('<p class="note">Maquette&nbsp;: aucune demande n’est envoyée.</p>').find(True))
+    return str(m), da_head('Location de salles · Planète Bordeaux', 'Six espaces à louer au milieu des vignes, de 10 à 250 personnes, à vingt minutes de Bordeaux : réunion, séminaire, réception, mariage. Demande de devis en ligne.')
+
+def p_capsules():
+    cap = da('section#capsules')
+    h2 = cap.find('h2'); p_ = cap.find('p'); lks = cap.select_one('.lks')
+    for a in lks.find_all('a'): a['href'] = U('/contact')
+    ni = da('a.ni[href="#capsules"]')
+    ni['href'] = U('/actualites'); ni.name = 'a'
+    h2.name = 'h1'; h2['class'] = ['t1s']; h2['id'] = 't-cap'
+    imgs = []
+    for k, alt, lg in [('c_vin_053_packshot', 'Bouteilles habillées, capsules posées', 'Habillage'), ('c_cave_07_cave', 'Des cartons de BIB empilés dans la réserve', 'BIB et cartons'), ('c_inst_batimentplanetebordeaux', 'Le bâtiment de Planète Bordeaux au crépuscule', 'Le comptoir, à Beychac')]:
+        imgs.append('<figure><img src="%s/_da/img/%s" alt="%s"><figcaption class="lg">%s</figcaption></figure>' % (B, IMG_EXT.get(k, k), alt, lg))
+    hero = ('<section class="shero dap-top"><div class="wrap">%s<div class="grid"><div class="txt"><span class="kick" style="background:var(--jaune);color:var(--ink)">Producteurs de toutes les AOP</span>%s<p class="lead">%s</p>%s'
+            '<div class="btns"><a class="btn red" href="%s">Contacter le comptoir %s</a><a class="btn line" href="%s">Vous êtes producteur&#8239;?</a></div></div>'
+            '<div class="quin"><figure class="q1">%s</figure><figure class="q2">%s</figure><figure class="q3">%s</figure></div></div></div></section>'
+            % (crumb_da('Service capsules'), str(h2), inner(p_), str(lks), U('/contact'), ico('arrow'), U('/vous-etes#pf-producteur'),
+               imgs[0][8:-9], imgs[1][8:-9], imgs[2][8:-9]))
+    news = '<section class="sec" style="padding-top:0"><div class="wrap"><div class="news-h" style="margin-top:0"><h2 class="t3">À savoir</h2><a class="lk" href="%s">Toutes les actualités %s</a></div><div class="nlist">%s</div></div></section>' % (U('/actualites'), ico('arrow'), str(ni))
+    return page_wrap(hero + news, 'p-capsules'), da_head('Service capsules · Planète Bordeaux', 'Capsules, CRD, BIB, pions fiscaux et habillage pour les producteurs de toutes les AOP, à retirer au comptoir de Planète Bordeaux.')
+
+def p_vous():
+    m = da('main#vous-etes'); del m['hidden']; del m['data-tpl']; m['id'] = 'contenu'; addc(m, 'dap', 'p-vous')
+    m.select_one('.crumb').replace_with(soup(crumb_da('Vous êtes…')).find(True))
+    links = {'#cave': '/la-cave-des-bordeaux', '#article': '/actualites', '#salles': '/location-de-salles', '#agenda': '/actualites',
+             '#devis': '/location-de-salles#devis', '#couleurs': '/syndicat/nos-appellations', '#trouver': '/contact',
+             '#syndicat': '/le-syndicat', '#adherents': '/le-syndicat#adherents', '#capsules': '/service-capsules', '#cave-pro': '/la-cave-des-bordeaux#cave-pro'}
+    relink(m, extra=links)
+    # chaque profil mène aussi aux rubriques du site actuel qui le concernent
+    adds = {'pf-particulier': [('Accords mets et vins', 'Recettes et vins conseillés', '/accords-mets-vins'), ('Nos vies de vignerons', 'Portraits et vidéos', '/vies-vignerons')],
+            'pf-pro': [('Actualités et presse', 'Palmarès, concours, communiqués', '/actualites'), ('Nos partenaires', 'Ils travaillent avec nous', '/syndicat/partenaires')],
+            'pf-producteur': [('Nos appellations', 'Chiffres, cépages, accords', '/syndicat/nos-appellations'), ('Millésimes', 'Les années, une à une', '/millesimes')]}
+    for pid, items in adds.items():
+        ul = m.select_one('#%s .ll' % pid)
+        for l, sub, h in items:
+            ul.append(soup('<li><a href="%s"><span>%s<small>%s</small></span>%s</a></li>' % (U(h), l, sub, ico('arrow'))).find(True))
+    return str(m), da_head('Vous êtes… ? · Planète Bordeaux', 'Particulier, professionnel ou producteur : ce que Planète Bordeaux vous propose, et les pages qui vous concernent.')
+
+TPL_LBL = [('accueil', 'Accueil'), ('liste', 'Rubriques et listes'), ('actualite', 'Actualités'), ('evenement', 'Agenda'), ('recette', 'Accords mets et vins'),
+           ('cepage', 'Cépages'), ('vigneron', 'Vies de vignerons'), ('millesimes', 'Millésimes'), ('lexique', 'Lexique'), ('page-titre', 'Pages du Syndicat et pages légales'),
+           ('page-art', 'Nos appellations'), ('contact', 'Contact'), ('concours', 'Concours'), ('page', 'Autres pages'), ('auteur', 'Auteurs'), ('email', 'Lettres d’information (archives)')]
+
+def email_label(p):
+    m = re.search(r'<h[1-3][^>]*>(.*?)</h[1-3]>', p.get('body_html') or '', re.S)
+    t = re.sub(r'\s+', ' ', soup(m.group(1)).get_text(' ')).strip() if m else ''
+    if len(t) < 6:
+        t = p['path'].strip('/').replace('-', ' ')
+        t = t[:1].upper() + t[1:]
+    return t
+
+def p_toutes():
+    """Plan complet de la maquette : chaque page du site actuel, rangée par rubrique (aucune page orpheline)."""
+    groups = []
+    for tpl, lab in TPL_LBL:
+        items = [p for p in PAGES if p['status'] == 200 and p['tpl'] == tpl]
+        if not items: continue
+        lis = ''.join('<li><a href="%s">%s</a>%s</li>' % (esc(B + (p['path'] if p['path'] != '/' else '/')), esc(email_label(p) if tpl == 'email' else ({'/': 'Accueil (maquette DA 46)', '/en': 'Home (English)'}.get(p['path']) or page_title(p))),
+                      ' <span class="lg-en">EN</span>' if p['lang'] == 'en' else '') for p in items)
+        op = ' open' if len(items) <= 40 else ''
+        groups.append('<details class="tp-g"%s><summary><b>%s</b><span>%d</span></summary><ul>%s</ul></details>' % (op, esc(lab), len(items), lis))
+    da_l = ''.join('<li><a href="%s">%s</a></li>' % (U(h), esc(t)) for h, t, fn in DA_PAGES if h != '/toutes-les-pages')
+    main = ('<section class="sec dap-top"><div class="wrap">%s<div class="sh"><div style="display:grid"><span class="kick red">Plan de la maquette</span><h1 class="t1s">Toutes <span class="hl">les pages</span></h1></div>'
+            '<p class="rt">Les pages de la nouvelle maquette, puis les %d pages du site actuel, rangées par rubrique.</p></div>'
+            '<details class="tp-g" open><summary><b>Pages de la maquette DA 46</b><span>%d</span></summary><ul><li><a href="%s/">Accueil</a></li>%s</ul></details>%s</div></section>'
+            % (crumb_da('Toutes les pages'), sum(1 for p in PAGES if p['status'] == 200), len(DA_PAGES), B, da_l, ''.join(groups)))
+    return page_wrap(main, 'p-toutes'), da_head('Toutes les pages · Planète Bordeaux', 'Le plan complet de la maquette : toutes les pages du site, rangées par rubrique.')
+
+DA_PAGES = [('/le-syndicat', 'Le Syndicat', p_syndicat), ('/la-cave-des-bordeaux', 'La Cave des Bordeaux', p_cave), ('/location-de-salles', 'Location de salles', p_salles),
+            ('/service-capsules', 'Service capsules', p_capsules), ('/vous-etes', 'Vous êtes… ?', p_vous), ('/toutes-les-pages', 'Toutes les pages', p_toutes)]
+
+def write_da_pages():
+    for path, title, fn in DA_PAGES:
+        main, head = fn()
+        p = {'path': path, 'lang': 'fr', 'head': {'html_lang': 'fr'}}
+        C.write(SITE, path, shell(p, main, 'da', 'fr', head=head))
+
+def home_page(p):
+    return shell(p, home_main(), 'accueil', 'fr', extra_cls='t-da')
+
+
 # ------------------------------------------------------------------ aiguillage
 TPL = {'actualite': tpl_article, 'evenement': tpl_article, 'vigneron': tpl_article, 'recette': tpl_recette, 'cepage': tpl_cepage,
        'page': tpl_page, 'page-titre': tpl_page, 'page-art': tpl_page, 'auteur': tpl_page, 'concours': tpl_page,
@@ -843,6 +1084,8 @@ def generic(p, lang, bl):
 def render(p):
     lang = p.get('lang') or 'fr'
     tpl = p['tpl']
+    if p['path'] == '/':
+        return home_page(p)
     if tpl == 'email':
         return shell(p, tpl_email(p, lang), 'email', lang, chrome=False)
     bl = blocks(p)
@@ -857,9 +1100,11 @@ def write_assets(pages):
     global VER
     d = os.path.join(OUT, '_da')
     os.makedirs(os.path.join(d, 'img'), exist_ok=True)
-    css = open(os.path.join(ASSETS, 'da46.css'), encoding='utf-8').read()
+    # feuille = celle de la maquette DA 46, puis les compléments des gabarits iso (da46.css)
+    css = '/* DA 46 : feuille de la maquette */\n' + DA_CSS + '\n' + open(os.path.join(ASSETS, 'da46.css'), encoding='utf-8').read()
     js = open(os.path.join(ASSETS, 'da46.js'), encoding='utf-8').read()
     VER = hashlib.md5((css + js).encode()).hexdigest()[:8]
+    shutil.copyfile(os.path.join(ASSETS, 'shared.js'), os.path.join(d, 'shared.js'))
     open(os.path.join(d, 'da46.css'), 'w', encoding='utf-8').write(css.replace('{{B}}', B))
     open(os.path.join(d, 'da46.js'), 'w', encoding='utf-8').write(js.replace('{{B}}', B))
     for f in os.listdir(os.path.join(ASSETS, 'img')):
@@ -878,6 +1123,8 @@ def write_assets(pages):
         idx[p['lang']].append([t, B + (p['path'] if p['path'] != '/' else '/'), p['tpl']])
     # filtres déjà publiés (adresses à paramètres du site actuel)
     qs = sorted(p['path'] for p in pages if p['status'] == 200 and '?' in p['path'])
+    for path, title, fn in DA_PAGES:
+        idx['fr'].insert(0, [title, B + path, 'da']); idx['en'].insert(0, [title, B + path, 'da'])
     for l in idx:
         json.dump({'pages': idx[l], 'q': qs}, open(os.path.join(d, 'search-%s.json' % l), 'w'), ensure_ascii=False, separators=(',', ':'))
 
@@ -897,6 +1144,7 @@ def main():
         n += 1
     if not only or '/404' in only:
         C.write(SITE, '/404', page_404())
+    write_da_pages()
     print('da46 : %d pages écrites en %.1f s' % (n, time.time() - t0))
 
 if __name__ == '__main__':

@@ -13,6 +13,7 @@ from bs4 import BeautifulSoup, NavigableString, Tag
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import iso_core as C
+import chrome_da40 as K
 
 SITE = 'da40'
 B = C.base(SITE)
@@ -72,24 +73,13 @@ def bmark_paths():
     return m.group(1).replace('currentColor', '#020203')
 
 # Icônes (sprite inline, petit) : reprises de la DA 40, plus Twitter et Pinterest pour les réseaux actuels.
-SPRITE = '''<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
-<symbol id="raisin" viewBox="113.4 26.5 10.3 10.6"><path d="M123.405 31.7507C123.405 32.6475 123.109 33.388 122.689 34.112C122.27 34.836 121.883 35.6999 121.134 36.136C120.386 36.5721 119.505 36.8436 118.608 36.8436C117.712 36.8436 116.872 36.4322 116.148 36.0126C115.424 35.593 114.75 34.9759 114.322 34.2272C113.894 33.4785 113.738 32.6475 113.738 31.7507C113.738 30.8539 114.108 30.1134 114.528 29.3894C114.947 28.6654 115.408 27.9249 116.148 27.4888C116.889 27.0528 117.703 26.7484 118.6 26.7484C119.497 26.7484 120.262 27.1926 120.978 27.6122C121.694 28.0319 122.36 28.5749 122.788 29.3154C123.216 30.0558 123.38 30.8457 123.38 31.7425L123.405 31.7507Z"/></symbol>
-<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
-<symbol id="i-left" viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></symbol>
-<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
-<symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></symbol>
-<symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 7h18M3 12h18M3 17h18"/></symbol>
-<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
-<symbol id="i-ext" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></symbol>
-<symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 21v-7.5h2.6l.4-3H14V8.6c0-.9.3-1.5 1.6-1.5H17V4.4a20 20 0 0 0-2.3-.1c-2.3 0-3.8 1.4-3.8 3.9v2.3H8.4v3H11V21"/></symbol>
-<symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5"/><circle cx="12" cy="12" r="3.8"/><circle cx="17.2" cy="6.8" r=".6"/></symbol>
-<symbol id="i-tw" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" stroke-width="1.6"/><path d="M4 4h4.5L20 20h-4.5z"/></symbol>
-<symbol id="i-pin" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10.6 8.2c3.6-1 6 1.2 5 4.3-.6 2-2.6 2.6-3.6 1.6M11.5 10.5L9 20"/></symbol>
-<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5.5" width="18" height="13" rx="1.5"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
-<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="3.8"/><path d="M4.5 20.5c.8-4 3.8-6.2 7.5-6.2s6.7 2.2 7.5 6.2"/></symbol>
-<symbol id="i-glass" viewBox="0 0 24 24"><path d="M7.5 3h9l-.6 5.2a3.9 3.9 0 0 1-7.8 0z"/><path d="M12 12.5V20M8.5 20.5h7"/></symbol>
-<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>
-</defs></svg>'''
+def _sprite():
+    m = re.search(r'(<svg width="0" height="0"[^>]*>\s*<defs>)(.*?)(</defs>\s*</svg>)', read(os.path.join(SRC, 'da40_src.html')), re.S)
+    extra = ('<symbol id="i-tw" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20" stroke-width="1.6"/></symbol>'
+             '<symbol id="i-pi" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M10.6 8.2c3.6-1 6 1.2 5 4.3-.6 2-2.6 2.6-3.6 1.6M11.5 10.5L9 20"/></symbol>'
+             '<symbol id="i-list" viewBox="0 0 24 24"><path d="M9 6h11M9 12h11M9 18h11M4.5 6h.01M4.5 12h.01M4.5 18h.01"/></symbol>')
+    return m.group(1) + m.group(2) + extra + m.group(3)
+SPRITE = _sprite()
 
 # ---------------------------------------------------------------- textes d'interface (hors contenu)
 UI = {
@@ -236,104 +226,6 @@ def lang_links(page):
     en = alts.get('en') or B + '/en'
     return fr, en
 
-def header_html(lang, page, cur_path):
-    ch = chrome[lang]; ui = UI[lang]
-    hs = S(ch['header_html'])
-    pro = hs.select_one('#push-gp a')
-    pro_href = pro['href'] if pro else 'https://pro.planete-bordeaux.fr/'
-    pro_lbl = pro.get_text(' ', strip=True) if pro else 'Visiter le site pro'
-    cave = hs.select_one('#menu-nos-sites a')
-    cave_href = C.rewrite(cave['href'], SITE) if cave else B + '/boutique'
-    cave_lbl = cave.get_text(strip=True) if cave else 'Cave des 1001 Châteaux'
-    home = C.rewrite((hs.select_one('#logo a') or {}).get('href', '{{B}}/'), SITE)
-    fr, en = lang_links(page)
-    cur = B + cur_path if cur_path else ''
-    dots = ['var(--beige)', 'var(--jaune)', 'var(--rouge)', 'var(--rose)']
-
-    def is_cur(href):
-        return href and cur and href == cur
-
-    nav = []; mob = []
-    for i, it in enumerate(ch['menu']):
-        href = C.rewrite(it.get('href') or '', SITE); lab = esc(it['label'])
-        kids = it.get('children') or []
-        on = is_cur(href) or any(is_cur(C.rewrite(k.get('href') or '', SITE)) for k in kids)
-        ac = ' aria-current="page"' if is_cur(href) else ''
-        if kids:
-            sub = ''.join('<a href="%s"%s style="--c:%s"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>%s</a>' % (
-                esc(C.rewrite(k.get('href') or '', SITE)), ' aria-current="page"' if is_cur(C.rewrite(k.get('href') or '', SITE)) else '', dots[j % 4], esc(k['label'])) for j, k in enumerate(kids))
-            nav.append('<div class="dd%s"><a class="nv" href="%s"%s>%s</a><button class="ddb" type="button" aria-expanded="false" aria-controls="dd%d" aria-label="%s : %s"><svg class="ico"><use href="#i-down"/></svg></button><div class="vpanel" id="dd%d">%s</div></div>' % (
-                ' on' if on else '', esc(href), ac, lab, i, esc(ui['sub']), lab, i, sub))
-            msub = ''.join('<a href="%s">%s</a>' % (esc(C.rewrite(k.get('href') or '', SITE)), esc(k['label'])) for k in kids)
-            mob.append('<div class="mg"><a class="m1" href="%s">%s<svg class="ico"><use href="#i-arrow"/></svg></a><div class="m2">%s</div></div>' % (esc(href), lab, msub))
-        else:
-            nav.append('<a class="nv%s" href="%s"%s>%s</a>' % (' on' if on else '', esc(href), ac, lab))
-            mob.append('<div class="mg"><a class="m1" href="%s">%s<svg class="ico"><use href="#i-arrow"/></svg></a></div>' % (esc(href), lab))
-    lng = '<div class="lng" role="group" aria-label="%s"><a href="%s" hreflang="fr" lang="fr"%s>FR</a><a href="%s" hreflang="en" lang="en"%s>EN</a></div>' % (
-        ui['langs'], esc(fr), ' aria-current="true"' if lang == 'fr' else '', esc(en), ' aria-current="true"' if lang == 'en' else '')
-    cavel = '<a class="hd-cave" href="%s"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>%s</a>' % (esc(cave_href), esc(cave_lbl))
-    return f'''<a class="skip" href="#main">{ui['skip']}</a>
-<header class="hd" id="hd"><div class="hd-in">
-<a class="brand" href="{esc(home)}" aria-label="{esc(ui['home'])}"><img class="logo-img" src="{DA}/img/logo-bbs.svg" alt="" width="112" height="44"></a>
-<nav class="nav" aria-label="Navigation principale">{''.join(nav)}</nav>
-<div class="hd-act">{cavel}{lng}
-<button class="ib" id="searchBtn" type="button" aria-label="{ui['search']}" aria-expanded="false" aria-controls="search"><svg class="ico"><use href="#i-search"/></svg></button>
-<a class="btn adh" href="{esc(pro_href)}"><svg class="ico"><use href="#i-user"/></svg>{esc(pro_lbl)}</a>
-<button class="ib burger" id="burger" type="button" aria-label="{ui['menu_o']}" data-o="{ui['menu_o']}" data-c="{ui['menu_c']}" aria-expanded="false" aria-controls="menu"><svg class="ico"><use href="#i-menu"/></svg></button>
-</div></div></header>
-<div class="search" id="search" role="search"><div class="wrap">
-<form class="sform" action="{esc(home)}" method="get" data-lang="{lang}"><label for="q">{ui['q']}</label>
-<input type="search" id="q" name="s" placeholder="{esc(ui['q_ph'])}" title="{esc(ui['q_ph'])}" autocomplete="off"></form>
-<div class="sres" id="sres" aria-live="polite" data-empty="{esc(ui['no_res'])}"></div></div></div>
-<div class="menu" id="menu"><nav aria-label="Navigation mobile">{''.join(mob)}</nav>
-<div class="mtools">{cavel}{lng}</div>
-<a class="btn red" href="{esc(pro_href)}"><svg class="ico"><use href="#i-user"/></svg>{esc(pro_lbl)}</a></div>'''
-
-# ---------------------------------------------------------------- habillage : pied de page
-SOC_ICO = {'facebook': 'i-fb', 'twitter': 'i-tw', 'instagram': 'i-ig', 'pinterest': 'i-pin'}
-
-def footer_html(lang):
-    ch = chrome[lang]; ui = UI[lang]
-    fs = S(C.rewrite(ch['footer_html'], SITE))
-    logo_a = fs.select_one('.logo a')
-    home = logo_a['href'] if logo_a else B + '/'
-    intro = fs.select_one('.logo p')
-    about = fs.select_one('.about'); social = fs.select_one('.social'); nl = fs.select_one('.newsletter')
-    cols = []
-    h = about.find('h4')
-    links = ''.join('<li><a href="%s">%s</a></li>' % (esc(a['href']), esc(a.get_text(strip=True))) for a in about.select('a'))
-    cols.append('<div class="fc" style="--c:var(--beige)"><h4><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>%s</h4><ul>%s</ul></div>' % (esc(h.get_text(strip=True)), links))
-    h = social.find('h4'); soc = []
-    for a in social.select('a'):
-        lab = a.get_text(strip=True); ico = SOC_ICO.get(lab.lower(), 'i-ext')
-        soc.append('<li><a href="%s" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#%s"/></svg>%s</a></li>' % (esc(a['href']), ico, esc(lab)))
-    cols.append('<div class="fc soc" style="--c:var(--rouge)"><h4><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>%s</h4><ul>%s</ul></div>' % (esc(h.get_text(strip=True)), ''.join(soc)))
-    h4s = nl.find_all('h4')
-    form = nl.find('form')
-    ok = form.select_one('.message.success p'); bad = form.select_one('.message.alert p')
-    inp = form.select_one('#newsletter_email')
-    btn = form.find('button')
-    nlh = '''<div class="fc fnl" style="--c:var(--jaune)"><h4><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>%s</h4>
-<form class="nlf" id="newsletter-form" name="newsletter-form" method="post" novalidate data-mq="%s">
-<label class="sr" for="newsletter_email">%s</label>
-<div class="row"><input id="newsletter_email" name="newsletter_email" type="email" placeholder="%s" required autocomplete="email"><button class="btn" type="submit">%s</button></div>
-<p class="msg ok" hidden>%s</p><p class="msg bad" hidden>%s</p></form></div>''' % (
-        esc(h4s[0].get_text(strip=True)), esc(ui['mq']), esc(inp.get('placeholder', '')), esc(inp.get('placeholder', '')), esc(btn.get_text(strip=True)),
-        esc(ok.get_text(strip=True)) if ok else '', esc(bad.get_text(strip=True)) if bad else '')
-    cols.append(nlh)
-    gl = h4s[1] if len(h4s) > 1 else None
-    gla = gl.find_next('a') if gl else None
-    if gl and gla:
-        cols.append('<div class="fc" style="--c:var(--rose)"><h4><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>%s</h4><a class="lk" href="%s"%s>%s <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></div>' % (
-            esc(gl.get_text(strip=True)), esc(gla['href']), ' target="%s"' % esc(gla['target']) if gla.get('target') else '', esc(gla.get_text(' ', strip=True))))
-    legal = ' '.join(p.get_text(' ', strip=True) for p in fs.select('.legal p') if p.get_text(strip=True))
-    return f'''<footer class="ft"><div class="wrap"><div class="ft-top">
-<div class="ft-brand"><a href="{esc(home)}" aria-label="{esc(ui['home'])}"><img class="logo-img" src="{DA}/img/logo-bbs.svg" alt="" width="163" height="64" loading="lazy"></a>
-<p>{esc(intro.get_text(' ', strip=True)) if intro else ''}</p>
-<img class="ft-stamp" src="{DA}/img/tampon.svg" alt="" width="160" height="160" loading="lazy"></div>
-<div class="ft-cols">{''.join(cols)}</div></div></div>
-<p class="evin">{esc(legal)}</p><div class="band4" aria-hidden="true"></div></footer>'''
-
 def gate_html(lang):
     ui = UI[lang]
     ev = EVIN_GATE if lang == 'fr' else 'Alcohol abuse is dangerous for your health, drink responsibly.'
@@ -345,10 +237,34 @@ def gate_html(lang):
 <div class="btns"><button class="btn line" id="ageBack" type="button">{ui['gate_back']}</button></div></div>
 <p class="evin-g">{ev}</p></div></div>'''
 
+def exists(path):
+    path = path.split('#')[0]
+    return path in K.NEW_PAGES or (path in BYPATH and BYPATH[path]['status'] == 200)
+
+def about_links(lang):
+    fs = S(C.rewrite(chrome[lang]['footer_html'], SITE))
+    return [(a.get_text(strip=True), a['href']) for a in fs.select('.about a')]
+
+def nl_html(lang):
+    fs = S(C.rewrite(chrome[lang]['footer_html'], SITE))
+    nl = fs.select_one('.newsletter'); form = nl.find('form')
+    h = nl.find('h4').get_text(strip=True)
+    ok = form.select_one('.message.success p'); bad = form.select_one('.message.alert p')
+    inp = form.select_one('#newsletter_email'); btn = form.find('button')
+    lab = 'La lettre de Planète Bordeaux' if lang == 'fr' else 'The Planète Bordeaux newsletter'
+    return (f'<div class="nl ft-nl"><h3>{esc(lab)}</h3>'
+            f'<form class="nlf" id="newsletter-form" name="newsletter-form" method="post" novalidate data-mq="{esc(UI[lang]["mq"])}">'
+            f'<label class="sr" for="newsletter_email">{esc(h)}</label><div class="row"><input id="newsletter_email" name="newsletter_email" type="email" placeholder="{esc(inp.get("placeholder", ""))}" required autocomplete="email">'
+            f'<button class="btn" type="submit">{esc(btn.get_text(strip=True))}</button></div>'
+            f'<p class="msg ok" hidden>{esc(ok.get_text(strip=True)) if ok else ""}</p><p class="msg bad" hidden>{esc(bad.get_text(strip=True)) if bad else ""}</p></form></div>')
+
 def page_doc(page, body_cls, main, lang=None, head=None, title_404=None, cur_path=None):
     lang = lang or page['lang']
     head = head if head is not None else C.head_iso(page, SITE)
     hl = C.html_lang(page) if page else lang
+    path = cur_path if cur_path is not None else (page['path'] if page else '')
+    fr, en = lang_links(page) if page and page.get('head') else (B + '/', B + '/en')
+    if path in K.NEW_PAGES: fr, en = B + path, B + '/en'
     return f'''<!doctype html>
 <html lang="{hl}">
 <head>
@@ -366,11 +282,12 @@ def page_doc(page, body_cls, main, lang=None, head=None, title_404=None, cur_pat
 <body class="pb40 {body_cls}" data-lang="{lang}" data-base="{B}">
 {SPRITE}
 {gate_html(lang)}
-{header_html(lang, page, cur_path if cur_path is not None else (page['path'] if page else ''))}
+{K.header(lang, B + path if path else '', fr, en, exists)}
 <main id="main">
 {main}
 </main>
-{footer_html(lang)}
+{K.footer(lang, exists, about_links(lang), nl_html(lang))}
+{K.HUB}
 </body>
 </html>'''
 
@@ -690,6 +607,20 @@ def tpl_leftnav(p, kind):
         else:
             after.append(f'<div class="wrap" data-iso>{H(clean(r))}</div>')
     cls = 'tpl-' + kind
+    if p['path'] == '/plan-site':
+        # pages propres à la DA 40 (hors site actuel), listées en plus du plan d'origine
+        li = ''.join('<a class="ty" href="%s%s" style="--c:var(--rouge)"><svg class="rd"><use href="#raisin"/></svg><span><b>%s</b><span>%s</span></span><svg class="ico"><use href="#i-arrow"/></svg></a>' % (
+            B, pth, esc(t.split(' – ')[0]), esc(d)) for pth, (t, d, *_r) in K.NEW_PAGES.items())
+        after.append('<section class="sec" style="padding-bottom:0"><div class="wrap"><div class="sh"><div class="t2">Planète Bordeaux, en un coup d’<span class="edo rv">œil</span></div></div><div class="types">%s</div></div></section>' % li)
+        groups = [('Actualités et revue de presse', ('actualite', 'evenement')), ('Accords mets et vins', ('recette',)), ('Vies de vignerons', ('vigneron',)),
+                  ('Cépages', ('cepage',)), ('Listes et rubriques', ('liste',)), ('Pages du site', ('page', 'page-titre', 'page-art', 'auteur', 'contact', 'millesimes', 'lexique', 'concours', 'accueil')),
+                  ('Lettres d’information', ('email',))]
+        det = []
+        for lab, tpls in groups:
+            items = sorted(((q['head'].get('title') or q['path']).strip() or q['path'], q['path'], q['lang']) for q in pages if q['status'] == 200 and q.get('tpl') in tpls)
+            lis = ''.join('<li><a href="%s%s">%s</a>%s</li>' % (B, esc(pa), esc(t), ' <span class="tag">EN</span>' if lg == 'en' else '') for t, pa, lg in items)
+            det.append('<details class="pidx"><summary><b>%s</b><span>%d pages</span></summary><ul>%s</ul></details>' % (esc(lab), len(items), lis))
+        after.append('<section class="sec" style="padding-bottom:0"><div class="wrap"><div class="sh"><div class="t2">Toutes les <span class="edo rv">pages</span></div></div>%s</div></section>' % ''.join(det))
     return cls, ''.join(out_top) + f'<div class="lp">{grid}</div>' + ''.join(after)
 
 def tpl_contact(p):
@@ -863,10 +794,9 @@ def tpl_404(lang='fr'):
 # ---------------------------------------------------------------- ressources partagées
 def write_assets():
     d = os.path.join(OUT, '_da'); os.makedirs(os.path.join(d, 'img'), exist_ok=True)
-    css = read(os.path.join(HERE, 'style_da40.css'))
-    open(os.path.join(d, 'da40.css'), 'w', encoding='utf-8').write(css)
+    open(os.path.join(d, 'da40.css'), 'w', encoding='utf-8').write(K.css())
     open(os.path.join(d, 'email.css'), 'w', encoding='utf-8').write(read(os.path.join(HERE, 'email_da40.css')))
-    open(os.path.join(d, 'da40.js'), 'w', encoding='utf-8').write(read(os.path.join(HERE, 'script_da40.js')))
+    open(os.path.join(d, 'da40.js'), 'w', encoding='utf-8').write(K.js())
     open(os.path.join(d, 'edo-sz.ttf'), 'wb').write(edo_font_bytes())
     logo = LOGO.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ', 1) if 'xmlns=' not in LOGO.split('>')[0] else LOGO
     logo = logo.replace('currentColor', '#020203')
@@ -880,7 +810,7 @@ def write_assets():
         open(os.path.join(d, 'img', FAV), 'wb').write(data)
     # index de recherche (titres des pages), chargé à la demande par la recherche de l'en-tête
     for lang in ('fr', 'en'):
-        idx = []
+        idx = [[t.split(' – ')[0], B + pth] for pth, (t, *_r) in K.NEW_PAGES.items()]
         for p in pages:
             if p['status'] != 200 or p.get('tpl') == 'email' or p['lang'] != lang: continue
             t = (p['head'].get('title') or '').strip()
@@ -920,6 +850,8 @@ def build(only=None):
         try:
             if p['tpl'] == 'email':
                 doc = tpl_email(p)
+            elif p['path'] == '/':
+                doc = page_doc(p, 'tpl-home', K.home_main())
             else:
                 cls, main = DISPATCH[p['tpl']](p)
                 doc = page_doc(p, cls, main)
@@ -927,9 +859,14 @@ def build(only=None):
         except Exception as e:
             import traceback; traceback.print_exc()
             errs.append((p['path'], repr(e)))
+    for pth, (title, desc, fn, cls) in K.NEW_PAGES.items():
+        head = '<title>%s</title>\n<meta name="description" content="%s">' % (esc(title), esc(desc))
+        fake = {'lang': 'fr', 'head': {'html_lang': 'fr-FR', 'alternates': []}, 'path': pth}
+        C.write(SITE, pth, page_doc(fake, cls, fn(), lang='fr', head=head, cur_path=pth)); n += 1
     if not only:
         f = os.path.join(OUT, '404', 'index.html'); os.makedirs(os.path.dirname(f), exist_ok=True)
         open(f, 'w', encoding='utf-8').write(tpl_404())
+    K.export_images(os.path.join(OUT, '_da', 'img'))
     print('da40 : %d pages écrites en %.1f s' % (n, time.time() - T0) + (' · erreurs : %d' % len(errs) if errs else ''))
     for e in errs[:10]: print('  ', e)
 

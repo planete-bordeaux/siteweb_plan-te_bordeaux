@@ -8,7 +8,9 @@
 #            - liens : mêmes destinations, autant de fois
 #            - images : mêmes fichiers (src ou image de fond) avec le même texte alternatif
 #            - vidéos intégrées (iframe) : mêmes sources
-#   NAVIGATION : chaque lien du menu principal et du pied de page actuel est présent sur la page (hors régions data-iso)
+#   ACCUEIL : / garde l'accueil de la DA (demande de Lucas du 2 novembre) : seul le head est contrôlé
+#   NAVIGATION (option --nav) : chaque lien du menu et du pied actuels est présent sur la page. Depuis le 2 novembre,
+#   les pages portent le menu de la DA : ce contrôle n'est plus imposé, mais on vérifie que la page a un en-tête et un pied.
 #   REDIRECTIONS : chaque 301/302 du site actuel est dans _redirects.json
 # Sortie : rapport par gabarit + maquettes/<site>/_iso-rapport.json
 import json, os, re, sys, html, collections
@@ -18,6 +20,8 @@ import iso_core as C
 
 site = sys.argv[1]
 VERB = '--verbose' in sys.argv
+NAVCHK = '--nav' in sys.argv
+HORS_ISO = {'/'}  # accueil FR : design de la DA, pas iso
 only_tpl = sys.argv[sys.argv.index('--tpl') + 1] if '--tpl' in sys.argv else None
 only_path = sys.argv[sys.argv.index('--path') + 1] if '--path' in sys.argv else None
 pages, chrome = C.load()
@@ -140,7 +144,9 @@ for p in pages:
         for k in he:
             if he[k] != hn[k]: errs['head.' + k] = {'attendu': he[k], 'trouve': hn[k]}
         o, n = orig_regions(p), new_regions(doc)
-        if not n: errs['data-iso'] = 'aucune région data-iso'
+        if p['path'] in HORS_ISO: n = None; o = None
+        if o is None: pass
+        elif not n: errs['data-iso'] = 'aucune région data-iso'
         else:
             ho, hn2 = headings(o), headings(n)
             if ho != hn2: errs['titres'] = {'attendu': ho[:12], 'trouve': hn2[:12]}
@@ -152,7 +158,9 @@ for p in pages:
             if io != in_: errs['images'] = diffc(io, in_)
             fo, fn = iframes(o), iframes(n)
             if fo != fn: errs['iframes'] = diffc(fo, fn)
-        if tpl != 'email':
+        if tpl != 'email' and not (doc.find('header') and doc.find('footer')):
+            errs['habillage'] = 'en-tête ou pied de la DA absent'
+        if tpl != 'email' and NAVCHK:
             outside = BeautifulSoup(str(doc), 'html.parser')
             for r in outside.select('[data-iso]'): r.decompose()
             have = set(a['href'].strip() for a in outside.find_all('a', href=True))
