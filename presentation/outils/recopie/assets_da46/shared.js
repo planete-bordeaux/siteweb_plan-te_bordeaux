@@ -6,7 +6,7 @@ window.PB=(function(){
     capsules:{name:'Service capsules',long:'Service capsules',who:'Producteurs toutes AOP',c:'#F6D50D',tel:'05 57 97 19 20',txt:'Lun–Jeu 8h30–12h · 14h–16h30 · Ven 8h30–12h',hours:{1:[[8,30,12,0],[14,0,16,30]],2:[[8,30,12,0],[14,0,16,30]],3:[[8,30,12,0],[14,0,16,30]],4:[[8,30,12,0],[14,0,16,30]],5:[[8,30,12,0]]}}
   };
   const ORDER=['syndicat','cave','salles','capsules'];
-  const EXC=[{act:'cave',date:'2026-11-02',why:'inventaire'},{act:'syndicat',date:'2026-11-11',why:'férié'},{act:'capsules',date:'2026-11-11',why:'férié'},{act:'salles',date:'2026-11-11',why:'férié'},{act:'cave',date:'2026-11-11',why:'férié'}];
+  const EXC=[{act:'syndicat',date:'2026-11-11',why:'férié'},{act:'capsules',date:'2026-11-11',why:'férié'},{act:'salles',date:'2026-11-11',why:'férié'},{act:'cave',date:'2026-11-11',why:'férié'}];
   const DAYS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
   const MONTHS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;

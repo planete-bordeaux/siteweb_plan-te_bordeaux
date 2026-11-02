@@ -33,7 +33,7 @@ a.more:not(.btn)::after{content:"";width:16px;height:16px;flex:none;background:c
 @media (min-width:760px){.hdr .lng{display:inline-flex}}
 @media (min-width:1180px){.nav{margin-left:18px;gap:0}}
 @media (min-width:1180px) and (max-width:1279px){.hdr .nav{display:none}.hdr .burger{display:inline-grid}}
-@media (min-width:1280px) and (max-width:1400px){.nv-a{padding:0 7px;font-size:.92rem}.nv .dd{margin-left:-6px}.hdr .vbtn{padding:0 12px}.brand .nm small{display:none}}
+@media (min-width:1280px) and (max-width:1540px){.nv-a{padding:0 7px;font-size:.92rem}.nv .dd{margin-left:-6px}.hdr .vbtn{padding:0 12px}.brand .nm small{display:none}}
 .m-it{border-bottom:1px solid var(--line);padding:4px 0 10px}
 .m-a{display:flex;align-items:center;gap:14px;padding:13px 2px 6px;font-family:var(--fd);font-weight:700;font-size:1.36rem;letter-spacing:-.015em;line-height:1.15}
 .m-sub{list-style:none;margin:0 0 0 26px;padding:0;display:grid;gap:0}
@@ -479,3 +479,95 @@ main:not(.da-home):not(.dap)+.ftr{margin-top:clamp(48px,6vw,88px)}
 .tp-g .lg-en{font-size:.68rem;font-weight:700;letter-spacing:.06em;color:var(--muted)}
 @media (min-width:760px){.tp-g ul{columns:2}}
 @media (min-width:1100px){.tp-g ul{columns:3}}
+/* ---------- V3 · espace adhérent (site pro) ---------- */
+/* entrée dans l'espace adhérent, au bout du bandeau des horaires */
+.hours .hb-pro{display:none;margin-left:auto;align-items:center;gap:7px;flex:none;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:4px;text-decoration-color:var(--line2)}
+.hours .hb-pro .ico{width:16px;height:16px;color:var(--rouge)}
+@media (min-width:1560px){.hours .hb-pro{display:inline-flex}}
+@media (hover:hover) and (pointer:fine){.hours .hb-pro:hover{color:var(--rouge)}}
+/* barre secondaire « Espace adhérent » : le menu pro actuel, sur un filet crème */
+.probar{background:var(--creme-t);border-bottom:1px solid var(--line);box-shadow:inset 0 3px 0 var(--creme);position:relative;z-index:35}
+.probar .wrap{display:flex;align-items:center;gap:8px 18px;min-height:54px;flex-wrap:wrap;padding:6px 0}
+.pb-home{display:inline-flex;align-items:center;gap:8px;min-height:34px;padding:0 11px;border-radius:3px;background:var(--ink);color:#fff;font-weight:700;font-size:.84rem;white-space:nowrap;flex:none}
+.pb-home .ico{width:16px;height:16px}
+.pb-nav{display:flex;align-items:center;gap:2px;flex-wrap:wrap;min-width:0}
+.pb-nav .nv-a{min-height:38px;font-size:.92rem;padding:0 9px}
+.pb-nav .nv .sub{z-index:75}
+.pb-tools{margin-left:auto;display:flex;align-items:center;gap:6px 16px;flex-wrap:wrap;font-size:.84rem}
+.pb-ext{display:flex;gap:4px 14px;flex-wrap:wrap}
+.pb-ext a{color:var(--ink2);text-decoration:underline;text-underline-offset:3px;text-decoration-color:var(--line2)}
+.pb-gp{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--rouge)}
+.pb-gp .ico{width:15px;height:15px}
+@media (hover:hover) and (pointer:fine){.pb-ext a:hover{color:var(--rouge)}}
+@media (max-width:899px){
+ .probar .wrap{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;gap:6px}
+ .probar .wrap::-webkit-scrollbar{display:none}
+ .pb-nav{flex-wrap:nowrap}.pb-nav .dd,.pb-nav .sub{display:none}
+ .pb-nav .nv-a{white-space:nowrap}
+ .pb-tools{display:none}
+}
+.m-pro{background:var(--creme-t);margin:0 calc(var(--gut)*-1);padding:4px var(--gut) 10px}
+/* pied pro actuel, dans le pied de la DA */
+.fpro{border-top:1px solid var(--line);background:var(--creme-t)}
+.fpro-g{display:grid;gap:26px;padding:clamp(28px,4vw,44px) 0}
+.fpro .ftxt{color:var(--ink2);margin-top:14px;font-size:.92rem;line-height:1.6;max-width:46ch}
+.fpro .fleg{font-weight:700;color:var(--ink)}
+.fpro-c{display:grid;grid-template-columns:1fr 1fr;gap:24px 20px}
+.fpro-c>div:nth-child(n+3){grid-column:1/-1}
+.fpro h4{font-family:var(--fd);font-weight:700;font-size:1.02rem;margin-bottom:12px}
+.fpro h4::first-letter{text-transform:uppercase}
+.fpro ul{display:grid;gap:7px;font-size:.92rem;list-style:none;margin:0;padding:0}
+.fpro ul a{color:var(--ink2)}
+.fpro .lk{font-size:.9rem;font-weight:600;color:var(--ink2);align-items:flex-start}
+.fnl .row{display:flex;gap:8px}
+.fnl input{flex:1 1 auto;min-width:0;min-height:44px;border:0;border-radius:var(--rb);padding:0 14px;background:#fff;box-shadow:inset 0 0 0 1.5px var(--line2);font-size:.95rem}
+.fnl input:focus{outline:none;box-shadow:inset 0 0 0 2px var(--ink)}
+.fnl input[aria-invalid="true"]{box-shadow:inset 0 0 0 2px var(--rouge)}
+.fnl .msg{margin-top:10px;font-size:.86rem;line-height:1.45;display:flex;gap:8px}
+.fnl .msg[hidden]{display:none}
+.fnl .bad{color:var(--rouge);font-weight:600}.fnl .mq{color:var(--muted)}
+@media (min-width:1000px){.fpro-g{grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:56px}.fpro-c{grid-template-columns:.8fr .7fr 1.3fr 1fr}.fpro-c>div:nth-child(n+3){grid-column:auto}}
+/* bloc « Vos infos » des pages pro */
+.infos{margin-top:clamp(40px,5vw,72px);background:var(--creme-t);box-shadow:inset 0 5px 0 var(--creme);padding:clamp(28px,4vw,48px) 0}
+.ib-g{display:grid;gap:12px 32px;align-items:center}
+.ib-g h3{text-transform:none}
+.ib-g .excerpt p,.ib-g>p{color:var(--ink2)}
+.ib-links{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:0;padding:0}
+.ib-links li{display:contents}
+.ib-links a{display:inline-flex;align-items:center;min-height:38px;padding:0 12px;border-radius:var(--rb);background:#fff;font-weight:700;font-size:.86rem;box-shadow:inset 0 0 0 1.5px var(--line2);text-transform:none}
+@media (hover:hover) and (pointer:fine){.ib-links a:hover{box-shadow:inset 0 0 0 1.5px var(--rouge);color:var(--rouge)}}
+.ib-g .btn{text-transform:none;justify-self:start}
+@media (min-width:1000px){.ib-g{grid-template-columns:minmax(0,.32fr) minmax(0,1fr)}}
+main+.ftr{margin-top:0}
+main:not(.da-home):not(.dap)>:last-child:not(.infos):not(.rcp-wine):not(.da-plan):not(.artband){margin-bottom:clamp(48px,6vw,88px)}
+/* accueil de l'espace adhérent : services en cartes, contact en encadré */
+.psrv .sh h2{text-transform:none}
+.ps-g{display:grid;gap:28px}
+.svcs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 14px}
+.svc{display:grid;gap:10px;align-content:start}
+.svc .thumb a{display:block;border-radius:var(--r2);overflow:hidden;aspect-ratio:265/200;background:var(--paper)}
+.svc .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .6s var(--eo)}
+.svc a.title{font-family:var(--fd);font-weight:700;letter-spacing:-.016em;line-height:1.15;text-transform:none;display:flex;align-items:center;gap:9px}
+.svc a.title::before{content:"";width:10px;height:10px;border-radius:2px;background:var(--c,var(--rouge));flex:none}
+.svc-1{--c:var(--jaune)}.svc-2{--c:var(--rouge)}.svc-3{--c:var(--creme)}.svc-4{--c:var(--rose)}
+@media (hover:hover) and (pointer:fine){.svc:hover .thumb img{transform:scale(1.03)}.svc a.title:hover{color:var(--rouge)}}
+.fcontact{align-self:start;display:grid;gap:12px;font-size:.96rem}
+.fcontact h2{font-size:1.5rem;text-transform:none}
+.fcontact p{color:var(--ink2);line-height:1.55}
+.fcontact a:not(.btn){text-decoration:underline;text-decoration-color:var(--rouge);text-underline-offset:3px;font-weight:600}
+.fcontact .btn{justify-self:start;text-transform:none}
+.fcontact img[src*="/wp-content/themes/"]{display:none}
+@media (min-width:760px){.svcs{grid-template-columns:repeat(4,minmax(0,1fr))}.svc:nth-child(even){margin-top:36px}}
+@media (min-width:1100px){.ps-g{grid-template-columns:minmax(0,1fr) 360px;gap:56px}.svcs{grid-template-columns:repeat(2,minmax(0,1fr))}.svc:nth-child(even){margin-top:36px}}
+/* accueil de la maquette : services à l'adhérent à la place de la carte, page Le Syndicat */
+.psv .adh-h{margin-bottom:16px}
+.psv-g{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:20px 14px!important}
+.psv-g a:nth-child(even){margin-top:28px!important}
+.psv-g .ph{aspect-ratio:265/200!important}
+.related.rel3 h3{font-size:1.12rem}
+@media (min-width:760px){.related.rel3{grid-template-columns:repeat(3,minmax(0,1fr))}.related.rel3 a:nth-child(even){margin-top:0}.related.rel3 a:nth-child(3n+2){margin-top:36px}}
+.vgc a.ph{display:block}
+.vgc h3 a:hover{color:var(--rouge)}
+@media (min-width:1280px) and (max-width:1540px){.hdr .lng a{min-width:30px}.nav{margin-left:10px}}
+@media (min-width:900px){.probar .wrap{gap:8px 12px}.pb-nav .nv-a{padding:0 7px;font-size:.9rem}.pb-nav .dd{margin-left:-7px}.pb-tools{gap:4px 12px;font-size:.8rem}.pb-ext{gap:4px 10px}}
+.da-home .evc .ph,.da-home .feat .ph{aspect-ratio:800/390}

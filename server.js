@@ -235,6 +235,8 @@ function serveIso(req, res, urlPath) {
   if (p0 === '/' + site) { res.writeHead(301, { Location: '/' + site + '/' + (q ? '?' + q : '') }); return res.end(); }
   // Médias : mêmes chemins que le site actuel ; le fichier est servi par www.planete-bordeaux.fr (1 Go, trop lourd pour le dépôt)
   if (rest.startsWith('/wp-content/')) { res.writeHead(302, { Location: 'https://www.planete-bordeaux.fr' + encodeURI(rest) + (q ? '?' + q : ''), 'Cache-Control': 'public, max-age=86400' }); return res.end(); }
+  // Espace pro / adhérents (pro.planete-bordeaux.fr), servi sous /daNN/pro/ : ses médias restent chez lui
+  if (rest.startsWith('/pro/wp-content/')) { res.writeHead(302, { Location: 'https://pro.planete-bordeaux.fr' + encodeURI(rest.slice(4)) + (q ? '?' + q : ''), 'Cache-Control': 'public, max-age=86400' }); return res.end(); }
   const red = redirections(site);
   const key = rest.replace(/\/+$/, '') || '/';
   const r = red[key + (q ? '?' + q : '')] || red[key];

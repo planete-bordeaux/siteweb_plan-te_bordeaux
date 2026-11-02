@@ -101,7 +101,7 @@ def head_expected(p):
         'metas': sorted((m['attr'], m['key'], C.abs_live_to_site(m['content'], site)) for m in h.get('metas', [])),
         'canonical': C.abs_live_to_site(h.get('canonical'), site) if h.get('canonical') else None,
         'alternates': sorted((a['hreflang'], C.abs_live_to_site(a['href'], site)) for a in h.get('alternates', [])),
-        'jsonld': [j.replace(C.LIVE, '__ORIGIN__' + B) for j in h.get('jsonld', [])],
+        'jsonld': [C.jsonld_to_site(j, site) for j in h.get('jsonld', [])],
         'lang': C.html_lang(p),
     }
 
@@ -128,7 +128,7 @@ red = json.load(open(red_file)) if os.path.exists(red_file) else {}
 red_ko = [p['path'] for p in pages if p['status'] in (301, 302) and p['path'] not in red]
 
 stats = collections.defaultdict(lambda: collections.Counter())
-NAV = {'fr': nav_links('fr'), 'en': nav_links('en')}
+NAV = {k: nav_links(k) for k in chrome}
 for p in pages:
     if p['status'] != 200: continue
     if only_tpl and p['tpl'] != only_tpl: continue
@@ -138,6 +138,8 @@ for p in pages:
     errs = {}
     if not os.path.exists(f):
         errs['fichier'] = 'absent'
+    elif tpl == 'vide':
+        if open(f, encoding='utf-8').read().strip(): errs['vide'] = 'la page actuelle est blanche (200 sans contenu) : le fichier doit être vide'
     else:
         doc = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
         he, hn = head_expected(p), head_of(doc)

@@ -136,3 +136,42 @@ En clair : quand on ouvre la DA 46 (ou la 40), on doit être **dans la DA**, et 
 5. **Le design doit être celui de la DA, de façon évidente**, sur chaque gabarit. Il ne doit pas y avoir de grands blancs : les animations d'apparition ne doivent jamais cacher du contenu, même sans défilement, sans IntersectionObserver ou dans une capture d'écran pleine page. Vérifie avec des **captures pleine page** (pas seulement le haut de l'écran) en 1440 et en 390.
 6. **Retour au hub** : comme dans les maquettes, garde le petit bouton de retour vers les pistes (`?avis` ou `sessionStorage pb-retour` mène à `../avis/`, sinon au hub).
 7. **Le juge** (`check_iso.py`) a été mis à jour. `/` est hors iso (seul le `<head>` est vérifié) et le menu de l'ancien site n'est plus imposé. Il vérifie en plus que chaque page a un `<header>` et un `<footer>`. Les 979 autres pages doivent toujours être iso sur le contenu (`data-iso`). Les nouvelles pages de la DA (`/le-syndicat`, etc.) n'existent pas sur le site actuel : elles ne sont pas contrôlées, mais elles sont listées dans le plan du site de la DA et dans la recherche.
+
+---
+
+## V3 — 2 novembre au soir : l'espace adhérent (site pro) aussi
+
+Lucas : « sur l'espace adhérent, il faut récupérer aussi la partie espace adhérent du vrai site et mettre en place les DA en fonction de la DA 40 et 46, mettre en place les pages, etc. Il faut tout récupérer, là c'est n'importe quoi. »
+
+L'espace adhérent, c'est le second WordPress, **https://pro.planete-bordeaux.fr** : même thème que le grand public, plus Yoast (meta descriptions, Open Graph, JSON-LD). Il est maintenant crawlé et extrait dans `ressources-client/site-pro/`.
+- `pages.json` : 914 adresses, dont **676 en ligne**, et 238 redirections ou 404.
+- `chrome.json` : clé `pro`, avec le menu, l'en-tête et le pied pro.
+
+`C.load()` renvoie désormais **les deux sites ensemble** : chaque page a un champ `site` (`www` ou `pro`), et le juge compte **1 656 pages**.
+
+1. **Adresses.** Le site pro est servi sous **`/daNN/pro/…`**, avec les mêmes chemins que sur pro.planete-bordeaux.fr : `https://pro.planete-bordeaux.fr/syndicat/presentation` devient `/da46/pro/syndicat/presentation`.
+   - L'accueil pro est `/daNN/pro`.
+   - Les pages pro ont un `path` qui commence par `/pro`, et `C.out_file`, les redirections et le head s'en chargent déjà.
+   - Les médias pro (`/daNN/pro/wp-content/…`) sont renvoyés vers pro.planete-bordeaux.fr par server.js.
+   - Tous les liens entre les deux sites sont devenus **internes à la maquette**. « Visiter le site pro » donne `{{B}}/pro`, et le lien « site grand public » du pro donne `{{B}}/`. Les données des deux sites ont été ré-extraites dans ce sens, il suffit de reconstruire.
+2. **Les 676 pages pro passent dans la DA**, avec les mêmes règles iso que le grand public : mêmes mots, titres, liens, images et head (Yoast compris, transposé par `C.head_iso`). Les gabarits sont les mêmes :
+   - `email` : 570 newsletters, dont « L'Info des Bordeaux » et les infos spéciales ;
+   - `page` : 51 pages (syndicat, services, GDON, règlements et formulaires, boîte à outils, délégués, chiffres-clés…) ;
+   - `actualite` : 41 actualités pro ;
+   - `liste` : 7 pages ;
+   - `accueil` : 2 pages, l'accueil pro (avec ses blocs `#front-services` et `#informations`) et `/pro/en` ;
+   - `contact` : 1 page ;
+   - `vide` : 4 pages blanches sur le site actuel (200 sans contenu), à écrire en fichier vide, ce que le juge vérifie.
+
+   L'accueil pro **est contrôlé en iso** (seul `/` est hors iso) : mets son contenu dans un accueil « Espace adhérent » au design de la DA.
+3. **Habillage pro.** Les pages `/pro/…` portent l'en-tête et le pied de la DA, **plus une barre secondaire « Espace adhérent »** : c'est le menu pro actuel (`chrome['pro'].menu`), qui affiche « Votre syndicat », « Services à l'adhérent », « L'Info des Bordeaux » et « Contacts » avec leurs sous-menus, libellés et liens exacts.
+   - On y garde les outils de l'en-tête pro actuel : « Mon espace personnel », « Visiter le site grand public » (vers `{{B}}/`) et les liens externes tels quels.
+   - Garde aussi le pied pro actuel (`chrome['pro'].footer_html`) dans le pied de la DA quand on est dans `/pro`.
+4. **L'entrée dans l'espace adhérent.** Le bouton « Espace adhérent » de la DA 40, le profil « Producteur » de « Vous êtes… » et le lien « Visiter le site pro » mènent à **`/daNN/pro`**. Plus aucun lien vers pro.planete-bordeaux.fr.
+5. **Les pages créées en V2 reprennent les vrais contenus** à la place des textes de maquette (c'est le « n'importe quoi » de Lucas) :
+   - **Le Syndicat** : l'entrée du menu mène à l'accueil pro ou à `/pro/syndicat/presentation`. Si tu gardes une page `/le-syndicat` de transition, elle ne contient que des renvois vers les vraies pages pro (présentation, services, délégués, chiffres-clés, histoire, appellations, partenaires) avec leurs vrais titres, **pas de texte inventé**.
+   - **Capsules** : l'entrée du menu mène à la vraie page **`/pro/services/service-capsules`**. On retire `/service-capsules` ou on la redirige.
+   - **La Cave des Bordeaux** et **Location de salles** : ces contenus viennent du Drive client (vraies données salles et Cave). On les garde.
+   - Les horaires « en direct » viennent aussi des données client. On les garde.
+   - Supprime tout texte de maquette signalé « * » ou inventé (citations, faux événements de l'agenda de la maquette…). L'agenda et les actualités de l'accueil doivent montrer **les vraies dernières actualités** du site (titres, dates, images, liens réels). C'est vrai aussi pour les visages et les témoignages s'ils sont fictifs : garde les vrais noms et rôles connus (Stéphane Gabard, président…) et retire les citations inventées.
+6. **Le juge** compte maintenant 1 656 pages. Objectif : **1 656/1 656**, et 0 redirection manquante.

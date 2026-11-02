@@ -213,17 +213,19 @@ BYPATH = {p['path']: p for p in pages}
 
 def live_to_local(u):
     if not u: return u
-    if u.startswith(C.LIVE):
-        r = u[len(C.LIVE):] or '/'
-        if r != '/' and r.endswith('/'): r = r.rstrip('/')
-        return B + r
+    for host, pre in C.HOSTS:
+        if u == host or u.startswith(host + '/'):
+            r = pre + (u[len(host):] or '/')
+            if r != '/' and r.endswith('/'): r = r.rstrip('/')
+            return B + r
     return u
 
 # ---------------------------------------------------------------- habillage : en-tête
 def lang_links(page):
     alts = {a['hreflang']: live_to_local(a['href']) for a in (page.get('head') or {}).get('alternates', [])} if page else {}
-    fr = alts.get('fr') or B + '/'
-    en = alts.get('en') or B + '/en'
+    pro = page.get('site') == 'pro' if page else False
+    fr = alts.get('fr') or B + ('/pro' if pro else '/')
+    en = alts.get('en') or B + ('/pro/en' if pro else '/en')
     return fr, en
 
 def gate_html(lang):
@@ -237,6 +239,43 @@ def gate_html(lang):
 <div class="btns"><button class="btn line" id="ageBack" type="button">{ui['gate_back']}</button></div></div>
 <p class="evin-g">{ev}</p></div></div>'''
 
+def final(path):
+    seen = 0
+    while path in BYPATH and BYPATH[path]['status'] in (301, 302) and BYPATH[path].get('to') and seen < 5:
+        to = live_to_local(BYPATH[path]['to']); path = to[len(B):] if to.startswith(B) else to; seen += 1
+    return path
+
+def page_syndicat():
+    """Page de transition : uniquement des renvois vers les vraies pages, avec leurs vrais titres et descriptions."""
+    rows = []
+    cols = ['var(--beige)', 'var(--rouge)', 'var(--rose)', 'var(--jaune)', 'var(--sup)', 'var(--claret)']
+    for i, pth in enumerate(('/pro/syndicat/presentation', '/pro/syndicat/services', '/pro/syndicat/delegues-cantonaux', '/pro/syndicat/chiffres-cles',
+                             '/syndicat/histoire', '/syndicat/nos-appellations', '/syndicat/partenaires', '/pro/services/service-capsules',
+                             '/pro/services/reglement-et-formulaires', '/pro/services/gdon/presentation', '/pro/services/boite-a-outils', '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026')):
+        q = BYPATH.get(final(pth))
+        if not q or q['status'] != 200: continue
+        t = re.split(r'\s+[|–-]\s+Planète Bordeaux', (q['head'].get('title') or '').strip())[0]
+        d = next((m['content'] for m in q['head'].get('metas', []) if m['key'] == 'description'), '')
+        rows.append('<a class="ty" href="%s%s" style="--c:%s"><svg class="rd"><use href="#raisin"/></svg><span><b>%s</b>%s</span><svg class="ico"><use href="#i-arrow"/></svg></a>' % (
+            B, pth, cols[i % 6], esc(t), ('<span>%s</span>' % esc(d)) if d else ''))
+    return f'''<section class="art-h"><div class="wrap"><div class="in"><nav class="crumb" aria-label="Fil d’Ariane"><a href="{B}/">Accueil</a><span aria-hidden="true">/</span><span>Le Syndicat</span></nav>
+<h1>Le <span class="edo rv">Syndicat</span></h1></div></div></section>
+<section class="sec" style="padding-top:clamp(28px,4vw,48px)"><div class="wrap"><div class="types syn-l">{''.join(rows)}</div>
+<div class="btns" style="margin-top:32px"><a class="btn" href="{B}/pro"><svg class="ico"><use href="#i-user"/></svg>Espace adhérent</a><a class="btn line" href="{B}/pro/contact">Contacts</a></div></div></section>'''
+
+def news(path, n=4):
+    """Les dernières actualités réelles d'une liste du site actuel (ordre de la liste) : titre, lien, image, chapô."""
+    p = BYPATH.get(path)
+    if not p: return []
+    arc = next((b for b in p['blocks'] if b['id'] == 'archive'), None)
+    out = []
+    for it in S(C.rewrite(arc['html'], SITE)).select('.item')[:n]:
+        a = it.select_one('h3 a') or it.select_one('a.title'); im = it.select_one('.thumb img'); ex = it.select_one('.content p')
+        if a is None: continue
+        out.append({'href': a['href'], 'title': a.get_text(' ', strip=True), 'img': im.get('src') if im else '', 'alt': im.get('alt', '') if im else '',
+                    'ex': ex.get_text(' ', strip=True) if ex else ''})
+    return out
+
 def exists(path):
     path = path.split('#')[0]
     return path in K.NEW_PAGES or (path in BYPATH and BYPATH[path]['status'] == 200)
@@ -245,18 +284,47 @@ def about_links(lang):
     fs = S(C.rewrite(chrome[lang]['footer_html'], SITE))
     return [(a.get_text(strip=True), a['href']) for a in fs.select('.about a')]
 
+def footer_intro(k):
+    p = S(C.rewrite(chrome[k]['footer_html'], SITE)).select_one('.logo p')
+    return p.get_text(' ', strip=True) if p else ''
+
 def nl_html(lang):
     fs = S(C.rewrite(chrome[lang]['footer_html'], SITE))
     nl = fs.select_one('.newsletter'); form = nl.find('form')
     h = nl.find('h4').get_text(strip=True)
     ok = form.select_one('.message.success p'); bad = form.select_one('.message.alert p')
     inp = form.select_one('#newsletter_email'); btn = form.find('button')
-    lab = 'La lettre de Planète Bordeaux' if lang == 'fr' else 'The Planète Bordeaux newsletter'
+    lab = 'The Planète Bordeaux newsletter' if lang == 'en' else 'La lettre de Planète Bordeaux'
     return (f'<div class="nl ft-nl"><h3>{esc(lab)}</h3>'
-            f'<form class="nlf" id="newsletter-form" name="newsletter-form" method="post" novalidate data-mq="{esc(UI[lang]["mq"])}">'
+            f'<form class="nlf" id="newsletter-form" name="newsletter-form" method="post" novalidate data-mq="{esc(UI["en" if lang == "en" else "fr"]["mq"])}">'
             f'<label class="sr" for="newsletter_email">{esc(h)}</label><div class="row"><input id="newsletter_email" name="newsletter_email" type="email" placeholder="{esc(inp.get("placeholder", ""))}" required autocomplete="email">'
             f'<button class="btn" type="submit">{esc(btn.get_text(strip=True))}</button></div>'
             f'<p class="msg ok" hidden>{esc(ok.get_text(strip=True)) if ok else ""}</p><p class="msg bad" hidden>{esc(bad.get_text(strip=True)) if bad else ""}</p></form></div>')
+
+def probar(cur):
+    ch = chrome['pro']; hs = S(C.rewrite(ch['header_html'], SITE))
+    items = []
+    for i, it in enumerate(ch['menu']):
+        href = C.rewrite(it.get('href') or '', SITE); kids = it.get('children') or []
+        on = cur and (cur == href or any(cur == C.rewrite(k.get('href') or '', SITE) for k in kids))
+        sub = ''.join('<a href="%s"%s>%s</a>' % (esc(C.rewrite(k.get('href') or '', SITE)), ' aria-current="page"' if cur == C.rewrite(k.get('href') or '', SITE) else '', esc(k['label'])) for k in kids)
+        items.append('<div class="pbi%s"><a class="pb1" href="%s">%s</a>%s</div>' % (' on' if on else '', esc(href), esc(it['label']), ('<div class="pbs">' + sub + '</div>') if sub else ''))
+    sites = ''.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(a['href']), esc(a.get_text(strip=True))) for a in hs.select('#menu-nos-sites a'))
+    gp = hs.select_one('#push-gp a')
+    gp_h = '<a class="pb-gp" href="%s">%s</a>' % (esc(gp['href']), esc(gp.get_text(' ', strip=True))) if gp else ''
+    return f'''<nav class="probar" aria-label="Espace adhérent"><div class="wrap pb-in">
+<a class="pb-home" href="{B}/pro"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>Espace adhérent</a>
+<button class="pb-t" type="button" aria-expanded="false">Menu<svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></button>
+<div class="pb-menu">{''.join(items)}<div class="pb-tools"><details class="pb-sites"><summary>Nos sites</summary><div>{sites}</div></details>{gp_h}</div></div>
+</div></nav>'''
+
+def pro_footer_bits():
+    fs = S(C.rewrite(chrome['pro']['footer_html'], SITE))
+    about = [(a.get_text(strip=True), a['href']) for a in fs.select('.about a')]
+    gl = fs.select('.newsletter h4')
+    gla = gl[1].find_next('a') if len(gl) > 1 else None
+    if gla is not None: about.append((gl[1].get_text(strip=True), gla['href']))
+    return about
 
 def page_doc(page, body_cls, main, lang=None, head=None, title_404=None, cur_path=None):
     lang = lang or page['lang']
@@ -283,10 +351,11 @@ def page_doc(page, body_cls, main, lang=None, head=None, title_404=None, cur_pat
 {SPRITE}
 {gate_html(lang)}
 {K.header(lang, B + path if path else '', fr, en, exists)}
+{probar(B + path) if path.startswith('/pro') else ''}
 <main id="main">
 {main}
 </main>
-{K.footer(lang, exists, about_links(lang), nl_html(lang))}
+{K.footer(lang, exists, pro_footer_bits() if path.startswith('/pro') else about_links(lang), nl_html('pro' if path.startswith('/pro') else lang), pro=path.startswith('/pro'), intro=footer_intro('pro' if path.startswith('/pro') else lang), promenu=chrome['pro']['menu'])}
 {K.HUB}
 </body>
 </html>'''
@@ -615,9 +684,11 @@ def tpl_leftnav(p, kind):
         groups = [('Actualités et revue de presse', ('actualite', 'evenement')), ('Accords mets et vins', ('recette',)), ('Vies de vignerons', ('vigneron',)),
                   ('Cépages', ('cepage',)), ('Listes et rubriques', ('liste',)), ('Pages du site', ('page', 'page-titre', 'page-art', 'auteur', 'contact', 'millesimes', 'lexique', 'concours', 'accueil')),
                   ('Lettres d’information', ('email',))]
+        groups = [(l, t, 'www') for l, t in groups] + [('Espace adhérent : pages', ('page', 'accueil', 'contact', 'liste'), 'pro'), ('Espace adhérent : actualités', ('actualite',), 'pro'),
+                                                       ('Espace adhérent : L’Info des Bordeaux et lettres', ('email',), 'pro')]
         det = []
-        for lab, tpls in groups:
-            items = sorted(((q['head'].get('title') or q['path']).strip() or q['path'], q['path'], q['lang']) for q in pages if q['status'] == 200 and q.get('tpl') in tpls)
+        for lab, tpls, site_ in groups:
+            items = sorted(((q['head'].get('title') or q['path']).strip() or q['path'], q['path'], q['lang']) for q in pages if q['status'] == 200 and q.get('tpl') in tpls and q.get('site', 'www') == site_)
             lis = ''.join('<li><a href="%s%s">%s</a>%s</li>' % (B, esc(pa), esc(t), ' <span class="tag">EN</span>' if lg == 'en' else '') for t, pa, lg in items)
             det.append('<details class="pidx"><summary><b>%s</b><span>%d pages</span></summary><ul>%s</ul></details>' % (esc(lab), len(items), lis))
         after.append('<section class="sec" style="padding-bottom:0"><div class="wrap"><div class="sh"><div class="t2">Toutes les <span class="edo rv">pages</span></div></div>%s</div></section>' % ''.join(det))
@@ -643,6 +714,9 @@ def tpl_contact(p):
                 ct.extract(); addc(ct, 'prose')
             lo = prune(r)
             lo_h = inner(lo) if lo.get_text(strip=True) or lo.find(['img', 'form', 'a']) else ''
+            if lo_h and lo.find('h1') is not None:
+                h1 = lo.find('h1'); edo_last(h1)
+                out.append(f'<section class="art-h ct-h"><div class="wrap"><div class="in" data-iso>{inner(prune(lo))}</div></div></section>'); lo_h = ''
             out.append(f'''<section class="ct"><div class="wrap ct-g"><div class="ct-l" data-iso>{H(ct)}{lo_h}</div><div class="ct-r" data-iso>{H(fm)}</div></div></section>''')
     return 'tpl-contact', ''.join(out)
 
@@ -690,6 +764,10 @@ def tpl_accueil(p):
     lang = p['lang']; ui = UI[lang]
     b0 = S(C.rewrite(p['blocks'][0]['html'], SITE)); clean(b0)
     b1 = S(C.rewrite(p['blocks'][1]['html'], SITE)); clean(b1)
+    hero = home_hero(b0)
+    return 'tpl-accueil', hero + home_rest(b1)
+
+def home_hero(b0):
     # ---- héro : diaporama en collage + Cave en aplat rouge
     sl = b0.find(id='home-slider')
     slides = sl.select('.carousel-inner > .item') if sl else []
@@ -720,6 +798,9 @@ def tpl_accueil(p):
 <div class="hm-tabs" data-iso><ul role="tablist">{''.join(th)}</ul></div>
 <img class="hm-stamp" src="{DA}/img/tampon.svg" alt="" width="150" height="150"></div>
 {pe_h}{lo_h}</div></section>'''
+    return hero
+
+def home_rest(b1):
     # ---- vignoble
     fv = b1.find(id='front-vineyard')
     vin = ''
@@ -752,7 +833,40 @@ def tpl_accueil(p):
     rest = prune(b1)
     rest_h = ('<div class="wrap" data-iso>' + H(rest) + '</div>') if rest.get_text(strip=True) or rest.find('img') else ''
     bento = f'<section class="sec hm-bento"><div class="wrap"><div class="bento4" data-iso>{"".join(cards)}</div></div></section>'
-    return 'tpl-accueil', hero + vin + bento + rest_h
+    return vin + bento + rest_h
+
+def infos_html(blk):
+    """#informations du site pro (« Vos infos ») : bandeau beige de la DA."""
+    r = S(C.rewrite(blk['html'], SITE)).find(True); clean(r)
+    for a in r.select('a.contact'): addc(a, 'btn')
+    for ul in r.select('ul'): addc(ul, 'inf-l')
+    return f'<section class="infos"><div class="wrap"><div class="inf-in" data-iso>{inner(prune(r))}</div></div></section>'
+
+def tpl_pro_home(p):
+    lang = p['lang']
+    b0 = S(C.rewrite(p['blocks'][0]['html'], SITE)); clean(b0)
+    hero = home_hero(b0)
+    out = [hero]
+    for b in p['blocks'][1:]:
+        r = S(C.rewrite(b['html'], SITE)).find(True)
+        if b['id'] == 'front-services':
+            clean(r)
+            h2 = r.find('h2'); addc(h2, 't2')
+            if h2 is not None: edo_last(h2)
+            for sv in r.select('.service'): addc(sv, 'svc')
+            fc = r.find(id='front-contact')
+            if fc is not None:
+                fc.extract(); addc(fc, 'bx', 'beige', 'fc-card')
+                for a in fc.select('a.contact'): addc(a, 'btn')
+            svs = [x.extract() for x in r.select('.svc')]
+            lo = prune(r)
+            out.append(f'''<section class="sec pro-svc"><div class="wrap"><div class="sh" data-iso>{H(h2.extract()) if h2 is not None and h2.parent is not None else H(h2)}</div>
+<div class="svc-g"><div class="svc-l" data-iso>{''.join(str(x) for x in svs)}</div>{('<div data-iso>' + H(fc) + '</div>') if fc is not None else ''}</div>{('<div data-iso>' + H(lo) + '</div>') if lo.get_text(strip=True) else ''}</div></section>''')
+        elif b['id'] == 'informations':
+            out.append(infos_html(b))
+        else:
+            out.append(f'<div class="wrap" data-iso>{H(clean(r))}</div>')
+    return 'tpl-accueil tpl-pro-home', ''.join(out)
 
 def tpl_email(p):
     body = C.rewrite(p['body_html'], SITE)
@@ -839,7 +953,9 @@ DISPATCH = {
 def build(only=None):
     if not only:
         C.clean_site(SITE)
-        C.write_redirects(SITE, pages)
+        red = C.write_redirects(SITE, pages)
+        red['/service-capsules'] = {'status': 301, 'to': '/pro/services/service-capsules'}
+        json.dump(red, open(os.path.join(OUT, '_redirects.json'), 'w'), ensure_ascii=False, indent=0)
         write_assets()
     else:
         write_assets()
@@ -848,18 +964,28 @@ def build(only=None):
         if p['status'] != 200: continue
         if only and p['path'] not in only and p.get('tpl') not in only: continue
         try:
+            if p['tpl'] == 'vide':
+                C.write(SITE, p['path'], ''); n += 1; continue
+            info = [b for b in p.get('blocks', []) if b['id'] == 'informations']
+            if info and p['tpl'] not in ('accueil',):
+                p = dict(p, blocks=[b for b in p['blocks'] if b['id'] != 'informations'])
             if p['tpl'] == 'email':
                 doc = tpl_email(p)
+            elif p['tpl'] == 'accueil' and p.get('site') == 'pro':
+                doc = page_doc(p, *tpl_pro_home(p))
             elif p['path'] == '/':
-                doc = page_doc(p, 'tpl-home', K.home_main())
+                doc = page_doc(p, 'tpl-home', K.home_main(news('/actualites'), news('/pro/news-pro')))
             else:
                 cls, main = DISPATCH[p['tpl']](p)
-                doc = page_doc(p, cls, main)
+                if info and p['tpl'] != 'accueil': main += ''.join(infos_html(b) for b in info)
+                doc = page_doc(p, cls + (' site-pro' if p.get('site') == 'pro' else ''), main)
             C.write(SITE, p['path'], doc); n += 1
         except Exception as e:
             import traceback; traceback.print_exc()
             errs.append((p['path'], repr(e)))
-    for pth, (title, desc, fn, cls) in K.NEW_PAGES.items():
+    fns = {'/la-cave-des-bordeaux': K.page_cave, '/location-de-salles': K.page_salles, '/vous-etes': K.page_vous, '/le-syndicat': page_syndicat}
+    for pth, (title, desc, _fn, cls) in K.NEW_PAGES.items():
+        fn = fns[pth]
         head = '<title>%s</title>\n<meta name="description" content="%s">' % (esc(title), esc(desc))
         fake = {'lang': 'fr', 'head': {'html_lang': 'fr-FR', 'alternates': []}, 'path': pth}
         C.write(SITE, pth, page_doc(fake, cls, fn(), lang='fr', head=head, cur_path=pth)); n += 1

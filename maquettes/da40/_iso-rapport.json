@@ -3,28 +3,28 @@
  "pages": {},
  "par_gabarit": {
   "accueil": {
-   "pages": 2,
-   "ok": 2
+   "pages": 4,
+   "ok": 4
   },
   "email": {
-   "pages": 301,
-   "ok": 301
+   "pages": 871,
+   "ok": 871
   },
   "liste": {
-   "pages": 20,
-   "ok": 20
+   "pages": 27,
+   "ok": 27
   },
   "recette": {
    "pages": 176,
    "ok": 176
   },
   "page": {
-   "pages": 94,
-   "ok": 94
+   "pages": 145,
+   "ok": 145
   },
   "actualite": {
-   "pages": 242,
-   "ok": 242
+   "pages": 283,
+   "ok": 283
   },
   "auteur": {
    "pages": 1,
@@ -39,8 +39,8 @@
    "ok": 8
   },
   "contact": {
-   "pages": 2,
-   "ok": 2
+   "pages": 3,
+   "ok": 3
   },
   "page-titre": {
    "pages": 60,
@@ -65,6 +65,10 @@
   "lexique": {
    "pages": 1,
    "ok": 1
+  },
+  "vide": {
+   "pages": 4,
+   "ok": 4
   }
  },
  "redirections_manquantes": []

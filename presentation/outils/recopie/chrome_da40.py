@@ -70,6 +70,7 @@ def js():
     if 'window.PB' not in sh:
         m = re.search(r'<script>(window\.PB=.*?)</script>', _read(os.path.join(PROJ, 'maquettes', '40-ensemble-tous-singuliers.html')), re.S)
         sh = m.group(1) if m else ''
+    sh = sh.replace("{act:'cave',date:'2026-11-02',why:'inventaire'},", '')  # fermeture « inventaire » inventée par la maquette
     return sh + '\n' + _read(os.path.join(HERE, 'script_da40.js'))
 
 # ------------------------------------------------------------------ navigation
@@ -83,13 +84,17 @@ def nav_model(lang, exists):
     return [
         {'label': L(lang, 'Le Syndicat', 'The Syndicate'), 'href': p('/le-syndicat'), 'c': 'var(--beige)', 'kids': [
             (L(lang, 'Le Syndicat', 'The Syndicate'), p('/le-syndicat')),
+            ('Présentation', p('/pro/syndicat/presentation')),
+            ('Services', p('/pro/syndicat/services')),
+            ('Délégués de secteur', p('/pro/syndicat/delegues-cantonaux')),
+            ('Chiffres-clés', p('/pro/syndicat/chiffres-cles')),
             (L(lang, 'Histoire', 'History'), p('/syndicat/histoire', '/en/who-are-we/history')),
             (L(lang, 'Nos appellations', 'Our appellations'), p('/syndicat/nos-appellations', '/en/who-are-we/our-appellations')),
             (L(lang, 'Nos partenaires', 'Partners'), p('/syndicat/partenaires', '/en/who-are-we/partners')),
         ]},
         {'label': L(lang, 'La Cave', 'The Wine Shop'), 'href': p('/la-cave-des-bordeaux'), 'c': 'var(--rouge)'},
         {'label': L(lang, 'Les salles', 'Venue hire'), 'href': p('/location-de-salles'), 'c': 'var(--rose)'},
-        {'label': L(lang, 'Capsules', 'Capsules'), 'href': p('/service-capsules'), 'c': 'var(--jaune)'},
+        {'label': L(lang, 'Capsules', 'Capsules'), 'href': p('/pro/services/service-capsules'), 'c': 'var(--jaune)'},
         {'label': L(lang, 'Nos Bordeaux', 'Our Bordeaux'), 'href': p('/cepages', '/en/cepages'), 'c': 'var(--sup)', 'kids': [
             (L(lang, 'Cépages', 'Grape varieties'), p('/cepages', '/en/cepages')),
             (L(lang, 'Millésimes', 'Vintages'), p('/millesimes', '/en/millesimes')),
@@ -112,7 +117,7 @@ PROFILS = {
          ('producteur', 'var(--beige)', 'Producer', 'Member area, specifications, capsules, sale at the Wine Shop.', 'Member area, capsules, sale'),
          ('professionnel', 'var(--rose)', 'Professional', 'Seminars, meetings and receptions for up to 250 guests.', 'Seminars, meetings, receptions')],
 }
-PRO = 'https://pro.planete-bordeaux.fr/'
+PRO = B + '/pro'
 
 def header(lang, cur, fr_href, en_href, exists):
     nav = []; mob = []
@@ -177,15 +182,17 @@ def header(lang, cur, fr_href, en_href, exists):
 SOC = [('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts', 'i-fb'), ('Twitter', 'https://twitter.com/planetebordeaux', 'i-tw'),
        ('Instagram', 'https://www.instagram.com/planeteBordeaux/', 'i-ig'), ('Pinterest', 'https://fr.pinterest.com/planetebordeaux/', 'i-pi')]
 
-def footer(lang, exists, about_links, nl):
+def footer(lang, exists, about_links, nl, pro=False, intro='', promenu=()):
     """Pied de la DA 40 (quatre pôles) + une rangée pour les rubriques du site actuel (Nos Bordeaux, à propos, newsletter, réseaux)."""
     def p(fr, en=None): return B + (en if (lang == EN and en and exists(en)) else fr)
     nb = ''.join('<li><a href="%s">%s</a></li>' % (esc(h), esc(l)) for l, h in nav_model(lang, exists)[4]['kids'])
     ab = ''.join('<li><a href="%s">%s</a></li>' % (esc(h), esc(l)) for l, h in about_links)
     soc = ''.join('<li><a href="%s" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#%s"/></svg> %s</a></li>' % (h, i, l) for l, h, i in SOC)
     soc_i = ''.join('<a href="%s" target="_blank" rel="noopener" aria-label="%s"><svg class="ico"><use href="#%s"/></svg></a>' % (h, l, i) for l, h, i in SOC)
-    txt = L(lang, 'La maison des vignerons de Bordeaux et Bordeaux Supérieur&nbsp;: le Syndicat, la Cave des Bordeaux, les salles et le service capsules, à Beychac-et-Caillau.',
-            'The home of the Bordeaux and Bordeaux Supérieur winegrowers: the Syndicate, the Bordeaux Wine Shop, venue hire and the capsule service, in Beychac-et-Caillau.')
+    txt = esc(intro)
+    if pro:
+        # pied pro actuel : le menu de l'espace adhérent remplace « Nos Bordeaux »
+        nb = ''.join('<li><a href="%s">%s</a></li>' % (esc(it['href'].replace('{{B}}', B)), esc(it['label'])) for it in promenu) + '<li><a href="%s/">%s</a></li>' % (B, 'Visiter le site grand public')
     T = lambda fr, en: L(lang, fr, en)
     return f'''<footer class="ft">
  <div class="wrap">
@@ -209,17 +216,17 @@ def footer(lang, exists, about_links, nl):
     <div style="--c:var(--beige)">
      <h3><svg class="rd"><use href="#raisin"/></svg>{T('Le Syndicat', 'The Syndicate')}</h3>
      <div class="st" data-st="syndicat"><span class="lab">—</span><span class="txt"></span></div>
-     <ul><li><a href="{PRO}">{T('Espace adhérent', 'Member area')}</a></li><li><a href="{B}/le-syndicat#documents">{T('Cahiers des charges 2026', 'Specifications 2026')}</a></li><li><a href="{p('/syndicat/histoire', '/en/who-are-we/history')}">{T('Histoire', 'History')}</a></li><li><a href="{p('/syndicat/nos-appellations', '/en/who-are-we/our-appellations')}">{T('Nos appellations', 'Our appellations')}</a></li></ul>
+     <ul><li><a href="{PRO}">{T('Espace adhérent', 'Member area')}</a></li><li><a href="{B}/pro/services/reglement-et-formulaires">Règlements et formulaires</a></li><li><a href="{B}/pro/actus/bordeaux-info/linfo-des-bordeaux-2026">L’Info des Bordeaux</a></li><li><a href="{p('/syndicat/histoire', '/en/who-are-we/history')}">{T('Histoire', 'History')}</a></li><li><a href="{p('/syndicat/nos-appellations', '/en/who-are-we/our-appellations')}">{T('Nos appellations', 'Our appellations')}</a></li></ul>
     </div>
     <div style="--c:var(--jaune)">
      <h3><svg class="rd"><use href="#raisin"/></svg>{T('Service capsules', 'Capsule service')}</h3>
      <div class="st" data-st="capsules"><span class="lab">—</span><span class="txt"></span></div>
-     <ul><li>{T('Lun–jeu', 'Mon–Thu')} · 8 h 30–12 h · 14 h–16 h 30</li><li>{T('Ven', 'Fri')} · 8 h 30–12 h</li><li><a href="{B}/service-capsules">{T('Catalogue et accises', 'Catalogue and excise')}</a></li></ul>
+     <ul><li>{T('Lun–jeu', 'Mon–Thu')} · 8 h 30–12 h · 14 h–16 h 30</li><li>{T('Ven', 'Fri')} · 8 h 30–12 h</li><li><a href="{B}/pro/services/service-capsules">{T('Service capsules', 'Capsule service')}</a></li></ul>
     </div>
    </div>
   </div>
   <div class="ft-mid">
-   <div style="--c:var(--sup)"><h3><svg class="rd"><use href="#raisin"/></svg>{T('Nos Bordeaux', 'Our Bordeaux')}</h3><ul>{nb}</ul></div>
+   <div style="--c:var(--sup)"><h3><svg class="rd"><use href="#raisin"/></svg>{'Espace adhérent' if pro else T('Nos Bordeaux', 'Our Bordeaux')}</h3><ul>{nb}</ul></div>
    <div style="--c:var(--beige)"><h3><svg class="rd"><use href="#raisin"/></svg>{T('À propos', 'About us')}</h3><ul>{ab}<li><a href="{B}/vous-etes">{T('Vous êtes…', 'You are…')}</a></li></ul></div>
    <div style="--c:var(--rouge)"><h3><svg class="rd"><use href="#raisin"/></svg>{T('Suivez-nous', 'Follow us')}</h3><ul class="soc-l">{soc}</ul></div>
    {nl}
@@ -249,7 +256,7 @@ def section(html_, sid):
 
 LINKS = {
     '#accueil': B + '/', '#cave': B + '/la-cave-des-bordeaux', '#salles': B + '/location-de-salles', '#syndicat': B + '/le-syndicat',
-    '#capsules': B + '/service-capsules', '#une': B + '/actualites', '#article': B + '/vies-vignerons', '#profils': B + '/vous-etes',
+    '#capsules': B + '/pro/services/service-capsules', '#une': B + '/actualites', '#article': B + '/vies-vignerons', '#profils': B + '/vous-etes',
     '#venir': B + '/#venir', '#visages': B + '/#visages', '#lettre': B + '/#lettre', '#devis': B + '/location-de-salles#devis',
     '#shelfT': B + '/la-cave-des-bordeaux#shelfT', '#combien': B + '/location-de-salles#combien',
 }
@@ -263,19 +270,82 @@ def relink(s, here=None):
         return 'href="%s"' % u
     return re.sub(r'href="(#[^"]*)"', r, s)
 
-def home_main():
-    """Accueil de la maquette 40, tel quel ; liens de gabarit -> vraies pages."""
+def unstar(h):
+    """Retire les textes de maquette signalés « * » (citations, prix, équipements et délais supposés, noms fictifs)."""
+    h = re.sub(r'\s*<blockquote>[^<]*?\*</blockquote>', '', h)
+    h = re.sub(r'<div class="foot"><p class="note">\*.*?</p>', '<div class="foot">', h, flags=re.S)
+    h = re.sub(r'\s*·\s*dès [0-9,]+&nbsp;€\*', '', h)
+    h = re.sub(r'<figcaption><b>Claire et Bernard Lacoste\*</b><span>[^<]*</span></figcaption>', '', h)
+    h = re.sub(r'<div class="eq">(?:(?!</div>).)*?\*</span></div>', '', h, flags=re.S)
+    h = re.sub(r'<span>[^<]*?\*</span></span>', '<span></span></span>', h)
+    h = re.sub(r'<div class="incl">.*?</div>\s*(?=<div class="dv-ph">)', '', h, flags=re.S)
+    h = h.replace(' L’équipe des salles vous rappelle pour affiner, puis vous envoie un devis sous 48&nbsp;h ouvrées*.', ' L’équipe des salles vous rappelle pour affiner.')
+    h = h.replace('<p class="note">Sans engagement · réponse sous 48&nbsp;h ouvrées*.</p>', '<p class="note">Sans engagement.</p>')
+    h = h.replace('L’équipe des salles vous rappelle sous 48&nbsp;h ouvrées* pour préparer votre devis.', 'L’équipe des salles vous rappelle pour préparer votre devis.')
+    h = h.replace('<p>* Configurations et équipements indicatifs, à confirmer avec l’équipe des salles.</p>', '')
+    h = h.replace('* Prix de maquette. ', '')
+    # la lettre : sans promesse inventée
+    h = h.replace('<p>Une fois par mois&nbsp;: les portraits de vignerons, les ateliers de la Cave et l’agenda. Pas plus.</p>', '')
+    h = h.replace('J’accepte de recevoir la lettre. Désinscription en un clic, à tout moment (Brevo).', 'J’accepte de recevoir la lettre de Planète Bordeaux.')
+    h = h.replace('C’est noté&nbsp;! Première lettre au début du mois prochain.', 'Maquette&nbsp;: rien n’est envoyé.')
+    return h
+
+def _news_cards(items):
+    out = []
+    for it in items:
+        img = '<img src="%s" alt="%s" loading="lazy">' % (esc(it['img']), esc(it['alt'])) if it['img'] else ''
+        out.append('<a class="nw" href="%s"><div class="ph">%s</div><div><span class="tag cav">Actualité</span><h4>%s</h4><p>%s</p></div></a>' % (
+            esc(it['href']), img, esc(it['title']), esc(it['ex'])))
+    return ''.join(out)
+
+def _ev(n):
+    img = '<img src="%s" alt="" loading="lazy">' % esc(n['img']) if n['img'] else ''
+    ex = n['ex'][:140] + ('…' if len(n['ex']) > 140 else '')
+    return '<a class="ev" href="%s"><span class="d">%s</span><span><span class="tag syn">Syndicat</span><h4>%s</h4><p>%s</p></span></a>' % (esc(n['href']), img, esc(n['title']), esc(ex))
+
+UNE = """<section class="sec" id="une" aria-labelledby="uneT" style="padding-top:0">
+  <div class="wrap">
+   <div class="sh"><h2 class="t2" id="uneT">À la une</h2><a class="lk" href="#une">Toutes les actualités <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+   <div class="une-g">
+    <a class="feat" href="%(href)s"><div class="ph"><img src="%(img)s" alt="%(alt)s"></div><div class="meta"><span class="tag por">Actualité</span></div><h3>%(title)s</h3><p>%(ex)s</p></a>
+    <div class="agenda" aria-labelledby="agT">
+     <h3 class="k" id="agT">Espace adhérent <a href="%(B)s/pro/news-pro">Toutes les actus</a></h3>
+     %(evs)s
+    </div>
+   </div>
+   <div class="news" aria-labelledby="nwT"><h3 class="k" id="nwT">Actualités</h3><div class="news-g">%(cards)s</div></div>
+  </div>
+ </section>"""
+
+def home_main(news_www, news_pro):
+    """Accueil de la maquette 40 ; liens de gabarit -> vraies pages ; « À la une » et l'agenda : les vraies dernières actualités."""
     h = _tpl('accueil')
-    # quelques liens vers les rubriques du site actuel, dans les sections qui en parlent
     h = h.replace('<p class="note" style="margin-top:18px">* Prix de maquette.',
                   '<p class="btns" style="margin-top:22px"><a class="lk" href="%s/accords-mets-vins">Les accords mets et vins <svg class="ico"><use href="#i-arrow"/></svg></a><a class="lk" href="%s/cepages">Les cépages</a><a class="lk" href="%s/millesimes">Les millésimes</a></p>\n     <p class="note" style="margin-top:18px">* Prix de maquette.' % (B, B, B), 1)
-    h = h.replace('<a class="lk" href="#syndicat">Les services</a>', '<a class="lk" href="#syndicat">Les services</a><a class="lk" href="%s/syndicat/nos-appellations">Nos appellations</a>' % B, 1)
+    h = h.replace('<a class="lk" href="#syndicat">Espace adhérent', '<a class="lk" href="%s">Espace adhérent' % PRO, 1)
+    h = h.replace('<a class="lk" href="#syndicat">Les services</a>', '<a class="lk" href="%s/pro/syndicat/services">Les services</a><a class="lk" href="%s/syndicat/nos-appellations">Nos appellations</a>' % (B, B), 1)
     h = h.replace('<a class="lk" href="#article">Lire le portrait de la semaine', '<a class="lk" href="#article">Les vies de vignerons', 1)
-    h = h.replace('<a href="#syndicat"><span>L’Info des Bordeaux', '<a href="#une"><span>L’Info des Bordeaux', 1)
-    h = h.replace('<li><a href="#une">Les rendez-vous de l’agenda', '<li><a href="#une">Les rendez-vous de l’agenda', 1)
+    h = h.replace('<li><a href="#syndicat">Espace adhérent', '<li><a href="%s">Espace adhérent' % PRO, 1)
+    docs = ''.join('<li><a href="%s%s"><span>%s</span><svg class="ico"><use href="#i-arrow"/></svg></a></li>' % (B, u, l) for u, l in (
+        ('/pro/services/reglement-et-formulaires', 'Règlements et formulaires'), ('/pro/actus/bordeaux-info/linfo-des-bordeaux-2026', 'L’Info des Bordeaux 2026'),
+        ('/pro/services/gdon/presentation', 'GDON'), ('/pro/services/boite-a-outils', 'Boîte à outils')))
+    h = re.sub(r'<ul class="docs">.*?</ul>', lambda m: '<ul class="docs">' + docs + '</ul>', h, count=1, flags=re.S)
+    h = h.replace('<h3>Documents 2026</h3>', '<h3>Espace adhérent</h3>', 1)
+    h = h.replace(' Numéro d’accises obligatoire depuis 2026.', '', 1)
+    h = h.replace('<a class="lk" href="#capsules">Le catalogue', '<a class="lk" href="#capsules">Service capsules', 1)
+    h = h.replace('<div class="cap"><b>La Confrérie a 30 ans</b>', '<a class="cap" href="%s/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur" style="text-decoration:none"><b>La Confrérie a 30 ans</b>' % B, 1)
+    h = h.replace('depuis 1996</span></div></div>', 'depuis 1996</span></a></div>', 1)
+    if news_www:
+        f = news_www[0]
+        une = UNE % dict(href=esc(f['href']), img=esc(f['img']), alt=esc(f['alt']), title=esc(f['title']), ex=esc(f['ex']), B=B,
+                         evs=''.join(_ev(n) for n in news_pro[:4]), cards=_news_cards(news_www[1:4]))
+        h = re.sub(r'<section class="sec" id="une".*?\n </section>', lambda m: une, h, count=1, flags=re.S)
+    h = h.replace('<p>Une fois par mois&nbsp;: les portraits de vignerons, les ateliers de la Cave et l’agenda. Pas plus.</p>', '')
+    h = h.replace('J’accepte de recevoir la lettre. Désinscription en un clic, à tout moment (Brevo).', 'J’accepte de recevoir la lettre de Planète Bordeaux.')
+    h = h.replace('C’est noté&nbsp;! Première lettre au début du mois prochain.', 'Maquette&nbsp;: rien n’est envoyé.')
     h = h.replace('<a class="btn" href="#venir"><svg class="ico"><use href="#i-pin"/></svg>Itinéraire</a>',
-                  '<a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Plan%C3%A8te+Bordeaux+Beychac-et-Caillau" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Itinéraire</a>', 1)
-    h = relink(fill(h), B + '/')
+                  '<a class="btn" href="https://goo.gl/maps/J8ZyMx7Dx7A2" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Itinéraire</a>', 1)
+    h = relink(fill(unstar(h)), B + '/')
     h = h.replace('href="%s/#' % B, 'href="#')
     return '<div class="tpl" id="accueil">' + h + '\n</div>'
 
@@ -288,7 +358,7 @@ def page_salles():
     h = h.replace('<a class="btn" href="#accueil">Retour à l’accueil</a>', '<a class="btn" href="#accueil">Retour à l’accueil</a></div><p class="mq-note">Maquette&nbsp;: aucune demande n’est envoyée.</p><div hidden>', 1)
     # l'Espace Bordeaux réutilisait une photo de l'accueil (#im-merlot2) : on l'ajoute au registre des photos de la page
     h = h.replace('<div id="roomImgs" hidden>', '<div id="roomImgs" hidden>\n    <img id="im-merlot2" src="{{IMG:c_salle_03_salle}}" alt="" width="1600" height="1067">', 1)
-    h = relink(fill(h), B + '/location-de-salles')
+    h = relink(fill(unstar(h)), B + '/location-de-salles')
     return '<div class="tpl" id="salles">' + h + '\n</div>'
 
 def page_cave():
@@ -309,7 +379,7 @@ def page_cave():
   </div>
  </section>''' % (B, B, B)
     venir = section(a, 'venir')
-    return relink(fill(cave + pick + venir), B + '/la-cave-des-bordeaux')
+    return relink(fill(unstar(cave + pick + venir)), B + '/la-cave-des-bordeaux')
 
 def page_syndicat():
     a = _tpl('accueil')
@@ -375,9 +445,9 @@ def page_capsules():
   </div>
  </section>'''), B + '/service-capsules')
 
-PF_LINKS = {
+PF_LINKS = {  # liens réels
     'particulier': [('Goûter et acheter à la Cave', '#cave'), ('Organiser une réception', '#devis'), ('Les rendez-vous de l’agenda', '#une'), ('Accords mets et vins', B + '/accords-mets-vins'), ('Les mots du vin', B + '/lexique-mots-vin')],
-    'producteur': [('Espace adhérent', PRO), ('Commander ses capsules', '#capsules'), ('Mettre son vin à la Cave', '#cave'), ('Nos appellations', B + '/syndicat/nos-appellations'), ('Vies de vignerons', B + '/vies-vignerons')],
+    'producteur': [('Espace adhérent', PRO), ('Service capsules', '#capsules'), ('Règlements et formulaires', B + '/pro/services/reglement-et-formulaires'), ('L’Info des Bordeaux', B + '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026'), ('Mettre son vin à la Cave', '#cave'), ('Nos appellations', B + '/syndicat/nos-appellations')],
     'professionnel': [('Séminaires et réunions', '#salles'), ('Demander un devis', '#devis'), ('Accès et parking', '#venir'), ('Nous contacter', B + '/contact'), ('Les actualités', B + '/actualites')],
 }
 PF_IMG = {'particulier': ('c_cave_08_cave', 'Le caveau de dégustation de la Cave, avec ses barriques blanches'),
@@ -399,9 +469,8 @@ def page_vous():
  <section class="sec" style="padding-top:clamp(32px,4vw,56px)"><div class="wrap"><div class="pf2-g">''' + ''.join(cards) + '''</div></div></section>'''), B + '/vous-etes')
 
 NEW_PAGES = {
-    '/le-syndicat': ('Le Syndicat des Bordeaux et Bordeaux Supérieur – Planète Bordeaux', 'Le Syndicat des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux et de l’IG Fine Bordeaux : services, documents, histoire et appellations.', page_syndicat, 'tpl-da tpl-syndicat'),
-    '/la-cave-des-bordeaux': ('La Cave des Bordeaux – Planète Bordeaux', 'Plus de 500 vins des vignerons de Bordeaux et Bordeaux Supérieur, au prix du domaine, avec la dégustation en plus.', page_cave, 'tpl-da tpl-cave'),
-    '/location-de-salles': ('Location de salles – Planète Bordeaux', 'Six espaces pour recevoir jusqu’à 250 personnes au milieu des vignes, à Beychac-et-Caillau : séminaires, réunions, réceptions.', page_salles, 'tpl-da tpl-salles'),
-    '/service-capsules': ('Service capsules – Planète Bordeaux', 'Capsules et CRD pour les producteurs de toutes les AOP, à retirer sur place à Planète Bordeaux.', page_capsules, 'tpl-da tpl-capsules'),
-    '/vous-etes': ('Vous êtes… – Planète Bordeaux', 'Particulier, producteur ou professionnel : ce que Planète Bordeaux vous propose.', page_vous, 'tpl-da tpl-vous'),
+    '/la-cave-des-bordeaux': ('La Cave des Bordeaux – Planète Bordeaux', 'Plus de 500 vins des vignerons de Bordeaux et Bordeaux Supérieur, au prix du domaine, avec la dégustation en plus.', None, 'tpl-da tpl-cave'),
+    '/location-de-salles': ('Location de salles – Planète Bordeaux', 'Six espaces pour recevoir jusqu’à 250 personnes au milieu des vignes, à Beychac-et-Caillau : séminaires, réunions, réceptions.', None, 'tpl-da tpl-salles'),
+    '/vous-etes': ('Vous êtes… – Planète Bordeaux', 'Particulier, producteur ou professionnel : ce que Planète Bordeaux vous propose.', None, 'tpl-da tpl-vous'),
+    '/le-syndicat': ('Le Syndicat – Planète Bordeaux', 'Les pages du Syndicat des Bordeaux et Bordeaux Supérieur : présentation, services, délégués, chiffres-clés, histoire, appellations, partenaires.', None, 'tpl-da tpl-syndicat'),
 }

@@ -13,9 +13,14 @@
 import json, os, re, sys, urllib.parse
 from bs4 import BeautifulSoup, Comment
 
-ROOT = sys.argv[1] if len(sys.argv) > 1 else 'ressources-client/site-actuel'
-HOSTS = ('www.planete-bordeaux.fr', 'planete-bordeaux.fr')
-B = 'https://www.planete-bordeaux.fr'
+# Deux sites : le grand public (www, à la racine de la DA) et l'espace pro / adhérents (pro, sous /pro de la DA).
+# EXTRACT_SITE=pro python3 extract.py ressources-client/site-pro
+SITE = os.environ.get('EXTRACT_SITE', 'www')
+ROOT = sys.argv[1] if len(sys.argv) > 1 else ('ressources-client/site-actuel' if SITE == 'www' else 'ressources-client/site-pro')
+HOSTMAP = {'www.planete-bordeaux.fr': '', 'planete-bordeaux.fr': '', 'pro.planete-bordeaux.fr': '/pro'}
+HOSTS = tuple(HOSTMAP)
+B = 'https://www.planete-bordeaux.fr' if SITE == 'www' else 'https://pro.planete-bordeaux.fr'
+PREFIX = HOSTMAP[urllib.parse.urlsplit(B).netloc]
 idx = json.load(open(os.path.join(ROOT, 'index.json')))
 medias = set()
 theme_imgs = set()
@@ -28,13 +33,15 @@ def internal(href):
     u = urllib.parse.urljoin(B + '/', h)
     p = urllib.parse.urlsplit(u)
     if p.netloc not in HOSTS: return None
+    pre = HOSTMAP[p.netloc]
     path = re.sub(r'/{2,}', '/', p.path) or '/'
     if path.startswith('/wp-content/uploads/'):
-        medias.add(path); return '{{B}}' + path + (('?' + p.query) if p.query else '')
-    if path.startswith('/wp-content/'):
-        theme_imgs.add(path); return B + path  # images du thème actuel : gardées en absolu (décor)
+        medias.add(pre + path); return '{{B}}' + pre + path + (('?' + p.query) if p.query else '')
+    if path.startswith('/wp-content/') or path.startswith('/wp-json') or path.startswith('/wp-admin'):
+        theme_imgs.add(pre + path); return 'https://' + p.netloc + path + (('?' + p.query) if p.query else '')  # thème / WordPress : gardé en absolu
     if path != '/' and path.endswith('/') and not path.startswith('/wp-'): path = path.rstrip('/')
-    return '{{B}}' + path + (('?' + p.query) if p.query else '') + (('#' + p.fragment) if p.fragment else '')
+    full = pre + (path if path != '/' or not pre else '')
+    return '{{B}}' + (full or '/') + (('?' + p.query) if p.query else '') + (('#' + p.fragment) if p.fragment else '')
 
 def media_url(src):
     if not src: return src
@@ -99,7 +106,9 @@ def head_of(s):
     }
 
 def to_path(u):
-    return u[len(B):] or '/'
+    p = u[len(B):] or '/'
+    if PREFIX: return PREFIX + (p if p != '/' else '')
+    return p
 
 def tpl_of(s, path, parts):
     if not s.find(id='header'): return 'email'
@@ -126,16 +135,30 @@ def tpl_of(s, path, parts):
 pages = []
 for u, v in sorted(idx.items()):
     path = to_path(u)
-    rec = {'url': u, 'path': path, 'status': v['status']}
+    rec = {'url': u, 'path': path, 'status': v['status'], 'site': SITE}
     if v['status'] != 200:
         if v.get('location'):
             loc = v['location']
-            rec['to'] = to_path(loc) if loc.startswith(B) else loc
+            lp = urllib.parse.urlsplit(urllib.parse.urljoin(B + '/', loc))
+            if lp.netloc in HOSTMAP:
+                pp = re.sub(r'/{2,}', '/', lp.path) or '/'
+                if pp != '/' and pp.endswith('/'): pp = pp.rstrip('/')
+                pre = HOSTMAP[lp.netloc]
+                rec['to'] = (pre + (pp if pp != '/' or not pre else '')) or '/'
+                if lp.query: rec['to'] += '?' + lp.query
+            else:
+                rec['to'] = loc
+        pages.append(rec); continue
+    if 'file' not in v:
+        # 200 sans contenu : la page actuelle est blanche ; reproduite telle quelle (fichier vide)
+        rec.update({'tpl': 'vide', 'lang': 'fr', 'head': {'title': None, 'metas': [], 'canonical': None, 'alternates': [], 'jsonld': [], 'html_lang': None}, 'blocks': []})
         pages.append(rec); continue
     raw = open(os.path.join(ROOT, 'html', v['file']), encoding='utf-8', errors='replace').read()
     s = BeautifulSoup(raw, 'html.parser')
     rec['head'] = head_of(s)
-    rec['lang'] = 'en' if path == '/en' or path.startswith(('/en/', '/en?')) else 'fr'
+    rp = path[len(PREFIX):] if PREFIX else path
+    rec['site'] = SITE
+    rec['lang'] = 'en' if rp == '/en' or rp.startswith(('/en/', '/en?')) else 'fr'
     if not s.find(id='header'):
         body = s.body or s
         rec['tpl'] = 'email'
@@ -164,7 +187,7 @@ for u, v in sorted(idx.items()):
 
 # menu principal et pied de page (FR et EN), pour reconstruire la navigation à l'identique
 chrome = {}
-for lang, path in (('fr', '/'), ('en', '/en')):
+for lang, path in ((('fr', '/'), ('en', '/en')) if SITE == 'www' else (('pro', '/'),)):
     v = idx.get(B + path) or idx.get(B + path + '/')
     s = BeautifulSoup(open(os.path.join(ROOT, 'html', v['file']), encoding='utf-8').read(), 'html.parser')
     def menu(ul):

@@ -194,5 +194,89 @@
 "/syndicat/presentation/nos-appellations": {
 "status": 301,
 "to": "/syndicat/nos-appellations"
+},
+"/pro/actus": {
+"status": 302,
+"to": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+},
+"/pro/actus/bordeaux-info": {
+"status": 302,
+"to": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+},
+"/pro/actus/bordeaux-info/linfo-des-bordeaux-202": {
+"status": 301,
+"to": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2023"
+},
+"/pro/agenda": {
+"status": 301,
+"to": "/pro"
+},
+"/pro/agenda/reunion-de-canton-2": {
+"status": 301,
+"to": "/pro/agenda/reunion-de-secteur-2019"
+},
+"/pro/agenda/reunion-de-secteur-pellegrue-ste-foy-la-grande": {
+"status": 301,
+"to": "/pro/agenda/reunion-de-secteur-pellegrue-ste-foy-la-grande-2"
+},
+"/pro/concours": {
+"status": 302,
+"to": "/pro/concours/concours"
+},
+"/pro/en/services/boite-a-outils": {
+"status": 302,
+"to": "/pro/en/services/boite-a-outils/vos-outils"
+},
+"/pro/en/services/gdon": {
+"status": 302,
+"to": "/pro/en/services/gdon/procedure-de-suivi-vignes-friche"
+},
+"/pro/en/services/reglement-et-formulaires": {
+"status": 302,
+"to": "/pro/en/services/reglement-et-formulaires/reglement-et-formulaires"
+},
+"/pro/en/services/service-capsules": {
+"status": 302,
+"to": "/pro/en/services/service-capsules/actualite"
+},
+"/pro/news-pro/calendriers-2017": {
+"status": 301,
+"to": "/pro/news-pro/calendriers-2018"
+},
+"/pro/news-pro/happening-bordeaux": {
+"status": 301,
+"to": "/pro/news-pro/tournee-bordeaux-roses"
+},
+"/pro/services/boite-a-outils": {
+"status": 302,
+"to": "/pro/services/boite-a-outils/vos-outils"
+},
+"/pro/services/gdon": {
+"status": 302,
+"to": "/pro/services/gdon/procedure-de-suivi-vignes-friche"
+},
+"/pro/services/reglement-et-formulaires": {
+"status": 302,
+"to": "/pro/services/reglement-et-formulaires/reglement-et-formulaires"
+},
+"/pro/services/service-capsules": {
+"status": 302,
+"to": "/pro/services/service-capsules/actualite"
+},
+"/pro/syndicat": {
+"status": 302,
+"to": "/pro/syndicat/presentation/historique"
+},
+"/pro/syndicat/presentation": {
+"status": 302,
+"to": "/pro/syndicat/presentation/historique"
+},
+"/pro/syndicat/services": {
+"status": 302,
+"to": "/pro/syndicat/services/les-services"
+},
+"/service-capsules": {
+"status": 301,
+"to": "/pro/services/service-capsules"
 }
 }

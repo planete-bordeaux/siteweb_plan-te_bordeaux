@@ -52,8 +52,10 @@ def esc(s):
     return html.escape(s or '', quote=True)
 
 def live_to_path(u):
-    """https://www.planete-bordeaux.fr/x -> /da46/x"""
+    """https://www.planete-bordeaux.fr/x -> /da46/x ; https://pro.planete-bordeaux.fr/x -> /da46/pro/x"""
     if not u: return u
+    v = C.abs_live_to_site(u, SITE)
+    if v.startswith('__ORIGIN__'): return v[len('__ORIGIN__'):]
     for pre in (LIVE, LIVE.replace('https://', 'http://'), 'http://planete-bordeaux.fr', 'https://planete-bordeaux.fr'):
         if u.startswith(pre):
             rest = u[len(pre):] or '/'
@@ -217,7 +219,7 @@ def U(path):
 DA_LINKS = {
     '#accueil': '/', '#cave': '/la-cave-des-bordeaux', '#cave-pro': '/la-cave-des-bordeaux#cave-pro', '#couleurs': '/la-cave-des-bordeaux#couleurs',
     '#salles': '/location-de-salles', '#devis': '/location-de-salles#devis', '#espaces': '/location-de-salles#espaces',
-    '#syndicat': '/le-syndicat', '#adherents': '/le-syndicat#adherents', '#capsules': '/service-capsules', '#vous-etes': '/vous-etes',
+    '#syndicat': '/pro/syndicat/presentation', '#adherents': '/pro/syndicat/delegues-cantonaux', '#capsules': '/pro/services/service-capsules', '#vous-etes': '/vous-etes',
     '#article': '/actualites', '#agenda': '/actualites', '#actus': '/actualites', '#producteurs': '/vies-vignerons',
     '#trouver': '/#trouver', '#lettres': '/#lettres', '#pied': '#pied', '#materiel': '/location-de-salles#materiel',
 }
@@ -252,18 +254,18 @@ def lang_links(p):
 # ---- menu de la DA, relié aux pages réelles (FR / EN). Chaque entrée : (libellé, adresse, couleur, sous-menu)
 NAV = {
  'fr': [
-  ('Le Syndicat', '/le-syndicat', 'var(--syn)', [('Le Syndicat', '/le-syndicat'), ('Histoire', '/syndicat/histoire'), ('Nos partenaires', '/syndicat/partenaires'), ('Nos appellations', '/syndicat/nos-appellations'), ('Contact', '/contact')]),
+  ('Le Syndicat', '/pro/syndicat/presentation', 'var(--syn)', [('Espace adhérent', '/pro'), ('Présentation', '/pro/syndicat/presentation'), ('Services', '/pro/syndicat/services'), ('Délégués de secteur', '/pro/syndicat/delegues-cantonaux'), ('Chiffres-clés', '/pro/syndicat/chiffres-cles'), ('L’Info des Bordeaux', '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026'), ('Histoire', '/syndicat/histoire'), ('Nos appellations', '/syndicat/nos-appellations'), ('Nos partenaires', '/syndicat/partenaires'), ('Tout le Syndicat', '/le-syndicat')]),
   ('La Cave', '/la-cave-des-bordeaux', 'var(--cave)', [('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Les couleurs et les AOP', '/la-cave-des-bordeaux#couleurs'), ('Mettre son vin à la Cave', '/la-cave-des-bordeaux#cave-pro'), ('Cave des 1001 Châteaux', '/boutique')]),
   ('Les salles', '/location-de-salles', 'var(--sal)', [('Location de salles', '/location-de-salles'), ('Le détail des espaces', '/location-de-salles#espaces'), ('Le matériel', '/location-de-salles#materiel'), ('Demander un devis', '/location-de-salles#devis')]),
-  ('Capsules', '/service-capsules', 'var(--cap)', []),
+  ('Capsules', '/pro/services/service-capsules', 'var(--cap)', [('Service capsules', '/pro/services/service-capsules'), ('Actualités', '/pro/services/service-capsules/actualite'), ('Magasin', '/pro/services/service-capsules/horaires'), ('Catalogue', '/pro/services/service-capsules/gammes-tarifs')]),
   ('Nos Bordeaux', '/cepages', '', [('Cépages', '/cepages'), ('Millésimes', '/millesimes'), ('Accords Mets et Vins', '/accords-mets-vins'), ('Nos vies de vignerons', '/vies-vignerons'), ('Les mots du vin', '/lexique-mots-vin'), ('DECOUVERTES', '/actualites?ft=98&fs=')]),
   ('Agenda & actus', '/actualites', '', [('Actualités', '/actualites'), ('Agenda', '/agenda'), ('Contact', '/contact')]),
  ],
  'en': [
-  ('The Syndicate', '/le-syndicat', 'var(--syn)', [('The Syndicate', '/le-syndicat'), ('History', '/en/who-are-we/history'), ('Partners', '/en/who-are-we/partners'), ('Our appellations', '/en/who-are-we/our-appellations'), ('Contact', '/en/contact')]),
+  ('The Syndicate', '/pro/syndicat/presentation', 'var(--syn)', [('Members’ area', '/pro'), ('Présentation', '/pro/syndicat/presentation'), ('Services', '/pro/syndicat/services'), ('History', '/en/who-are-we/history'), ('Partners', '/en/who-are-we/partners'), ('Our appellations', '/en/who-are-we/our-appellations'), ('Contact', '/en/contact')]),
   ('La Cave', '/la-cave-des-bordeaux', 'var(--cave)', [('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Colours and appellations', '/la-cave-des-bordeaux#couleurs'), ('Cave des 1001 Châteaux', '/boutique')]),
   ('Venues', '/location-de-salles', 'var(--sal)', [('Room hire', '/location-de-salles'), ('Our spaces', '/location-de-salles#espaces'), ('Ask for a quote', '/location-de-salles#devis')]),
-  ('Capsules', '/service-capsules', 'var(--cap)', []),
+  ('Capsules', '/pro/en/services/service-capsules', 'var(--cap)', [('Service capsules', '/pro/en/services/service-capsules'), ('Catalogue', '/pro/en/services/service-capsules/gammes-tarifs')]),
   ('Our Bordeaux', '/en/cepages', '', [('Grape varieties', '/en/cepages'), ('Vintages', '/en/millesimes'), ('Food and wine pairing', '/en/accords-mets-vins'), ('Winegrowers', '/en/vies-vignerons'), ('Wine glossary', '/lexique-mots-vin')]),
   ('News', '/en/actualites', '', [('News', '/en/actualites'), ('Agenda', '/en/agenda'), ('Contact', '/en/contact')]),
  ]}
@@ -294,6 +296,8 @@ def header(p, lang):
     vous = U('/vous-etes')
     sub_nm = 'Beychac-et-Caillau'
     hours = hours_band(lang)
+    probar = pro_bar(p) if is_pro(p) else ''
+    pro_mnav = pro_mnav_html(p) if is_pro(p) else ''
     contact = U('/en/contact' if lang == 'en' else '/contact')
     return f'''<a class="sr skip" href="#contenu">{ui['skip']}</a>
 <header class="hdr" id="hdr">
@@ -315,17 +319,55 @@ def header(p, lang):
  </div>
 </div>
 <nav class="mnav" id="mnav" aria-label="{ui['nav']}">
- {''.join(mnav)}
+ {pro_mnav}{''.join(mnav)}
  <a class="btn red" href="{vous}">{VOUS[lang]} {ico('arrow')}</a>
  <button class="btn line" type="button" id="mSearch" style="margin-top:10px">{ico('search')}{ui['search']}</button>
  <div class="m-tools">{lng}<a class="small" href="{contact}">{'Contact' if lang == 'fr' else 'Contact'}</a><a class="small" href="{U('/#trouver')}">{'Nous trouver · RN 89, sortie 5' if lang == 'fr' else 'Find us · RN 89, exit 5'}</a></div>
 </nav>
-{hours}'''
+{hours}{probar}'''
+
+# ---- espace adhérent (site pro) : barre secondaire avec le menu pro actuel et les outils de son en-tête
+def is_pro(p):
+    return p.get('site') == 'pro' or (p.get('path') or '').startswith('/pro/') or p.get('path') == '/pro'
+
+def pro_bar(p):
+    ch = CHROME['pro']
+    cur = p.get('path', '').split('?')[0]
+    items = []
+    for it in ch['menu']:
+        href = esc(C.rewrite(it['href'], SITE)); lab = esc(it['label'])
+        kids = it.get('children') or []
+        on = any(cur.startswith(C.rewrite(x['href'], SITE)[len(B):].rstrip('/')) for x in [it] + kids if C.rewrite(x['href'], SITE)[len(B):] not in ('/pro', ''))
+        cu = ' aria-current="page"' if on else ''
+        if kids:
+            sub = ''.join('<li><a href="%s">%s</a></li>' % (esc(C.rewrite(k['href'], SITE)), esc(k['label'])) for k in kids)
+            items.append('<div class="nv has-sub"><a class="nv-a" href="%s"%s>%s</a><button class="dd" type="button" aria-expanded="false" aria-label="Sous-menu : %s">%s</button><ul class="sub">%s</ul></div>' % (href, cu, lab, lab, ico('down'), sub))
+        else:
+            items.append('<div class="nv"><a class="nv-a" href="%s"%s>%s</a></div>' % (href, cu, lab))
+    hs = soup(C.rewrite(ch['header_html'], SITE))
+    tools = ''.join('<a href="%s"%s>%s</a>' % (esc(a['href']), ' target="_blank" rel="noopener"' if a.get('target') else '', esc(a.get_text(' ', strip=True)))
+                    for a in hs.select('#menu-nos-sites a'))
+    gp = hs.select_one('#push-gp a')
+    gp_html = '<a class="pb-gp" href="%s">%s %s</a>' % (esc(gp['href']), esc(gp.get_text(' ', strip=True)), ico('arrow')) if gp else ''
+    return f'''<nav class="probar" aria-label="Espace adhérent">
+ <div class="wrap">
+  <a class="pb-home" href="{U('/pro')}">{ico('user')}<span>Espace adhérent</span></a>
+  <div class="pb-nav">{''.join(items)}</div>
+  <div class="pb-tools"><span class="pb-ext">{tools}</span>{gp_html}</div>
+ </div>
+</nav>'''
+
+def pro_mnav_html(p):
+    ch = CHROME['pro']
+    lis = ''.join('<li><a href="%s">%s</a></li>' % (esc(C.rewrite(it['href'], SITE)), esc(it['label'])) for it in ch['menu'])
+    return '<div class="m-it m-pro"><a class="m-a" href="%s"><i class="sq" style="--c:var(--ink)"></i>Espace adhérent</a><ul class="m-sub">%s</ul></div>' % (U('/pro'), lis)
 
 def hours_band(lang):
     h = da('section.hours')
     for a in h.find_all('a', href=True):
-        a['href'] = U(DA_LINKS.get(a['href'], '/'))
+        a['href'] = U({'#syndicat': '/pro/syndicat/presentation', '#capsules': '/pro/services/service-capsules'}.get(a['href']) or DA_LINKS.get(a['href'], '/'))
+    w = h.select_one('.wrap')
+    w.append(soup('<a class="hb-pro" href="%s">%s<span>%s</span></a>' % (U('/pro'), ico('user'), 'Espace adhérent' if lang == 'fr' else 'Members’ area')).find(True))
     if lang == 'en':
         lo = h.select_one('.day .lo')
         if lo: lo.string = 'Today · '
@@ -337,20 +379,45 @@ FOOT = {
  'fr': dict(cave=[('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Les couleurs et les AOP', '/la-cave-des-bordeaux#couleurs'), ('Mettre son vin à la Cave', '/la-cave-des-bordeaux#cave-pro'), ('Cave des 1001 Châteaux', '/boutique')],
    cols=[('Le lieu', [('Location de salles', '/location-de-salles'), ('Demande de devis', '/location-de-salles#devis'), ('Agenda et actualités', '/actualites'), ('Nous trouver', '/#trouver'), ('Contact', '/contact'), ('Vous êtes… ?', '/vous-etes')]),
          ('Nos Bordeaux', [('Cépages', '/cepages'), ('Millésimes', '/millesimes'), ('Accords Mets et Vins', '/accords-mets-vins'), ('Nos vies de vignerons', '/vies-vignerons'), ('Les mots du vin', '/lexique-mots-vin')]),
-         ('Producteurs', [('Le Syndicat', '/le-syndicat'), ('Histoire', '/syndicat/histoire'), ('Nos appellations', '/syndicat/nos-appellations'), ('Nos partenaires', '/syndicat/partenaires'), ('Service capsules', '/service-capsules')]),
+         ('Producteurs', [('Espace adhérent', '/pro'), ('Le Syndicat', '/pro/syndicat/presentation'), ('Service capsules', '/pro/services/service-capsules'), ('L’Info des Bordeaux', '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026'), ('Histoire', '/syndicat/histoire'), ('Nos appellations', '/syndicat/nos-appellations'), ('Nos partenaires', '/syndicat/partenaires')]),
          ('Suivre', [('Newsletter', '/#lettres'), ('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts'), ('Twitter', 'https://twitter.com/planetebordeaux'), ('Instagram', 'https://www.instagram.com/planeteBordeaux/'), ('Pinterest', 'https://fr.pinterest.com/planetebordeaux/')])],
    adh='Visiter le site pro', legal=[('Toutes les pages', '/toutes-les-pages'), ('Mentions légales', '/mentions-legales'), ('Plan du site', '/plan-site'), ('Cookies', '/cookies'), ('Politique de confidentialité', '/politique-de-confidentialite')],
    addr='Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux<br>1, route de Pasquina · 33750 Beychac-et-Caillau<br>RN 89, sortie 5'),
  'en': dict(cave=[('La Cave des Bordeaux', '/la-cave-des-bordeaux'), ('Colours and appellations', '/la-cave-des-bordeaux#couleurs'), ('Cave des 1001 Châteaux', '/boutique')],
    cols=[('The place', [('Room hire', '/location-de-salles'), ('Ask for a quote', '/location-de-salles#devis'), ('News', '/en/actualites'), ('Find us', '/#trouver'), ('Contact', '/en/contact'), ('Who are you?', '/vous-etes')]),
          ('Our Bordeaux', [('Grape varieties', '/en/cepages'), ('Vintages', '/en/millesimes'), ('Food and wine pairing', '/en/accords-mets-vins'), ('Winegrowers', '/en/vies-vignerons'), ('Wine glossary', '/lexique-mots-vin')]),
-         ('Producers', [('The Syndicate', '/le-syndicat'), ('History', '/en/who-are-we/history'), ('Our appellations', '/en/who-are-we/our-appellations'), ('Partners', '/en/who-are-we/partners'), ('Capsule service', '/service-capsules')]),
+         ('Producers', [('Members’ area', '/pro/en'), ('The Syndicate', '/pro/syndicat/presentation'), ('Capsule service', '/pro/en/services/service-capsules'), ('History', '/en/who-are-we/history'), ('Our appellations', '/en/who-are-we/our-appellations'), ('Partners', '/en/who-are-we/partners')]),
          ('Follow', [('Newsletter', '/#lettres'), ('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts'), ('Twitter', 'https://twitter.com/planetebordeaux'), ('Instagram', 'https://www.instagram.com/planeteBordeaux/'), ('Pinterest', 'https://fr.pinterest.com/planetebordeaux/')])],
    adh='Visit the pro website', legal=[('All pages', '/toutes-les-pages'), ('Terms of use', '/en/legal-notice'), ('Cookies', '/en/cookies'), ('Contact', '/en/contact'), ('Site map', '/plan-site')],
    addr='Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux<br>1, route de Pasquina · 33750 Beychac-et-Caillau<br>RN 89, exit 5'),
 }
 
-def footer(lang):
+def pro_footer():
+    """Le pied du site pro actuel (texte, à propos, suivez-nous, newsletter, les mots du vin), mis en forme DA."""
+    f = soup(C.rewrite(CHROME['pro']['footer_html'], SITE))
+    txt = f.select_one('.logo p'); logo_a = f.select_one('.logo a')
+    cols = []
+    for sel in ('.about', '.social'):
+        c = f.select_one(sel)
+        if c: cols.append('<div><h4>%s</h4><ul>%s</ul></div>' % (esc(c.h4.get_text()), ''.join('<li><a href="%s"%s>%s</a></li>' % (esc(a['href']), ' target="_blank" rel="noopener"' if a.get('target') == '_blank' else '', esc(a.get_text(strip=True))) for a in c.find_all('a', href=True))))
+    nl = f.select_one('.newsletter')
+    if nl:
+        h4s = nl.find_all('h4'); ok = nl.select_one('.message.success p'); bad = nl.select_one('.message.alert p'); inp = nl.select_one('input#newsletter_email'); btn = nl.find('button')
+        cols.append(f'''<div><h4>{esc(h4s[0].get_text())}</h4><form class="fnl" novalidate data-nl>
+     <div class="row"><label class="sr" for="nlp">{esc(h4s[0].get_text())}</label><input id="nlp" name="newsletter_email" type="email" placeholder="{esc(inp.get('placeholder', '')) if inp else ''}" autocomplete="email" required><button class="btn red sm" type="submit">{esc(btn.get_text(strip=True)) if btn else 'OK'}</button></div>
+     <p class="msg ok" role="status" hidden>{ico('check')}<span>{esc(ok.get_text(strip=True)) if ok else ''}</span></p>
+     <p class="msg bad" role="alert" hidden>{esc(bad.get_text(strip=True)) if bad else ''}</p>
+     <p class="msg mq" hidden>{UI['fr']['maquette']}</p></form></div>''')
+        if len(h4s) > 1:
+            a = h4s[1].find_next('a', href=True)
+            cols.append('<div><h4>%s</h4><a class="lk" href="%s">%s %s</a></div>' % (esc(h4s[1].get_text()), esc(a['href']), esc(a.get_text(' ', strip=True)), ico('arrow')))
+    legal = ' '.join(p.get_text(' ', strip=True) for p in f.select('.legal p') if p.get_text(strip=True))
+    return f'''<div class="fpro"><div class="wrap fpro-g">
+  <div><a class="pb-home" href="{esc(logo_a['href']) if logo_a else U('/pro')}">{ico('user')}<span>Espace adhérent</span></a><p class="ftxt">{esc(txt.get_text(' ', strip=True)) if txt else ''}</p><p class="ftxt fleg">{esc(legal)}</p></div>
+  <div class="fpro-c">{''.join(cols)}</div>
+ </div></div>'''
+
+def footer(lang, pro=False):
     ui = UI[lang]; F = FOOT[lang]
     home = B + ('/en' if lang == 'en' else '/')
     def L(h): return h if h.startswith('http') else U(h)
@@ -359,7 +426,7 @@ def footer(lang):
     for t, items in F['cols']:
         extra = ''
         if t in ('Suivre', 'Follow'):
-            extra = '<a class="adh" href="https://pro.planete-bordeaux.fr/">%s%s</a>' % (ico('user'), F['adh'])
+            extra = '<a class="adh" href="%s">%s%s</a>' % (U('/pro'), ico('user'), F['adh'])
         cols.append('<div><h4>%s</h4><ul>%s</ul>%s</div>' % (esc(t), li(items), extra))
     legal = ' · '.join('<a href="%s">%s</a>' % (esc(U(h)), esc(l)) for l, h in F['legal'])
     tels = ('<span><b>Accueil et salles</b> · 05 57 97 19 20</span><span><b>La Cave</b> · 05 57 97 19 35</span><span><b>Capsules</b> · 05 57 97 19 33</span>' if lang == 'fr'
@@ -375,6 +442,7 @@ def footer(lang):
   </div>
   <div class="fcols f5">{''.join(cols)}</div>
  </div>
+ {pro_footer() if pro else ''}
  <div class="health" role="note"><div class="wrap"><p>{UI[lang]['g_san']}</p></div></div>
  <div class="wrap legal"><span>© 2026 Planète Bordeaux · {legal}</span><span>{note}</span></div>
 </footer>'''
@@ -418,7 +486,7 @@ def shell(p, main, tpl, lang, chrome=True, extra_cls='', head=None):
         parts.append(header(p, lang))
     parts.append(main)
     if chrome:
-        parts.append(footer(lang))
+        parts.append(footer(lang, is_pro(p)))
     parts.append(gate(lang))
     parts.append(HUB)
     parts.append('</body>\n</html>\n')
@@ -436,6 +504,9 @@ def crumb(p, lang, here=None):
         for c in p['crumb'][1:]:
             if c.get('href'): items.append('<a href="%s">%s</a>' % (esc(C.rewrite(c['href'], SITE)), esc(c['label'])))
             else: items.append('<span>%s</span>' % esc(c['label']))
+    elif p['path'].startswith('/pro'):
+        if p['path'] not in ('/pro', '/pro/en'):
+            items.append('<a href="%s">%s</a>' % (U('/pro/en' if p['path'].startswith('/pro/en') else '/pro'), 'Espace adhérent' if lang == 'fr' else 'Members’ area'))
     else:
         path = re.sub(r'^/en(?=/|$)', '', p['path'].split('?')[0])
         for pre, mi in RUB:
@@ -457,7 +528,9 @@ def blocks(p):
         out.append((b['id'], b['cls'], s, root))
     return out
 
+USED = set()
 def by_id(bl, bid):
+    USED.add(bid)
     for i, c, s, r in bl:
         if i == bid: return r
     return None
@@ -770,8 +843,10 @@ def tpl_contact(p, lang, bl):
     for i, c, s, r in bl:
         if i == 'main-image': continue
         clean(r)
-        ct = r.select_one('#contact')
+        ct = r if r.get('id') == 'contact' else r.select_one('#contact')
         if ct is not None:
+            h1 = ct.find('h1')
+            if h1 is not None: addc(h1, 'a-h1')
             cont = ct.select_one('.content'); frm = r.select_one('.form')
             if cont: addc(cont, 'prose', 'ct-txt')
             if frm: addc(frm, 'ct-form')
@@ -852,6 +927,27 @@ def tpl_accueil(p, lang, bl):
         if bgb.get_text(strip=True) or bgb.find(['img', 'a']):
             unwrap_shells(bgb)
             parts.append(region(inner(bgb), 'section', 'wrap blk'))
+    fsv = by_id(bl, 'front-services')
+    if fsv is not None:
+        # accueil de l'espace adhérent : les services en cartes (« 1 lieu, 4 activités » de la DA), le contact en encadré
+        clean(fsv)
+        h2 = fsv.find('h2')
+        if h2 is not None: addc(h2, 't2'); hl_tail(h2, 1)
+        svcs = fsv.select('.service')
+        for k, sv in enumerate(svcs):
+            addc(sv, 'svc', 'svc-%d' % (k % 4 + 1))
+            for a in sv.select('a.title'): addc(a, 't3')
+        grid = mk('div', 'svcs')
+        for sv in svcs: grid.append(sv.extract())
+        fc = fsv.select_one('#front-contact')
+        if fc is not None:
+            fc = fc.extract(); addc(fc, 'prat', 'fcontact')
+            for a in fc.select('a.contact'): addc(a, 'btn', 'red')
+        if h2 is not None: h2 = h2.extract()
+        unwrap_shells(fsv)
+        rest = inner(fsv) if (fsv.get_text(strip=True) or fsv.find(['img', 'a'])) else ''
+        parts.append('<section class="sec psrv" data-iso><div class="wrap"><div class="sh">%s</div><div class="ps-g">%s%s</div>%s</div></section>'
+                     % (str(h2) if h2 is not None else '', str(grid), str(fc) if fc is not None else '', rest))
     return '<main id="contenu" class="home">%s</main>' % ''.join(parts)
 
 # ------------------------------------------------------------------ gabarit : newsletters e-mail
@@ -1028,9 +1124,233 @@ def p_vous():
             ul.append(soup('<li><a href="%s"><span>%s<small>%s</small></span>%s</a></li>' % (U(h), l, sub, ico('arrow'))).find(True))
     return str(m), da_head('Vous êtes… ? · Planète Bordeaux', 'Particulier, professionnel ou producteur : ce que Planète Bordeaux vous propose, et les pages qui vous concernent.')
 
-TPL_LBL = [('accueil', 'Accueil'), ('liste', 'Rubriques et listes'), ('actualite', 'Actualités'), ('evenement', 'Agenda'), ('recette', 'Accords mets et vins'),
+# ------------------------------------------------------------------ V3 : plus aucun texte inventé dans les pages de la DA
+# Les contenus « de maquette » (marqués * : citations, faux événements, carte d'adhérents fictive…) sont retirés ou remplacés
+# par les vrais contenus du site (dernières actualités, vies de vignerons, pages de l'espace adhérent).
+PD = {p['path']: p for p in PAGES if p['status'] == 200}
+
+def unstar(el):
+    """Retire les fragments de maquette signalés par un astérisque (et seulement eux)."""
+    for t in list(el.find_all(string=lambda x: x and '*' in x)):
+        node = t.parent
+        while node is not None and node is not el:
+            par = node.parent
+            if node.name in ('li', 'small', 'p', 'cite', 'blockquote', 'figure', 'article') or (par is not None and node.name in ('span', 'div') and ('three' in (par.get('class') or []) or par.name == 'figcaption')) \
+               or 'n' in (node.get('class') or []) or 'soon' in (node.get('class') or []):
+                break
+            node = par
+        if node is not None and node is not el:
+            node.decompose()
+    return el
+
+def list_items(path, n=4, skip=0):
+    """Les vraies cartes d'une liste du site actuel (titre, lien, image, extrait), dans l'ordre du site."""
+    p = PD.get(path)
+    if not p: return []
+    out = []
+    for b in p['blocks']:
+        if b['id'] != 'archive': continue
+        s = soup(C.rewrite(b['html'], SITE))
+        for it in s.select('.item'):
+            a = it.select_one('h3 a') or it.select_one('a')
+            img = it.select_one('img'); ex = it.select_one('.content p')
+            if not a: continue
+            out.append(dict(href=a['href'], title=a.get_text(' ', strip=True), src=img['src'] if img else '', alt=img.get('alt', '') if img else '',
+                            ex=ex.get_text(' ', strip=True) if ex else ''))
+    return out[skip:skip + n]
+
+def pro_title(path):
+    p = PD.get(path)
+    if not p: return path
+    for b in p.get('blocks') or []:
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', b['html'], re.S)
+        if m: return re.sub(r'\s+', ' ', soup(m.group(1)).get_text(' ')).strip()
+    return page_title(p)
+
+def first_img(path):
+    p = PD.get(path)
+    for b in (p.get('blocks') or []) if p else []:
+        if b['id'] in ('informations',): continue
+        s = soup(C.rewrite(b['html'], SITE))
+        for i in s.select('#right-content img, .content img, img'):
+            src = i.get('src') or ''
+            if '/wp-content/uploads/' in src: return src
+    return ''
+
+def home_main():
+    m = da('main#accueil')
+    del m['hidden']; m['id'] = 'contenu'; del m['data-tpl']; addc(m, 'da-home')
+    keep = ('#agenda', '#actus', '#couleurs', '#producteurs', '#trouver', '#lettres', '#activites', '#pied')
+    for a in m.select('.who a[data-vous]'):
+        a['href'] = U('/pro') if a['data-vous'] == 'producteur' else U('/vous-etes#pf-' + a['data-vous'])
+    for a in m.select('.fam a.fm'): a['href'] = U('/syndicat/nos-appellations')
+    for a in m.select('#cave .btns a'): a['href'] = U('/contact')
+    for a in m.select('#trouver .btns a'): a['href'] = U('/contact')
+    # « 1 lieu, 4 activités » : le Syndicat et les capsules mènent à l'espace adhérent
+    for a in m.select('.ac.a-syn a'): a['href'] = U('/pro/syndicat/presentation')
+    for a in m.select('.ac.a-cap a'): a['href'] = U('/pro/services/service-capsules')
+    # agenda et actualités : les vraies dernières actualités du site (titres, images, extraits, liens)
+    news = list_items('/actualites', 7)
+    ag = m.select_one('#agenda')
+    if ag is not None and news:
+        rail = ag.select_one('.agrail')
+        rail.clear()
+        for it in news[:3]:
+            rail.append(soup('<a class="evc" href="%s"><span class="ph"><img src="%s" alt="%s"></span><span class="tgs"><span class="tg">Actualité</span></span><span><strong>%s</strong><em>%s</em></span></a>'
+                             % (esc(it['href']), esc(it['src']), esc(it['alt']), esc(it['title']), esc(it['ex'][:180] + ('…' if len(it['ex']) > 180 else '')))).find(True))
+        f = ag.select_one('a.feat')
+        if f is not None and len(news) > 3:
+            it = news[3]
+            f.replace_with(soup('<a class="feat" href="%s"><div class="ph"><img src="%s" alt="%s"></div><div class="meta"><span class="tg">Actualité</span></div><h3>%s</h3><p class="ch">%s</p></a>'
+                                % (esc(it['href']), esc(it['src']), esc(it['alt']), esc(it['title']), esc(it['ex'][:220] + ('…' if len(it['ex']) > 220 else '')))).find(True))
+        nl = ag.select_one('.nlist')
+        if nl is not None:
+            nl.clear()
+            for it in news[4:7]:
+                nl.append(soup('<a class="ni" href="%s"><span class="ph"><img src="%s" alt="%s"></span><span><span class="meta"><span class="tg">Actualité</span></span><strong>%s</strong></span></a>'
+                               % (esc(it['href']), esc(it['src']), esc(it['alt']), esc(it['title']))).find(True))
+        for n in ag.select('p.note'): n.decompose()
+        for a in ag.select('a.lk'): a['href'] = U('/actualites')
+        ag.select_one('.news').insert_after(soup('<div class="btns da-more" style="margin-top:28px">%s</div>' % mk_links([('Toutes les actualités', '/actualites'), ('Découvertes', '/actualites?ft=98&fs='), ('Agenda', '/agenda'), ('Actualités de l’espace adhérent', '/pro/news-pro')])).find(True))
+    # ceux qui font nos vins : les vrais portraits de « Nos vies de vignerons »
+    pr = m.select_one('#producteurs')
+    vg = list_items('/vies-vignerons', 4)
+    if pr is not None and vg:
+        g = pr.select_one('.vgs'); g.clear()
+        for it in vg:
+            g.append(soup('<article class="vgc"><a class="ph" href="%s"><img src="%s" alt="%s"></a><h3><a href="%s">%s</a></h3><p class="ap">%s</p></article>'
+                          % (esc(it['href']), esc(it['src']), esc(it['alt']), esc(it['href']), esc(it['title']), esc(it['ex'][:140] + ('…' if len(it['ex']) > 140 else '')))).find(True))
+        for n in pr.select('p.note'): n.decompose()
+        g.insert_after(soup('<div class="btns da-more">%s</div>' % mk_links([('Nos vies de vignerons', '/vies-vignerons'), ('Histoire du Syndicat', '/syndicat/histoire')])).find(True))
+        # le président : nom et rôle réels, sans citation inventée
+        pres = pr.select_one('.pres')
+        if pres is not None:
+            bq = pres.find('blockquote')
+            if bq: bq.decompose()
+            k = pres.select_one('.kick')
+            if k: k.contents[-1].replace_with('Le président')
+            ct = pres.find('cite')
+            if ct:
+                for t in ct.find_all(string=lambda x: x and 'maquette' in x): t.replace_with(t.replace(' · propos de maquette*', ''))
+            for a in pres.select('a'): a['href'] = U('/pro/syndicat/presentation')
+        conf = pr.select_one('.conf')
+        if conf is not None:
+            for a in conf.select('a.lk'): a['href'] = U('/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur')
+    # le Syndicat : les vraies pages de l'espace adhérent, à la place des services et de la carte d'adhérents de maquette
+    sy = m.select_one('#syndicat')
+    if sy is not None:
+        sl = sy.select_one('.slinks'); sl.clear()
+        for h in ['/pro/syndicat/presentation/historique', '/pro/syndicat/presentation/roles-missions', '/pro/syndicat/services/les-services',
+                  '/pro/syndicat/delegues-cantonaux', '/pro/syndicat/chiffres-cles', '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026']:
+            sl.append(soup('<a href="%s"><span>%s</span>%s</a>' % (U(h), esc(pro_title(h)), ico('arrow'))).find(True))
+        bot = sy.select_one('.bot')
+        if bot: bot.replace_with(soup('<div class="btns" style="margin-top:22px"><a class="btn red" href="%s">Espace adhérent %s</a></div>' % (U('/pro'), ico('arrow'))).find(True))
+        adh = sy.select_one('#adherents')
+        if adh is not None: adh.replace_with(soup(pro_services_cards()).find(True))
+    cap = m.select_one('#capsules')
+    if cap is not None:
+        lks = cap.select('.lks a')
+        for a, (h, lab) in zip(lks, [('/pro/services/service-capsules/gammes-tarifs', 'Catalogue'), ('/pro/services/service-capsules/horaires', 'Magasin')]):
+            a['href'] = U(h); a.contents[0].replace_with(lab + ' ')
+    relink(m, keep=keep)
+    unstar(m)
+    for a in m.find_all('a', href=True):
+        if a['href'] == U('/#trouver'): a['href'] = '#trouver'
+        if a['href'] == U('/#lettres'): a['href'] = '#lettres'
+    fb = m.select_one('#couleurs .fine-b')
+    if fb is not None:
+        fb.insert_after(soup('<div class="btns da-more">%s</div>' % mk_links([('Les cépages', '/cepages'), ('Les millésimes', '/millesimes'), ('Accords mets et vins', '/accords-mets-vins'), ('Nos appellations', '/syndicat/nos-appellations')])).find(True))
+    ok = m.select_one('.nl .ok')
+    if ok is not None: ok.append(soup('<span class="mq"> Maquette&nbsp;: rien n’a été envoyé.</span>').find(True))
+    return str(m)
+
+def pro_services_cards():
+    """Les quatre services de l'accueil pro actuel (vrais titres, vraies images), en cartes DA."""
+    p = PD.get('/pro')
+    cards = ''
+    if p:
+        for b in p['blocks']:
+            if b['id'] != 'front-services': continue
+            s = soup(C.rewrite(b['html'], SITE))
+            for sv in s.select('.service'):
+                a = sv.select_one('a.title'); img = sv.select_one('img')
+                cards += '<a href="%s"><span class="ph"><img src="%s" alt=""></span><h3>%s</h3></a>' % (esc(a['href']), esc(img['src']) if img else '', esc(a.get_text(strip=True)))
+    return '<div id="adherents" class="psv"><div class="adh-h"><h3>Services à l’adhérent</h3></div><div class="related psv-g">%s</div></div>' % cards
+
+def p_syndicat():
+    """Page de transition : uniquement des renvois vers les vraies pages (titres réels), sans texte inventé."""
+    groups = [('Votre syndicat', ['/pro/syndicat/presentation/historique', '/pro/syndicat/presentation/roles-missions', '/pro/syndicat/services/les-services',
+                                  '/pro/syndicat/services/organigramme', '/pro/syndicat/delegues-cantonaux', '/pro/syndicat/chiffres-cles']),
+              ('Services à l’adhérent', ['/pro/services/service-capsules/actualite', '/pro/services/reglement-et-formulaires/reglement-et-formulaires',
+                                         '/pro/services/gdon/presentation', '/pro/services/boite-a-outils/vos-outils', '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026', '/pro/contact']),
+              ('Qui sommes-nous', ['/syndicat/histoire', '/syndicat/nos-appellations', '/syndicat/partenaires'])]
+    secs = ''
+    fallback = ['c_inst_planete_bordeaux', 'c_vignoble_01_raisin', 'c_confrerie_22_gaye', 'c_inst_president_3', 'c_salle_01_voile', 'c_vignoble_06_raisin']
+    for k, (lab, paths) in enumerate(groups):
+        cards = ''
+        for j, h in enumerate(paths):
+            src = first_img(h) or '%s/_da/img/%s' % (B, IMG_EXT.get(fallback[j % len(fallback)]))
+            cards += '<a href="%s"><span class="ph"><img src="%s" alt=""></span><h3>%s</h3></a>' % (esc(U(h)), esc(src), esc(pro_title(h)))
+        secs += '<section class="sec" style="padding-top:%s"><div class="wrap"><div class="sh"><h2 class="t2">%s</h2></div><div class="related rel3">%s</div></div></section>' % ('0' if k else '0', esc(lab), cards)
+    head = ('<section class="shero dap-top" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">%s<h1 class="t1s" style="margin-top:18px">Le <span class="hl">Syndicat</span></h1>'
+            '<div class="btns" style="margin-top:22px"><a class="btn red" href="%s">Espace adhérent %s</a><a class="btn line" href="%s">%s</a></div></div></section>'
+            % (crumb_da('Le Syndicat'), U('/pro'), ico('arrow'), U('/pro/contact'), esc(pro_title('/pro/contact'))))
+    return page_wrap(head + secs, 'p-syndicat'), da_head('Le Syndicat · Planète Bordeaux', 'Le Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux : historique, rôles et missions, services, délégués, chiffres-clés et espace adhérent.')
+
+def p_cave():
+    c = da('section#cave'); promote(c)
+    relink(c, keep=('#cave-pro',))
+    for a in c.select('.btns a'): a['href'] = U('/contact')
+    for a in c.select('.cpro a'): a['href'] = U('/pro')
+    c.select_one('.wrap').insert(0, soup(crumb_da('La Cave des Bordeaux')).find(True))
+    addc(c, 'dap-top')
+    col = da('section#couleurs'); relink(col)
+    for a in col.select('a.fm'): a['href'] = U('/syndicat/nos-appellations')
+    fb = col.select_one('.fine-b')
+    fb.insert_after(soup('<div class="btns da-more">%s</div>' % mk_links([('Les cépages', '/cepages'), ('Accords mets et vins', '/accords-mets-vins'), ('Les millésimes', '/millesimes'), ('Cave des 1001 Châteaux', '/boutique')])).find(True))
+    tr = da('section#trouver'); relink(tr)
+    for a in tr.select('.btns a'): a['href'] = U('/contact')
+    for x in (c, col, tr): unstar(x)
+    return page_wrap(str(c) + str(col) + str(tr), 'p-cave'), da_head('La Cave des Bordeaux · Planète Bordeaux', 'La Cave des Bordeaux à Beychac-et-Caillau : plus de 500 vins des producteurs au prix du domaine, dégustation gratuite, ateliers et toutes les couleurs des Bordeaux.')
+
+def p_vous():
+    m = da('main#vous-etes'); del m['hidden']; del m['data-tpl']; m['id'] = 'contenu'; addc(m, 'dap', 'p-vous')
+    m.select_one('.crumb').replace_with(soup(crumb_da('Vous êtes…')).find(True))
+    links = {'#cave': '/la-cave-des-bordeaux', '#article': '/actualites', '#salles': '/location-de-salles', '#agenda': '/actualites',
+             '#devis': '/location-de-salles#devis', '#couleurs': '/syndicat/nos-appellations', '#trouver': '/contact',
+             '#syndicat': '/pro/syndicat/services/les-services', '#adherents': '/pro/syndicat/delegues-cantonaux', '#capsules': '/pro/services/service-capsules', '#cave-pro': '/la-cave-des-bordeaux#cave-pro'}
+    relink(m, extra=links)
+    # le profil producteur ouvre l'espace adhérent ; les sous-titres inventés sont retirés
+    for li in m.select('#pf-producteur .ll li'):
+        a = li.find('a'); sm = a.find('small') if a else None
+        if a and '#adherents' in str(a) or (a and a['href'] == U('/pro/syndicat/delegues-cantonaux')):
+            sp = a.find('span')
+            if sp: sp.contents[0].replace_with(pro_title('/pro/syndicat/delegues-cantonaux'))
+            if sm: sm.decompose()
+    adds = {'pf-particulier': [('Accords mets et vins', '/accords-mets-vins'), ('Nos vies de vignerons', '/vies-vignerons')],
+            'pf-pro': [('Actualités', '/actualites'), ('Nos partenaires', '/syndicat/partenaires')],
+            'pf-producteur': [('Espace adhérent', '/pro'), ('L’Info des Bordeaux 2026', '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026'), ('Règlements et formulaires', '/pro/services/reglement-et-formulaires/reglement-et-formulaires')]}
+    for pid, items in adds.items():
+        ul = m.select_one('#%s .ll' % pid)
+        for l, h in items:
+            li = soup('<li><a href="%s"><span>%s</span>%s</a></li>' % (U(h), esc(l), ico('arrow'))).find(True)
+            if h == '/pro': ul.insert(0, li)
+            else: ul.append(li)
+    unstar(m)
+    return str(m), da_head('Vous êtes… ? · Planète Bordeaux', 'Particulier, professionnel ou producteur : ce que Planète Bordeaux vous propose, et les pages qui vous concernent.')
+
+def p_salles():
+    m = da('main#salles'); del m['hidden']; del m['data-tpl']; m['id'] = 'contenu'; addc(m, 'dap', 'p-salles')
+    cr = m.select_one('.crumb'); cr.replace_with(soup(crumb_da('Location de salles')).find(True))
+    relink(m, keep=('#devis', '#espaces', '#materiel'))
+    db = m.select_one('#doneBox')
+    if db is not None: db.append(soup('<p class="note">Maquette&nbsp;: aucune demande n’est envoyée.</p>').find(True))
+    return str(m), da_head('Location de salles · Planète Bordeaux', 'Six espaces à louer au milieu des vignes, de 10 à 250 personnes, à vingt minutes de Bordeaux : réunion, séminaire, réception, mariage. Demande de devis en ligne.')
+
+
+TPL_LBL = [('accueil', 'Accueil'), ('contact', 'Contact'), ('liste', 'Rubriques et listes'), ('actualite', 'Actualités'), ('evenement', 'Agenda'), ('recette', 'Accords mets et vins'),
            ('cepage', 'Cépages'), ('vigneron', 'Vies de vignerons'), ('millesimes', 'Millésimes'), ('lexique', 'Lexique'), ('page-titre', 'Pages du Syndicat et pages légales'),
-           ('page-art', 'Nos appellations'), ('contact', 'Contact'), ('concours', 'Concours'), ('page', 'Autres pages'), ('auteur', 'Auteurs'), ('email', 'Lettres d’information (archives)')]
+           ('page-art', 'Nos appellations'), ('concours', 'Concours'), ('page', 'Autres pages'), ('auteur', 'Auteurs'), ('email', 'Lettres d’information (archives)')]
 
 def email_label(p):
     m = re.search(r'<h[1-3][^>]*>(.*?)</h[1-3]>', p.get('body_html') or '', re.S)
@@ -1043,10 +1363,10 @@ def email_label(p):
 def p_toutes():
     """Plan complet de la maquette : chaque page du site actuel, rangée par rubrique (aucune page orpheline)."""
     groups = []
-    for tpl, lab in TPL_LBL:
-        items = [p for p in PAGES if p['status'] == 200 and p['tpl'] == tpl]
+    for site, tpl, lab in [('www', t, l) for t, l in TPL_LBL] + [('pro', t, 'Espace adhérent · ' + l) for t, l in TPL_LBL]:
+        items = [p for p in PAGES if p['status'] == 200 and p['tpl'] == tpl and p.get('site', 'www') == site]
         if not items: continue
-        lis = ''.join('<li><a href="%s">%s</a>%s</li>' % (esc(B + (p['path'] if p['path'] != '/' else '/')), esc(email_label(p) if tpl == 'email' else ({'/': 'Accueil (maquette DA 46)', '/en': 'Home (English)'}.get(p['path']) or page_title(p))),
+        lis = ''.join('<li><a href="%s">%s</a>%s</li>' % (esc(B + (p['path'] if p['path'] != '/' else '/')), esc(email_label(p) if tpl == 'email' else ({'/': 'Accueil (maquette DA 46)', '/en': 'Home (English)', '/pro': 'Accueil de l’espace adhérent', '/pro/en': 'Members’ area (English)'}.get(p['path']) or page_title(p))),
                       ' <span class="lg-en">EN</span>' if p['lang'] == 'en' else '') for p in items)
         op = ' open' if len(items) <= 40 else ''
         groups.append('<details class="tp-g"%s><summary><b>%s</b><span>%d</span></summary><ul>%s</ul></details>' % (op, esc(lab), len(items), lis))
@@ -1058,9 +1378,15 @@ def p_toutes():
     return page_wrap(main, 'p-toutes'), da_head('Toutes les pages · Planète Bordeaux', 'Le plan complet de la maquette : toutes les pages du site, rangées par rubrique.')
 
 DA_PAGES = [('/le-syndicat', 'Le Syndicat', p_syndicat), ('/la-cave-des-bordeaux', 'La Cave des Bordeaux', p_cave), ('/location-de-salles', 'Location de salles', p_salles),
-            ('/service-capsules', 'Service capsules', p_capsules), ('/vous-etes', 'Vous êtes… ?', p_vous), ('/toutes-les-pages', 'Toutes les pages', p_toutes)]
+            ('/vous-etes', 'Vous êtes… ?', p_vous), ('/toutes-les-pages', 'Toutes les pages', p_toutes)]
+# pages de la V2 retirées : redirigées vers la vraie page
+DA_REDIRECTS = {'/service-capsules': '/pro/services/service-capsules'}
 
 def write_da_pages():
+    rf = os.path.join(OUT, '_redirects.json')
+    red = json.load(open(rf)) if os.path.exists(rf) else {}
+    for k, v in DA_REDIRECTS.items(): red[k] = {'status': 301, 'to': v}
+    json.dump(red, open(rf, 'w'), ensure_ascii=False, indent=0)
     for path, title, fn in DA_PAGES:
         main, head = fn()
         p = {'path': path, 'lang': 'fr', 'head': {'html_lang': 'fr'}}
@@ -1081,16 +1407,41 @@ def generic(p, lang, bl):
         parts.append(region(strip_wrapper(r), 'section', 'wrap blk prose'))
     return '<main id="contenu" class="generic">%s</main>' % ''.join(parts)
 
+def infos_band(r):
+    """Bloc « Vos infos » des pages pro : bandeau crème très léger sous un filet, liens en étiquettes."""
+    clean(r); unwrap_shells(r)
+    h = r.find('h3')
+    if h is not None: addc(h, 't3')
+    for a in r.select('a.contact'): addc(a, 'btn', 'line', 'sm')
+    ul = r.select_one('ul')
+    if ul is not None: addc(ul, 'ib-links')
+    return '<section class="infos" data-iso><div class="wrap ib-g">%s</div></section>' % inner(r)
+
+NOLOOP = {'actualite', 'evenement', 'vigneron', 'recette', 'cepage', 'millesimes', 'lexique', 'accueil'}
 def render(p):
     lang = p.get('lang') or 'fr'
     tpl = p['tpl']
     if p['path'] == '/':
         return home_page(p)
+    if tpl == 'vide':
+        return ''          # page blanche sur le site actuel (200 sans contenu) : fichier vide, à l'identique
     if tpl == 'email':
         return shell(p, tpl_email(p, lang), 'email', lang, chrome=False)
     bl = blocks(p)
+    infos = [x for x in bl if x[0] == 'informations']
+    bl = [x for x in bl if x[0] != 'informations']
     fn = TPL.get(tpl, generic)
+    USED.clear()
     main = fn(p, lang, bl)
+    tail = ''
+    if tpl in NOLOOP:
+        for i, c, s_, r in bl:
+            if i and i not in USED:
+                tail += region(strip_wrapper(r), 'section', 'wrap blk prose')
+    for i, c, s_, r in infos:
+        tail += infos_band(r)
+    if tail:
+        k = main.rfind('</main>'); main = main[:k] + tail + main[k:]
     return shell(p, main, tpl, lang)
 
 # ------------------------------------------------------------------ ressources partagées

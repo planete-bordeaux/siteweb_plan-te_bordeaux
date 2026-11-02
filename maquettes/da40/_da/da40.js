@@ -6,7 +6,7 @@ window.PB=(function(){
     capsules:{name:'Service capsules',long:'Service capsules',who:'Producteurs toutes AOP',c:'#F6D50D',tel:'05 57 97 19 20',txt:'Lun–Jeu 8h30–12h · 14h–16h30 · Ven 8h30–12h',hours:{1:[[8,30,12,0],[14,0,16,30]],2:[[8,30,12,0],[14,0,16,30]],3:[[8,30,12,0],[14,0,16,30]],4:[[8,30,12,0],[14,0,16,30]],5:[[8,30,12,0]]}}
   };
   const ORDER=['syndicat','cave','salles','capsules'];
-  const EXC=[{act:'cave',date:'2026-11-02',why:'inventaire'},{act:'syndicat',date:'2026-11-11',why:'férié'},{act:'capsules',date:'2026-11-11',why:'férié'},{act:'salles',date:'2026-11-11',why:'férié'},{act:'cave',date:'2026-11-11',why:'férié'}];
+  const EXC=[{act:'syndicat',date:'2026-11-11',why:'férié'},{act:'capsules',date:'2026-11-11',why:'férié'},{act:'salles',date:'2026-11-11',why:'férié'},{act:'cave',date:'2026-11-11',why:'férié'}];
   const DAYS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];
   const MONTHS=['janvier','février','mars','avril','mai','juin','juillet','août','septembre','octobre','novembre','décembre'];
   const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -87,6 +87,9 @@ $$('form.sform').forEach(f=>{const inp=$('input[type=search]',f);const out=f.par
  inp&&inp.addEventListener('input',()=>render(inp,out));
  f.addEventListener('submit',e=>{e.preventDefault();loadIdx().then(()=>{render(inp,out);const a=out.querySelector('a');if(a)location.href=a.getAttribute('href');});});});
 addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'&&search){e.preventDefault();openSearch();}if(e.key==='Escape'){closeSearch();closeMenu();closeDd();}});
+
+/* ---------- barre « Espace adhérent » (mobile : repliable) ---------- */
+$$('.probar').forEach(n=>{const b=$('.pb-t',n);b&&b.addEventListener('click',()=>{const o=!n.classList.contains('open');n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});});
 
 /* ---------- menu de gauche (mobile : repliable) ---------- */
 $$('.lnav').forEach(n=>{const b=$('.lnav-t',n);b&&b.addEventListener('click',()=>{const o=!n.classList.contains('open');n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});});
@@ -179,23 +182,23 @@ const espList=$('#espList');
 if(espList){
 const ROOMS=[
  {id:'espace',name:'Espace Bordeaux',m2:385,from:'im-merlot2',soon:true,alt:'Une grande salle lumineuse au carrelage clair, en attendant la photo de l’Espace Bordeaux',cap:{theatre:250,classe:120,banquet:200,cocktail:250},
-  desc:'Le plus grand espace de Planète Bordeaux : 385 m² d’un seul tenant, que l’on cloisonne à la demande. Pour les assemblées générales, les salons de vignerons et les grandes réceptions.',mat:[['i-proj','Double projection*'],['i-sound','Sonorisation'],['i-wifi','Wi-Fi fibre'],['i-kitchen','Office traiteur*'],['i-access','Accès de plain-pied']]},
+  desc:'Le plus grand espace de Planète Bordeaux : 385 m² d’un seul tenant, que l’on cloisonne à la demande. Pour les assemblées générales, les salons de vignerons et les grandes réceptions.',mat:[['i-sound','Sonorisation'],['i-wifi','Wi-Fi fibre'],['i-access','Accès de plain-pied']]},
  {id:'merlot',name:'Merlot',m2:217,img:'merlot',cap:{theatre:100,classe:50,banquet:80,cocktail:100},
   desc:'Lumineuse, ouverte sur les vignes par de grandes baies, avec son local traiteur et sa terrasse. La salle des repas d’entreprise et des réceptions qui débordent dehors.',mat:[['i-proj','Vidéoprojecteur'],['i-sound','Sonorisation'],['i-kitchen','Local traiteur'],['i-sun','Terrasse'],['i-wifi','Wi-Fi fibre']]},
  {id:'sauvignon',name:'Sauvignon',m2:92,from:'im-merlot',soon:true,alt:'Une salle lumineuse aux baies vitrées, en attendant la photo de la salle Sauvignon',cap:{theatre:80,classe:40,banquet:60,cocktail:80},
   desc:'Une salle à taille humaine pour une journée de séminaire, avec la lumière du jour et un accès direct au parking.',mat:[['i-proj','Écran mural'],['i-wifi','Wi-Fi fibre'],['i-board','Paperboards']]},
  {id:'cabernet',name:'Cabernet',m2:76,img:'cabernet',cap:{theatre:60,classe:30,banquet:40,cocktail:60},
-  desc:'Rangées de chaises face à l’écran, parquet et grandes fenêtres : la salle des formations, des comités et des conférences de presse.',mat:[['i-proj','Vidéoprojecteur'],['i-cam','Visioconférence*'],['i-wifi','Wi-Fi fibre']]},
+  desc:'Rangées de chaises face à l’écran, parquet et grandes fenêtres : la salle des formations, des comités et des conférences de presse.',mat:[['i-proj','Vidéoprojecteur'],['i-wifi','Wi-Fi fibre']]},
  {id:'marinier',name:'Marinier',m2:76,img:'marinier',cap:{theatre:60,classe:30,banquet:40,cocktail:60},
-  desc:'Grandes tables de travail et beaucoup de lumière : idéale pour un atelier, un jury ou une commission en parallèle d’une plénière.',mat:[['i-proj','Vidéoprojecteur'],['i-cam','Visioconférence*'],['i-board','Paperboards']]},
+  desc:'Grandes tables de travail et beaucoup de lumière : idéale pour un atelier, un jury ou une commission en parallèle d’une plénière.',mat:[['i-proj','Vidéoprojecteur'],['i-board','Paperboards']]},
  {id:'degustation',name:'Salle de dégustation',m2:120,from:'im-degust',alt:'La salle de dégustation et ses postes alignés',small:true,cap:{theatre:0,classe:40,banquet:0,cocktail:50},
-  desc:'Quarante postes de dégustation, avec éviers et lumière neutre, au cœur de la Cave. Pour un atelier commenté, un jury de concours ou une formation à la dégustation.',mat:[['i-glass','40 postes équipés'],['i-proj','Écran'],['i-users','Caviste sur demande*']]}
+  desc:'Quarante postes de dégustation, avec éviers et lumière neutre, au cœur de la Cave. Pour un atelier commenté, un jury de concours ou une formation à la dégustation.',mat:[['i-glass','40 postes équipés'],['i-proj','Écran']]}
 ];
 const CFG=[['theatre','Théâtre','l-theatre'],['classe','Classe','l-classe'],['banquet','Banquet','l-banquet'],['cocktail','Cocktail','l-cocktail']];
 const roomHTML=(r,i)=>{const rows=CFG.map(([k,l,ic])=>'<tr><th scope="row"><span class="lay"><svg aria-hidden="true"><use href="#'+(r.id==='degustation'&&k==='classe'?'l-degust':ic)+'"/></svg>'+(r.id==='degustation'&&k==='classe'?'Postes de dégustation':l)+'</span></th><td>'+(r.cap[k]?'<b class="tab">'+r.cap[k]+'</b>':'<span class="note">—</span>')+'</td></tr>').join('');
- return '<article class="room'+(i%2?' rev':'')+'" id="esp-'+r.id+'" aria-labelledby="rt-'+r.id+'"><div class="ph'+(r.small?' small':'')+'" data-room="'+r.id+'">'+(r.soon?'<span class="soon">Photo à venir*</span>':'')+'</div>'+
+ return '<article class="room'+(i%2?' rev':'')+'" id="esp-'+r.id+'" aria-labelledby="rt-'+r.id+'"><div class="ph'+(r.small?' small':'')+'" data-room="'+r.id+'">'+(r.soon?'<span class="soon">Photo à venir</span>':'')+'</div>'+
  '<div><h3 id="rt-'+r.id+'">'+r.name+' <small class="tab">'+r.m2+' m²'+(r.id==='espace'?' · modulable':'')+'</small></h3><p class="desc">'+r.desc+'</p>'+
- '<table class="cfg"><caption>Capacités selon la configuration*</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Personnes</th></tr></thead><tbody>'+rows+'</tbody></table>'+
+ '<table class="cfg"><caption>Capacités selon la configuration</caption><thead><tr><th scope="col">Configuration</th><th scope="col">Personnes</th></tr></thead><tbody>'+rows+'</tbody></table>'+
  '<div class="mat" aria-label="Matériel disponible">'+r.mat.map(([ic,l])=>'<span><svg class="ico" aria-hidden="true"><use href="#'+ic+'"/></svg>'+l+'</span>').join('')+'</div>'+
  '<div class="btns"><a class="btn red" href="#devis" data-salle="'+r.id+'">Demander la salle '+(r.id==='degustation'?'de dégustation':r.name)+'</a></div></div></article>';};
 espList.innerHTML=ROOMS.map(roomHTML).join('');

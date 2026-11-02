@@ -6,11 +6,20 @@ import json, os, re, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJ = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 DATA = os.path.join(PROJ, 'ressources-client', 'site-actuel')
+DATA_PRO = os.path.join(PROJ, 'ressources-client', 'site-pro')
 LIVE = 'https://www.planete-bordeaux.fr'
+LIVE_PRO = 'https://pro.planete-bordeaux.fr'
+# hôte actuel -> préfixe dans la DA (le site pro / espace adhérent est servi sous /daNN/pro/)
+HOSTS = ((LIVE_PRO, '/pro'), (LIVE, ''), ('https://planete-bordeaux.fr', ''))
 
-def load():
+def load(pro=True):
+    """Pages des deux sites (www puis pro, champ 'site') et habillages : chrome['fr'], chrome['en'], chrome['pro']."""
     pages = json.load(open(os.path.join(DATA, 'pages.json'), encoding='utf-8'))
     chrome = json.load(open(os.path.join(DATA, 'chrome.json'), encoding='utf-8'))
+    for p in pages: p.setdefault('site', 'www')
+    if pro and os.path.exists(os.path.join(DATA_PRO, 'pages.json')):
+        pages += json.load(open(os.path.join(DATA_PRO, 'pages.json'), encoding='utf-8'))
+        chrome.update(json.load(open(os.path.join(DATA_PRO, 'chrome.json'), encoding='utf-8')))
     return pages, chrome
 
 def site_dir(site):
@@ -36,10 +45,18 @@ def out_file(site, path):
 def abs_live_to_site(u, site):
     """https://www.planete-bordeaux.fr/x -> __ORIGIN__/da46/x (le serveur remplace __ORIGIN__ par l'adresse de la maquette)."""
     if not u: return u
-    if u.startswith(LIVE):
-        rest = u[len(LIVE):] or '/'
-        return '__ORIGIN__' + base(site) + (rest if rest != '/' else '/')
+    for host, pre in HOSTS:
+        if u == host or u.startswith(host + '/') or u.startswith(host + '?'):
+            rest = u[len(host):] or '/'
+            if pre and rest == '/': return '__ORIGIN__' + base(site) + pre
+            return '__ORIGIN__' + base(site) + pre + rest
     return u
+
+def jsonld_to_site(j, site):
+    """Adresses du site actuel dans le JSON-LD (Yoast) -> adresses de la maquette."""
+    for host, pre in HOSTS:
+        j = j.replace(host + '/', '__ORIGIN__' + base(site) + pre + '/').replace(host.replace('/', '\\/') + '\\/', ('__ORIGIN__' + base(site) + pre).replace('/', '\\/') + '\\/')
+    return j
 
 def esc(s):
     return html.escape(s or '', quote=True)
@@ -58,7 +75,7 @@ def head_iso(page, site):
     for a in h.get('alternates', []):
         out.append('<link rel="alternate" hreflang="%s" href="%s">' % (esc(a['hreflang']), esc(abs_live_to_site(a['href'], site))))
     for j in h.get('jsonld', []):
-        out.append('<script type="application/ld+json">%s</script>' % j.replace(LIVE, '__ORIGIN__' + base(site)))
+        out.append('<script type="application/ld+json">%s</script>' % jsonld_to_site(j, site))
     return '\n'.join(x for x in out if x)
 
 def html_lang(page):
@@ -76,7 +93,8 @@ def write_redirects(site, pages):
     for p in pages:
         if p['status'] in (301, 302, 303, 307, 308):
             to = p.get('to') or ''
-            if to and to.startswith(LIVE): to = to[len(LIVE):] or '/'
+            for host, pre in HOSTS:
+                if to and to.startswith(host): to = (pre + (to[len(host):] or '/')) if pre else (to[len(host):] or '/')
             if to and to != '/' and to.endswith('/') and not to.startswith('http'): to = to.rstrip('/')
             red[p['path']] = {'status': p['status'], 'to': to}
     os.makedirs(site_dir(site), exist_ok=True)
