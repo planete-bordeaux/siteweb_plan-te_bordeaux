@@ -157,7 +157,8 @@ for p in pages:
             lo, ln = links(o), links(n)
             if lo != ln: errs['liens'] = diffc(lo, ln)
             io, in_ = imgs(o), imgs(n)
-            if io != in_: errs['images'] = diffc(io, in_)
+            # Espace adhérent (/pro) : images libres depuis le 3 novembre (Lucas : « tu peux changer les images, le but c'est d'avoir un truc sympa »)
+            if io != in_ and p.get('site') != 'pro': errs['images'] = diffc(io, in_)
             fo, fn = iframes(o), iframes(n)
             if fo != fn: errs['iframes'] = diffc(fo, fn)
         if tpl != 'email' and not (doc.find('header') and doc.find('footer')):

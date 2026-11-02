@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Planète Bordeaux, les nouvelles pages</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<style>
+/* Mise en page : une colonne de lecture, un tableau « page / ce qu'on y voit / DA 46 / DA 40 » par rubrique, aux couleurs de la charte BBS */
+:root{
+  --bg:#FFFFFF; --paper:#F7F6F4; --ink:#020203; --ink2:#4A4646; --line:#E4E1DD;
+  --rouge:#BF1818; --rose:#EF8B94; --jaune:#F6D522; --creme:#E0BF8A;
+  --chip46:#FBEDEE; --chip40:#FCF5D6; --chipink:#020203;
+  --fd:"Syne","Schibsted Grotesk",system-ui,sans-serif;
+  --ft:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141212; --paper:#1D1A1A; --ink:#F4F1EE; --ink2:#BDB6B2; --line:#34302F;
+  --rouge:#E5484D; --chip46:#3A2023; --chip40:#3A3315; --chipink:#F4F1EE; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141212; --paper:#1D1A1A; --ink:#F4F1EE; --ink2:#BDB6B2; --line:#34302F;
+  --rouge:#E5484D; --chip46:#3A2023; --chip40:#3A3315; --chipink:#F4F1EE; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--ft);margin:0}
+.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.band{height:6px;display:grid;grid-template-columns:repeat(4,1fr)}
+.band i:nth-child(1){background:#BF1818}.band i:nth-child(2){background:#EF8B94}.band i:nth-child(3){background:#F6D522}.band i:nth-child(4){background:#E0BF8A}
+header{padding-block:44px 28px}
+.kick{font:600 12px/1 var(--ft);letter-spacing:.12em;text-transform:uppercase;color:var(--rouge);margin:0 0 14px}
+h1{font:700 clamp(30px,5vw,48px)/1.05 var(--fd);margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
+h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--jaune) 62% 92%,transparent 92%);padding:0 .08em}
+.lead{max-width:62ch;color:var(--ink2);margin:0 0 10px}
+.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0 8px}
+.site{border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px;background:var(--paper);min-width:0}
+.site h2{font:700 20px/1.2 var(--fd);margin:0 0 4px}
+.site p{margin:0 0 12px;color:var(--ink2);font-size:14px}
+.site .go{display:flex;flex-wrap:wrap;gap:8px}
+a.btn{display:inline-flex;align-items:center;gap:6px;font:600 14px/1 var(--ft);text-decoration:none;padding:10px 14px;border-radius:4px;border:1px solid var(--ink);color:var(--ink)}
+a.btn.red{background:var(--rouge);border-color:var(--rouge);color:#fff}
+a.btn:hover{background:var(--ink);color:var(--bg)} a.btn.red:hover{background:var(--ink);border-color:var(--ink)}
+a:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
+section{padding-block:30px 6px;border-top:1px solid var(--line);margin-top:22px}
+section h2{font:700 clamp(22px,3vw,28px)/1.15 var(--fd);margin:0 0 6px}
+section > p{color:var(--ink2);max-width:66ch;margin:0 0 18px}
+.list{display:grid;gap:0}
+.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:6px 20px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
+.row h3{font:600 16px/1.3 var(--ft);margin:0}
+.row h3 small{display:block;font-weight:400;color:var(--ink2);font-size:13px;margin-top:2px}
+.row p{margin:0;color:var(--ink2);font-size:14.5px}
+.row p b{color:var(--ink);font-weight:600}
+.links{display:flex;gap:6px;flex-wrap:nowrap}
+.links a{font:600 13px/1 var(--ft);text-decoration:none;color:var(--chipink);padding:9px 11px;border-radius:4px;white-space:nowrap}
+.links a.d46{background:var(--chip46)} .links a.d40{background:var(--chip40)}
+.links a.off{visibility:hidden}
+.links a:hover{outline:1px solid var(--ink)}
+.tag{display:inline-block;font:600 11px/1 var(--ft);letter-spacing:.06em;text-transform:uppercase;padding:4px 6px;border-radius:3px;background:var(--paper);border:1px solid var(--line);color:var(--ink2);margin-left:6px;vertical-align:2px}
+.note{background:var(--paper);border-radius:10px;padding:18px 20px;margin:26px 0 8px}
+.note h2{font:700 18px/1.2 var(--fd);margin:0 0 8px}
+.note ul{margin:0;padding-left:18px;color:var(--ink2)} .note li{margin:4px 0}
+footer{padding-block:28px 40px;color:var(--ink2);font-size:13px}
+@media (max-width:720px){
+  .open{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr}
+  .links{flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+</head>
+<body>
+<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+<div class="wrap">
+<header>
+  <p class="kick">Planète Bordeaux · Triaina · novembre 2026</p>
+  <h1>Votre site, dans les DA <em>46</em> et <em>40</em></h1>
+  <p class="lead">Les deux pistes retenues sont maintenant deux sites complets, où l'on peut cliquer partout. Ils contiennent toutes les pages de votre site grand public et de votre espace adhérent, avec vos textes actuels, chacun dans sa direction artistique.</p>
+  <p class="lead">Ci-dessous, les types de pages que nous avons dû dessiner parce que les maquettes ne les montraient pas. Chaque ligne s'ouvre dans les deux DA, pour comparer.</p>
+  <div class="open">
+    <div class="site">
+      <h2>DA 46 · Le Journal, en plus léger</h2>
+      <p>Blanc, filets et bandeaux légers, photos en quinconce.</p>
+      <div class="go">
+        <a class="btn red" href="../da46/" target="_blank" rel="noopener">Ouvrir le site</a>
+        <a class="btn" href="../da46/pro" target="_blank" rel="noopener">Espace adhérent</a>
+      </div>
+    </div>
+    <div class="site">
+      <h2>DA 40 · Ensemble, tous singuliers</h2>
+      <p>Les visages, les collages, le tampon et la bande 4 couleurs.</p>
+      <div class="go">
+        <a class="btn red" href="../da40/" target="_blank" rel="noopener">Ouvrir le site</a>
+        <a class="btn" href="../da40/pro" target="_blank" rel="noopener">Espace adhérent</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section aria-labelledby="t-menu">
+  <h2 id="t-menu">Les pages du menu</h2>
+  <p>Le menu des DA mène à de vraies pages. Celles-ci sont nouvelles : votre site actuel n'en a pas l'équivalent. Elles ne reprennent que des contenus réels (vos pages, votre Drive).</p>
+  <div class="list">
+<div class="row"><h3>Accueil</h3><p>La page d'accueil de chaque maquette, gardée telle quelle, avec les vraies dernières actualités du site et de l'espace adhérent.</p><div class="links"><a class="d46" href="../da46/" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Le Syndicat</h3><p>Une page d'entrée qui mène aux vraies pages du Syndicat, avec leurs vrais titres : présentation, services, délégués, chiffres-clés, histoire, appellations, partenaires.</p><div class="links"><a class="d46" href="../da46/le-syndicat" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/le-syndicat" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>La Cave des Bordeaux</h3><p>La Cave, le choix par couleur et l'accès, puis les renvois vers les recettes, les cépages et les millésimes.</p><div class="links"><a class="d46" href="../da46/la-cave-des-bordeaux" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/la-cave-des-bordeaux" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Location de salles</h3><p>Le gabarit salles de la maquette : « Vous serez combien ? », les six espaces, le matériel et la demande de devis.</p><div class="links"><a class="d46" href="../da46/location-de-salles" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/location-de-salles" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Vous êtes… ?</h3><p>Trois profils (particulier, professionnel, producteur), chacun avec ses vrais raccourcis. Le profil producteur mène à l'espace adhérent.</p><div class="links"><a class="d46" href="../da46/vous-etes" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/vous-etes" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Toutes les pages<small>plan complet du site</small></h3><p>L'index de toutes les pages du site, pour n'en oublier aucune.</p><div class="links"><a class="d46" href="../da46/toutes-les-pages" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/plan-site" target="_blank" rel="noopener">DA 40</a></div></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-site">
+  <h2 id="t-site">Le site grand public</h2>
+  <p>Les maquettes ne montraient que l'accueil, les salles et un article. Voici les autres types de pages de votre site, dessinés dans chaque DA.</p>
+  <div class="list">
+<div class="row"><h3>Article<small>actualités, agenda, vies de vignerons</small></h3><p>Le titre et le visuel d'ouverture côte à côte, les images du texte dans un cadre de la DA (jamais agrandies ni rognées) et les cartes <b>« Vous aimerez aussi »</b>.</p><div class="links"><a class="d46" href="../da46/actualites/bordeaux-claret" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/actualites/talents-des-bordeaux-2019" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Recette<small>176 accords mets et vins</small></h3><p>Les photos qui glissent, les ingrédients dans un encadré, les étapes numérotées et le bloc <b>« Quel vin choisir ? »</b>.</p><div class="links"><a class="d46" href="../da46/accords-mets-vins/acras-bordelais-et-bordeaux-blanc" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/accords-mets-vins/acras-bordelais-et-bordeaux-blanc" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Cépage<small>fiches cépages</small></h3><p>Le nom du cépage et son atout, l'encadré jaune <b>« Le saviez-vous ? »</b> et les autres cépages en cartes.</p><div class="links"><a class="d46" href="../da46/cepages/malbec" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/cepages/malbec" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Portrait de vigneron</h3><p>Le portrait, la vidéo et les questions-réponses mises en forme.</p><div class="links"><a class="d46" href="../da46/vies-vignerons/portrait-de-vigneron-remi-villeneuve" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/vies-vignerons/portrait-de-vigneron-regis-chaigne" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Liste avec filtres<small>recettes, actualités, vignerons</small></h3><p>Un bandeau titre, les filtres en étiquettes et une grille de cartes où rien n'est rogné.</p><div class="links"><a class="d46" href="../da46/accords-mets-vins" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/actualites" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Histoire</h3><p>La frise historique sur un fil vertical, les années en grand et les photos en alternance.</p><div class="links"><a class="d46" href="../da46/syndicat/histoire" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/syndicat/histoire" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Nos appellations</h3><p>Les affiches et leurs textes en rangées, puis « L'art de la dégustation » en bandeau beige.</p><div class="links"><a class="d46" href="../da46/syndicat/nos-appellations" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/syndicat/nos-appellations" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Page avec menu de rubrique<small>partenaires, pages légales…</small></h3><p>Un grand titre, le menu de la rubrique à gauche (replié sur mobile) et le texte au rythme de la DA.</p><div class="links"><a class="d46" href="../da46/syndicat/partenaires" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/mentions-legales" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Millésimes</h3><p>Les années en étiquettes et une fiche par millésime, l'année en grand.</p><div class="links"><a class="d46" href="../da46/millesimes" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/millesimes" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Les mots du vin<small>lexique</small></h3><p>L'alphabet de A à Z qui reste à l'écran et les définitions bien lisibles.</p><div class="links"><a class="d46" href="../da46/lexique-mots-vin" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/lexique-mots-vin" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Contact</h3><p>Le texte et les horaires à gauche, le formulaire dans le cadre de la DA à droite.</p><div class="links"><a class="d46" href="../da46/contact" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/contact" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Concours</h3><p>Les vidéos des finalistes en cartes et le vote.</p><div class="links"><a class="d46" href="../da46/concoursbdxattitude" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/concoursbdxattitude" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Lettre d'information<small>vos newsletters publiées en page</small></h3><p>L'e-mail tel qu'il a été envoyé, dans un cadre léger aux couleurs de la DA.</p><div class="links"><a class="d46" href="../da46/12243-2" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/12243-2" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Page introuvable</h3><p>Le message d'erreur et la recherche de la DA.</p><div class="links"><a class="d46" href="../da46/nimporte-quoi" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/nimporte-quoi" target="_blank" rel="noopener">DA 40</a></div></div>
+  </div>
+</section>
+
+<section aria-labelledby="t-pro">
+  <h2 id="t-pro">L'espace adhérent</h2>
+  <p>Tout votre site pro, au design de chaque DA, avec des photos de votre photothèque.</p>
+  <div class="list">
+<div class="row"><h3>Barre « Espace adhérent »<small>sur toutes les pages pro</small></h3><p>Une barre blanche sous le menu principal, avec le menu de votre site pro : Votre syndicat, Services à l'adhérent, L'Info des Bordeaux, Contacts. Repliée sur mobile.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Accueil de l'espace adhérent</h3><p>« Espace adhérent » en grand avec des photos, les services en cartes, le contact, les actualités pro et les dernières lettres.</p><div class="links"><a class="d46" href="../da46/pro" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Page de rubrique</h3><p>L'en-tête de rubrique avec photo, le menu de la rubrique dans une carte et le texte.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Chiffres-clés</h3><p>Les chiffres du Syndicat en grand, en colonnes, et la Fiche d'identité qui s'agrandit au clic.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/chiffres-cles" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/chiffres-cles" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Les services</h3><p>Une carte par service, avec les horaires et les contacts alignés.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/services/les-services" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/services/les-services" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Organigramme</h3><p>Les membres du bureau en portraits, le nom et le rôle dessous.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/services/organigramme" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/services/organigramme" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Documents à télécharger<small>règlements, formulaires, outils</small></h3><p>Les documents en liste claire, chacun avec son étiquette PDF, XLS ou DOC.</p><div class="links"><a class="d46" href="../da46/pro/services/reglement-et-formulaires/reglement-et-formulaires" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/services/reglement-et-formulaires/reglement-et-formulaires" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>L'Info des Bordeaux<small>par année</small></h3><p>Chaque lettre de l'année en carte, avec son numéro et sa date.</p><div class="links"><a class="d46" href="../da46/pro/actus/bordeaux-info/linfo-des-bordeaux-2026" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/actus/bordeaux-info/linfo-des-bordeaux-2026" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Lettre d'information pro</h3><p>Le numéro et la date au-dessus de la lettre telle qu'envoyée, et le retour à l'année.</p><div class="links"><a class="d46" href="../da46/pro/newsletter/lettre-dinformation-pro-44-2026" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/newsletter/lettre-dinformation-pro-44-2026" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Actualités pro<small>liste et article</small></h3><p>La liste avec l'actualité « à la une » en grand, et l'article avec son visuel encadré.</p><div class="links"><a class="d46" href="../da46/pro/news-pro" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/news-pro" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Article pro</h3><p>Exemple : le Week-End Gourmand.</p><div class="links"><a class="d46" href="../da46/pro/news-pro/week-end-gourmand-2022" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/news-pro/week-end-gourmand-2022" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="row"><h3>Contact de l'espace adhérent</h3><p>Les horaires et contacts, puis le formulaire.</p><div class="links"><a class="d46" href="../da46/pro/contact" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/contact" target="_blank" rel="noopener">DA 40</a></div></div>
+  </div>
+</section>
+
+<div class="note">
+  <h2>Bon à savoir</h2>
+  <ul>
+    <li>Les textes sont ceux de vos sites actuels, sans modification. On les réécrira ensemble plus tard : ici, seul le design compte.</li>
+    <li>Les formulaires (contact, devis, newsletter, vote) n'envoient rien : un message « maquette » s'affiche.</li>
+    <li>Les photos de vos pages actuelles viennent de votre site actuel : elles peuvent mettre une seconde à apparaître.</li>
+    <li>À la première visite, la page sur l'âge légal s'affiche, comme sur le futur site.</li>
+  </ul>
+</div>
+
+<footer>Triaina pour Planète Bordeaux. Sites de travail, non référencés par les moteurs de recherche.</footer>
+</div>
+</body>
+</html>

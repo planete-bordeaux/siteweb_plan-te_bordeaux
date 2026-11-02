@@ -49,6 +49,10 @@ def export_images(out_dir):
 
 def fill(s):
     """Placeholders de la maquette -> fichiers de _da/ (pas de data URI dans les pages)."""
+    # Loi Evin : la maquette 40 d'origine montrait deux silhouettes qui se servent et trinquent ; photo exclue, remplacée.
+    s = s.replace('{{IMG:c_vigneron_tournier26_29}}" alt="Silhouettes de deux vignerons qui goûtent un vin, à contre-jour sur un mur clair" width="1112"',
+                  '{{IMG:c_vigneron_tournier26_08}}" alt="Deux vignerons traversent le chai entre les cuves, un chien à leurs côtés" width="1067"')
+    s = s.replace('{{IMG:c_vigneron_tournier26_29}}', '{{IMG:c_vigneron_tournier26_08}}')
     s = re.sub(r'\{\{IMG:([a-z_0-9]+)\}\}', lambda m: img_url(m.group(1)), s)
     s = s.replace('{{LOGO_SVG}}', '<img class="logo-svg" src="%s/img/logo-bbs.svg" alt="" width="112" height="44">' % DA)
     return s

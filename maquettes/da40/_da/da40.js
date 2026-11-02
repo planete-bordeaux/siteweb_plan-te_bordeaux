@@ -91,6 +91,9 @@ addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()===
 /* ---------- barre « Espace adhérent » (mobile : repliable) ---------- */
 $$('.probar').forEach(n=>{const b=$('.pb-t',n);b&&b.addEventListener('click',()=>{const o=!n.classList.contains('open');n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});});
 
+/* espace adhérent : la légende d'une tuile ouvre la page de la tuile */
+$$('.pt-cap[data-go]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(a.dataset.go)location.href=a.dataset.go;}));
+
 /* ---------- menu de gauche (mobile : repliable) ---------- */
 $$('.lnav').forEach(n=>{const b=$('.lnav-t',n);b&&b.addEventListener('click',()=>{const o=!n.classList.contains('open');n.classList.toggle('open',o);b.setAttribute('aria-expanded',o);});});
 
@@ -234,6 +237,39 @@ form.addEventListener('submit',e=>{e.preventDefault();const errs=[];const chk=(i
  form.hidden=true;thx.classList.add('show');thx.focus();});
 $('#again').addEventListener('click',()=>{thx.classList.remove('show');form.hidden=false;form.reset();renderFit();$('#fType').focus();});
 }
+
+/* ================= médecin des images (contenu) =================
+   - vignette en object-fit:cover qui couperait trop le visuel (> 20 %) ou l'agrandirait (> 1,3x) : présentée en entier, à sa taille, sur un fond de la DA ;
+   - image affichée plus grande que son fichier : ramenée à sa taille ;
+   - image seule, petite, dans un grand bloc sans texte : présentée en figure encadrée ;
+   - infographie réduite (fichier bien plus grand que l'affichage) : agrandissement au clic. */
+function doctor(im){
+ if(!im.naturalWidth||im.dataset.dr)return; const src=im.currentSrc||im.src||'';
+ if(/\/_da\/img\//.test(src)||/\.svg(\?|$)/i.test(src)||im.closest('header.hd,.ft,.gate,.probar,.hm-stamp'))return;
+ const r=im.getBoundingClientRect(); if(!r.width||!r.height)return; im.dataset.dr='1';
+ const nw=im.naturalWidth,nh=im.naturalHeight,cs=getComputedStyle(im);
+ if(cs.objectFit==='cover'){const nr=nw/nh,br=r.width/r.height,crop=1-Math.min(nr,br)/Math.max(nr,br);
+  if(crop>0.2||r.width>nw*1.3){im.classList.add('img-fit');const box=im.closest('.ph,.thumb,figure,.pt-a')||im.parentElement;box.classList.add('ph-fit');if(im.parentElement!==box)im.parentElement.classList.add('ph-fit');}
+  return;}
+ if(r.width>nw*1.3){im.style.maxWidth=nw+'px';im.style.width='auto';}
+ if(!im.closest('.prose,.making,.ingr,.rw-ph,.lp-main,.art-vis'))return;
+ const r2=im.getBoundingClientRect();
+ if(nw>r2.width*1.5&&r2.width>300&&!im.closest('a')){im.classList.add('zoom-ok');}
+ if(cs.float!=='none'){let pb=im.parentElement;while(pb&&!pb.matches('.prose,.lp-main,main')){if(!pb.matches('a,li,ul,ol,figure,table,tr,td')&&(pb.innerText||'').trim().length<40&&pb.querySelectorAll('img').length===1)pb.style.display='contents';else if(!pb.matches('a'))break;pb=pb.parentElement;}return;}
+ if(im.closest('.art-vis,.kfig,.mbr,.partner,.gallery,.tl,.paragraph,.wp-caption,.fig-solo'))return;
+ let b=im.parentElement; while(b&&b!==document.body&&b.getBoundingClientRect().width<r2.width*1.05)b=b.parentElement;
+ if(!b||b.matches('main,.prose,.lp-main,.making,.wrap'))return;
+ const br=b.getBoundingClientRect(); if(br.width>520&&r2.width<br.width*0.6&&(b.innerText||'').trim().length<40&&b.querySelectorAll('img').length===1)b.classList.add('fig-solo');
+}
+function ko(im){im.classList.add('img-ko');const f=im.closest('.fig-solo,.ph,.thumb');if(f&&!f.querySelector('img:not(.img-ko)'))f.classList.add('img-ko-box');}
+function doctorAll(){$$('main img, .mail-frame img').forEach(im=>{if(im.complete){if(!im.naturalWidth&&im.getAttribute('src'))ko(im);else doctor(im);}else{im.addEventListener('load',()=>doctor(im),{once:true});im.addEventListener('error',()=>ko(im),{once:true});}});}
+doctorAll(); addEventListener('load',doctorAll);
+document.addEventListener('click',e=>{const im=e.target.closest('img.zoomable,img.zoom-ok');if(!im)return;e.preventDefault();
+ const box=document.createElement('div');box.className='zoom-box';box.setAttribute('role','dialog');box.setAttribute('aria-label','Image agrandie');
+ box.innerHTML='<img alt=""><button type="button" aria-label="Fermer">×</button>';box.querySelector('img').src=im.currentSrc||im.src;box.querySelector('img').alt=im.alt||'';
+ const close=()=>{box.remove();document.removeEventListener('keydown',k);};const k=ev=>{if(ev.key==='Escape')close();};
+ box.addEventListener('click',close);document.addEventListener('keydown',k);document.body.appendChild(box);box.querySelector('button').focus();});
+
 /* retour vers les pistes */
 const hub=$('.pb-hub');if(hub){try{if(/[?&]avis/.test(location.search))sessionStorage.setItem('pb-retour','/avis/');const r=sessionStorage.getItem('pb-retour');if(r){hub.href=/^\//.test(r)?r:'/'+r;hub.querySelector('span').textContent='Les pistes à noter';}}catch(e){}}
 })();

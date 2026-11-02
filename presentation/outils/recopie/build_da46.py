@@ -91,7 +91,7 @@ def clean(root, lazy_after=1):
         if t.has_attr('data-bg'):
             t['style'] = "background-image:url('%s')" % t['data-bg']
             t['class'] = (t.get('class') or []) + ['has-bg']
-        for a in ('align', 'valign', 'bgcolor', 'border', 'cellpadding', 'cellspacing', 'data-canvas-width', 'data-placeholder', 'dir', 'data-mce-fragment', 'frameborder'):
+        for a in ('align', 'valign', 'bgcolor', 'border', 'cellpadding', 'cellspacing', 'data-canvas-width', 'data-placeholder', 'dir', 'data-mce-fragment', 'frameborder', 'autofocus'):
             if t.has_attr(a) and t.name not in ('table', 'td', 'tr', 'th'): del t[a]
         if t.name == 'img':
             n_img += 1
@@ -102,12 +102,58 @@ def clean(root, lazy_after=1):
             t['loading'] = 'lazy'
             if not (t.parent and 'vid' in (t.parent.get('class') or [])):
                 w = root.new_tag('div', attrs={'class': 'vid'}); t.wrap(w)
-        elif t.name == 'p' and is_blank(t):
+        elif t.name in ('p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'address', 'pre', 'blockquote') and is_blank(t) and not t.find('img'):
             t['class'] = (t.get('class') or []) + ['sp']
         elif t.name == 'div' and not t.attrs and not t.find(True) and not t.get_text(strip=True):
             # div vide sans attribut (clearfix nettoyé) : sans texte ni image, on peut l'ôter
             t.decompose()
+    mark_figures(root)
     return root
+
+# ---- images du contenu : jamais agrandies, jamais recadrées (contrôle visuel du 2 novembre)
+DIM_RX = re.compile(r'-(\d{2,4})x(\d{2,4})(?:-[\w]+)?\.(?:jpe?g|png|gif|webp)', re.I)
+def img_dims(i):
+    w, h = i.get('width'), i.get('height')
+    if w and h and str(w).isdigit() and str(h).isdigit() and int(w) > 1 and int(h) > 1: return int(w), int(h)
+    m = DIM_RX.search(i.get('src') or '')
+    return (int(m.group(1)), int(m.group(2))) if m else None
+
+CARDCTX = {'thumb', 'ph', 'item', 'default-item', 'service', 'member', 'issue', 'grid-item', 'timeline-date', 'partner', 'g-it', 'hs-it',
+           'carousel-inner', 'figure', 'kfig', 'pu-ph', 'vg-names', 'contact-address', 'asterisk', 'header-2017-07'}
+def mark_figures(root):
+    """Un paragraphe sans texte qui ne contient que des images devient une figure de la DA (seule : posée à côté du texte
+    si elle est petite ; plusieurs : planche). Structure et classes seulement."""
+    for t in root.find_all(['p', 'div', 'figure', 'center', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6']):
+        if t.decomposed or t.attrs is None: continue
+        if t.get_text(strip=True) or not t.find('img'): continue
+        if t.find(['iframe', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'ul', 'ol', 'table', 'form', 'input', 'video', 'p']): continue
+        cl = set(t.get('class') or [])
+        if cl & CARDCTX or t.get('id') in ('item-slider', 'left-nav'): continue
+        if any((set(a.get('class') or []) & CARDCTX) or a.get('id') in ('item-slider', 'left-nav', 'front-slider', 'push-event') for a in t.parents if a.name): continue
+        if t.find_parent(class_='figp'): continue
+        imgs = [i for i in t.find_all('img') if 'theme-ico' not in (i.get('class') or [])]
+        if not imgs: continue
+        addc(t, 'figp', 'one' if len(imgs) == 1 else 'many')
+        for i in imgs:
+            d = img_dims(i)
+            if d: i['data-nw'] = str(d[0]); i['data-nh'] = str(d[1])
+    # les autres images du texte (à côté d'un titre ou d'une phrase) reçoivent le même cadre clair, flottant selon leur alignement
+    for i in root.find_all('img'):
+        cl = set(i.get('class') or [])
+        if 'theme-ico' in cl or i.find_parent(class_='figp') or i.find_parent(class_='figf'): continue
+        if any((set(a.get('class') or []) & CARDCTX) or a.get('id') in ('item-slider', 'left-nav', 'front-slider', 'push-event') for a in i.parents if a.name): continue
+        d = img_dims(i)
+        if d and d[0] < 64: continue                     # petite icône dans la ligne : on n'y touche pas
+        side = 'r' if 'alignright' in cl else ('l' if 'alignleft' in cl else 'c')
+        w = root.new_tag('span', attrs={'class': 'figf ' + side}); i.wrap(w)
+
+def set_frame(container, sel='img'):
+    """Cadre des vignettes au format de leurs images (lu dans l'adresse du fichier), pour ne rien couper."""
+    if container is None: return
+    for i in container.select(sel):
+        d = img_dims(i)
+        if d:
+            container['style'] = (container.get('style', '') + ';--ar:%d/%d' % d).strip(';'); return
 
 def unwrap_shells(el, keep_ids=()):
     """Retire les div de structure (container/row/col) qui n'ont plus ni classe ni id, en gardant leur contenu."""
@@ -345,15 +391,17 @@ def pro_bar(p):
         else:
             items.append('<div class="nv"><a class="nv-a" href="%s"%s>%s</a></div>' % (href, cu, lab))
     hs = soup(C.rewrite(ch['header_html'], SITE))
-    tools = ''.join('<a href="%s"%s>%s</a>' % (esc(a['href']), ' target="_blank" rel="noopener"' if a.get('target') else '', esc(a.get_text(' ', strip=True)))
+    sites = ''.join('<li><a href="%s"%s>%s %s</a></li>' % (esc(a['href']), ' target="_blank" rel="noopener"' if a.get('target') else '', esc(a.get_text(' ', strip=True)), ico('ext'))
                     for a in hs.select('#menu-nos-sites a'))
+    lab_sites = (hs.select_one('#btn-websites img') or {}).get('alt', 'Nos sites') if hs.select_one('#btn-websites img') else 'Nos sites'
+    tools = '<div class="nv has-sub pb-sites"><button class="nv-a dd2" type="button" aria-expanded="false">%s %s</button><button class="dd" type="button" aria-expanded="false" aria-label="%s">%s</button><ul class="sub">%s</ul></div>' % (esc(lab_sites), '', esc(lab_sites), ico('down'), sites)
     gp = hs.select_one('#push-gp a')
     gp_html = '<a class="pb-gp" href="%s">%s %s</a>' % (esc(gp['href']), esc(gp.get_text(' ', strip=True)), ico('arrow')) if gp else ''
     return f'''<nav class="probar" aria-label="Espace adhérent">
  <div class="wrap">
-  <a class="pb-home" href="{U('/pro')}">{ico('user')}<span>Espace adhérent</span></a>
+  <a class="pb-home" href="{U('/pro')}"><span class="pb-q" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><small>Planète Bordeaux</small><b>Espace adhérent</b></span></a>
   <div class="pb-nav">{''.join(items)}</div>
-  <div class="pb-tools"><span class="pb-ext">{tools}</span>{gp_html}</div>
+  <div class="pb-tools">{tools}{gp_html}</div>
  </div>
 </nav>'''
 
@@ -543,6 +591,10 @@ def gallery(imgs, lang, cls='gal'):
     """Photos qui glissent (DA 34), sans défilement automatique ; les flèches sont hors contenu (data-iso-skip)."""
     ui = UI[lang]
     figs = ''.join('<figure class="g-it">%s</figure>' % str(i) for i in imgs)
+    # cadre au format des photos paysage de la galerie (une bouteille détourée ne doit pas imposer un cadre très haut)
+    ds = [img_dims(i) for i in imgs if img_dims(i)]
+    d = next((x for x in ds if x[0] >= x[1]), None) or (4, 3)
+    cls += '" style="--ar:%d/%d' % d
     nav = ''
     if len(imgs) > 1:
         nav = ('<div class="g-nav" data-iso-skip><span class="g-ct" aria-hidden="true"><b>1</b> / %d</span>'
@@ -564,6 +616,7 @@ def cross(el, lang, cls='rel'):
     grid = mk('div', 'xrel')
     for it in items:
         grid.append(it.extract())
+    set_frame(grid)
     if h:
         hh = h.extract(); addc(hh, 't2s')
         head = '<div class="sh">%s</div>' % str(hh)
@@ -585,12 +638,27 @@ def tpl_article(p, lang, bl):
     slider = si.select_one('#item-slider')
     imgs = [i.extract() for i in slider.find_all('img')] if slider else []
     if slider: slider.decompose()
+    if not imgs:
+        # une seule image hors carrousel (colonne de droite du site actuel) : même traitement que le carrousel
+        imgs = [i.extract() for i in si.find_all('img', class_='thumb') if not i.find_parent(class_='content') and not i.find_parent(class_='introduction')]
+        for fp in si.select('.figp'):
+            if not fp.find('img') and not fp.get_text(strip=True): fp.decompose()
     h1 = intro.find('h1') if intro else None
     if h1: addc(h1, 'a-h1'); title_fx(h1, 8)
     metas = [m.extract() for m in intro.select('p.meta')] if intro else []
     gm = intro.select_one('#ggmap') if intro else None
     if gm and not gm.get_text(strip=True): gm.decompose()
-    head = '<header class="ahead">%s</header>' % (inner(intro) if intro else '')
+    # visuel d'ouverture : la première image seule du texte passe à côté du titre, dans un cadre de la DA
+    lead_fig = ''
+    if len(imgs) == 1:
+        # une seule photo dans le carrousel : elle accompagne le titre plutôt que de flotter seule dans une bande
+        lead_fig = '<figure class="ahead-ph">%s</figure>' % str(imgs[0]); imgs = []
+    elif not imgs and content is not None:
+        first = next((c for c in content.find_all(True, recursive=False) if 'sp' not in (c.get('class') or [])), None)
+        if first is not None and 'figp' in (first.get('class') or []) and 'one' in (first.get('class') or []):
+            first = first.extract(); first['class'] = [c for c in first['class'] if c not in ('figp', 'one')] + ['ahead-ph']
+            lead_fig = str(first)
+    head = '<header class="ahead%s"><div class="ah-t">%s</div>%s</header>' % (' has-ph' if lead_fig else '', inner(intro) if intro else '', lead_fig)
     hero = ''
     if imgs:
         hero = '<figure class="ahero">%s</figure>' % gallery(imgs, lang, 'gal gal-h')
@@ -605,8 +673,10 @@ def tpl_article(p, lang, bl):
     rest = si.get_text(strip=True) or si.find(['img', 'iframe', 'a'])
     rest_html = inner(si) if rest else ''
     body = '<div class="abd%s">%s%s</div>' % (' has-aside' if aside else '', str(content) + rest_html, aside)
-    main = ('<main id="contenu" class="art"><div class="wrap%s">%s<article class="a-main" data-iso>%s%s%s</article></div>%s</main>'
-            % ('' if aside else ' narrow', crumb(p, lang), head, hero, body, cross(cc, lang)))
+    kick = {'evenement': 'Agenda', 'vigneron': 'Vies de vignerons'}.get(p['tpl'], 'Actualité' if p.get('site') != 'pro' else 'Actualité de l’espace adhérent')
+    if lang == 'en': kick = {'evenement': 'Agenda', 'vigneron': 'Winegrowers'}.get(p['tpl'], 'News')
+    main = ('<main id="contenu" class="art"><div class="wrap%s">%s<span class="kick red a-kick">%s</span><article class="a-main" data-iso>%s%s%s</article></div>%s</main>'
+            % ('' if aside else ' narrow', crumb(p, lang), esc(kick), head, hero, body, cross(cc, lang)))
     return main
 
 # ------------------------------------------------------------------ gabarit : recette
@@ -617,6 +687,10 @@ def tpl_recette(p, lang, bl):
     imgs = [i.extract() for i in slider.find_all('img')] if slider else []
     if slider:
         sl_par = slider.parent; slider.decompose()
+    if not imgs:
+        imgs = [i.extract() for i in si.find_all('img', class_='thumb') if not i.find_parent(id='instructions') and not i.find_parent(class_='introduction')]
+        for fp in si.select('.figp'):
+            if not fp.find('img') and not fp.get_text(strip=True): fp.decompose()
     intro = si.select_one('.introduction')
     h1 = intro.find('h1') if intro else None
     if h1: addc(h1, 'a-h1'); title_fx(h1, 7)
@@ -778,8 +852,38 @@ def tpl_liste(p, lang, bl):
         parts.append('<section class="filters" data-iso><div class="wrap">%s<p class="f-msg" data-iso-skip hidden></p></div></section>' % inner(fl))
     if ar is not None:
         clean(ar); unwrap_shells(ar)
+        # listes de l'espace adhérent : titre, filtre et « à la une » sont dans le même bloc ; on les met en forme DA
+        h1 = ar.find('h1')
+        if h1 is not None and mi is None and not h1.find_previous(['h1', 'h2', 'h3', 'h4', 'h5', 'h6']):
+            h1 = h1.extract(); h1['class'] = ['t1s']; title_fx(h1, 6)
+            parts[0] = pro_hero(p, lang, str(h1), '', small=True) if p.get('site') == 'pro' else '<section class="tband"><div class="wrap">%s<div class="tb-g" data-iso><div class="tb-t">%s</div></div></div></section>' % (crumb(p, lang), str(h1))
+        form = ar.find('form')
+        if form is not None and fl is None:
+            form = form.extract()
+            form['data-filter'] = p['path'].split('?')[0]; form['novalidate'] = ''
+            for f_ in form.select('.filter'):
+                addc(f_, 'fgp')
+                lab = f_.select_one('.filter-placeholder')
+                if lab and lab.name == 'span': addc(lab, 'fgl')
+                ul = f_.find('ul')
+                if ul:
+                    addc(ul, 'chips')
+                    for a in ul.find_all('a'):
+                        a['role'] = 'button'; a['aria-pressed'] = 'true' if 'active' in (a.get('class') or []) else 'false'
+            q = form.select_one('input.filter-search')
+            if q: q['autocomplete'] = 'off'; q['type'] = 'search'
+            btn = form.find('button')
+            if btn: addc(btn, 'btn', 'red', 'sm', 'fval')
+            parts.append('<section class="filters" data-iso><div class="wrap">%s<p class="f-msg" data-iso-skip hidden></p></div></section>' % str(form))
+        hl = ar.select_one('.item.highlight')
+        if hl is not None:
+            une = hl.find_previous_sibling('h2')
+            hl = hl.extract(); hl['class'] = ['une-hl']
+            th = hl.select_one('.thumb'); set_frame(th, 'img') if th is not None else None
+            u = (str(une.extract()) if une is not None else '')
+            parts.append('<section class="sec une-l" data-iso><div class="wrap">%s%s</div></section>' % (u.replace('<h2>', '<h2 class="kick red">', 1), str(hl)))
         js = ar.select_one('.jscroll') or ar
-        addc(js, 'arch')
+        addc(js, 'arch'); set_frame(js, '.thumb img')
         for it in js.select('.item'): addc(it, 'card')
         more = js.select_one('#more')
         if more is not None:
@@ -1218,8 +1322,9 @@ def home_main():
     if pr is not None and vg:
         g = pr.select_one('.vgs'); g.clear()
         for it in vg:
-            g.append(soup('<article class="vgc"><a class="ph" href="%s"><img src="%s" alt="%s"></a><h3><a href="%s">%s</a></h3><p class="ap">%s</p></article>'
-                          % (esc(it['href']), esc(it['src']), esc(it['alt']), esc(it['href']), esc(it['title']), esc(it['ex'][:140] + ('…' if len(it['ex']) > 140 else '')))).find(True))
+            m_ = DIM_RX.search(it['src']); ar = ' style="aspect-ratio:%s/%s!important"' % m_.groups() if m_ else ''
+            g.append(soup('<article class="vgc"><a class="ph" href="%s"%s><img src="%s" alt="%s"></a><h3><a href="%s">%s</a></h3><p class="ap">%s</p></article>'
+                          % (esc(it['href']), ar, esc(it['src']), esc(it['alt']), esc(it['href']), esc(it['title']), esc(it['ex'][:140] + ('…' if len(it['ex']) > 140 else '')))).find(True))
         for n in pr.select('p.note'): n.decompose()
         g.insert_after(soup('<div class="btns da-more">%s</div>' % mk_links([('Nos vies de vignerons', '/vies-vignerons'), ('Histoire du Syndicat', '/syndicat/histoire')])).find(True))
         # le président : nom et rôle réels, sans citation inventée
@@ -1272,9 +1377,10 @@ def pro_services_cards():
         for b in p['blocks']:
             if b['id'] != 'front-services': continue
             s = soup(C.rewrite(b['html'], SITE))
-            for sv in s.select('.service'):
-                a = sv.select_one('a.title'); img = sv.select_one('img')
-                cards += '<a href="%s"><span class="ph"><img src="%s" alt=""></span><h3>%s</h3></a>' % (esc(a['href']), esc(img['src']) if img else '', esc(a.get_text(strip=True)))
+            for k, sv in enumerate(s.select('.service')):
+                a = sv.select_one('a.title')
+                key = ['c_vin_053_packshot', 'c_vin_010_cuve', 'c_vignoble_06_raisin', 'c_vin_09_cuve'][k % 4]
+                cards += '<a href="%s"><span class="ph"><img src="%s" alt=""></span><h3>%s</h3></a>' % (esc(a['href']), IM(key), esc(a.get_text(strip=True)))
     return '<div id="adherents" class="psv"><div class="adh-h"><h3>Services à l’adhérent</h3></div><div class="related psv-g">%s</div></div>' % cards
 
 def p_syndicat():
@@ -1285,11 +1391,12 @@ def p_syndicat():
                                          '/pro/services/gdon/presentation', '/pro/services/boite-a-outils/vos-outils', '/pro/actus/bordeaux-info/linfo-des-bordeaux-2026', '/pro/contact']),
               ('Qui sommes-nous', ['/syndicat/histoire', '/syndicat/nos-appellations', '/syndicat/partenaires'])]
     secs = ''
-    fallback = ['c_inst_planete_bordeaux', 'c_vignoble_01_raisin', 'c_confrerie_22_gaye', 'c_inst_president_3', 'c_salle_01_voile', 'c_vignoble_06_raisin']
+    fallback = ['c_inst_batimentplanetebordeaux', 'c_vignoble_brouillard_paysage_13_favoreat', 'c_inst_president_3', 'c_vigneron_03_vigneron', 'c_vignoble_recolte_main_12_favoreat',
+                'c_vigneron_tournier26_08', 'c_vin_053_packshot', 'c_vin_010_cuve', 'c_vignoble_06_raisin', 'c_vin_09_cuve', 'c_vignoble_04_raisin', 'c_salle_01_voile', 'c_inst_planete_bordeaux', 'c_vignoble_02_raisin', 'c_confrerie_22_gaye']
     for k, (lab, paths) in enumerate(groups):
         cards = ''
         for j, h in enumerate(paths):
-            src = first_img(h) or '%s/_da/img/%s' % (B, IMG_EXT.get(fallback[j % len(fallback)]))
+            src = IM(fallback[(j + 2 * k) % len(fallback)])
             cards += '<a href="%s"><span class="ph"><img src="%s" alt=""></span><h3>%s</h3></a>' % (esc(U(h)), esc(src), esc(pro_title(h)))
         secs += '<section class="sec" style="padding-top:%s"><div class="wrap"><div class="sh"><h2 class="t2">%s</h2></div><div class="related rel3">%s</div></div></section>' % ('0' if k else '0', esc(lab), cards)
     head = ('<section class="shero dap-top" style="padding-bottom:clamp(28px,4vw,48px)"><div class="wrap">%s<h1 class="t1s" style="margin-top:18px">Le <span class="hl">Syndicat</span></h1>'
@@ -1396,6 +1503,272 @@ def home_page(p):
     return shell(p, home_main(), 'accueil', 'fr', extra_cls='t-da')
 
 
+# ------------------------------------------------------------------ V4 : l'espace adhérent (/pro) dans la DA
+# Textes, titres, liens et head iso ; les images sont libres sur /pro : les bannières WordPress cèdent la place aux photos
+# du client (Loi Evin : ni trinquage, ni verre levé, ni bouchon qui saute).
+def IM(k):
+    return '%s/_da/img/%s' % (B, IMG_EXT.get(k, k + '.webp'))
+
+PRO_PH = [  # préfixe d'adresse -> photos de la DA (la première est la grande)
+    ('/pro/syndicat/chiffres-cles', ['c_vignoble_brouillard_paysage_13_favoreat', 'c_vignoble_recolte_main_12_favoreat']),
+    ('/pro/syndicat/delegues-cantonaux', ['c_vigneron_03_vigneron', 'c_vigneron_tournier26_08']),
+    ('/pro/syndicat/services/organigramme', ['c_inst_president_3', 'c_inst_batimentplanetebordeaux']),
+    ('/pro/syndicat/services', ['c_inst_planete_bordeaux', 'c_salle_01_voile']),
+    ('/pro/syndicat', ['c_inst_batimentplanetebordeaux', 'c_vignoble_brouillard_crepuscule_01_favoreat']),
+    ('/pro/services/service-capsules', ['c_vin_053_packshot', 'c_cave_07_cave']),
+    ('/pro/en/services/service-capsules', ['c_vin_053_packshot', 'c_cave_07_cave']),
+    ('/pro/services/reglement', ['c_vin_010_cuve', 'c_vin_09_cuve']),
+    ('/pro/en/services/reglement', ['c_vin_010_cuve', 'c_vin_09_cuve']),
+    ('/pro/services/gdon', ['c_vignoble_06_raisin', 'c_vignoble_011_raisin']),
+    ('/pro/en/services/gdon', ['c_vignoble_06_raisin', 'c_vignoble_011_raisin']),
+    ('/pro/services/boite-a-outils', ['c_vin_09_cuve', 'c_cave_05_cave']),
+    ('/pro/en/services/boite-a-outils', ['c_vin_09_cuve', 'c_cave_05_cave']),
+    ('/pro/actus/bordeaux-info', ['c_vignoble_04_raisin', 'c_vignoble_02_raisin']),
+    ('/pro/contact', ['c_salle_01_voile', 'c_inst_planete_bordeaux']),
+    ('/pro', ['c_vignoble_brouillard_crepuscule_01_favoreat', 'c_vignoble_01_raisin']),
+]
+def pro_photos(path):
+    for pre, ks in PRO_PH:
+        if path == pre or path.startswith(pre): return ks
+    return ['c_vignoble_brouillard_crepuscule_01_favoreat', 'c_vignoble_01_raisin']
+
+def pro_section(path):
+    """Rubrique du menu pro actuel qui contient la page (libellé exact), pour l'étiquette au-dessus du titre."""
+    best = None
+    for it in CHROME['pro']['menu']:
+        for x in [it] + (it.get('children') or []):
+            h = C.rewrite(x['href'], SITE)[len(B):]
+            base_ = '/'.join(h.split('/')[:4])
+            if base_ and len(base_) > 4 and path.startswith(base_.rstrip('/')):
+                if best is None or len(base_) > best[0]: best = (len(base_), it['label'], C.rewrite(it['href'], SITE))
+    return (best[1], best[2]) if best else ('Espace adhérent', U('/pro'))
+
+def pro_hero(p, lang, title_html, lead_html, photos=None, small=False):
+    ks = photos or pro_photos(p['path'])
+    lab, href = pro_section(p['path'])
+    ph = ('<div class="ph-ph"><figure class="pq1"><img src="%s" alt=""></figure><figure class="pq2"><img src="%s" alt=""></figure></div>' % (IM(ks[0]), IM(ks[1]))) if not small else ''
+    return ('<section class="phero%s"><div class="wrap">%s<div class="ph-g"><div class="ph-t"><a class="kick" href="%s"><i style="--c:var(--creme)"></i>%s</a>'
+            '<div class="ph-iso" data-iso>%s%s</div></div>%s</div></div></section>'
+            % (' small' if small else '', crumb(p, lang), esc(href), esc(lab), title_html, lead_html, ph))
+
+DOC_RX = re.compile(r'\.(pdf|xlsx?|docx?|pptx?|zip|odt|ods|csv)(\?|$)', re.I)
+
+def group_runs(root, pred, cls):
+    """Enveloppe chaque suite d'éléments frères qui vérifient pred dans un div.cls (structure seulement)."""
+    for parent in {id(e.parent): e.parent for e in root.find_all(pred)}.values():
+        run = []
+        kids = [k for k in parent.children if isinstance(k, Tag) or (isinstance(k, NavigableString) and k.strip())]
+        groups = []
+        for k in kids:
+            if isinstance(k, Tag) and pred(k): run.append(k)
+            else:
+                if run: groups.append(run); run = []
+        if run: groups.append(run)
+        for g in groups:
+            w = mk('div', cls); g[0].insert_before(w)
+            for e in g: w.append(e.extract())
+
+def pro_enhance(rc):
+    """Mise en forme DA du texte des pages pro (aucun mot ajouté ni retiré)."""
+    # bannière WordPress en tête (image libre sur /pro) : retirée
+    for el in list(rc.find_all(True, recursive=False)):
+        if el.name in ('h1', 'h2', 'h3', 'h4', 'h5', 'h6'): break
+        ims = [el] if el.name == 'img' else (el.find_all('img') if ('figp' in (el.get('class') or []) or 'figf' in (el.get('class') or [])) else [])
+        if ims and all('thumb' in (i.get('class') or []) for i in ims) and not el.get_text(strip=True): el.decompose()
+    # chiffres-clés : grandes valeurs en tuiles, pictos retirés
+    for f in rc.select('.figure'):
+        addc(f, 'kfig')
+        for th in f.select('.thumb'): th.decompose()
+    group_runs(rc, lambda t: t.name == 'div' and 'kfig' in (t.get('class') or []), 'kfigs')
+    # services du syndicat, rôles et missions : fiches
+    for b in rc.select('.block'):
+        addc(b, 'pcard')
+    # membres du bureau : portraits en cartes
+    group_runs(rc, lambda t: t.name == 'div' and 'member' in (t.get('class') or []), 'members')
+    # L'Info des Bordeaux : les lettres en cartes
+    for iss in rc.select('.issue'):
+        for im in iss.find_all('img'): im.decompose()
+        iss.insert(0, soup('<span class="pb-q" aria-hidden="true"><i></i><i></i><i></i><i></i></span>').find(True))
+        for a in iss.select('a.download'): addc(a, 'btn', 'line', 'sm')
+    group_runs(rc, lambda t: t.name == 'div' and 'issue' in (t.get('class') or []), 'issues')
+    # listes de documents (PDF, tableurs) : lignes avec pastille de format
+    for ul in rc.find_all(['ul', 'ol']):
+        if any(DOC_RX.search(a.get('href', '')) for a in ul.find_all('a', href=True)): addc(ul, 'docs')
+    for a in rc.find_all('a', href=True):
+        m = DOC_RX.search(a['href'])
+        if m: a['data-fmt'] = m.group(1).upper()[:4]; addc(a, 'doc')
+    for a in rc.select('a.download'):
+        if 'btn' not in (a.get('class') or []): addc(a, 'btn', 'line', 'sm')
+    return rc
+
+def tpl_pro_page(p, lang, bl):
+    sc = by_id(bl, 'single-content')
+    if sc is None: return generic(p, lang, bl)
+    clean(sc)
+    rc = sc.select_one('#right-content, #right-content-jeu, #right-content-ambassadeurs')
+    h1 = rc.find('h1') if rc is not None else None
+    ex = rc.select_one('.excerpt') if rc is not None else None
+    title = ''
+    lead = ''
+    if h1 is not None and not h1.find_previous(['h1', 'h2', 'h3', 'h4', 'h5', 'h6']):
+        h1 = h1.extract(); h1['class'] = ['t1s']; title_fx(h1, 6); title = str(h1)
+        if ex is not None and not ex.find_previous(['h2', 'h3', 'h4', 'h5', 'h6']):
+            ex = ex.extract(); ex['class'] = ['lead']; lead = str(ex)
+    if rc is not None: pro_enhance(rc)
+    hero = pro_hero(p, lang, title, lead) if title else '<div class="wrap">%s</div>' % crumb(p, lang)
+    body = left_page(sc, lang, ' pg-pro')
+    return '<main id="contenu" class="page pro-page">%s%s</main>' % (hero, body)
+
+def pro_news(n=3):
+    return list_items('/pro/news-pro', n)
+
+def pro_issues(n=4):
+    """Les dernières lettres « L'Info des Bordeaux » (numéro, date, lien réels)."""
+    out = []
+    for y in ('2026', '2025'):
+        p = PD.get('/pro/actus/bordeaux-info/linfo-des-bordeaux-%s' % y)
+        if not p: continue
+        for b in p['blocks']:
+            s = soup(C.rewrite(b['html'], SITE))
+            for iss in s.select('.issue'):
+                h = iss.find('h3'); a = iss.find('a', href=True)
+                if h and a: out.append((h.get_text(' ', strip=True), a['href'], y))
+    return out[:n]
+
+ISSUE_OF = {}
+def issue_index():
+    """Lettre -> (numéro et date, page de l'année) d'après les pages « L'Info des Bordeaux »."""
+    if ISSUE_OF: return ISSUE_OF
+    for p in PAGES:
+        if p['status'] != 200 or not p['path'].startswith('/pro/actus/bordeaux-info/'): continue
+        for b in p['blocks']:
+            s = soup(C.rewrite(b['html'], SITE))
+            for iss in s.select('.issue'):
+                h = iss.find('h3'); a = iss.find('a', href=True)
+                if h and a:
+                    ISSUE_OF.setdefault(a['href'][len(B):], (h.get_text(' ', strip=True), B + p['path'], pro_title(p['path'])))
+    return ISSUE_OF
+
+def tpl_pro_home(p, lang, bl):
+    ui = UI[lang]
+    fs = by_id(bl, 'front-slider'); fsv = by_id(bl, 'front-services')
+    parts = []
+    hero = ('<section class="phome"><div class="wrap ph-g"><div class="ph-t"><span class="kick red"><i style="--c:#fff"></i>Planète Bordeaux</span>'
+            '<p class="t1 phome-t">Espace <span class="hl">adhérent</span></p>'
+            '<div class="btns"><a class="btn red" href="%s">%s %s</a><a class="btn line" href="%s">%s</a></div></div>'
+            '<div class="ph-ph phome-ph"><figure class="pq1"><img src="%s" alt=""></figure><figure class="pq2"><img src="%s" alt=""></figure><figure class="pq3"><img src="%s" alt=""></figure></div></div></section>'
+            % (U('/pro/syndicat/presentation'), esc(CHROME['pro']['menu'][0]['label']), ico('arrow'), U('/pro/contact'), esc(CHROME['pro']['menu'][-1]['label']),
+               IM('c_vignoble_brouillard_crepuscule_01_favoreat'), IM('c_inst_batimentplanetebordeaux'), IM('c_vignoble_recolte_main_12_favoreat')))
+    parts.append(hero)
+    # blocs vides sur le site actuel (accueil pro anglais) : gardés dans le HTML, sans cadre vide à l'écran
+    def empty_block(b):
+        clean(b)
+        for im in b.find_all('img'): im.decompose()
+        return '<div class="blk-empty" data-iso hidden>%s</div>' % inner(b)
+    if fs is not None and not fs.get_text(strip=True):
+        parts.append(empty_block(fs)); fs = None
+    empty_fsv = ''
+    if fsv is not None and not fsv.get_text(strip=True):
+        empty_fsv = empty_block(fsv); fsv = None
+    if fs is not None:
+        clean(fs)
+        items = fs.select('.carousel-inner .item'); tabs = fs.select('.carousel-menu a')
+        pe = fs.select_one('#push-event')
+        ph = ['c_vignoble_brouillard_paysage_13_favoreat', 'c_vin_tournier26_32', 'c_inst_president_3']
+        cards = ''
+        for k, it in enumerate(items):
+            a = it.find('a')
+            if a is not None:
+                for im in a.find_all('img'): im.decompose()
+                a.append(soup('<img src="%s" alt="">' % IM(ph[k % 3])).find(True)); a['class'] = ['une-ph']
+            tab = tabs[k] if k < len(tabs) else None
+            if tab is not None:
+                tab = tab.extract(); tab['class'] = ['une-t']; tab['data-to'] = a['href'] if a is not None else ''
+            cards += '<article class="une-c">%s%s</article>' % (str(a) if a is not None else '', str(tab) if tab is not None else '')
+        rest_tabs = ''.join(str(t.extract()) for t in fs.select('.carousel-menu a'))
+        push = ''
+        if pe is not None:
+            th = pe.select_one('.thumb'); ct = pe.select_one('.content')
+            h2 = ct.find('h2') if ct else None
+            if h2: addc(h2, 't2')
+            for a in (ct.find_all('a') if ct else []): addc(a, 'btn', 'red')
+            push = '<div class="pkit"><div class="pk-ph">%s</div><div class="pk-c">%s</div></div>' % (inner(th) if th else '', inner(ct) if ct else '')
+        parts.append('<section class="sec une" data-iso><div class="wrap"><div class="une-g">%s</div>%s%s</div></section>' % (cards, rest_tabs, push))
+    # accès rapides : le menu pro actuel, libellés exacts (hors contenu)
+    quick = []
+    for it in CHROME['pro']['menu']:
+        for x in (it.get('children') or [it]):
+            quick.append('<a href="%s"><span><small>%s</small>%s</span>%s</a>' % (esc(C.rewrite(x['href'], SITE)), esc(it['label']), esc(x['label']), ico('arrow')))
+    parts.append('<section class="sec pquick"><div class="wrap"><div class="sh"><div style="display:grid"><span class="kick">Accès rapides</span><p class="t2 pq-t">Tout votre <span class="hl">espace</span></p></div></div><div class="qgrid">%s</div></div></section>' % ''.join(quick))
+    if fsv is not None:
+        clean(fsv)
+        h2 = fsv.find('h2')
+        if h2 is not None: addc(h2, 't2'); hl_tail(h2, 1)
+        svk = ['c_vin_053_packshot', 'c_vin_010_cuve', 'c_vignoble_06_raisin', 'c_vin_09_cuve']
+        svcs = fsv.select('.service')
+        for k, sv in enumerate(svcs):
+            addc(sv, 'svc', 'svc-%d' % (k % 4 + 1))
+            for im in sv.select('img'): im.replace_with(soup('<img src="%s" alt="">' % IM(svk[k % 4])).find(True))
+        grid = mk('div', 'svcs')
+        for sv in svcs: grid.append(sv.extract())
+        fc = fsv.select_one('#front-contact')
+        if fc is not None:
+            fc = fc.extract(); addc(fc, 'prat', 'fcontact')
+            for a in fc.select('a.contact'): addc(a, 'btn', 'red')
+        if h2 is not None: h2 = h2.extract()
+        unwrap_shells(fsv)
+        rest = inner(fsv) if (fsv.get_text(strip=True) or fsv.find(['img', 'a'])) else ''
+        parts.append('<section class="sec psrv" data-iso><div class="wrap"><div class="sh">%s</div><div class="ps-g">%s%s</div>%s</div></section>'
+                     % (str(h2) if h2 is not None else '', str(grid), str(fc) if fc is not None else '', rest))
+    # actualités pro et dernières lettres (vrais titres, vrais liens ; hors contenu)
+    nw = pro_news(3)
+    if nw:
+        cards = ''.join('<a href="%s"><span class="ph"><img src="%s" alt="%s"></span><span class="meta"><span class="tg">Actualité pro</span></span><h3>%s</h3></a>'
+                        % (esc(it['href']), esc(it['src']), esc(it['alt']), esc(it['title'])) for it in nw)
+        parts.append('<section class="sec pnews" style="padding-top:0"><div class="wrap"><div class="news-h"><p class="t3">Les actualités de l’espace adhérent</p><a class="lk" href="%s">%s %s</a></div><div class="related">%s</div></div></section>'
+                     % (U('/pro/news-pro'), 'Toutes les actualités', ico('arrow'), cards))
+    iss = pro_issues(4)
+    if iss:
+        lis = ''.join('<a class="iss-row" href="%s"><span class="pb-q" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span><small>L’Info des Bordeaux</small><b>%s</b></span>%s</a>' % (esc(h), esc(t), ico('arrow')) for t, h, y in iss)
+        parts.append('<section class="pidb"><div class="wrap pidb-g"><div><span class="kick" style="background:var(--jaune);color:var(--ink)">Chaque semaine</span><p class="t2">L’Info <span class="hl">des Bordeaux</span></p><a class="lk" href="%s">Toutes les lettres %s</a></div><div class="iss-list">%s</div></div></section>'
+                     % (U('/pro/actus/bordeaux-info/linfo-des-bordeaux-2026'), ico('arrow'), lis))
+    return '<main id="contenu" class="home pro-home">%s%s</main>' % (''.join(parts), empty_fsv)
+
+def tpl_pro_contact(p, lang, bl):
+    ct = None
+    for i, c, s_, r in bl:
+        if i == 'contact': ct = r
+    USED.add('contact')
+    if ct is None: return tpl_contact(p, lang, bl)
+    clean(ct)
+    h1 = ct.find('h1')
+    title = ''
+    if h1 is not None:
+        h1 = h1.extract(); h1['class'] = ['t1s']; title = str(h1)
+    cont = ct.select_one('.content'); frm = ct.select_one('.form')
+    if cont is not None: addc(cont, 'prose', 'ct-txt', 'pct')
+    if frm is not None: addc(frm, 'ct-form')
+    for f in ct.find_all('form'): f['data-maquette'] = ''; f['novalidate'] = ''
+    for d in ct.select('.contact-phone'): addc(d, 'pphone')
+    for d in ct.select('.contact-address'): addc(d, 'paddr')
+    unwrap_shells(ct)
+    hero = pro_hero(p, lang, title, '')
+    return '<main id="contenu" class="contact pro-contact">%s<section class="sec ct" data-iso><div class="wrap ct-g">%s</div></section></main>' % (hero, inner(ct))
+
+def tpl_pro_email(p, lang):
+    ix = issue_index()
+    info = ix.get(p['path'])
+    if info:
+        num, back, year_t = info
+        t = '<p class="mh-k"><span class="kick" style="background:var(--jaune);color:var(--ink)">L’Info des Bordeaux</span></p><p class="t2 mh-t">%s</p>' % esc(num)
+        back_l = '<a class="lk" href="%s">%s %s</a>' % (esc(back), ico('prev'), esc(year_t))
+    else:
+        t = '<p class="mh-k"><span class="kick">Lettre d’information</span></p><p class="t2 mh-t">%s</p>' % esc(email_label(p))
+        back_l = '<a class="lk" href="%s">%s %s</a>' % (U('/pro/actus/bordeaux-info/linfo-des-bordeaux-2026'), ico('prev'), esc(pro_title('/pro/actus/bordeaux-info/linfo-des-bordeaux-2026')))
+    head = '<section class="mhead"><div class="wrap">%s<div class="mh-g"><div>%s</div>%s</div></div></section>' % (crumb(p, lang), t, back_l)
+    body = tpl_email(p, lang).replace('<main id="contenu" class="mail">', '<main id="contenu" class="mail pro-mail">' + head, 1)
+    return body
+
 # ------------------------------------------------------------------ aiguillage
 TPL = {'actualite': tpl_article, 'evenement': tpl_article, 'vigneron': tpl_article, 'recette': tpl_recette, 'cepage': tpl_cepage,
        'page': tpl_page, 'page-titre': tpl_page, 'page-art': tpl_page, 'auteur': tpl_page, 'concours': tpl_page,
@@ -1425,12 +1798,16 @@ def render(p):
         return home_page(p)
     if tpl == 'vide':
         return ''          # page blanche sur le site actuel (200 sans contenu) : fichier vide, à l'identique
+    pro = p.get('site') == 'pro'
     if tpl == 'email':
+        if pro: return shell(p, tpl_pro_email(p, lang), 'pmail', lang)
         return shell(p, tpl_email(p, lang), 'email', lang, chrome=False)
     bl = blocks(p)
     infos = [x for x in bl if x[0] == 'informations']
     bl = [x for x in bl if x[0] != 'informations']
     fn = TPL.get(tpl, generic)
+    if pro:
+        fn = {'accueil': tpl_pro_home, 'page': tpl_pro_page, 'contact': tpl_pro_contact}.get(tpl, fn)
     USED.clear()
     main = fn(p, lang, bl)
     tail = ''

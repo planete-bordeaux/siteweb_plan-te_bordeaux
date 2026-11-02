@@ -175,3 +175,22 @@ L'espace adhérent, c'est le second WordPress, **https://pro.planete-bordeaux.fr
    - Les horaires « en direct » viennent aussi des données client. On les garde.
    - Supprime tout texte de maquette signalé « * » ou inventé (citations, faux événements de l'agenda de la maquette…). L'agenda et les actualités de l'accueil doivent montrer **les vraies dernières actualités** du site (titres, dates, images, liens réels). C'est vrai aussi pour les visages et les témoignages s'ils sont fictifs : garde les vrais noms et rôles connus (Stéphane Gabard, président…) et retire les citations inventées.
 6. **Le juge** compte maintenant 1 656 pages. Objectif : **1 656/1 656**, et 0 redirection manquante.
+
+---
+
+## V4 — l'espace adhérent, en plus propre et dans la DA
+
+Lucas : « l'espace adhérent, fais le plus clean, tu peux changer les images etc., le but c'est d'avoir un truc sympa » et « le rentrer dans la DA ».
+
+- **Le but : que `/daNN/pro/…` soit aussi soigné et aussi « DA » que l'accueil de la DA**, et pas une page WordPress rhabillée. Un adhérent doit sentir qu'il est sur le même site, dans un espace à lui. Pense « espace adhérent » d'un beau site institutionnel : accès rapides, services en cartes, actualités, documents, contacts, avec la hiérarchie, les rythmes, les composants, la typo, les surlignages et les couleurs de la DA.
+- **Les images sont libres sur `/pro`** (le juge ne les vérifie plus là). Remplace les visuels datés ou de mauvaise qualité (bannières WordPress, vignettes floues, captures, pictos du thème) par les photos du client de la DA (`sources/images_client.json`, clés `c_…`, exportées en webp dans `_da/img/`), ou par des compositions de la DA (aplats légers, filets, étiquettes, pictogrammes). Respecte la Loi Evin : pas de photos de trinquage, de verres levés ni de bouchon qui saute (`c_vigneron_tournier26_02`, `c_vigneron_tournier26_29` et `c_vin_01_cremant` sont exclues). Les PDF et documents téléchargeables gardent leurs liens.
+- **Les textes, les titres, les liens et le `<head>` restent iso**, ce que le juge vérifie toujours : on ne réécrit pas, on met en forme. Tu peux réorganiser la page, regrouper, mettre en cartes, en accordéons ou en onglets, à condition que tout le texte reste dans le HTML.
+- **Les gabarits à soigner en priorité :**
+  1. l'accueil pro ;
+  2. les pages « Votre syndicat » (présentation et historique, services, délégués de secteur avec la liste des délégués en fiches ou en tableau propre, chiffres-clés mis en valeur) ;
+  3. les services (service capsules avec actualité, magasin et catalogue ; règlements et formulaires en liste de documents claire ; GDON ; boîte à outils) ;
+  4. L'Info des Bordeaux, avec les lettres par année ;
+  5. les actualités pro, en liste et en article ;
+  6. le contact pro.
+- **Les newsletters e-mail** (570) restent intactes dans leur cadre, mais la page qui les entoure doit être propre : en-tête de la DA, barre « Espace adhérent », titre et date au-dessus de l'e-mail, retour à la liste.
+- **La barre « Espace adhérent »** doit être un vrai sous-menu de la DA, élégant, et pas une barre ajoutée.
