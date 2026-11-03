@@ -1,0 +1,157 @@
+{
+ "path": "/pro/syndicat/chiffres-cles",
+ "site": "pro",
+ "lang": "fr",
+ "tpl": "page",
+ "head": {
+  "title": "Chiffres-clés des AOC Bordeaux et Bordeaux Supérieur",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   {
+    "key": "description",
+    "attr": "name",
+    "content": "49 % du vignoble girondin, 4 100 adhérents, 24 caves coopératives, 300 maisons de négoce : les chiffres-clés des AOC Bordeaux et Bordeaux Supérieur, expliqués."
+   },
+   {
+    "key": "og:locale",
+    "attr": "property",
+    "content": "fr_FR"
+   },
+   {
+    "key": "og:type",
+    "attr": "property",
+    "content": "article"
+   },
+   {
+    "key": "og:title",
+    "attr": "property",
+    "content": "Chiffres-clés des AOC Bordeaux et Bordeaux Supérieur"
+   },
+   {
+    "key": "og:description",
+    "attr": "property",
+    "content": "49 % du vignoble girondin, 4 100 adhérents, 24 caves coopératives, 300 maisons de négoce : les chiffres-clés des AOC Bordeaux et Bordeaux Supérieur, expliqués."
+   },
+   {
+    "key": "og:url",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/syndicat/chiffres-cles"
+   },
+   {
+    "key": "og:site_name",
+    "attr": "property",
+    "content": "Planète Bordeaux"
+   },
+   {
+    "key": "article:published_time",
+    "attr": "property",
+    "content": "2016-05-31T13:37:34+00:00"
+   },
+   {
+    "key": "article:modified_time",
+    "attr": "property",
+    "content": "2024-05-02T14:21:47+00:00"
+   },
+   {
+    "key": "og:image",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/wp-content/uploads/chiffres-cles-planete-bordeaux.png"
+   },
+   {
+    "key": "og:image:width",
+    "attr": "property",
+    "content": "800"
+   },
+   {
+    "key": "og:image:height",
+    "attr": "property",
+    "content": "270"
+   },
+   {
+    "key": "og:image:type",
+    "attr": "property",
+    "content": "image/png"
+   },
+   {
+    "key": "author",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "twitter:card",
+    "attr": "name",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:label1",
+    "attr": "name",
+    "content": "Écrit par"
+   },
+   {
+    "key": "twitter:data1",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "twitter:label2",
+    "attr": "name",
+    "content": "Durée de lecture estimée"
+   },
+   {
+    "key": "twitter:data2",
+    "attr": "name",
+    "content": "1 minute"
+   },
+   {
+    "key": "redi-version",
+    "attr": "name",
+    "content": "1.2.7"
+   }
+  ],
+  "canonical": "https://pro.planete-bordeaux.fr/syndicat/chiffres-cles",
+  "alternates": [
+   {
+    "hreflang": "fr",
+    "href": "https://pro.planete-bordeaux.fr/syndicat/chiffres-cles"
+   }
+  ],
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles\",\"url\":\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles\",\"name\":\"Chiffres-clés sur Bordeaux Bordeaux Supérieur & votre Syndicat\",\"isPartOf\":{\"@id\":\"https://pro.planete-bordeaux.fr/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles#primaryimage\"},\"image\":{\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles#primaryimage\"},\"thumbnailUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/chiffres-cles-planete-bordeaux.png\",\"datePublished\":\"2016-05-31T13:37:34+00:00\",\"dateModified\":\"2024-05-02T14:21:47+00:00\",\"author\":{\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\"},\"description\":\"Tout ce qu'il faut savoir sur Bordeaux Bordeaux Supérieur résumé en chiffres-clés : histoire, nombre d'appellations, nombre de vins AOC ...\",\"breadcrumb\":{\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles#primaryimage\",\"url\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/chiffres-cles-planete-bordeaux.png\",\"contentUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/chiffres-cles-planete-bordeaux.png\",\"width\":800,\"height\":270},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/chiffres-cles#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://pro.planete-bordeaux.fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Votre syndicat\",\"item\":\"https://pro.planete-bordeaux.fr/syndicat\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Tout savoir sur Bordeaux Bordeaux Supérieur\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://pro.planete-bordeaux.fr/#website\",\"url\":\"https://pro.planete-bordeaux.fr/\",\"name\":\"Planète Bordeaux\",\"description\":\"AOC Bordeaux et Bordeaux Supérieur : le plus grand vignoble de vins fins au monde.\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://pro.planete-bordeaux.fr/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\",\"name\":\"wpdev\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/image/\",\"url\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"contentUrl\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"caption\":\"wpdev\"},\"url\":\"https://pro.planete-bordeaux.fr/author/wpdev\"}]}"
+  ],
+  "html_lang": "fr"
+ },
+ "crumb": [
+  {
+   "label": "Accueil",
+   "href": "{{B}}/pro"
+  },
+  {
+   "label": "Votre syndicat",
+   "href": "{{B}}/pro/syndicat"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "single-content",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"single-content\">\n<div class=\"row\">\n<div class=\"col-sm-4 hidden-xs\" id=\"left-nav\">\n<div class=\"col-sm-9 col-sm-offset-3\">\n<ul class=\"list-unstyled single-nav\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation\">Présentation</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation/historique\">Historique</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/contact\">Contact</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services\">Services</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services/les-services\">Les services</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services/organigramme\">Organigramme</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Délégués de secteur</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Chiffres-clés</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase active\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div class=\"col-sm-8 col-xs-12\" id=\"right-content\">\n\n<h1 class=\"text-uppercase\">Tout savoir sur les Bordeaux et Bordeaux Supérieur en chiffres</h1>\n<img alt=\"Tout savoir sur Bordeaux Bordeaux Supérieur\" class=\"thumb img-responsive\" src=\"{{B}}/pro/wp-content/uploads/chiffres-cles-planete-bordeaux-800x270.png\"/>\n<p><strong>Les AOC Bordeaux et Bordeaux Supérieur couvrent 49 % du vignoble girondin et rassemblent 4 100 adhérents, aux côtés de 24 caves coopératives et 300 maisons de négoce.</strong> Ces chiffres donnent la mesure de vos appellations et du poids collectif que porte votre Syndicat dans la filière. Vous trouverez ici les chiffres-clés publiés par le Syndicat, leur détail par appellation et par couleur, et ce qu’ils signifient pour votre exploitation.</p>\n<h3>En chiffres</h3>\n<ul>\n<li><strong>49 %</strong> du vignoble girondin.</li>\n<li><strong>53 357 hectares</strong> selon les chiffres-clés ci-dessous, et <strong>49 000 hectares</strong> pour la récolte 2023.</li>\n<li><strong>4 100 adhérents</strong>, <strong>24 caves coopératives</strong> et <strong>300 maisons de négoce</strong>.</li>\n<li><strong>55 %</strong> des volumes destinés à la vente en France et <strong>45 %</strong> à l’export (récolte 2023).</li>\n<li><strong>3 AOP et 1 IG</strong> : Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux et Fine Bordeaux.</li>\n</ul>\n<p><a href=\"http://bit.ly/2ImGnRi\">Pour en savoir encore plus</a></p>\n<h2>Les AOC Bordeaux et Bordeaux Supérieur, c’est :</h2>\n<div class=\"col-lg-4 col-xs-6 figure even text-center relative\">\n<div class=\"thumb\">\n<img alt=\"49 %\" src=\"{{B}}/pro/wp-content/uploads/001-chiffre-vignoble-bordelais.jpg\"/>\n</div>\n<p><strong>49 %</strong></p>\n<p class=\"text-uppercase\">du vignoble girondin</p>\n</div>\n<div class=\"col-lg-4 col-xs-6 figure odd text-center relative\">\n<div class=\"thumb\">\n<img alt=\"53 357\" src=\"{{B}}/pro/wp-content/uploads/002-chiffre-hectares-bordeaux.jpg\"/>\n</div>\n<p><strong>53 357</strong></p>\n<p class=\"text-uppercase\">hectares</p>\n</div>\n<div class=\"clearfix visible-sm-block\"></div>\n<div class=\"col-lg-4 col-xs-6 figure even text-center relative\">\n<div class=\"thumb\">\n<img alt=\"1,539 millions\" src=\"{{B}}/pro/wp-content/uploads/003-chiffre-hectolitres-vin-bordeaux.jpg\"/>\n</div>\n<p><strong>1,539 millions</strong></p>\n<p class=\"text-uppercase\">de litres par an</p>\n</div>\n<div class=\"clearfix hidden-sm hidden-xs\"></div>\n<div class=\"col-lg-4 col-xs-6 figure odd text-center relative\">\n<div class=\"thumb\">\n<img alt=\"2,52 millions\" src=\"{{B}}/pro/wp-content/uploads/005-chiffre-bouteilles-vin-bordeaux.jpg\"/>\n</div>\n<p><strong>2,52 millions</strong></p>\n<p class=\"text-uppercase\">de bouteilles</p>\n</div>\n<div class=\"clearfix visible-sm-block\"></div>\n<div class=\"col-lg-4 col-xs-6 figure even text-center relative\">\n<div class=\"thumb\">\n<img alt=\"4 100\" src=\"{{B}}/pro/wp-content/uploads/004-chiffre-adherents.jpg\"/>\n</div>\n<p><strong>4 100</strong></p>\n<p class=\"text-uppercase\">Adhérents</p>\n</div>\n<div class=\"col-lg-4 col-xs-6 figure odd text-center relative\">\n<div class=\"thumb\">\n<img alt=\"24\" src=\"{{B}}/pro/wp-content/uploads/006-chiffre-caves-cooperatives.jpg\"/>\n</div>\n<p><strong>24</strong></p>\n<p class=\"text-uppercase\">caves coopératives</p>\n</div>\n<div class=\"clearfix hidden-sm hidden-xs\"></div>\n<div class=\"clearfix visible-sm-block\"></div>\n<div class=\"col-lg-4 col-xs-6 figure even text-center relative\">\n<div class=\"thumb\">\n<img alt=\"300\" src=\"{{B}}/pro/wp-content/uploads/007-chiffre-maisons-negoce.jpg\"/>\n</div>\n<p><strong>300</strong></p>\n<p class=\"text-uppercase\">maisons de négoce</p>\n</div>\n<div class=\"col-xs-12 padding-0 diagram\">\n<h2>Fiche d’identité des appellations</h2>\n<div class=\"thumb text-center\">\n<img alt=\"Fiche d'identité\" class=\"img-responsive\" src=\"{{B}}/pro/wp-content/uploads/Plan-de-travail-1-11.png\"/>\n</div>\n</div>\n<h2>Le détail par appellation et par couleur</h2>\n<p>Le Syndicat publie aussi la répartition de la production et des surfaces par couleur, présentée avec les chiffres de la récolte 2023 :</p>\n<table>\n<thead>\n<tr><th>Appellation</th><th>Couleur</th><th>Part de la production</th><th>Surface</th></tr>\n</thead>\n<tbody>\n<tr><td>AOP Bordeaux</td><td>Rouge</td><td>53 %</td><td>28 235 ha</td></tr>\n<tr><td>AOP Bordeaux</td><td>Blanc sec et doux</td><td>10 %</td><td>5 551 ha</td></tr>\n<tr><td>AOP Bordeaux</td><td>Rosé</td><td>7 %</td><td>3 779 ha</td></tr>\n<tr><td>AOP Bordeaux</td><td>Clairet</td><td>0,7 %</td><td>364 ha</td></tr>\n<tr><td>AOP Bordeaux</td><td>Claret</td><td>Production en cours</td><td>À partir du millésime 2025</td></tr>\n<tr><td>AOP Bordeaux Supérieur</td><td>Rouge</td><td>25 %</td><td>13 582 ha</td></tr>\n<tr><td>AOP Bordeaux Supérieur</td><td>Blanc et liquoreux</td><td>0,1 %</td><td>21 ha</td></tr>\n<tr><td>AOP Crémant de Bordeaux</td><td>Blanc</td><td>0,1 %</td><td>15 ha</td></tr>\n<tr><td>AOP Crémant de Bordeaux</td><td>Rosé</td><td>0,05 %</td><td>6 ha</td></tr>\n<tr><td>IG Fine Bordeaux</td><td>Eau-de-vie</td><td>16 hectolitres</td><td>—</td></tr>\n</tbody>\n</table>\n<p>Source : la page <a href=\"{{B}}/syndicat/nos-appellations\">Nos appellations</a> du site grand public.</p>\n<h2>Pourquoi deux chiffres de surface ?</h2>\n<p>Les chiffres-clés de cette page (53 357 hectares) ne précisent pas leur année de référence. Le site grand public donne 49 000 hectares pour la récolte 2023. Les deux s’accordent sur l’essentiel : vos appellations représentent 49 % du vignoble girondin. Pour les chiffres de récolte et d’arrachage les plus récents, reportez-vous au rapport d’activité 2025, présenté lors de l’Assemblée générale du 13 mars 2026.</p>\n<h2>Ce que ces chiffres signifient pour vous</h2>\n<h3>Une appellation qui pèse dans la filière</h3>\n<p>Près de la moitié du vignoble girondin et 4 100 adhérents : c’est au nom de cet ensemble que votre Syndicat porte ses dossiers auprès de l’INAO, des instances de la filière et des pouvoirs publics, qu’il s’agisse des cahiers des charges, des mesures de crise ou de la protection des terroirs.</p>\n<h3>Un vignoble majoritairement rouge</h3>\n<p>Le Bordeaux rouge (53 % de la production) et le Bordeaux Supérieur rouge (25 %) représentent à eux deux plus des trois quarts des volumes. Les blancs (10 %), les rosés (7 %) et les clairets (0,7 %) complètent la gamme, et le Claret ouvre une nouvelle voie à partir du millésime 2025. C’est sur cette diversité que travaille le Syndicat lorsqu’il réfléchit à l’adaptation des profils produits et à une nouvelle segmentation.</p>\n<h3>Deux marchés presque à parts égales</h3>\n<p>Pour la récolte 2023, 55 % des volumes étaient destinés à la vente en France et 45 % à l’export. Le service Promotion du Syndicat mène ses actions sur ces deux fronts, en France et à l’étranger, en collaboration avec le CIVB.</p>\n<h3>Des opérateurs très divers</h3>\n<p>Vignerons, caves coopératives et maisons de négoce : les Bordeaux s’expriment à la fois par les vins de château et par les vins de marque, des vins d’assemblage élaborés dans les chais des négociants ou des caves coopératives. Le Syndicat défend et promeut l’ensemble de ces opérateurs.</p>\n<h3>Une représentation par secteur</h3>\n<p>Les adhérents sont représentés par des délégués de secteur, élus pour trois ans, qui font remonter vos préoccupations et vos propositions. Lors de l’Assemblée générale du 13 mars 2026, 164 délégués ont validé la clôture des comptes de l’exercice 2024/2025 et des modifications de statuts. <a href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Qui sont les délégués de secteur ?</a></p>\n<h2>Questions fréquentes</h2>\n<h3>Combien d’adhérents compte le Syndicat des Bordeaux ?</h3>\n<p>4 100 adhérents, selon les chiffres-clés publiés par le Syndicat. Les appellations comptent aussi 24 caves coopératives et 300 maisons de négoce.</p>\n<h3>Quelle surface représentent les AOC Bordeaux et Bordeaux Supérieur ?</h3>\n<p>53 357 hectares selon les chiffres-clés de cette page, 49 000 hectares pour la récolte 2023. Dans les deux cas, 49 % du vignoble girondin.</p>\n<h3>Quelle part des Bordeaux est vendue à l’export ?</h3>\n<p>45 % des volumes pour la récolte 2023, contre 55 % destinés à la vente en France.</p>\n<h3>Quelle couleur est la plus produite ?</h3>\n<p>Le rouge, de loin : 53 % de la production en Bordeaux rouge et 25 % en Bordeaux Supérieur rouge. Le blanc sec et doux suit avec 10 %, puis le rosé avec 7 %.</p>\n<h3>Où trouver les chiffres de la dernière récolte ?</h3>\n<p>Dans le rapport d’activité 2025 de votre Syndicat : l’Assemblée générale du 13 mars 2026 a fait le point sur les chiffres de récolte et d’arrachage. <a href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2025\">Lire le rapport d’activité 2025</a></p>\n<p><strong>Besoin d’un chiffre pour un dossier ou une question sur vos appellations ?</strong> L’accueil du Syndicat vous répond du lundi au vendredi au 05 57 97 19 20 ou à contact@planete-bordeaux.pro. <a href=\"{{B}}/pro/contact\">Contacter le Syndicat</a></p>\n\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "informations",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"informations\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vos infos</h3>\n</div>\n<div class=\"col-lg-9 col-xs-12 hidden-xs\">\n<a class=\"text-uppercase contact\" href=\"{{B}}/pro/contact\">Nous contacter</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12 excerpt\">\n<p>Retrouvez en un clic chaque édition de L’Info des Bordeaux.</p>\n</div>\n<div class=\"col-lg-9 col-xs-12 links\">\n<ul class=\"list-unstyled list-inline text-center text-uppercase\" id=\"menu-vos-infos\"><li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-25826\" id=\"menu-item-25826\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-24867\" id=\"menu-item-24867\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a></li>\n</ul>\n</div>\n</div>\n\n</div>\n</div>"
+  }
+ ],
+ "notes": [
+  "Les 7 vignettes chiffrées et la Fiche d’identité (image) sont conservées telles quelles ; un chapô et un encadré « En chiffres » placés avant la grille donnent tout de suite l’essentiel.",
+  "Ajout d’un tableau par appellation et par couleur (part de la production, surface) repris de la page grand public Nos appellations, présentée avec les chiffres de la récolte 2023, et des chiffres France/export (55 % / 45 %).",
+  "Section « Pourquoi deux chiffres de surface ? » : la page pro (53 357 ha, sans année) et le site grand public (49 000 ha, récolte 2023) divergent ; on l’explique au lieu de choisir, et on renvoie au rapport d’activité 2025 pour les chiffres les plus récents.",
+  "« Ce que ces chiffres signifient pour vous » en 5 points (poids collectif, rouge majoritaire, deux marchés, diversité des opérateurs, délégués de secteur), puis FAQ de 5 questions et appel à contacter l’accueil du Syndicat.",
+  "Sources : /pro/syndicat/chiffres-cles, /syndicat/nos-appellations (répartition par couleur, récolte 2023, France/export, vins de marque), /pro/news-pro/le-rapport-dactivite-2025 (AG du 13 mars 2026, 164 délégués), /pro/news-pro/le-rapport-dactivite-2022 (profils produits, segmentation), /pro/syndicat/presentation/roles-missions (promotion avec le CIVB, protection des terroirs), /pro/syndicat/delegues-cantonaux, /contact (3 AOP + 1 IG), /pro/contact (téléphone, email).",
+  "À faire valider par le Syndicat avant mise en ligne : « 1,539 millions de litres par an » et « 2,52 millions de bouteilles » (2,56 millions sur le site grand public pour 2023) semblent incohérents entre eux et avec 53 357 ha (unité probablement erronée) ; ils sont gardés dans les vignettes mais pas repris dans le texte. La page d’accueil grand public indique aussi « 55 % du vignoble girondin », contre 49 % ici. Aucun de ces chiffres n’est daté sur la page pro."
+ ]
+}

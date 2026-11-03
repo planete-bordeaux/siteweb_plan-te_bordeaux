@@ -198,7 +198,7 @@ function readBody(req) {
   });
 }
 /* Bouton « Remarque » sur chaque page des sites DA 46 / DA 40 : ajouté à l'envoi, les fichiers recopiés restent iso. */
-const REMARQUES_JS = '<script src="/nouvelles-pages/remarques.js" defer></script>';
+const REMARQUES_JS = '<script src="/nouvelles-pages/remarques.js?v=2" defer></script>';
 function avecRemarques(rel, html) {
   if (!/^\/da(46|40)\//.test(rel) || html.includes(REMARQUES_JS)) return html;
   const i = html.lastIndexOf('</body>');

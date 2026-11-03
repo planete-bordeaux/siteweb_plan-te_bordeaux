@@ -1,0 +1,133 @@
+{
+ "path": "/pro/syndicat/presentation/historique",
+ "site": "pro",
+ "lang": "fr",
+ "tpl": "page",
+ "head": {
+  "title": "Historique de votre syndicat | Planète Bordeaux",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   {
+    "key": "description",
+    "attr": "name",
+    "content": "Retrouvez toute l'histoire de votre syndicat depuis sa création jusqu'aux dernières élections ayant eu lieu."
+   },
+   {
+    "key": "og:locale",
+    "attr": "property",
+    "content": "fr_FR"
+   },
+   {
+    "key": "og:type",
+    "attr": "property",
+    "content": "article"
+   },
+   {
+    "key": "og:title",
+    "attr": "property",
+    "content": "Historique de votre syndicat | Planète Bordeaux"
+   },
+   {
+    "key": "og:description",
+    "attr": "property",
+    "content": "Retrouvez toute l'histoire de votre syndicat depuis sa création jusqu'aux dernières élections ayant eu lieu."
+   },
+   {
+    "key": "og:url",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/syndicat/presentation/historique"
+   },
+   {
+    "key": "og:site_name",
+    "attr": "property",
+    "content": "Planète Bordeaux"
+   },
+   {
+    "key": "article:published_time",
+    "attr": "property",
+    "content": "2016-05-31T13:08:59+00:00"
+   },
+   {
+    "key": "article:modified_time",
+    "attr": "property",
+    "content": "2022-12-01T16:17:07+00:00"
+   },
+   {
+    "key": "author",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "twitter:card",
+    "attr": "name",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:label1",
+    "attr": "name",
+    "content": "Écrit par"
+   },
+   {
+    "key": "twitter:data1",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "twitter:label2",
+    "attr": "name",
+    "content": "Durée de lecture estimée"
+   },
+   {
+    "key": "twitter:data2",
+    "attr": "name",
+    "content": "1 minute"
+   },
+   {
+    "key": "redi-version",
+    "attr": "name",
+    "content": "1.2.7"
+   }
+  ],
+  "canonical": "https://pro.planete-bordeaux.fr/syndicat/presentation/historique",
+  "alternates": [
+   {
+    "hreflang": "fr",
+    "href": "https://pro.planete-bordeaux.fr/syndicat/presentation/historique"
+   }
+  ],
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique\",\"url\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique\",\"name\":\"Historique de votre syndicat | Planète Bordeaux\",\"isPartOf\":{\"@id\":\"https://pro.planete-bordeaux.fr/#website\"},\"datePublished\":\"2016-05-31T13:08:59+00:00\",\"dateModified\":\"2022-12-01T16:17:07+00:00\",\"author\":{\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\"},\"description\":\"Retrouvez toute l'histoire de votre syndicat depuis sa création jusqu'aux dernières élections ayant eu lieu.\",\"breadcrumb\":{\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://pro.planete-bordeaux.fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Votre syndicat\",\"item\":\"https://pro.planete-bordeaux.fr/syndicat\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Présentation\",\"item\":\"https://pro.planete-bordeaux.fr/syndicat/presentation\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Historique\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://pro.planete-bordeaux.fr/#website\",\"url\":\"https://pro.planete-bordeaux.fr/\",\"name\":\"Planète Bordeaux\",\"description\":\"AOC Bordeaux et Bordeaux Supérieur : le plus grand vignoble de vins fins au monde.\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://pro.planete-bordeaux.fr/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\",\"name\":\"wpdev\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/image/\",\"url\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"contentUrl\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"caption\":\"wpdev\"},\"url\":\"https://pro.planete-bordeaux.fr/author/wpdev\"}]}"
+  ],
+  "html_lang": "fr"
+ },
+ "crumb": [
+  {
+   "label": "Accueil",
+   "href": "{{B}}/pro"
+  },
+  {
+   "label": "Votre syndicat",
+   "href": "{{B}}/pro/syndicat"
+  },
+  {
+   "label": "Présentation",
+   "href": "{{B}}/pro/syndicat/presentation"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "single-content",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"single-content\">\n<div class=\"row\">\n<div class=\"col-sm-4 hidden-xs\" id=\"left-nav\">\n<div class=\"col-sm-9 col-sm-offset-3\">\n<ul class=\"list-unstyled single-nav\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation\">Présentation</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase active\" href=\"{{B}}/pro/syndicat/presentation/historique\">Historique</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/contact\">Contact</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services\">Services</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services/les-services\">Les services</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services/organigramme\">Organigramme</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Délégués de secteur</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Chiffres-clés</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div class=\"col-sm-8 col-xs-12 no-thumb\" id=\"right-content\">\n\n<h1 class=\"text-uppercase\">Historique</h1>\n<p>« Je ne saurais assez recommander à l’amateur éclairé de se promener dans le vaste jardin viticole où l’on produit des Bordeaux Supérieur.<br/>\nIl y verra des paysages purs, c’est-à-dire exempts d’artifice. Il découvrira une exceptionnelle richesse de pierres vénérables et autres témoins d’un passé respecté.<br/>\nIl rencontrera des hommes et des femmes au langage direct, encore voisins de celui que venait chercher Montesquieu pour se retrouver aux sources de la société. Alors, le vin aura pour lui un autre goût. »</p>\n<p><em><strong>Bernard Ginestet,</strong><br/>\n<strong> Le Grand Bernard des Vins de France – Bordeaux Supérieur, 1988</strong>.</em></p>\n<p> </p>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1936\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1936.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1936</h2>\n<p>Décret des appellations Bordeaux et Bordeaux Supérieur.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">1967</h2>\n<p>— Naissance du Syndicat Viticole régional des AOC Bordeaux et Bordeaux Supérieur. Demande d’agrément obligatoire pour les rouges.</p>\n<p>— Sa première mission est la défense de l’appellation et de son intégrité. Il fixe les conditions de production.</p>\n<p>— Sa deuxième mission consiste à promouvoir ces appellations, en France et à l’étranger, avec les instances régionales et les autres organismes de la filière.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1967\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1967.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1974\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1974.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1974</h2>\n<p>Décret relatif aux examens analytiques et organoleptiques.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<h2 class=\"date relative\">1979</h2>\n<p>Édification de la Maison de la Qualité à Beychac et Caillau.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<div class=\"thumb text-left\">\n<img alt=\"1980\" class=\"thumb img-responsive\" src=\"{{B}}/pro/wp-content/uploads/temp-petit-blanc-histoire.jpg\"/>\n</div>\n<h2 class=\"date relative\">1980</h2>\n<p>Le Syndicat devient officiellement Organisme agréé par l’INAO. Il a en charge de mettre en œuvre les opérations matérielles liées à la procédure d’agrément pour la dégustation et l’analyse des vins.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">1990</h2>\n<p>Création de l’AOC Crémant de Bordeaux.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1990\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/Crémant.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1998\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1998.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1998</h2>\n<p>Création du site touristique « Planète Bordeaux » au siège du Syndicat des Bordeaux, à Beychac et Caillau.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<h2 class=\"date relative\">2000</h2>\n<p>Le Syndicat réorganisation la partie Organisme Agréé par l’INAO pour l’agrément des vins de Bordeaux et Bordeaux Supérieur.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2001\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/2001.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">2001</h2>\n<p>Le service agrément obtient la certification ISO 9001 version 2000 pour les activités relatives à l’agrément.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">2007</h2>\n<p>Le 5 juillet, le Syndicat des AOC Bordeaux et Bordeaux supérieur est reconnu ODG par l’INAO.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2007\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/2007.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2008\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/2008.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">2008</h2>\n<p>Réforme du système d’agrément des vins. Les contrôles portent sur les conditions de production et sur le produit fini.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<h2 class=\"date relative\">2010</h2>\n<p>Plan « Bordeaux demain » : c’est un projet de la filière basé sur une ambition collective.</p>\n<p>Suite à un diagnostic stratégique de la filière réalisé en 2009, des travaux se sont organisés autour de 4 piliers : compétitivité, marque, dynamique commerciale, pilotage de la filière.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<div class=\"thumb text-left\">\n<img alt=\"2014\" class=\"thumb img-responsive\" src=\"{{B}}/pro/wp-content/uploads/temp-blanc-histoire.jpg\"/>\n</div>\n<h2 class=\"date relative\">2014</h2>\n<p>Reconnaissance de l’Indication Géographique Fine Bordeaux.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2016\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/LOGO-ISO-9001-version-2008-300-250.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">2016</h2>\n<p>Le Syndicat obtient la certification ISO 9001 version 2008 pour le Service Technique.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">2021</h2>\n<p>Le Syndicat intègre 6 nouveaux cépages à titre expérimental dans ses cahiers des charges Bordeaux et Bordeaux Supérieur.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2021\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/Marselan-1920x645.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "informations",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"informations\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vos infos</h3>\n</div>\n<div class=\"col-lg-9 col-xs-12 hidden-xs\">\n<a class=\"text-uppercase contact\" href=\"{{B}}/pro/contact\">Nous contacter</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12 excerpt\">\n<p>En un clic, consultez toutes nos Infos !</p>\n</div>\n<div class=\"col-lg-9 col-xs-12 links\">\n<ul class=\"list-unstyled list-inline text-center text-uppercase\" id=\"menu-vos-infos\"><li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-25826\" id=\"menu-item-25826\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-24867\" id=\"menu-item-24867\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a></li>\n</ul>\n</div>\n</div>\n\n</div>\n</div>"
+  }
+ ]
+}

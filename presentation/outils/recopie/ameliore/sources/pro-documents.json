@@ -1,0 +1,128 @@
+{
+ "path": "/pro/services/reglement-et-formulaires/reglement-et-formulaires",
+ "site": "pro",
+ "lang": "fr",
+ "tpl": "page",
+ "head": {
+  "title": "Règlementation & formulaires pour vos déclarations et suivis pros",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   {
+    "key": "description",
+    "attr": "name",
+    "content": "Recherchez, téléchargez et complétez les différents documents officiels mis à disposition concernant la règlementation & les formulaires."
+   },
+   {
+    "key": "og:locale",
+    "attr": "property",
+    "content": "fr_FR"
+   },
+   {
+    "key": "og:type",
+    "attr": "property",
+    "content": "article"
+   },
+   {
+    "key": "og:title",
+    "attr": "property",
+    "content": "Règlementation & formulaires pour vos déclarations et suivis pros"
+   },
+   {
+    "key": "og:description",
+    "attr": "property",
+    "content": "Recherchez, téléchargez et complétez les différents documents officiels mis à disposition concernant la règlementation & les formulaires."
+   },
+   {
+    "key": "og:url",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires"
+   },
+   {
+    "key": "og:site_name",
+    "attr": "property",
+    "content": "Planète Bordeaux"
+   },
+   {
+    "key": "article:modified_time",
+    "attr": "property",
+    "content": "2026-10-13T12:59:32+00:00"
+   },
+   {
+    "key": "og:image",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/wp-content/uploads/reglements-formulaires-planete-bordeaux.png"
+   },
+   {
+    "key": "og:image:width",
+    "attr": "property",
+    "content": "800"
+   },
+   {
+    "key": "og:image:height",
+    "attr": "property",
+    "content": "270"
+   },
+   {
+    "key": "og:image:type",
+    "attr": "property",
+    "content": "image/png"
+   },
+   {
+    "key": "twitter:card",
+    "attr": "name",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:label1",
+    "attr": "name",
+    "content": "Durée de lecture estimée"
+   },
+   {
+    "key": "twitter:data1",
+    "attr": "name",
+    "content": "2 minutes"
+   },
+   {
+    "key": "redi-version",
+    "attr": "name",
+    "content": "1.2.7"
+   }
+  ],
+  "canonical": "https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires",
+  "alternates": [],
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires\",\"url\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires\",\"name\":\"Règlementation & formulaires pour vos déclarations et suivis pros\",\"isPartOf\":{\"@id\":\"https://pro.planete-bordeaux.fr/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires#primaryimage\"},\"image\":{\"@id\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires#primaryimage\"},\"thumbnailUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/reglements-formulaires-planete-bordeaux.png\",\"datePublished\":\"2016-06-24T09:18:04+00:00\",\"dateModified\":\"2026-10-13T12:59:32+00:00\",\"description\":\"Recherchez, téléchargez et complétez les différents documents officiels mis à disposition concernant la règlementation & les formulaires.\",\"breadcrumb\":{\"@id\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires#primaryimage\",\"url\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/reglements-formulaires-planete-bordeaux.png\",\"contentUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/reglements-formulaires-planete-bordeaux.png\",\"width\":800,\"height\":270},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires/reglement-et-formulaires#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://pro.planete-bordeaux.fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Services\",\"item\":\"https://pro.planete-bordeaux.fr/en/services\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Règlements et formulaires\",\"item\":\"https://pro.planete-bordeaux.fr/services/reglement-et-formulaires\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Règlements et formulaires\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://pro.planete-bordeaux.fr/#website\",\"url\":\"https://pro.planete-bordeaux.fr/\",\"name\":\"Planète Bordeaux\",\"description\":\"AOC Bordeaux et Bordeaux Supérieur : le plus grand vignoble de vins fins au monde.\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://pro.planete-bordeaux.fr/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"}]}"
+  ],
+  "html_lang": "fr"
+ },
+ "crumb": [
+  {
+   "label": "Accueil",
+   "href": "{{B}}/pro"
+  },
+  {
+   "label": "Services",
+   "href": "{{B}}/pro/en/services"
+  },
+  {
+   "label": "Règlements et formulaires",
+   "href": "{{B}}/pro/services/reglement-et-formulaires"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "single-content",
+   "cls": "container large service",
+   "html": "<div class=\"container large service\" id=\"single-content\">\n<div class=\"row\">\n<div class=\"col-sm-4 hidden-xs\" id=\"left-nav\">\n<div class=\"col-sm-9 col-sm-offset-3\">\n<ul class=\"list-unstyled single-nav\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/service-capsules\">Service capsules</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/service-capsules/actualite\">Actualités</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/service-capsules/horaires\">Magasin</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/service-capsules/gammes-tarifs\">Catalogue</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/reglement-et-formulaires\">Règlements et formulaires</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase active\" href=\"{{B}}/pro/services/reglement-et-formulaires/reglement-et-formulaires\">Règlements et formulaires</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/gdon\">GDON</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/gdon/presentation\">Présentation</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/gdon/symptomes\">Symptômes</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/gdon/documents-a-telecharger\">Documents à télécharger</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/gdon/procedure-de-suivi-vignes-friche\">Procédure de suivi des vignes en friche</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/boite-a-outils\">Boîte à outils</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/services/boite-a-outils/vos-outils\">Vos outils</a>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div class=\"col-sm-8 col-xs-12\" id=\"right-content\">\n\n<h1 class=\"text-uppercase\">Règlements et formulaires</h1>\n<img alt=\"Règlements et formulaires\" class=\"thumb img-responsive\" src=\"{{B}}/pro/wp-content/uploads/reglements-formulaires-planete-bordeaux-800x270.png\"/>\n<div class=\"excerpt\">\n<p>De la Déclaration d’identification au registre unique de manipulation, tous les documents nécessaires aux adhérents des Bordeaux et Bordeaux Supérieur sont téléchargeables.</p>\n</div>\n<h2>Tout ce qu’il vous faut savoir, en un seul clic !</h2>\n<p> </p>\n<h3>DE NOUVEAUX CÉPAGES A BORDEAUX</h3>\n<ul>\n<li>Consultation de la liste des <a href=\"{{B}}/pro/wp-content/uploads/Nouveaux-Cepages.pdf\">nouveaux cépages</a> (actualisé le 23/05/2022) et leurs <a href=\"{{B}}/pro/wp-content/uploads/Conditions-de-production-nouveaux-cepages.pdf\">conditions de production</a>.</li>\n<li>Pour toutes autres questions : <a href=\"{{B}}/pro/wp-content/uploads/FAQ-Nouveaux-Cepages.pdf\">FAQ nouveaux cépages</a></li>\n</ul>\n<p> </p>\n<h3>CONDITIONS DE PRODUCTIONS </h3>\n<ul>\n<li>Consultez les <a href=\"{{B}}/pro/wp-content/uploads/Conditions-production-2026-3.pdf\" rel=\"noopener\" target=\"_blank\">conditions de production 2026</a></li>\n</ul>\n<p> </p>\n<h3>CAHIERS DES CHARGES, PLANS D’INSPECTION ET LISTES DES DÉFAUTS</h3>\n<ul>\n<li>Consultation des Cahiers des Charges : <a href=\"{{B}}/pro/wp-content/uploads/CDC-Bordeaux-2026-05-21_compressed.pdf\" rel=\"noopener\" target=\"_blank\">AOC Bordeaux</a> – <a href=\"{{B}}/pro/wp-content/uploads/CDC-Bordeaux-superieur-2026-06-11-1.pdf\" rel=\"noopener\" target=\"_blank\">AOC Bordeaux Supérieur</a> –<a href=\"{{B}}/pro/wp-content/uploads/CDC-Cremant-de-Bordeaux-2026-06-10-1.pdf\" rel=\"noopener\" target=\"_blank\"> AOC Crémant de Bordeaux</a> – <a href=\"{{B}}/pro/wp-content/uploads/CDC-Fine-Bordeaux-2025-04-17-3.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">IG Fine Bordeaux</a></li>\n<li>Consultation des plans d’inspection : <a href=\"{{B}}/pro/wp-content/uploads/PI-Cremant-C7-1.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Crémant de Bordeaux</a> – <a href=\"{{B}}/pro/wp-content/uploads/PI-Fine-Bordeaux-1.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Fine Bordeaux</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/LISTE_DES_DEFAUTS_UTILISES_LORS_DES_CONTROLES_PRODUITS-AOC_Bx_BX_Sup_Cremant_.pdf\">Liste des défauts AOC Bordeaux, Bordeaux Supérieur, Crémant </a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Liste-des-défauts-IG-Fine-Bordeaux.pdf\">Liste des défauts IG Fine Bordeaux</a></li>\n<li>Consultation des dispositions de contrôle communes aux <a href=\"{{B}}/pro/wp-content/uploads/DCC-AOC-Viticoles-1.pdf\" rel=\"noopener\" target=\"_blank\">AOC viticoles (DCC)</a> et dispositions de contrôle spécifiques (DCS) : <a href=\"{{B}}/pro/wp-content/uploads/DCS-Bordeaux-version-4-2026-04-21-1.pdf\" rel=\"noopener\" target=\"_blank\">Bordeaux</a> – <a href=\"{{B}}/pro/wp-content/uploads/DCS-Bordeaux-Superieur-version-2-2025-08-26.pdf\" rel=\"noopener\" target=\"_blank\">Bordeaux Supérieur</a></li>\n</ul>\n<p> </p>\n<h3>DOSSIER D’IDENTIFICATION</h3>\n<p>Documents nécessaires à une première identification :</p>\n<ul>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Declaration-didentification-2.pdf\">Formulaire de déclaration d’identification</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Notice-DI-2.pdf\">Notice de la déclaration d’identification</a></li>\n<li>La fiche CVI à récupérer auprès du service des Douanes</li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Plan-général-de-cave.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Le plan général de cave</a></li>\n<li>Pensez à bien indiquer votre N° de SIRET ainsi que votre N° CVI dans le document d’identification. Vous devez retourner l’ensemble de ces documents complétés et signés à l’ODG.</li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Cessation-dactivite-1.pdf\">Formulaire de cessation d’activité</a></li>\n</ul>\n<p>Documents pour modification d’identification :</p>\n<ul>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Modification-didentification-2.pdf\">Modification d’identification</a></li>\n<li>Si les modifications concernent votre parcellaire ou votre cuverie, merci de bien vouloir joindre votre CVI et votre plan de chai.</li>\n<li>Il est également nécessaire de joindre ces documents si vous changez de raison sociale, d’activité (producteur de raisin – vinificateur – conditionneur) ou de SIQO (Bordeaux – Bordeaux Supérieur – Crémant de Bordeaux).</li>\n</ul>\n<p> </p>\n<h3>REGISTRES</h3>\n<ul>\n<li><a href=\"{{B}}/pro/wp-content/uploads/FGVB-Registre-Manipulations-reedition-2025.pdf\" rel=\"noopener\" target=\"_blank\">Registre Unique de Manipulation</a>\n<ul>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Registre-entree-de-vendange.pdf\">Registre d’entrée vendanges</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Registre-chaptalisation.pdf\">Registre d’enrichissement</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Registre-sous-produits.pdf\">Registre des sous-produits de vinification</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Registre-acidification-desacidification.pdf\">Registre d’acidification et de désacidification</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Registre-conditionnement.pdf\">Registre de conditionnement</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Registre-copeaux.pdf\">Registre copeaux</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Registre-coupage.pdf\">Registre coupage</a></li>\n</ul>\n</li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Liste-parcelles-à-manquants.pdf\">Tableau des parcelles de 20% et plus de manquants</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Liasse-VSI-2021.xlsx\" rel=\"noopener\" target=\"_blank\">Liasse VSI </a></li>\n</ul>\n<p> </p>\n<h3>DÉCLARATIONS</h3>\n<ul>\n<li><a href=\"{{B}}/pro/wp-content/uploads/P2-COM-Ligne-éditoriale-le-Flash.pdf\">Déclaration préalable d’affectation parcellaire</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Déclaration-de-renonciation-à-produire.pdf\">Déclaration de renonciation à produire</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Déclaration-de-déclassement.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Déclaration de déclassement</a></li>\n<li><a href=\"{{B}}/pro/wp-content/uploads/Declaration-de-repli.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Déclaration de repli</a></li>\n<li>Crémant de Bordeaux : <a href=\"{{B}}/pro/wp-content/uploads/Intention-production-cremant-4.pdf\" rel=\"noopener\" target=\"_blank\">Déclaration d’intention de production</a> (PDF) – <a href=\"{{B}}/pro/wp-content/uploads/Carnet-de-pressoir.pdf\" rel=\"noopener noreferrer\" target=\"_blank\">Carnet de pressurage</a>.</li>\n</ul>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "informations",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"informations\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vos infos</h3>\n</div>\n<div class=\"col-lg-9 col-xs-12 hidden-xs\">\n<a class=\"text-uppercase contact\" href=\"{{B}}/pro/contact\">Nous contacter</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12 excerpt\">\n<p>En un clic, consultez toutes nos Infos !</p>\n</div>\n<div class=\"col-lg-9 col-xs-12 links\">\n<ul class=\"list-unstyled list-inline text-center text-uppercase\" id=\"menu-vos-infos\"><li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-25826\" id=\"menu-item-25826\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-24867\" id=\"menu-item-24867\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a></li>\n</ul>\n</div>\n</div>\n\n</div>\n</div>"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "path": "/accords-mets-vins/acras-bordelais-et-bordeaux-blanc",
+ "site": "www",
+ "lang": "fr",
+ "tpl": "recette",
+ "head": {
+  "title": "  Acras Bordelais et Bordeaux Blanc",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "canonical": "https://www.planete-bordeaux.fr/accords-mets-vins/acras-bordelais-et-bordeaux-blanc",
+  "alternates": [
+   {
+    "hreflang": "fr",
+    "href": "https://www.planete-bordeaux.fr/accords-mets-vins/acras-bordelais-et-bordeaux-blanc"
+   }
+  ],
+  "jsonld": [],
+  "html_lang": "fr"
+ },
+ "crumb": [],
+ "blocks": [
+  {
+   "id": "single-item",
+   "cls": "container large recipe",
+   "html": "<div class=\"container large recipe\" id=\"single-item\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-sm-5 col-xs-12\">\n\n<div class=\"carousel slide\" id=\"item-slider\">\n<div class=\"carousel-inner\" role=\"listbox\">\n<div class=\"item relative active\">\n<img alt=\"Acras Bordelais et Bordeaux Blanc\" class=\"thumb img-responsive\" src=\"{{B}}/wp-content/uploads/Vin-57-500x365.jpg\"/>\n</div>\n<div class=\"item relative\">\n<img alt=\"Acras Bordelais et Bordeaux Blanc\" class=\"thumb img-responsive\" src=\"{{B}}/wp-content/uploads/Ingrédients-36-500x365.jpg\"/>\n</div>\n<div class=\"item relative\">\n<img alt=\"Acras Bordelais et Bordeaux Blanc\" class=\"thumb img-responsive\" src=\"{{B}}/wp-content/uploads/Morue-500x365.jpg\"/>\n</div>\n</div>\n\n\n\n</div>\n</div>\n<div class=\"col-sm-7 col-xs-12\">\n<div class=\"introduction relative\">\n<h1 class=\"text-uppercase hidden-xs\">Acras Bordelais et Bordeaux Blanc</h1>\n<div class=\"excerpt\">\n<p>À déguster avec le Château de Brandey, il se marie parfaitement avec ces acras bordelais.</p>\n</div>\n<div class=\"row metas\">\n<div class=\"col-lg-4 col-xs-12 people\">\n<p class=\"text-uppercase\">Personnes</p>\n<p><strong>4</strong></p>\n</div>\n</div>\n</div>\n</div>\n</div>\n<div class=\"row\" id=\"instructions\">\n<div class=\"col-sm-3 col-xs-12 recipe\">\n<h2 class=\"text-uppercase\">Ingrédients</h2>\n<ul>\n<li>200 gr de crevettes grises moyennes</li>\n<li>500 gr de palourdes</li>\n<li>150 gr de farine de blé complet</li>\n<li>100 gr de farine de maïs</li>\n<li>1/4 de sachet de levure</li>\n<li>1 oeuf</li>\n<li>2 gousses d’ail</li>\n<li>2 oignons frais</li>\n<li>1 bouquet de persil frisé</li>\n<li>1 cuillère à café de piment d’Espelette</li>\n<li>2 à 3 verres d’eau</li>\n</ul>\n<h3 class=\"text-uppercase\">FICHE RECETTE</h3>\n<p><a href=\"{{B}}/wp-content/uploads/2012/04/recette-dietetique-acras-bordelais-web.pdf\" target=\"_blank\" title=\"Acras bordelais et Bordeaux Blanc\"><strong>La fiche recette et l’avis de la nutritionniste à découvrir absolument par ici</strong></a></p>\n</div>\n<div class=\"col-sm-9 col-xs-12 making\">\n<h2 class=\"text-uppercase\">Préparation</h2>\n<ol>\n<li>Décortiquer vos crevettes crues (ou enlever juste la tête) ; dans une poêle, faire ouvrir rapidement vos palourdes et vider les coquilles.</li>\n<li>Passer au mixeur les oignons frais et le persil, y ajouter l’ail écrasé et le piment d’Espelette.</li>\n<li>Dans un saladier, disposer les deux farines, la levure, ajouter l’oeuf et la préparation mixée, mélanger et verser les verres d’eau jusqu’à obtention d’une pâte homogène mais pas liquide. Saler, poivrer et ajouter les crevettes crues et les palourdes.</li>\n<li>La pâte à frire est prête. Pour la cuisson, mettre dans une poêle à rebord haut, 2 à 3 cm d’huile (ou utiliser une friteuse) et disposer des cuillerées à café de pâte à frire dans l’huile bouillante (un aller retour rapide).</li>\n<li>Avant de servir, disposer les acras sur une feuille de papier absorbante et servir chaud. À déguster avec le Château de Brandey, il se marie parfaitement avec ces acras bordelais.</li>\n</ol>\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "recipe-wine",
+   "cls": "container large recipe",
+   "html": "<div class=\"container large recipe\" id=\"recipe-wine\">\n<div class=\"row\">\n<div class=\"col-sm-5 col-xs-12 padding-0 thumb relative\">\n<img alt=\"Château de Brandey\" src=\"{{B}}/wp-content/uploads/Vin-57-599x530.jpg\"/>\n</div>\n<div class=\"col-sm-7 col-xs-12 content\">\n<h2 class=\"text-uppercase text-underline\">Quel vin choisir ?</h2>\n<h3 class=\"text-uppercase\">Château de Brandey</h3>\n</div>\n</div>\n</div>"
+  }
+ ]
+}

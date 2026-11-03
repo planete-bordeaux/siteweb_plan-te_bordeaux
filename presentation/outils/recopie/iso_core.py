@@ -34,6 +34,31 @@ def load(pro=True, traduites=False):
         EN_CARTE.clear(); EN_CARTE.update(carte)
     return pages, chrome
 
+# « Contenu amélioré » : pour chaque type de page nouveau, la page d'exemple réécrite et étoffée (ameliore/pages/*.json).
+# Servie à la même adresse suivie de ?contenu=ameliore ; hors contrôle iso (ce n'est pas le contenu du site actuel).
+AMELIORE = os.path.join(HERE, 'ameliore', 'pages')
+SUFFIXE_AMELIORE = '?contenu=ameliore'
+
+def ameliorees(pages=None):
+    import glob, copy
+    if pages is None: pages, _ = load()
+    by = {p['path']: p for p in pages}
+    out = []
+    for f in sorted(glob.glob(os.path.join(AMELIORE, '*.json'))):
+        try: a = json.load(open(f, encoding='utf-8'))
+        except ValueError as e: print('contenu amélioré illisible :', f, e); continue
+        o = by.get(a.get('path'))
+        if not o: print('contenu amélioré : page inconnue', a.get('path')); continue
+        q = copy.deepcopy(o)
+        for k in ('head', 'blocks', 'crumb'):
+            if a.get(k) is not None: q[k] = a[k]
+        for b in q.get('blocks', []):   # tableaux dans un cadre qui défile sur mobile (.t-am, feuilles des DA)
+            b['html'] = re.sub(r'(<table\b)', r'<div class="t-am">\1', b['html']).replace('</table>', '</table></div>')
+        q['path'] = o['path'] + SUFFIXE_AMELIORE
+        q['ameliore'] = True; q['cle'] = os.path.basename(f)[:-5]
+        out.append(q)
+    return out
+
 def est_en(path):
     return path == '/en' or path.startswith('/en/') or path.startswith('/en?') or path == '/pro/en' or path.startswith('/pro/en/')
 

@@ -1,0 +1,129 @@
+{
+ "path": "/pro/news-pro/week-end-gourmand-2022",
+ "site": "pro",
+ "lang": "fr",
+ "tpl": "actualite",
+ "head": {
+  "title": "Week-End Gourmand 2022 | Planète Bordeaux",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   {
+    "key": "description",
+    "attr": "name",
+    "content": "Notre Week-End Gourmand aura lieu les samedi 17 et dimanche 18 décembre 2022, à Planète Bordeaux."
+   },
+   {
+    "key": "og:locale",
+    "attr": "property",
+    "content": "fr_FR"
+   },
+   {
+    "key": "og:type",
+    "attr": "property",
+    "content": "article"
+   },
+   {
+    "key": "og:title",
+    "attr": "property",
+    "content": "Week-End Gourmand 2022 | Planète Bordeaux"
+   },
+   {
+    "key": "og:description",
+    "attr": "property",
+    "content": "Notre Week-End Gourmand aura lieu les samedi 17 et dimanche 18 décembre 2022, à Planète Bordeaux."
+   },
+   {
+    "key": "og:url",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022"
+   },
+   {
+    "key": "og:site_name",
+    "attr": "property",
+    "content": "Planète Bordeaux"
+   },
+   {
+    "key": "article:modified_time",
+    "attr": "property",
+    "content": "2022-12-08T09:45:31+00:00"
+   },
+   {
+    "key": "og:image",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/wp-content/uploads/Ouvre-ses-portes-We-decembre.png"
+   },
+   {
+    "key": "og:image:width",
+    "attr": "property",
+    "content": "875"
+   },
+   {
+    "key": "og:image:height",
+    "attr": "property",
+    "content": "636"
+   },
+   {
+    "key": "og:image:type",
+    "attr": "property",
+    "content": "image/png"
+   },
+   {
+    "key": "twitter:card",
+    "attr": "name",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:label1",
+    "attr": "name",
+    "content": "Durée de lecture estimée"
+   },
+   {
+    "key": "twitter:data1",
+    "attr": "name",
+    "content": "2 minutes"
+   },
+   {
+    "key": "redi-version",
+    "attr": "name",
+    "content": "1.2.7"
+   }
+  ],
+  "canonical": "https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022",
+  "alternates": [],
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022\",\"url\":\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022\",\"name\":\"Week-End Gourmand 2022 | Planète Bordeaux\",\"isPartOf\":{\"@id\":\"https://pro.planete-bordeaux.fr/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022#primaryimage\"},\"image\":{\"@id\":\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022#primaryimage\"},\"thumbnailUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/Ouvre-ses-portes-We-decembre.png\",\"datePublished\":\"2022-12-01T16:43:58+00:00\",\"dateModified\":\"2022-12-08T09:45:31+00:00\",\"description\":\"Notre Week-End Gourmand aura lieu les samedi 17 et dimanche 18 décembre 2022, à Planète Bordeaux.\",\"breadcrumb\":{\"@id\":\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022#primaryimage\",\"url\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/Ouvre-ses-portes-We-decembre.png\",\"contentUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/Ouvre-ses-portes-We-decembre.png\",\"width\":875,\"height\":636},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://pro.planete-bordeaux.fr/news-pro/week-end-gourmand-2022#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://pro.planete-bordeaux.fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Actualités\",\"item\":\"https://pro.planete-bordeaux.fr/news-pro\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Week-End Gourmand 2022\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://pro.planete-bordeaux.fr/#website\",\"url\":\"https://pro.planete-bordeaux.fr/\",\"name\":\"Planète Bordeaux\",\"description\":\"AOC Bordeaux et Bordeaux Supérieur : le plus grand vignoble de vins fins au monde.\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://pro.planete-bordeaux.fr/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"}]}"
+  ],
+  "html_lang": "fr"
+ },
+ "crumb": [
+  {
+   "label": "Accueil",
+   "href": "{{B}}/pro"
+  },
+  {
+   "label": "Actualités",
+   "href": "{{B}}/pro/news-pro"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "single-item",
+   "cls": "container large new",
+   "html": "<div class=\"container large new\" id=\"single-item\">\n<div class=\"container\">\n<div class=\"row flex\">\n<div class=\"col-sm-8 col-xs-12 flex-order-content\">\n<div class=\"introduction relative\">\n<h1 class=\"hidden-xs text-uppercase\">Week-End Gourmand 2022</h1>\n<p class=\"meta date\">17 et 18 décembre 2022</p>\n</div>\n<div class=\"content\">\n<h1><img alt=\"\" class=\"aligncenter wp-image-20146 size-medium\" decoding=\"async\" fetchpriority=\"high\" height=\"218\" src=\"{{B}}/pro/wp-content/uploads/Ouvre-ses-portes-We-decembre-2-300x218.png\" width=\"300\"/></h1>\n<h1> </h1>\n<h1>Planète Bordeaux ouvre ses portes pour préparer vos fêtes de fin d’année !</h1>\n<p> </p>\n<h3>Notre Week-End Gourmand aura lieu les samedi 17 et dimanche 18 décembre 2022, à Planète Bordeaux.</h3>\n<p> </p>\n<p><strong>Planète Bordeaux </strong>propose un avant-goût des fêtes <strong>samedi 17 et dimanche 18 décembre</strong> prochain ! Gratuit et en accès libre, ouverture de 10h à 19h.</p>\n<p>Au programme, <strong>un marché de Noël</strong> de producteurs et d’artisans locaux, des <strong>ateliers </strong><b>œnologiques</b>, des <strong>démonstrations culinaires</strong>, des créations de <strong>cocktails de noël</strong>, des <strong>animations </strong>pour les<strong> enfants</strong>…</p>\n<p><strong>Le syndicat des AOC Bordeaux et Bordeaux Supérieur</strong> organise un <strong>week-end gourmand</strong> pour permettre <strong>aux visiteurs et aux locaux</strong> de venir découvrir nos vignerons, nos producteurs et nos artisans et privilégier <strong>des belles spécialités de la région</strong> ! </p>\n<p><strong>Les gourmets</strong> y trouveront épicerie fine, chocolats, saumon, fromage, et bien d’autres… <strong>Artistes et artisans du coin </strong>seront également présents pour faire découvrir leurs créations : bijoux, mode et accessoires variés.</p>\n<p>Pendant ces deux jours, de <strong>nombreux ateliers à thème</strong> seront proposés allant des <strong>ateliers œnologiques</strong><strong> </strong>à la <strong>création de chocolats </strong>et de<strong> cocktail de Noël</strong><strong> !</strong> </p>\n<p>Des <strong>vignerons </strong>animeront des <strong>ateliers de dégustations</strong> toute la journée pour partager avec vous leur passion !</p>\n<p>Pour les <strong>enfants</strong><strong>, plusieurs activités leurs seront dédiées</strong> notamment des<strong> </strong><strong>ateliers maquillages</strong> et de <strong>décorations de Noël</strong>, mais également des <strong>jeux géants en bois</strong><strong>. </strong></p>\n<p>Le <strong>Père Noël</strong> sera présent chaque jour de 15h à 18h avec une <strong>séance photo à 16h30</strong> ! </p>\n<p> </p>\n<p> </p>\n<p><a href=\"{{B}}/pro/wp-content/uploads/WEGourmand2022-FlyerA5-HD-V1.pdf\">Découvrez vite le programme complet </a></p>\n<h3> </h3>\n</div>\n</div>\n<div class=\"col-sm-4 col-xs-12 padding-0 flex-order-slider\">\n\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "cross-content",
+   "cls": "container",
+   "html": "<div class=\"container\" id=\"cross-content\">\n<div class=\"row\">\n<div class=\"col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vous aimerez aussi</h3>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-sm-3 default-item new\">\n<div class=\"thumb\">\n<a href=\"{{B}}/pro/news-pro/bordeaux-claret\"><img alt=\"BORDEAUX CLARET\" class=\"img-responsive\" src=\"{{B}}/pro/wp-content/uploads/Bordeaux-claret-1-265x150.png\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/pro/news-pro/bordeaux-claret\">BORDEAUX CLARET</a>\n<a class=\"text-uppercase arrow-red more\" href=\"{{B}}/pro/news-pro/bordeaux-claret\">Lire plus</a>\n</div>\n</div>\n<div class=\"col-sm-3 default-item new\">\n<div class=\"thumb\">\n<a href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2024\"><img alt=\"Le Rapport d’Activité 2024\" class=\"img-responsive\" src=\"{{B}}/pro/wp-content/uploads/Rapport-dactivite-mobile-2-265x150.png\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2024\">Le Rapport d’Activité 2024</a>\n<a class=\"text-uppercase arrow-red more\" href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2024\">Lire plus</a>\n</div>\n</div>\n<div class=\"col-sm-3 default-item new\">\n<div class=\"thumb\">\n<a href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2022\"><img alt=\"Le Rapport d’Activité 2022\" class=\"img-responsive\" src=\"{{B}}/pro/wp-content/uploads/Rapportactivite2022-265x150.png\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2022\">Le Rapport d’Activité 2022</a>\n<a class=\"text-uppercase arrow-red more\" href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2022\">Lire plus</a>\n</div>\n</div>\n<div class=\"col-sm-3 default-item new\">\n<div class=\"thumb\">\n<a href=\"{{B}}/pro/news-pro/degustation-virtuelle\"><img alt=\"Dégustation virtuelle\" class=\"img-responsive\" src=\"{{B}}/pro/wp-content/uploads/Visuel-The-Wine-Merchant_Site-internet-copie-265x150.jpg\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/pro/news-pro/degustation-virtuelle\">Dégustation virtuelle</a>\n<a class=\"text-uppercase arrow-red more\" href=\"{{B}}/pro/news-pro/degustation-virtuelle\">Lire plus</a>\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "informations",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"informations\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vos infos</h3>\n</div>\n<div class=\"col-lg-9 col-xs-12 hidden-xs\">\n<a class=\"text-uppercase contact\" href=\"{{B}}/pro/contact\">Nous contacter</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12 excerpt\">\n<p>En un clic, consultez toutes nos Infos !</p>\n</div>\n<div class=\"col-lg-9 col-xs-12 links\">\n<ul class=\"list-unstyled list-inline text-center text-uppercase\" id=\"menu-vos-infos\"><li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-25826\" id=\"menu-item-25826\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-24867\" id=\"menu-item-24867\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a></li>\n</ul>\n</div>\n</div>\n\n</div>\n</div>"
+  }
+ ]
+}

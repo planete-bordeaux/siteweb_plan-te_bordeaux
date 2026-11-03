@@ -1,0 +1,33 @@
+{
+ "path": "/actualites/bordeaux-claret",
+ "site": "www",
+ "lang": "fr",
+ "tpl": "actualite",
+ "head": {
+  "title": "  Bordeaux CLARET",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "canonical": "https://www.planete-bordeaux.fr/actualites/bordeaux-claret",
+  "alternates": [
+   {
+    "hreflang": "fr",
+    "href": "https://www.planete-bordeaux.fr/actualites/bordeaux-claret"
+   }
+  ],
+  "jsonld": [],
+  "html_lang": "fr"
+ },
+ "crumb": [],
+ "blocks": [
+  {
+   "id": "single-item",
+   "cls": "container large new",
+   "html": "<div class=\"container large new\" id=\"single-item\">\n<div class=\"container\">\n<div class=\"row flex\">\n<div class=\"col-sm-8 col-xs-12 flex-order-content\">\n<div class=\"introduction relative\">\n<h1 class=\"hidden-xs text-uppercase\">Bordeaux CLARET</h1>\n</div>\n<div class=\"content\">\n<h2>Le nouvel apéro set</h2>\n<p><img alt=\"\" class=\"aligncenter wp-image-13717 size-full\" decoding=\"async\" fetchpriority=\"high\" height=\"916\" sizes=\"(max-width: 2560px) 100vw, 2560px\" src=\"{{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-scaled.png\" srcset=\"{{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-scaled.png 2560w, {{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-300x107.png 300w, {{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-1024x366.png 1024w, {{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-768x275.png 768w, {{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-1536x549.png 1536w, {{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-2048x733.png 2048w, {{B}}/wp-content/uploads/Bandeau-Bordeaux-Claret-700x250.png 700w\" width=\"2560\"/></p>\n<p> </p>\n<p><strong>Bordeaux Claret est un vin rouge qui va vous surprendre. C’est un rouge fruité, léger et plein de gourmandise. Pas de tanins forts, pas de bois marqué, juste du fruit et une belle fraicheur !</strong></p>\n<p>\nServis frais, il se savoure à tout moment, notamment à l’apéritif. Parfait compagnon d’un afterwork improvisé, d’une partie de cartes, d’un jeu de société entre amis, d’une soirée en terrasse ou d’un dîner spontané. Bordeaux CLARET s’invite naturellement dans tous les moments de convivialité. Avec le claret, pas de règles il peut se boire seul, en cocktail ou même avec des glaçons ! </p>\n<p> </p>\n<p>Héritier d’un style né au XIIᵉ siècle et remis au goût du jour en 2025, Bordeaux Claret réconcilie histoire et modernité.</p>\n<p> </p>\n<p><strong>Découvrez le dossier de presse : <a href=\"{{B}}/pro/wp-content/uploads/Dossier-de-Presse-Claret-FR-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong></p>\n<p> </p>\n</div>\n</div>\n<div class=\"col-sm-4 col-xs-12 padding-0 flex-order-slider\">\n\n</div>\n</div>\n</div>\n</div>"
+  }
+ ]
+}

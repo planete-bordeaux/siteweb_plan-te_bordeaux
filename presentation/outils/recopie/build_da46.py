@@ -1876,7 +1876,7 @@ def main():
         C.write_redirects(SITE, pages)
     write_assets(pages)
     n = 0
-    for p in pages:
+    for p in pages + C.ameliorees(pages):   # + pages « contenu amélioré » (?contenu=ameliore)
         if p['status'] != 200: continue
         if only and p['path'] not in only: continue
         C.write(SITE, p['path'], render(p))

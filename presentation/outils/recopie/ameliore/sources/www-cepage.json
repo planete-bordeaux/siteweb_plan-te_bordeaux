@@ -1,0 +1,42 @@
+{
+ "path": "/cepages/malbec",
+ "site": "www",
+ "lang": "fr",
+ "tpl": "cepage",
+ "head": {
+  "title": "  MALBEC (ou côt)",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "canonical": "https://www.planete-bordeaux.fr/cepages/malbec",
+  "alternates": [
+   {
+    "hreflang": "en",
+    "href": "https://www.planete-bordeaux.fr/en/cepages/malbec-ou-cot"
+   },
+   {
+    "hreflang": "fr",
+    "href": "https://www.planete-bordeaux.fr/cepages/malbec"
+   }
+  ],
+  "jsonld": [],
+  "html_lang": "fr"
+ },
+ "crumb": [],
+ "blocks": [
+  {
+   "id": "",
+   "cls": "container large background",
+   "html": "<div class=\"container large background\">\n<div class=\"container grape\" id=\"single-item\">\n<div class=\"row\">\n<div class=\"col-sm-5 col-xs-12 padding-0 thumb\">\n<img alt=\"MALBEC (ou côt)\" class=\"img-responsive\" src=\"{{B}}/wp-content/uploads/malbec.jpg\"/>\n<div class=\"didyouknow hidden-xs text-right\">\n<h3>Le saviez-vous ?</h3>\n<p>Originaire du Quercy et du vignoble de Cahors, en Gironde, il a tout d’abord été appelé “Etranger”. Il a ensuite pris le nom des personnes qui l’ont planté : Monsieur Lutkens puis Monsieur Malbeck et Monsieur Pressac à Saint-Emilion. Il existe donc de nombreux synonymes comme : Malbec, Préchat (Libournais), Grappe rouge (Médoc, Graves et Lot-et-Garonne), Tinturin (Blayais), Queue rouge (Dordogne et Lot-et-Garonne), Bouchales (Landes) etc…</p>\n</div>\n</div>\n<div class=\"col-sm-6 col-sm-offset-1 col-xs-12 col-xs-offset-0 padding-0 introduction\">\n<h1><strong>MALBEC (ou côt),</strong>pour l’arôme</h1>\n<h3>Cépage peu présent dans le bordelais, il intervient en faible proportion dans les assemblages.</h3>\n<p>Si les rendements sont faibles à moyens, il est coloré, riche en tanins, fruité et donne des vins plus tendre que celui des Cabernets et pouvant se boire rapidement. On retrouve alors des arômes épicés, poivrés, de cuir, de jasmin etc…</p>\n<h4>Zone de production</h4>\n<p>Calcaire, argilo-calcaire ou argileux se ressuyant bien.</p>\n<h4>Description</h4>\n<p>Grappes moyennes, avec généralement deux ailerons, assez lâches, et de grosses baies sphériques, noires et juteuses. Les feuilles sont rondes et entières et peuvent s’enrouler de l’intérieur vers l’extérieur.</p>\n\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "cross-content",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"cross-content\">\n<div class=\"container\">\n<h3 class=\"text-uppercase text-underline\">les autres cépages des Vins rouges </h3>\n<div class=\"col-sm-3 default-item grape\">\n<div class=\"thumb\">\n<a href=\"{{B}}/cepages/cabernet-franc\"><img alt=\"CABERNET FRANC\" class=\"img-responsive\" src=\"{{B}}/wp-content/uploads/cabernet-franc-360x290.jpg\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/cepages/cabernet-franc\"><strong>CABERNET FRANC,</strong>pour la finesse</a>\n<a class=\"text-uppercase arrow-black more\" href=\"{{B}}/cepages/cabernet-franc\">Lire plus</a>\n</div>\n</div>\n<div class=\"col-sm-3 default-item grape\">\n<div class=\"thumb\">\n<a href=\"{{B}}/cepages/cabernet-sauvignon\"><img alt=\"CABERNET SAUVIGNON\" class=\"img-responsive\" src=\"{{B}}/wp-content/uploads/cabernet-sauvignon-360x290.jpg\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/cepages/cabernet-sauvignon\"><strong>CABERNET SAUVIGNON,</strong>pour la charpente</a>\n<a class=\"text-uppercase arrow-black more\" href=\"{{B}}/cepages/cabernet-sauvignon\">Lire plus</a>\n</div>\n</div>\n<div class=\"col-sm-3 default-item grape\">\n<div class=\"thumb\">\n<a href=\"{{B}}/cepages/carmenere\"><img alt=\"CARMENERE\" class=\"img-responsive\" src=\"{{B}}/wp-content/uploads/carmenere-360x290.jpg\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/cepages/carmenere\"><strong>CARMENERE,</strong>pour la couleur</a>\n<a class=\"text-uppercase arrow-black more\" href=\"{{B}}/cepages/carmenere\">Lire plus</a>\n</div>\n</div>\n<div class=\"col-sm-3 default-item grape\">\n<div class=\"thumb\">\n<a href=\"{{B}}/cepages/merlot\"><img alt=\"MERLOT\" class=\"img-responsive\" src=\"{{B}}/wp-content/uploads/merlot-360x290.jpg\"/></a>\n</div>\n<div class=\"content relative\">\n<a class=\"title\" href=\"{{B}}/cepages/merlot\"><strong>MERLOT,</strong>pour la rondeur</a>\n<a class=\"text-uppercase arrow-black more\" href=\"{{B}}/cepages/merlot\">Lire plus</a>\n</div>\n</div>\n</div>\n</div>"
+  }
+ ]
+}

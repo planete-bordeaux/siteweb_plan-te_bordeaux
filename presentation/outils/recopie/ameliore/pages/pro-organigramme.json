@@ -1,0 +1,130 @@
+{
+ "path": "/pro/syndicat/services/organigramme",
+ "site": "pro",
+ "lang": "fr",
+ "tpl": "page",
+ "head": {
+  "title": "Organigramme du Syndicat des Bordeaux : bureau et instances",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   {
+    "key": "description",
+    "attr": "name",
+    "content": "Président, vice-présidents, secrétaires, trésoriers, membres du bureau : qui dirige le Syndicat des Bordeaux et Bordeaux Supérieur, et comment il est gouverné."
+   },
+   {
+    "key": "og:locale",
+    "attr": "property",
+    "content": "fr_FR"
+   },
+   {
+    "key": "og:type",
+    "attr": "property",
+    "content": "article"
+   },
+   {
+    "key": "og:title",
+    "attr": "property",
+    "content": "Organigramme du Syndicat des Bordeaux : bureau et instances"
+   },
+   {
+    "key": "og:description",
+    "attr": "property",
+    "content": "Président, vice-présidents, secrétaires, trésoriers, membres du bureau : qui dirige le Syndicat des Bordeaux et Bordeaux Supérieur, et comment il est gouverné."
+   },
+   {
+    "key": "og:url",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/syndicat/services/organigramme"
+   },
+   {
+    "key": "og:site_name",
+    "attr": "property",
+    "content": "Planète Bordeaux"
+   },
+   {
+    "key": "article:published_time",
+    "attr": "property",
+    "content": "2016-05-31T13:27:05+00:00"
+   },
+   {
+    "key": "article:modified_time",
+    "attr": "property",
+    "content": "2026-10-02T14:40:58+00:00"
+   },
+   {
+    "key": "author",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "twitter:card",
+    "attr": "name",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:label1",
+    "attr": "name",
+    "content": "Écrit par"
+   },
+   {
+    "key": "twitter:data1",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "redi-version",
+    "attr": "name",
+    "content": "1.2.7"
+   }
+  ],
+  "canonical": "https://pro.planete-bordeaux.fr/syndicat/services/organigramme",
+  "alternates": [
+   {
+    "hreflang": "fr",
+    "href": "https://pro.planete-bordeaux.fr/syndicat/services/organigramme"
+   }
+  ],
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/services/organigramme\",\"url\":\"https://pro.planete-bordeaux.fr/syndicat/services/organigramme\",\"name\":\"Organigramme de votre syndicat | Planète Bordeaux\",\"isPartOf\":{\"@id\":\"https://pro.planete-bordeaux.fr/#website\"},\"datePublished\":\"2016-05-31T13:27:05+00:00\",\"dateModified\":\"2026-10-02T14:40:58+00:00\",\"author\":{\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\"},\"description\":\"Parcourez l'organigramme complet du syndicat, avec les membres du Conseil d'administration, les salariés, les élus …\",\"breadcrumb\":{\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/services/organigramme#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://pro.planete-bordeaux.fr/syndicat/services/organigramme\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/services/organigramme#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://pro.planete-bordeaux.fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Votre syndicat\",\"item\":\"https://pro.planete-bordeaux.fr/syndicat\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Services\",\"item\":\"https://pro.planete-bordeaux.fr/syndicat/services\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Organigramme\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://pro.planete-bordeaux.fr/#website\",\"url\":\"https://pro.planete-bordeaux.fr/\",\"name\":\"Planète Bordeaux\",\"description\":\"AOC Bordeaux et Bordeaux Supérieur : le plus grand vignoble de vins fins au monde.\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://pro.planete-bordeaux.fr/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\",\"name\":\"wpdev\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/image/\",\"url\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"contentUrl\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"caption\":\"wpdev\"},\"url\":\"https://pro.planete-bordeaux.fr/author/wpdev\"}]}"
+  ],
+  "html_lang": "fr"
+ },
+ "crumb": [
+  {
+   "label": "Accueil",
+   "href": "{{B}}/pro"
+  },
+  {
+   "label": "Votre syndicat",
+   "href": "{{B}}/pro/syndicat"
+  },
+  {
+   "label": "Services",
+   "href": "{{B}}/pro/syndicat/services"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "single-content",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"single-content\">\n<div class=\"row\">\n<div class=\"col-sm-4 hidden-xs\" id=\"left-nav\">\n<div class=\"col-sm-9 col-sm-offset-3\">\n<ul class=\"list-unstyled single-nav\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation\">Présentation</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation/historique\">Historique</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/contact\">Contact</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services\">Services</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services/les-services\">Les services</a>\n</li>\n<li>\n<a class=\"text-uppercase active\" href=\"{{B}}/pro/syndicat/services/organigramme\">Organigramme</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Délégués de secteur</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Chiffres-clés</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div class=\"col-sm-8 col-xs-12 no-thumb\" id=\"right-content\">\n\n<h1 class=\"text-uppercase\">Organigramme</h1>\n<div class=\"excerpt\">\n<p>Le Syndicat des AOC Bordeaux et Bordeaux Supérieur est dirigé par une équipe de viticultrices et de viticulteurs élus par le Conseil d’administration, et animé au quotidien par des permanents qui travaillent à l’année dans les différents services : Adhérents, Technique, Promotion… Voici le Bureau validé par le Conseil d’administration le 21 juillet 2026, autour de son président, Stéphane GABARD.</p>\n</div>\n<h2>Comment le Syndicat est-il gouverné ?</h2>\n<p>Reconnu Organisme de défense et de gestion (ODG) par l’INAO le 5 juillet 2007, le Syndicat gère, défend et promeut les AOC Bordeaux et Bordeaux Supérieur, et propose des services à ses adhérents (voir <a href=\"{{B}}/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>). Ses décisions sont prises par des viticulteurs élus, au sein de trois instances.</p>\n<h3>L’Assemblée générale</h3>\n<p>Elle se réunit chaque année. Elle valide les comptes, vote les cotisations, les modifications de statuts et les évolutions des cahiers des charges : c’est en Assemblée générale qu’ont été votés, par exemple, l’intégration des cépages résistants au mildiou et à l’oïdium en 2022, puis le contour de la mention Claret en 2024. Elle élit aussi, chaque année, un tiers du Conseil d’administration. Lors de l’Assemblée générale du 13 mars 2026, les 164 délégués ont validé la clôture des comptes de l’exercice 2024/2025 et des modifications de statuts (voir le <a href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2025\">rapport d’activité 2025</a>).</p>\n<h3>Le Conseil d’administration</h3>\n<p>Composé de viticultrices et de viticulteurs élus, il est renouvelé par tiers lors de l’élection annuelle en Assemblée générale. C’est lui qui élit le président et valide la composition du Bureau : le 21 juillet 2026, il a validé à la majorité le président et le Bureau présentés ci-dessous.</p>\n<h3>Le Bureau</h3>\n<p>Le Bureau est nommé pour accompagner le président dans ses différentes missions. Il réunit le président, les vice-présidents, le secrétaire général et son adjoint, le trésorier et son adjoint, ainsi que dix autres membres.</p>\n<h3>À retenir</h3>\n<ul>\n<li>L’Assemblée générale vote les grandes décisions et élit chaque année un tiers du Conseil d’administration.</li>\n<li>Le Conseil d’administration élit le président et valide le Bureau.</li>\n<li>Le Bureau accompagne le président dans ses missions.</li>\n<li>Des commissions de viticulteurs (technique, Jeunes, promotion, services aux adhérents) travaillent sur les dossiers ; la commission promotion, réunie deux fois par an, est ouverte à tous sur inscription.</li>\n<li>Les <a href=\"{{B}}/pro/syndicat/delegues-cantonaux\">délégués de secteur</a>, élus pour trois ans, font remonter les avis et propositions des adhérents.</li>\n</ul>\n<h2>Les membres du bureau</h2>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Stéphane GABARD\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/Stephane-gabard_NB.jpg\"/>\n<p class=\"name\"><strong>Stéphane GABARD</strong></p>\n<p class=\"role\">Président</p>\n</div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Agnès JOUGLET-SUEUR\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/Agnes-JOUGLET-SUEUR-web.jpg\"/>\n<p class=\"name\"><strong>Agnès JOUGLET-SUEUR</strong></p>\n<p class=\"role\">Vice-président / Présidente Territoire</p>\n</div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Jérémy DUCOURT\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/jeremy-ducourt-planete-bordeaux-1.jpg\"/>\n<p class=\"name\"><strong>Jérémy DUCOURT</strong></p>\n<p class=\"role\">Vice-président</p>\n</div>\n<div class=\"clearfix hidden-xs\"></div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Stéphane HERAUD\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/stephane-heraud-planete-bordeaux-1.jpg\"/>\n<p class=\"name\"><strong>Stéphane HERAUD</strong></p>\n<p class=\"role\">Vice-président</p>\n</div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Fabien VINCENT\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/Fabien-Vincent-400x400px.jpg\"/>\n<p class=\"name\"><strong>Fabien VINCENT</strong></p>\n<p class=\"role\">Vice-président</p>\n</div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Pascal NERBESSON\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/pascal-nerbesson-3.png\"/>\n<p class=\"name\"><strong>Pascal NERBESSON</strong></p>\n<p class=\"role\">Secrétaire Général</p>\n</div>\n<div class=\"clearfix hidden-xs\"></div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Olivier METZINGER\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/Olivier-Metzinger.png\"/>\n<p class=\"name\"><strong>Olivier METZINGER</strong></p>\n<p class=\"role\">Secrétaire Général adjoint</p>\n</div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Olivier CAILLEUX\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/Olivier-cailleux-1.png\"/>\n<p class=\"name\"><strong>Olivier CAILLEUX</strong></p>\n<p class=\"role\">Trésorier</p>\n</div>\n<div class=\"col-sm-4 col-xs-12 member text-center\">\n<img alt=\"Antoine CARTEYRON\" class=\"thumb round\" src=\"{{B}}/pro/wp-content/uploads/Antoine-Carteyron-1.jpeg\"/>\n<p class=\"name\"><strong>Antoine CARTEYRON</strong></p>\n<p class=\"role\">Trésorier adjoint</p>\n</div>\n<div class=\"clearfix hidden-xs\"></div>\n\n<div class=\"col-xs-12 padding-0\" id=\"members-chart\">\n<h2>Autres membres du Bureau</h2>\n<p>Denis BARO</p>\n<p>Florian FOSSAT</p>\n<p>Dominique FURLAN</p>\n<p>Edouard le GRIX de la SALLE</p>\n<p>Laurence IMPERIALE</p>\n<p>Marc MEDEVILLE</p>\n<p>Vincent PAILHET</p>\n<p>Agnès PERSON</p>\n<p>Armand SCHUSTER de BALLWIL</p>\n<p>Céline WLOSTOWICER</p>\n<h2>Personnel du Syndicat des Bordeaux</h2>\n<a class=\"download\" href=\"{{B}}/pro/wp-content/uploads/Organigramme-2025.pdf\" target=\"_blank\">Téléchargez la liste du personnel du Syndicat des Bordeaux</a>\n</div>\n<h2>Questions fréquentes</h2>\n<h3>Qui préside le Syndicat des Bordeaux et Bordeaux Supérieur ?</h3>\n<p>Stéphane GABARD. Le Conseil d’administration du 21 juillet 2026 a validé à la majorité sa présidence et le Bureau qui l’accompagne.</p>\n<h3>Comment sont choisis le président et les membres du Bureau ?</h3>\n<p>Par le Conseil d’administration, lui-même composé de viticulteurs élus et renouvelé par tiers chaque année lors de l’Assemblée générale.</p>\n<h3>Quelle différence entre les élus et les permanents ?</h3>\n<p>Les élus (Conseil d’administration, Bureau) sont des viticulteurs qui fixent les orientations du Syndicat. Les permanents sont les salariés de Planète Bordeaux, répartis en services : Relation Adhérents, Promotion, Technique, Capsules, Communication, Direction, Comptabilité. Leurs coordonnées sont sur la page <a href=\"{{B}}/pro/syndicat/services/les-services\">Les services</a>.</p>\n<h3>Comment faire remonter une question ou une proposition aux élus ?</h3>\n<p>Passez par votre <a href=\"{{B}}/pro/syndicat/delegues-cantonaux\">délégué de secteur</a>, venez à une réunion de secteur, où les élus vont à la rencontre des viticulteurs, ou contactez le service Relation Adhérents au 05 57 97 19 28.</p>\n<h3>Où trouver la liste du personnel du Syndicat ?</h3>\n<p>Dans le document à télécharger ci-dessus. Pour joindre directement un service, consultez <a href=\"{{B}}/pro/syndicat/services/les-services\">Les services</a>, avec leurs horaires et leurs contacts.</p>\n<h2>Joindre le Syndicat</h2>\n<p>L’accueil du Syndicat vous répond au 05 57 97 19 20, du lundi au vendredi de 9h à 12h30 et de 14h à 17h30, à Planète Bordeaux (RN 89 – sortie 5 – 33 750 Beychac et Caillau). Vous pouvez aussi nous écrire via le <a href=\"{{B}}/pro/contact\">formulaire de contact</a>. Pour découvrir l’histoire du Syndicat depuis sa création en 1967, lisez l’<a href=\"{{B}}/pro/syndicat/presentation/historique\">historique</a>.</p>\n\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "informations",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"informations\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vos infos</h3>\n</div>\n<div class=\"col-lg-9 col-xs-12 hidden-xs\">\n<a class=\"text-uppercase contact\" href=\"{{B}}/pro/contact\">Nous contacter</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12 excerpt\">\n<p>En un clic, consultez toutes nos Infos !</p>\n</div>\n<div class=\"col-lg-9 col-xs-12 links\">\n<ul class=\"list-unstyled list-inline text-center text-uppercase\" id=\"menu-vos-infos\"><li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-25826\" id=\"menu-item-25826\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-24867\" id=\"menu-item-24867\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a></li>\n</ul>\n</div>\n</div>\n\n</div>\n</div>"
+  }
+ ],
+ "notes": [
+  "Tous les noms, rôles et photos du bureau sont conservés à l'identique (vignettes .member, bloc #members-chart, lien de téléchargement du personnel) ; aucune biographie ajoutée.",
+  "Ajout d'une section « Comment le Syndicat est-il gouverné ? » avant la liste : Assemblée générale, Conseil d'administration, Bureau, avec des exemples réels de décisions votées en AG, et un encadré « À retenir » (commissions, délégués de secteur).",
+  "Chapô daté : le bureau présenté est celui validé par le Conseil d'administration du 21 juillet 2026 (même liste que la lettre d'information n°30-2026).",
+  "FAQ de 5 questions (présidence, mode de désignation, élus/permanents, faire remonter une demande, liste du personnel) et appel à l'action vers l'accueil et le formulaire de contact.",
+  "Sources : /pro/newsletter/lettre-dinformation-pro-30-2026 (CA du 21/07/2026, bureau validé à la majorité), /pro/lettre-dinformation-pro-38-2023 (bureau nommé pour accompagner le président), /pro/newsletter/lettre-dinformation-pro-36-2024 (mandats des membres du bureau dans les autres instances), /pro/lettre-dinformation-pro-29-2022, /pro/lettre-dinformation-pro-28-2023 et /pro/newsletter/lettre-dinformation-pro-29-2024 (renouvellement du CA par tiers, cotisations, statuts, mention Claret), /pro/lettre-dinformation-pro-19-2022 (AG du 4 mars 2022, cépages résistants), /pro/news-pro/le-rapport-dactivite-2025 (AG du 13 mars 2026, 164 délégués), /pro/syndicat/presentation/historique (1967, ODG le 5 juillet 2007), /pro/syndicat/presentation/roles-missions (commissions), /pro/syndicat/delegues-cantonaux, /pro/contact."
+ ]
+}

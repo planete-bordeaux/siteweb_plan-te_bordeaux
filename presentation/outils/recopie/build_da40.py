@@ -1244,7 +1244,7 @@ def build(only=None):
     else:
         write_assets()
     n = 0; errs = []
-    for p in pages:
+    for p in pages + C.ameliorees(pages):   # + pages « contenu amélioré » (?contenu=ameliore)
         if p['status'] != 200: continue
         if only and p['path'] not in only and p.get('tpl') not in only: continue
         try:

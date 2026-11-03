@@ -1,0 +1,42 @@
+{
+ "path": "/syndicat/partenaires",
+ "site": "www",
+ "lang": "fr",
+ "tpl": "page-titre",
+ "head": {
+  "title": "  Nos partenaires",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "canonical": "https://www.planete-bordeaux.fr/syndicat/partenaires",
+  "alternates": [
+   {
+    "hreflang": "en",
+    "href": "https://www.planete-bordeaux.fr/en/who-are-we/partners"
+   },
+   {
+    "hreflang": "fr",
+    "href": "https://www.planete-bordeaux.fr/syndicat/partenaires"
+   }
+  ],
+  "jsonld": [],
+  "html_lang": "fr"
+ },
+ "crumb": [],
+ "blocks": [
+  {
+   "id": "main-image",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"main-image\" style=\"background-image: url('https://www.planete-bordeaux.fr/wp-content/uploads/partenaires-bordeaux-superieur.png');\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-xs-12\">\n<h1 class=\"text-uppercase text-underline\">Nos partenaires</h1>\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "single-content",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"single-content\">\n<div class=\"row\">\n<div class=\"col-sm-4 hidden-xs\" id=\"left-nav\">\n<div class=\"col-sm-9 col-sm-offset-3\">\n<ul class=\"list-unstyled single-nav\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/category/syndicat/presentation\">Présentation</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/partenaires\">Nos partenaires</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase active\" href=\"{{B}}/syndicat/partenaires\">Nos partenaires</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/nos-appellations\">Nos appellations</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/nos-appellations\">NOS APPELLATIONS</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/histoire\">Histoire</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/histoire\">HISTORIQUE</a>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div class=\"col-sm-8 col-xs-12\" id=\"right-content\">\n\n<p>Ils nous ont fait confiance, nous travaillons régulièrement ensemble ou partageons des événements, diffusons leurs informations… Bref, nous sommes partenaires ! Découvrez-les par ici…</p>\n<div class=\"col-sm-3 partner\"><a href=\"http://www.agence-fleurie.com/\" target=\"_blank\"><img alt=\"AGENCE FLEURIE\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/agence-fleurie-140-1.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"https://lagendaduvin.com\" target=\"_blank\"><img alt=\"AGENDA DU VIN\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/agenda-du-vin-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.aquitainetourisme.net/\" target=\"_blank\"><img alt=\"AQUITAINE TOURISME\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/aquitaine-tourisme-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://croisiere-bordeaux.com/\" target=\"_blank\"><img alt=\"Bordeaux River Cruise\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/bordeaux-river-cruise-1.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.bordeauxwinetrip.fr/\" target=\"_blank\"><img alt=\"Bordeaux Wine Trip\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Bdx-Wine-Trip-logo.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.brasserie-bordelaise.fr/\" target=\"_blank\"><img alt=\"BRASSERIE BORDELAISE\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/brasserie-bordelaise-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://cabanes.laromaningue.fr/\" target=\"_blank\"><img alt=\"CABANES DE LA ROMANINGUE\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/cabanes-de-la-romaningues-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.citronpresse.fr/\" target=\"_blank\"><img alt=\"Citron Pressé\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Logo-Citron-Pressé.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.bordeaux.com/fr?gclid=CL2j_6S1ic0CFW8o0wod4TkLlw\" target=\"_blank\"><img alt=\"CIVB\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/civb-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://ecoleduvindebordeaux.com\" target=\"_blank\"><img alt=\"Ecole du Vin de Bordeaux\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Ecole-du-Vin-Bdx.png\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"https://geovina.com/\" target=\"_blank\"><img alt=\"Geovina\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Geovina.png\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.gironde-tourisme.fr/\" target=\"_blank\"><img alt=\"GIRONDE TOURISME\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/gironde-tourisme-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.gites-de-france-gironde.com/\" target=\"_blank\"><img alt=\"Gîtes de France Gironde\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/logo-Giite-de-france.webp\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.lawinecomp.com/wos/wine_competition/\" target=\"_blank\"><img alt=\"Los Angeles International Wine Competition\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Logo-LAIWC-2016.png\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.maisondesvinsdecadillac.com/\" target=\"_blank\"><img alt=\"MAISON DES VINS\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/maison-des-vins-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.mfr-vayres.fr/\" target=\"_blank\"><img alt=\"MFR de Vayres\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/MFR-de-Vayres.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.bordeaux-tourisme.com/\" target=\"_blank\"><img alt=\"OFFICE DE TOURISME DE BORDEAUX\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Bordeaux-tourisme.png\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.entredeuxmers.com/\" target=\"_blank\"><img alt=\"OFFICE DE TOURISME DE L’ENTRE DEUX MERS\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/edm-tourisme.png\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.sakuraaward.com\" target=\"_blank\"><img alt=\"Sakura\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Logo-Sakura.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.ubbrugby.com/\" target=\"_blank\"><img alt=\"UBB – Union Bordeaux-Bègles\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Logo-UBB.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://www.vinetsociete.fr/\" target=\"_blank\"><img alt=\"VIN ET SOCIETE\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/vin-et-societe-140.jpg\"/></a></div><div class=\"col-sm-3 partner\"><a href=\"http://vinogusto.com/\" target=\"_blank\"><img alt=\"Vinogusto\" class=\"img-responsive\" decoding=\"async\" src=\"{{B}}/wp-content/uploads/Vinogusto-3.png\"/></a></div>\n</div>\n</div>\n</div>"
+  }
+ ]
+}

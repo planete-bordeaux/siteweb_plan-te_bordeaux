@@ -1,0 +1,141 @@
+{
+ "path": "/pro/syndicat/presentation/historique",
+ "site": "pro",
+ "lang": "fr",
+ "tpl": "page",
+ "head": {
+  "title": "Historique du Syndicat des Bordeaux, de 1936 à aujourd’hui",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   {
+    "key": "description",
+    "attr": "name",
+    "content": "De 1936 à 2021 : les grandes dates du Syndicat des AOC Bordeaux et Bordeaux Supérieur, ODG depuis 2007, et ce qu’elles changent pour les adhérents."
+   },
+   {
+    "key": "og:locale",
+    "attr": "property",
+    "content": "fr_FR"
+   },
+   {
+    "key": "og:type",
+    "attr": "property",
+    "content": "article"
+   },
+   {
+    "key": "og:title",
+    "attr": "property",
+    "content": "Historique du Syndicat des Bordeaux, de 1936 à aujourd’hui"
+   },
+   {
+    "key": "og:description",
+    "attr": "property",
+    "content": "De 1936 à 2021 : les grandes dates du Syndicat des AOC Bordeaux et Bordeaux Supérieur, ODG depuis 2007, et ce qu’elles changent pour les adhérents."
+   },
+   {
+    "key": "og:url",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/syndicat/presentation/historique"
+   },
+   {
+    "key": "og:site_name",
+    "attr": "property",
+    "content": "Planète Bordeaux"
+   },
+   {
+    "key": "article:published_time",
+    "attr": "property",
+    "content": "2016-05-31T13:08:59+00:00"
+   },
+   {
+    "key": "article:modified_time",
+    "attr": "property",
+    "content": "2022-12-01T16:17:07+00:00"
+   },
+   {
+    "key": "author",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "twitter:card",
+    "attr": "name",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:label1",
+    "attr": "name",
+    "content": "Écrit par"
+   },
+   {
+    "key": "twitter:data1",
+    "attr": "name",
+    "content": "wpdev"
+   },
+   {
+    "key": "twitter:label2",
+    "attr": "name",
+    "content": "Durée de lecture estimée"
+   },
+   {
+    "key": "twitter:data2",
+    "attr": "name",
+    "content": "1 minute"
+   },
+   {
+    "key": "redi-version",
+    "attr": "name",
+    "content": "1.2.7"
+   }
+  ],
+  "canonical": "https://pro.planete-bordeaux.fr/syndicat/presentation/historique",
+  "alternates": [
+   {
+    "hreflang": "fr",
+    "href": "https://pro.planete-bordeaux.fr/syndicat/presentation/historique"
+   }
+  ],
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique\",\"url\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique\",\"name\":\"Historique de votre syndicat | Planète Bordeaux\",\"isPartOf\":{\"@id\":\"https://pro.planete-bordeaux.fr/#website\"},\"datePublished\":\"2016-05-31T13:08:59+00:00\",\"dateModified\":\"2022-12-01T16:17:07+00:00\",\"author\":{\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\"},\"description\":\"Retrouvez toute l'histoire de votre syndicat depuis sa création jusqu'aux dernières élections ayant eu lieu.\",\"breadcrumb\":{\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique\"]}]},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://pro.planete-bordeaux.fr/syndicat/presentation/historique#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://pro.planete-bordeaux.fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Votre syndicat\",\"item\":\"https://pro.planete-bordeaux.fr/syndicat\"},{\"@type\":\"ListItem\",\"position\":3,\"name\":\"Présentation\",\"item\":\"https://pro.planete-bordeaux.fr/syndicat/presentation\"},{\"@type\":\"ListItem\",\"position\":4,\"name\":\"Historique\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://pro.planete-bordeaux.fr/#website\",\"url\":\"https://pro.planete-bordeaux.fr/\",\"name\":\"Planète Bordeaux\",\"description\":\"AOC Bordeaux et Bordeaux Supérieur : le plus grand vignoble de vins fins au monde.\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://pro.planete-bordeaux.fr/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"},{\"@type\":\"Person\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/f74390434c29302b48e1243cfe794fc5\",\"name\":\"wpdev\",\"image\":{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/#/schema/person/image/\",\"url\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"contentUrl\":\"https://secure.gravatar.com/avatar/d63c2d5c28f4be931e4dd309e90980fce449ceb67e33870459e0c3b65e869002?s=96&d=mm&r=g\",\"caption\":\"wpdev\"},\"url\":\"https://pro.planete-bordeaux.fr/author/wpdev\"}]}"
+  ],
+  "html_lang": "fr"
+ },
+ "crumb": [
+  {
+   "label": "Accueil",
+   "href": "{{B}}/pro"
+  },
+  {
+   "label": "Votre syndicat",
+   "href": "{{B}}/pro/syndicat"
+  },
+  {
+   "label": "Présentation",
+   "href": "{{B}}/pro/syndicat/presentation"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "single-content",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"single-content\">\n<div class=\"row\">\n<div class=\"col-sm-4 hidden-xs\" id=\"left-nav\">\n<div class=\"col-sm-9 col-sm-offset-3\">\n<ul class=\"list-unstyled single-nav\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation\">Présentation</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase active\" href=\"{{B}}/pro/syndicat/presentation/historique\">Historique</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/contact\">Contact</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services\">Services</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services/les-services\">Les services</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/services/organigramme\">Organigramme</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Délégués de secteur</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Chiffres-clés</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div class=\"col-sm-8 col-xs-12 no-thumb\" id=\"right-content\">\n\n<h1 class=\"text-uppercase\">Historique</h1>\n<p><strong>Né en 1967, le Syndicat des AOC Bordeaux et Bordeaux Supérieur a deux missions depuis l’origine : défendre l’intégrité de vos appellations et les faire connaître, en France comme à l’étranger.</strong> Organisme agréé par l’INAO en 1980, reconnu Organisme de défense et de gestion (ODG) en 2007, il fixe les conditions de production, organise les contrôles et fait évoluer les cahiers des charges, jusqu’à l’intégration de 6 nouveaux cépages expérimentaux en 2021. Voici les étapes qui expliquent le fonctionnement actuel de votre Syndicat.</p>\n<h3>En bref</h3>\n<ul>\n<li><strong>1936</strong> : décret des appellations Bordeaux et Bordeaux Supérieur.</li>\n<li><strong>1967</strong> : naissance du Syndicat Viticole régional des AOC Bordeaux et Bordeaux Supérieur.</li>\n<li><strong>1979</strong> : édification de la Maison de la Qualité à Beychac et Caillau.</li>\n<li><strong>2007</strong> : le 5 juillet, le Syndicat est reconnu ODG par l’INAO.</li>\n<li><strong>2021</strong> : 6 nouveaux cépages entrent à titre expérimental dans les cahiers des charges.</li>\n</ul>\n<p>« Je ne saurais assez recommander à l’amateur éclairé de se promener dans le vaste jardin viticole où l’on produit des Bordeaux Supérieur.<br/>\nIl y verra des paysages purs, c’est-à-dire exempts d’artifice. Il découvrira une exceptionnelle richesse de pierres vénérables et autres témoins d’un passé respecté.<br/>\nIl rencontrera des hommes et des femmes au langage direct, encore voisins de celui que venait chercher Montesquieu pour se retrouver aux sources de la société. Alors, le vin aura pour lui un autre goût. »</p>\n<p><em><strong>Bernard Ginestet,</strong><br/>\n<strong> Le Grand Bernard des Vins de France – Bordeaux Supérieur, 1988</strong>.</em></p>\n<h2>Les grandes dates de votre Syndicat</h2>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1936\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1936.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1936</h2>\n<p>Décret des appellations Bordeaux et Bordeaux Supérieur. Les deux AOC sont reconnues officiellement : leur production obéit désormais à des règles fixées par décret.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">1967</h2>\n<p>— Naissance du Syndicat Viticole régional des AOC Bordeaux et Bordeaux Supérieur. La demande d’agrément devient obligatoire pour les rouges.</p>\n<p>— Sa première mission : défendre l’appellation et son intégrité. C’est le Syndicat qui fixe les conditions de production.</p>\n<p>— Sa deuxième mission : promouvoir ces appellations, en France et à l’étranger, avec les instances régionales et les autres organismes de la filière.</p>\n<p>Ces deux missions structurent toujours votre Syndicat, complétées aujourd’hui par les services aux adhérents. <a href=\"{{B}}/pro/syndicat/presentation/roles-missions\">Voir les rôles et missions du Syndicat</a></p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1967\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1967.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1974\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1974.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1974</h2>\n<p>Décret relatif aux examens analytiques et organoleptiques : les vins sont désormais jugés à la fois par l’analyse en laboratoire et par la dégustation.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<h2 class=\"date relative\">1979</h2>\n<p>Édification de la Maison de la Qualité à Beychac et Caillau, la commune où se trouve aujourd’hui le siège du Syndicat, Planète Bordeaux.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<div class=\"thumb text-left\">\n<img alt=\"1980\" class=\"thumb img-responsive\" src=\"{{B}}/pro/wp-content/uploads/temp-petit-blanc-histoire.jpg\"/>\n</div>\n<h2 class=\"date relative\">1980</h2>\n<p>Le Syndicat devient officiellement Organisme agréé par l’INAO. Il est chargé de mettre en œuvre les opérations matérielles de la procédure d’agrément, c’est-à-dire l’organisation de la dégustation et de l’analyse des vins.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">1990</h2>\n<p>Création de l’AOC Crémant de Bordeaux. Le Syndicat regroupe aujourd’hui trois AOP (Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux) ainsi que l’IG Fine Bordeaux.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1990\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/Crémant.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1998\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/1998.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1998</h2>\n<p>Création du site touristique « Planète Bordeaux » au siège du Syndicat des Bordeaux, à Beychac et Caillau. Le site et sa cave, ouverts toute l’année, sont devenus des outils de promotion complémentaires pour les vins des adhérents. <a href=\"{{B}}/pro/news-pro/la-cave-des-1001-chateaux\">Déposer vos vins à la Cave</a></p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<h2 class=\"date relative\">2000</h2>\n<p>Le Syndicat réorganise sa partie Organisme agréé par l’INAO, chargée de l’agrément des vins de Bordeaux et Bordeaux Supérieur.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2001\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/2001.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">2001</h2>\n<p>Le service agrément obtient la certification ISO 9001 version 2000, la norme internationale de management de la qualité, pour ses activités relatives à l’agrément.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">2007</h2>\n<p>Le 5 juillet, le Syndicat des AOC Bordeaux et Bordeaux Supérieur est reconnu ODG (Organisme de défense et de gestion) par l’INAO. C’est à ce titre qu’il veille au respect des cahiers des charges et réalise le contrôle interne chez les opérateurs habilités.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2007\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/2007.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2008\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/2008.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">2008</h2>\n<p>Réforme du système d’agrément des vins : les contrôles portent désormais sur les conditions de production et sur le produit fini. C’est toujours le principe aujourd’hui. Les techniciens du Syndicat contrôlent les conditions de production chez les opérateurs habilités et accompagnent les viticulteurs dans leurs mises en conformité.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<h2 class=\"date relative\">2010</h2>\n<p>Plan « Bordeaux demain » : un projet de la filière fondé sur une ambition collective.</p>\n<p>Après un diagnostic stratégique de la filière réalisé en 2009, les travaux s’organisent autour de 4 piliers : compétitivité, marque, dynamique commerciale et pilotage de la filière.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"col-sm-6 col-xs-12 timeline-date column-1\">\n<div class=\"thumb text-left\">\n<img alt=\"2014\" class=\"thumb img-responsive\" src=\"{{B}}/pro/wp-content/uploads/temp-blanc-histoire.jpg\"/>\n</div>\n<h2 class=\"date relative\">2014</h2>\n<p>Reconnaissance de l’Indication Géographique Fine Bordeaux, une eau-de-vie désormais portée par le Syndicat aux côtés de ses AOP.</p>\n</div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2016\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/LOGO-ISO-9001-version-2008-300-250.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">2016</h2>\n<p>Le Syndicat obtient la certification ISO 9001 version 2008 pour le Service Technique, celui qui réalise les contrôles chez les opérateurs.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">2021</h2>\n<p>Le Syndicat intègre 6 nouveaux cépages à titre expérimental dans ses cahiers des charges Bordeaux et Bordeaux Supérieur : alvarinho (blanc), arinarnoa (rouge), castets (rouge), liliorila (blanc), marselan (rouge) et touriga nacional (rouge). Ces variétés dites VIFA, dont l’intégration a été validée par l’INAO, ont été retenues avec les instituts de recherche pour adapter le vignoble aux enjeux climatiques.</p>\n<p><a href=\"{{B}}/pro/news-pro/nouveaux-cepages-dans-nos-cahiers-des-charges\">En savoir plus sur les nouveaux cépages</a></p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2021\" class=\"img-responsive relative\" src=\"{{B}}/pro/wp-content/uploads/Marselan-1920x645.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<h2>Et depuis 2021 ?</h2>\n<p>Le Syndicat continue de faire évoluer vos appellations. En 2025, l’AOP Bordeaux remet à l’honneur le Claret, un vin rouge clair et léger qui a façonné la renommée internationale de Bordeaux il y a plusieurs siècles. Sa production est en cours à partir du millésime 2025. <a href=\"{{B}}/pro/news-pro/bordeaux-claret\">Cahier des charges et dossier de presse du Bordeaux Claret</a></p>\n<p>L’Assemblée générale du vendredi 13 mars 2026 a permis à vos 164 délégués de valider la clôture des comptes de l’exercice 2024/2025 et des modifications de statuts, et de faire le point sur les chiffres de récolte et d’arrachage. <a href=\"{{B}}/pro/news-pro/le-rapport-dactivite-2025\">Lire le rapport d’activité 2025</a></p>\n<p>Les réunions de secteur 2026 portent notamment sur la simplification des cahiers des charges, la segmentation des Bordeaux et les élections de délégués dans plusieurs secteurs. <a href=\"{{B}}/pro/syndicat/delegues-cantonaux\">Le rôle des délégués de secteur</a></p>\n<h2>Ce que cette histoire change pour vous</h2>\n<ul>\n<li><strong>Des règles collectives</strong> : les conditions de production que le Syndicat fixe depuis 1967 sont aujourd’hui inscrites dans les cahiers des charges, qu’il fait évoluer avec l’INAO.</li>\n<li><strong>Des contrôles sur deux plans</strong> : depuis 2008, les conditions de production et le produit fini. Une équipe de 5 personnes à Planète Bordeaux réalise les audits et répond à vos questions.</li>\n<li><strong>Une promotion collective</strong> : le service Promotion organise des actions en France et à l’étranger, en collaboration avec le CIVB ; 8 personnes sont chargées de la promotion et de la communication.</li>\n<li><strong>Des services au quotidien</strong> : identification et habilitation, capsules et BIB, rendez-vous juridiques gratuits, réunions de secteur. <a href=\"{{B}}/pro/syndicat/services/les-services\">Découvrir les services du Syndicat</a></li>\n</ul>\n<h2>Questions fréquentes</h2>\n<h3>Depuis quand le Syndicat des Bordeaux existe-t-il ?</h3>\n<p>Depuis 1967, date de naissance du Syndicat Viticole régional des AOC Bordeaux et Bordeaux Supérieur. Les appellations sont plus anciennes : leur décret date de 1936.</p>\n<h3>Que signifie « ODG » ?</h3>\n<p>Organisme de défense et de gestion. Le Syndicat a été reconnu ODG par l’INAO le 5 juillet 2007. Ce statut lui confie la gestion et la défense de ses AOC : respect des cahiers des charges, contrôle interne chez les opérateurs habilités, gestion et protection des terroirs.</p>\n<h3>Quelles appellations le Syndicat représente-t-il ?</h3>\n<p>Trois AOP, Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux (créée en 1990), ainsi que l’IG Fine Bordeaux, reconnue en 2014. Depuis 2025, l’AOP Bordeaux compte aussi le Claret.</p>\n<h3>Pourquoi de nouveaux cépages ont-ils été intégrés en 2021 ?</h3>\n<p>Pour adapter l’outil de production aux enjeux climatiques. Les 6 cépages ont été intégrés à titre expérimental, après validation par l’INAO et en collaboration avec les instituts de recherche. Pour leur utilisation sur votre exploitation, le Service Technique répond à vos questions.</p>\n<h3>Où se trouve le Syndicat ?</h3>\n<p>À Planète Bordeaux, à Beychac et Caillau (RN 89, sortie 5). L’accueil et les services aux professionnels sont ouverts du lundi au vendredi, de 9h00 à 12h30 et de 14h00 à 17h30.</p>\n<p><strong>Une question sur vos appellations ou sur leur histoire ?</strong> Le service Relation Adhérents vous répond au 05 57 97 19 28 ou à adherent@planete-bordeaux.fr. <a href=\"{{B}}/pro/contact\">Contacter le Syndicat</a></p>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "informations",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"informations\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vos infos</h3>\n</div>\n<div class=\"col-lg-9 col-xs-12 hidden-xs\">\n<a class=\"text-uppercase contact\" href=\"{{B}}/pro/contact\">Nous contacter</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12 excerpt\">\n<p>Retrouvez en un clic chaque édition de L’Info des Bordeaux.</p>\n</div>\n<div class=\"col-lg-9 col-xs-12 links\">\n<ul class=\"list-unstyled list-inline text-center text-uppercase\" id=\"menu-vos-infos\"><li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-25826\" id=\"menu-item-25826\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-24867\" id=\"menu-item-24867\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a></li>\n</ul>\n</div>\n</div>\n\n</div>\n</div>"
+  }
+ ],
+ "notes": [
+  "Chapô qui pose les deux missions historiques (défense/gestion, promotion) et les statuts successifs (Organisme agréé 1980, ODG 2007), puis un encadré « En bref » de 5 dates.",
+  "Frise conservée à l’identique (blocs, images, h2 « date relative ») ; chaque date est expliquée en une ou deux phrases avec sa conséquence actuelle pour l’adhérent (contrôles, cahiers des charges, services). Coquilles corrigées (« réorganisation » → « réorganise », « supérieur »).",
+  "Citation de Bernard Ginestet conservée telle quelle (elle est sur la page d’origine) ; le paragraphe vide qui la suivait est remplacé par l’intertitre « Les grandes dates de votre Syndicat ».",
+  "Ajout « Et depuis 2021 ? » (Claret 2025, AG du 13 mars 2026, réunions de secteur 2026), « Ce que cette histoire change pour vous », FAQ de 5 questions et appel à contacter le service Relation Adhérents.",
+  "Sources : /pro/syndicat/presentation/historique, /pro/syndicat/presentation/roles-missions, /pro/syndicat/services/les-services, /pro/news-pro/nouveaux-cepages-dans-nos-cahiers-des-charges, /pro/news-pro/le-rapport-dactivite-2021 (liste des 6 cépages VIFA), /pro/news-pro/bordeaux-claret, /syndicat/nos-appellations (Claret à partir du millésime 2025), /pro/news-pro/le-rapport-dactivite-2025, /reunion-de-secteur-cadillac-2026 et /reunion-de-secteur-coutras-2026 (ordre du jour), /pro/syndicat/delegues-cantonaux, /contact (3 AOP + IG Fine Bordeaux), /pro/contact (adresse, horaires).",
+  "À vérifier par le client : l’ancienne meta promettait l’histoire « jusqu’aux dernières élections », absente de la page ; la version grand public (/syndicat/histoire) parle d’un « décret des 6 AOC » en 1936, la version pro des « appellations Bordeaux et Bordeaux Supérieur » : on a gardé la formulation pro."
+ ]
+}

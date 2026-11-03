@@ -71,10 +71,15 @@
   .btn[disabled]{opacity:.6;cursor:progress}
   .msg{margin:0;font-size:13px;font-weight:650}.err{color:#B91C1C}.ok{color:#15803D}
   .all{font-size:13px;font-weight:650;color:#1D4ED8;text-decoration:none}.all:hover{text-decoration:underline}
+  .amel{position:fixed;left:max(16px,env(safe-area-inset-left));bottom:calc(var(--fb,16px) + 54px + env(safe-area-inset-bottom,0px));display:inline-flex;align-items:center;gap:8px;min-height:40px;padding:0 14px 0 12px;border-radius:999px;background:linear-gradient(180deg,#3B7BF5 0%,#2563EB 52%,#1F56D8 100%);color:#fff;font:700 13.5px/1 Manrope,system-ui,sans-serif;text-decoration:none;box-shadow:0 12px 28px -12px rgba(37,99,235,.85)}
+  .amel.on{background:#fff;color:#1D4ED8;box-shadow:0 0 0 1.5px #2563EB,0 12px 28px -14px rgba(11,20,40,.5)}
+  .amel b{display:inline-grid;place-items:center;width:20px;height:20px;border-radius:50%;background:rgba(255,255,255,.22);font-size:12px}
+  .amel.on b{background:#DBEAFE}
   [hidden]{display:none!important}
   @media (prefers-reduced-motion:reduce){.fab{transition:none}}
   </style>
   <div class="w">
+    <a class="amel" hidden></a>
     <button class="fab" type="button" aria-expanded="false" aria-controls="p"><svg viewBox="0 0 40 40" aria-hidden="true"><rect x="18" y="5" width="4" height="25" rx="1" fill="#2563EB"/><rect x="10" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/><rect x="27" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/></svg><span class="fl">Remarque</span><span class="n" hidden></span></button>
     <div class="p" id="p" role="dialog" aria-modal="false" aria-labelledby="pt" hidden>
       <div class="hd"><p class="k">Remarque sur cette page <b>DA ${DA}</b></p><p class="t" id="pt"></p><button class="x" type="button" aria-label="Fermer">×</button></div>
@@ -152,7 +157,7 @@
   }
   async function load() { try { const st = await api("GET", "/api/state"); remarques = st.remarques || []; team = st.team || team; } catch (e) { /* hors ligne : on garde ce qu'on a */ } render(); }
 
-  function open(v) { panel.hidden = !v; fab.setAttribute("aria-expanded", String(v)); if (v) { render(); ta.focus({ preventScroll: true }); } }
+  function open(v) { panel.hidden = !v; amel.style.visibility = v ? "hidden" : ""; fab.setAttribute("aria-expanded", String(v)); if (v) { render(); ta.focus({ preventScroll: true }); } }
   fab.addEventListener("click", () => open(panel.hidden));
   $(".x").addEventListener("click", () => { open(false); fab.focus(); });
   root.addEventListener("keydown", (e) => { if (e.key === "Escape" && !panel.hidden) { open(false); fab.focus(); } });
@@ -186,6 +191,21 @@
     if (b) { const r = b.getBoundingClientRect(); if (r.height && r.left < 80 && r.bottom > innerHeight - 120) fb = Math.round(innerHeight - r.top + 10); }
     host.style.setProperty("--fb", fb + "px");
   }
+  // « Contenu amélioré » : la même page réécrite et étoffée par Triaina (adresse + ?contenu=ameliore)
+  const AMEL = /[?&]contenu=ameliore\b/.test(location.search);
+  const amel = $(".amel");
+  function amelUi(liste) {
+    const base = location.pathname.replace(/\/+$/, "") || "/";
+    const p = base.replace(/^\/da(46|40)/, "") || "/";
+    if (AMEL) {
+      amel.hidden = false; amel.classList.add("on"); amel.href = base;
+      amel.innerHTML = "<b>✦</b>Contenu amélioré · voir le contenu actuel";
+    } else if (liste.indexOf(p) > -1) {
+      amel.hidden = false; amel.href = base + "?contenu=ameliore";
+      amel.innerHTML = "<b>✦</b>Voir avec un contenu amélioré";
+    }
+  }
+  fetch("/nouvelles-pages/ameliore.json", { cache: "no-cache" }).then((r) => r.ok ? r.json() : []).then(amelUi).catch(() => amelUi([]));
   const mount = () => {
     document.body.appendChild(host); load(); gateCheck(); place();
     addEventListener("resize", place); addEventListener("load", place);

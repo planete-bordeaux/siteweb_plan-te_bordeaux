@@ -2,7 +2,7 @@
 # avec une zone de remarques sous chaque type de page (Cécile, Annabelle, l'équipe…).
 # Les remarques passent par l'API du hub (/api/remarques) ; le bouton « Remarque » des pages DA est remarques.js.
 #   python3 build_nouvelles_pages.py   ->   maquettes/nouvelles-pages/index.html
-import os, re, html
+import os, re, html, json
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJ = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
@@ -59,16 +59,29 @@ BARRE_URL = '/pro/syndicat/presentation/historique'
 
 e = lambda s: html.escape(s, quote=True)
 
+# « Contenu amélioré » : pages d'exemple réécrites et étoffées (ameliore/pages/<clé>.json), servies à l'adresse + ?contenu=ameliore
+import glob
+AM = {}
+for f in glob.glob(os.path.join(HERE, 'ameliore', 'pages', '*.json')):
+    try: AM[os.path.basename(f)[:-5]] = json.load(open(f, encoding='utf-8'))['path']
+    except Exception as ex: print('ignoré', f, ex)
+Q_AM = '?contenu=ameliore'
+
 def lien(da, u, cls):
     return '<a class="go go-%s" href="../da%s%s" target="_blank" rel="noopener">DA %s<span aria-hidden="true"> ↗</span></a>' % (cls, da, u if u != '/' else '/', da)
 
 def row(cle, titre, sous, desc, u46, u40):
     l46, l40 = (u46 or BARRE_URL), (u40 or BARRE_URL)
     # Adresses rattachées à ce type de page : une remarque faite avec le bouton sur ces pages s'affiche aussi ici
-    urls = '' if cle == 'pro-barre' else ' data-urls="%s"' % e(' '.join(sorted({u46, u40})))
+    urls = '' if cle == 'pro-barre' else ' data-urls="%s"' % e(' '.join(sorted({u46, u40} | ({AM[cle] + Q_AM} if cle in AM else set()))))
+    am = ''
+    if cle in AM:
+        am = ('<div class="am"><span class="am-k">✦ Contenu amélioré</span>'
+              '<a class="go go-am" href="../da46%s%s" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a>'
+              '<a class="go go-am" href="../da40%s%s" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div>') % (AM[cle], Q_AM, AM[cle], Q_AM)
     return ('<article class="row" id="%s" data-cle="%s" data-titre="%s"%s>\n'
             '  <div class="row-main"><h3>%s%s</h3><p>%s</p></div>\n'
-            '  <div class="row-act"><div class="links">%s%s</div>'
+            '  <div class="row-act"><div class="links">%s%s</div>' + am +
             '<button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-%s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>\n'
             '  <div class="rq" id="rq-%s" hidden></div>\n'
             '</article>') % (cle, cle, e(titre), urls, e(titre), ('<small>%s</small>' % e(sous)) if sous else '', desc,
@@ -81,8 +94,9 @@ for sid, h2, intro, rows in SECTIONS:
 NB = sum(len(r) for _, _, _, r in SECTIONS)
 
 PAGE = open(os.path.join(HERE, 'nouvelles_pages.tpl.html'), encoding='utf-8').read()
+json.dump(sorted(set(AM.values())), open(os.path.join(PROJ, 'maquettes', 'nouvelles-pages', 'ameliore.json'), 'w'), indent=0)
 out = (PAGE.replace('{{TRI_TOP}}', TRI_TOP).replace('{{FT_SIGN}}', FT_SIGN)
-           .replace('{{SECTIONS}}', '\n\n'.join(body_sections)).replace('{{NB}}', str(NB)))
+           .replace('{{SECTIONS}}', '\n\n'.join(body_sections)).replace('{{NB}}', str(NB)).replace('{{NB_AM}}', str(len(AM))))
 dst = os.path.join(PROJ, 'maquettes', 'nouvelles-pages', 'index.html')
 open(dst, 'w', encoding='utf-8').write(out)
-print('écrit', dst, '·', NB, 'types de pages')
+print('écrit', dst, '·', NB, 'types de pages ·', len(AM), 'avec contenu amélioré')

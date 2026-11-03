@@ -1,0 +1,125 @@
+{
+ "path": "/pro/contact",
+ "site": "pro",
+ "lang": "fr",
+ "tpl": "contact",
+ "head": {
+  "title": "Contact & horaires d'ouverture du syndicat | Planète Bordeaux",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+   },
+   {
+    "key": "description",
+    "attr": "name",
+    "content": "Retrouvez les horaires d'ouverture et les contacts au sein de votre syndicat des vins AOC Bordeaux & Bordeaux Supérieur."
+   },
+   {
+    "key": "og:locale",
+    "attr": "property",
+    "content": "fr_FR"
+   },
+   {
+    "key": "og:type",
+    "attr": "property",
+    "content": "article"
+   },
+   {
+    "key": "og:title",
+    "attr": "property",
+    "content": "Contact & horaires d'ouverture du syndicat | Planète Bordeaux"
+   },
+   {
+    "key": "og:description",
+    "attr": "property",
+    "content": "Retrouvez les horaires d'ouverture et les contacts au sein de votre syndicat des vins AOC Bordeaux & Bordeaux Supérieur."
+   },
+   {
+    "key": "og:url",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/contact"
+   },
+   {
+    "key": "og:site_name",
+    "attr": "property",
+    "content": "Planète Bordeaux"
+   },
+   {
+    "key": "article:modified_time",
+    "attr": "property",
+    "content": "2026-10-05T07:15:01+00:00"
+   },
+   {
+    "key": "og:image",
+    "attr": "property",
+    "content": "https://pro.planete-bordeaux.fr/wp-content/uploads/contact-planete-bordeaux.png"
+   },
+   {
+    "key": "og:image:width",
+    "attr": "property",
+    "content": "800"
+   },
+   {
+    "key": "og:image:height",
+    "attr": "property",
+    "content": "270"
+   },
+   {
+    "key": "og:image:type",
+    "attr": "property",
+    "content": "image/png"
+   },
+   {
+    "key": "twitter:card",
+    "attr": "name",
+    "content": "summary_large_image"
+   },
+   {
+    "key": "twitter:label1",
+    "attr": "name",
+    "content": "Durée de lecture estimée"
+   },
+   {
+    "key": "twitter:data1",
+    "attr": "name",
+    "content": "1 minute"
+   },
+   {
+    "key": "redi-version",
+    "attr": "name",
+    "content": "1.2.7"
+   }
+  ],
+  "canonical": "https://pro.planete-bordeaux.fr/contact",
+  "alternates": [
+   {
+    "hreflang": "fr",
+    "href": "https://pro.planete-bordeaux.fr/contact"
+   }
+  ],
+  "jsonld": [
+   "{\"@context\":\"https://schema.org\",\"@graph\":[{\"@type\":\"WebPage\",\"@id\":\"https://pro.planete-bordeaux.fr/contact\",\"url\":\"https://pro.planete-bordeaux.fr/contact\",\"name\":\"Contact & horaires d'ouverture du syndicat | Planète Bordeaux\",\"isPartOf\":{\"@id\":\"https://pro.planete-bordeaux.fr/#website\"},\"primaryImageOfPage\":{\"@id\":\"https://pro.planete-bordeaux.fr/contact#primaryimage\"},\"image\":{\"@id\":\"https://pro.planete-bordeaux.fr/contact#primaryimage\"},\"thumbnailUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/contact-planete-bordeaux.png\",\"datePublished\":\"2016-06-10T09:49:47+00:00\",\"dateModified\":\"2026-10-05T07:15:01+00:00\",\"description\":\"Retrouvez les horaires d'ouverture et les contacts au sein de votre syndicat des vins AOC Bordeaux & Bordeaux Supérieur.\",\"breadcrumb\":{\"@id\":\"https://pro.planete-bordeaux.fr/contact#breadcrumb\"},\"inLanguage\":\"fr-FR\",\"potentialAction\":[{\"@type\":\"ReadAction\",\"target\":[\"https://pro.planete-bordeaux.fr/contact\"]}]},{\"@type\":\"ImageObject\",\"inLanguage\":\"fr-FR\",\"@id\":\"https://pro.planete-bordeaux.fr/contact#primaryimage\",\"url\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/contact-planete-bordeaux.png\",\"contentUrl\":\"https://pro.planete-bordeaux.fr/wp-content/uploads/contact-planete-bordeaux.png\",\"width\":800,\"height\":270},{\"@type\":\"BreadcrumbList\",\"@id\":\"https://pro.planete-bordeaux.fr/contact#breadcrumb\",\"itemListElement\":[{\"@type\":\"ListItem\",\"position\":1,\"name\":\"Accueil\",\"item\":\"https://pro.planete-bordeaux.fr/\"},{\"@type\":\"ListItem\",\"position\":2,\"name\":\"Contacts\"}]},{\"@type\":\"WebSite\",\"@id\":\"https://pro.planete-bordeaux.fr/#website\",\"url\":\"https://pro.planete-bordeaux.fr/\",\"name\":\"Planète Bordeaux\",\"description\":\"AOC Bordeaux et Bordeaux Supérieur : le plus grand vignoble de vins fins au monde.\",\"potentialAction\":[{\"@type\":\"SearchAction\",\"target\":{\"@type\":\"EntryPoint\",\"urlTemplate\":\"https://pro.planete-bordeaux.fr/?s={search_term_string}\"},\"query-input\":{\"@type\":\"PropertyValueSpecification\",\"valueRequired\":true,\"valueName\":\"search_term_string\"}}],\"inLanguage\":\"fr-FR\"}]}"
+  ],
+  "html_lang": "fr"
+ },
+ "crumb": [
+  {
+   "label": "Accueil",
+   "href": "{{B}}/pro"
+  }
+ ],
+ "blocks": [
+  {
+   "id": "contact",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"contact\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-xs-12\">\n<h1 class=\"text-uppercase\">Contacts</h1>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-8 col-sm-7 col-xs-12 content\">\n<p><strong>Horaires (accueil et services aux professionnels, sauf SERVICE CAPSULES et CAVE) :</strong></p>\n<p>Du lundi au vendredi de 9h00 à 12h30 et de 14h00 à 17h30.</p>\n<p> </p>\n<p> </p>\n<p><strong>Horaires SERVICE CAPSULES</strong></p>\n<p>Du lundi au jeudi de 8h30 à 12h00 et de 14h00 à 16h30.</p>\n<p>Le vendredi de 8h30 à 12h00.</p>\n<p> </p>\n<p> </p>\n<p><strong>Horaires CAVE (pour livraison et achats)</strong></p>\n<p>Du lundi au vendredi de 10h00 à 12h30 et de 14h00 à 18h30. </p>\n<p><em>Fermeture les samedis, dimanches et jours fériés.</em></p>\n<div class=\"contact-phone\">\n<p><strong>SYNDICAT DES BORDEAUX (accueil et services aux professionnels)<br/>\n</strong>Tél. : 05.57.97.19.20<br/>\nEmail : <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a></p>\n<p> </p>\n<p><strong>PLANÈTE BORDEAUX (visite et cave)<br/>\n</strong>Tél. : 05.57.97.19.38<br/>\nEmail : <a href=\"mailto:accueil@planete-bordeaux.pro\">accueil@planete-bordeaux.pro</a></p>\n</div>\n<div class=\"contact-address\">\n<p><strong>RN 89 – sortie 5 – 33 750 Beychac et Caillau</strong></p>\n<a class=\"text-uppercase arrow-red google\" href=\"https://goo.gl/maps/J8ZyMx7Dx7A2\" target=\"_blank\">Voir sur une carte</a>\n</div>\n</div>\n<div class=\"col-lg-4 col-sm-5 col-xs-12 form\">\n<p class=\"asterisk\"><img alt=\"Voir sur une carte\" height=\"23\" src=\"https://pro.planete-bordeaux.fr/wp-content/themes/planete-bordeaux/images/contact-email.png\" srcset=\"https://pro.planete-bordeaux.fr/wp-content/themes/planete-bordeaux/images/contact-email-2x.png 2x\" width=\"125\"/>\n\t\t\t\t\t\t\t\t* Champs obligatoires\t\t\t\t\t\t\t</p>\n<div class=\"formulaire-contact\">\n<div class=\"caldera-grid\" data-cf-form-id=\"CF5b1eb0467c36d\" data-cf-ver=\"1.9.6\" id=\"caldera_form_1\"><div data-spinner=\"https://pro.planete-bordeaux.fr/wp-admin/images/spinner.gif\" id=\"caldera_notices_1\"></div><form aria-label=\"contact\" class=\"CF5b1eb0467c36d caldera_forms_form cfajax-trigger\" data-action=\"cf_process_ajax_submit\" data-cfajax=\"CF5b1eb0467c36d\" data-form-id=\"CF5b1eb0467c36d\" data-hiderows=\"true\" data-instance=\"1\" data-load-class=\"cf_processing\" data-load-element=\"_parent\" data-post-disable=\"0\" data-request=\"https://pro.planete-bordeaux.fr/cf-api/CF5b1eb0467c36d\" data-template=\"#cfajax_CF5b1eb0467c36d-tmpl\" enctype=\"multipart/form-data\" id=\"CF5b1eb0467c36d_1\" method=\"POST\">\n<input data-nonce-time=\"1793639403\" id=\"_cf_verify_CF5b1eb0467c36d\" name=\"_cf_verify\" type=\"hidden\" value=\"30b1800903\"/><input name=\"_wp_http_referer\" type=\"hidden\" value=\"/contact\"/><div id=\"cf2-CF5b1eb0467c36d_1\"></div><input name=\"_cf_frm_id\" type=\"hidden\" value=\"CF5b1eb0467c36d\"/>\n<input name=\"_cf_frm_ct\" type=\"hidden\" value=\"1\"/>\n<input name=\"cfajax\" type=\"hidden\" value=\"CF5b1eb0467c36d\"/>\n<input name=\"_cf_cr_pst\" type=\"hidden\" value=\"325\"/>\n<div class=\"hide\">\n<label>Company</label><input autocomplete=\"off\" name=\"company\" type=\"text\" value=\"\"/>\n</div><div class=\"row single\" id=\"CF5b1eb0467c36d_1-row-1\"><div class=\"col-sm-12 single\"><div class=\"form-group\" data-field-wrapper=\"fld_6011642\" id=\"fld_6011642_1-wrap\">\n<label class=\"control-label\" for=\"fld_6011642_1\" id=\"fld_6011642Label\">Nom <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span></label>\n<div class=\"\">\n<input aria-labelledby=\"fld_6011642Label\" aria-required=\"true\" class=\"form-control\" data-field=\"fld_6011642\" data-type=\"text\" id=\"fld_6011642_1\" name=\"fld_6011642\" required=\"\" type=\"text\" value=\"\"/> </div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_7484203\" id=\"fld_7484203_1-wrap\">\n<label class=\"control-label\" for=\"fld_7484203_1\" id=\"fld_7484203Label\">Prénom <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span></label>\n<div class=\"\">\n<input aria-labelledby=\"fld_7484203Label\" aria-required=\"true\" class=\"form-control\" data-field=\"fld_7484203\" data-type=\"text\" id=\"fld_7484203_1\" name=\"fld_7484203\" required=\"\" type=\"text\" value=\"\"/> </div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_4479102\" id=\"fld_4479102_1-wrap\">\n<label class=\"control-label\" for=\"fld_4479102_1\" id=\"fld_4479102Label\">Raison sociale</label>\n<div class=\"\">\n<input aria-labelledby=\"fld_4479102Label\" class=\"form-control\" data-field=\"fld_4479102\" data-type=\"text\" id=\"fld_4479102_1\" name=\"fld_4479102\" type=\"text\" value=\"\"/> </div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_5165458\" id=\"fld_5165458_1-wrap\">\n<label class=\"control-label\" for=\"fld_5165458_1\" id=\"fld_5165458Label\">Adresse</label>\n<div class=\"\">\n<input aria-labelledby=\"fld_5165458Label\" class=\"form-control\" data-field=\"fld_5165458\" data-type=\"text\" id=\"fld_5165458_1\" name=\"fld_5165458\" type=\"text\" value=\"\"/> </div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_5506666\" id=\"fld_5506666_1-wrap\">\n<label class=\"control-label\" for=\"fld_5506666_1\" id=\"fld_5506666Label\">Code postal</label>\n<div class=\"\">\n<input aria-labelledby=\"fld_5506666Label\" class=\"form-control\" data-field=\"fld_5506666\" data-type=\"text\" id=\"fld_5506666_1\" name=\"fld_5506666\" type=\"text\" value=\"\"/> </div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_6161172\" id=\"fld_6161172_1-wrap\">\n<label class=\"control-label\" for=\"fld_6161172_1\" id=\"fld_6161172Label\">Ville <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span></label>\n<div class=\"\">\n<input aria-labelledby=\"fld_6161172Label\" aria-required=\"true\" class=\"form-control\" data-field=\"fld_6161172\" data-type=\"text\" id=\"fld_6161172_1\" name=\"fld_6161172\" required=\"\" type=\"text\" value=\"\"/> </div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_2411064\" id=\"fld_2411064_1-wrap\">\n<label class=\"control-label\" for=\"fld_2411064_1\" id=\"fld_2411064Label\">Email <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span></label>\n<div class=\"\">\n<input aria-labelledby=\"fld_2411064Label\" aria-required=\"true\" class=\"form-control\" data-field=\"fld_2411064\" data-type=\"email\" id=\"fld_2411064_1\" name=\"fld_2411064\" required=\"\" type=\"email\" value=\"\"/> </div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_1047974\" id=\"fld_1047974_1-wrap\">\n<label class=\"control-label screen-reader-text sr-only\" for=\"fld_1047974_1\" id=\"fld_1047974Label\">Vous êtes</label>\n<div class=\"\">\n<select aria-labelledby=\"fld_1047974Label\" class=\"form-control\" data-field=\"fld_1047974\" id=\"fld_1047974_1\" name=\"fld_1047974\" value=\"opt1229481\">\n<option data-calc-value=\"Vous êtes\" selected=\"selected\" value=\"Vous êtes\">\n\t\t\t\t\t\tVous êtes\t\t\t\t\t</option>\n<option data-calc-value=\"Professionnel\" value=\"Professionnel\">\n\t\t\t\t\t\tProfessionnel\t\t\t\t\t</option>\n<option data-calc-value=\"Particulier\" value=\"Particulier\">\n\t\t\t\t\t\tParticulier\t\t\t\t\t</option>\n<option data-calc-value=\"Journaliste\" value=\"Journaliste\">\n\t\t\t\t\t\tJournaliste\t\t\t\t\t</option>\n<option data-calc-value=\"Étudiant\" value=\"Étudiant\">\n\t\t\t\t\t\tÉtudiant\t\t\t\t\t</option>\n</select>\n</div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_4131431\" id=\"fld_4131431_1-wrap\">\n<label class=\"control-label\" for=\"fld_4131431_1\" id=\"fld_4131431Label\">Votre message <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span></label>\n<div class=\"\">\n<textarea aria-labelledby=\"fld_4131431Label\" class=\"form-control\" data-field=\"fld_4131431\" id=\"fld_4131431_1\" name=\"fld_4131431\" required=\"required\" rows=\"4\" value=\"\"></textarea>\n</div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_6883925\" id=\"fld_6883925_1-wrap\">\n<label class=\"control-label\" for=\"fld_6883925_1\" id=\"fld_6883925Label\">Souhaitez-vous recevoir notre lettre d'information ?</label>\n<div class=\"\">\n<label class=\"radio-inline\" data-label=\"OUI\" for=\"fld_6883925_1_opt1332564\"><input class=\"fld_6883925_1\" data-calc-value=\"OUI\" data-field=\"fld_6883925\" data-radio-field=\"fld_6883925_1\" data-type=\"radio\" id=\"fld_6883925_1_opt1332564\" name=\"fld_6883925\" type=\"radio\" value=\"OUI\"/>\n\t\t\tOUI\t\t</label>\n<label class=\"radio-inline\" data-label=\"NON\" for=\"fld_6883925_1_opt1400077\"><input class=\"fld_6883925_1\" data-calc-value=\"NON\" data-field=\"fld_6883925\" data-radio-field=\"fld_6883925_1\" data-type=\"radio\" id=\"fld_6883925_1_opt1400077\" name=\"fld_6883925\" type=\"radio\" value=\"NON\"/>\n\t\t\tNON\t\t</label>\n</div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_5129490\" id=\"fld_5129490_1-wrap\">\n<label class=\"control-label screen-reader-text sr-only\" for=\"fld_5129490_1\" id=\"fld_5129490Label\">RGPD</label>\n<div class=\"\">\n<label class=\"checkbox-inline\" for=\"fld_5129490_1_opt1861249\">\n<input class=\"fld_5129490_1 option-required\" data-calc-value=\"j’accepte que les informations saisies dans ce formulaire soient exploitées, dans le cadre de demande d’information, et uniquement dans ce cadre. Ces informations ne seront ni vendues ni échangées.\" data-checkbox-field=\"fld_5129490_1\" data-field=\"fld_5129490\" data-label=\"j’accepte que les informations saisies dans ce formulaire soient exploitées, dans le cadre de demande d’information, et uniquement dans ce cadre. Ces informations ne seront ni vendues ni échangées.\" data-parsley-group=\"fld_5129490_1\" data-parsley-multiple=\"fld_5129490_1\" data-parsley-required=\"true\" data-type=\"checkbox\" id=\"fld_5129490_1_opt1861249\" name=\"fld_5129490[opt1861249]\" type=\"checkbox\" value=\"j’accepte que les informations saisies dans ce formulaire soient exploitées, dans le cadre de demande d’information, et uniquement dans ce cadre. Ces informations ne seront ni vendues ni échangées.\"/>\n                    j’accepte que les informations saisies dans ce formulaire soient exploitées, dans le cadre de demande d’information, et uniquement dans ce cadre. Ces informations ne seront ni vendues ni échangées.                </label>\n</div>\n</div>\n<div class=\"form-group\" data-field-wrapper=\"fld_3092597\" id=\"fld_3092597_1-wrap\">\n<div class=\"\">\n<input class=\"btn btn-default\" data-field=\"fld_3092597\" id=\"fld_3092597_1\" name=\"fld_3092597\" type=\"submit\" value=\"Envoyer\"/>\n</div>\n</div>\n<input class=\"button_trigger_1\" data-field=\"fld_3092597\" id=\"fld_3092597_1_btn\" name=\"fld_3092597\" type=\"hidden\" value=\"\"/>\n</div></div></form>\n</div>\n<p> </p>\n<p>Les informations recueillies font l’objet d’un traitement informatique. Les destinataires des données sont des professionnels de l’industrie vinicole. Conformément à la loi « Informatique et Libertés » du 6 janvier 1978, vous disposez d’un droit d’accès et de rectification des informations vous concernant. Si vous souhaitez exercer ce droit et obtenir des informations à votre sujet, veuillez nous contacter.</p>\n</div>\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "informations",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"informations\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12\">\n<h3 class=\"text-uppercase text-underline\">Vos infos</h3>\n</div>\n<div class=\"col-lg-9 col-xs-12 hidden-xs\">\n<a class=\"text-uppercase contact\" href=\"{{B}}/pro/contact\">Nous contacter</a>\n</div>\n</div>\n<div class=\"row\">\n<div class=\"col-lg-3 col-xs-12 excerpt\">\n<p>En un clic, consultez toutes nos Infos !</p>\n</div>\n<div class=\"col-lg-9 col-xs-12 links\">\n<ul class=\"list-unstyled list-inline text-center text-uppercase\" id=\"menu-vos-infos\"><li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-25826\" id=\"menu-item-25826\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a></li>\n<li class=\"menu-item menu-item-type-post_type menu-item-object-post menu-item-24867\" id=\"menu-item-24867\"><a href=\"{{B}}/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a></li>\n</ul>\n</div>\n</div>\n\n</div>\n</div>"
+  }
+ ]
+}

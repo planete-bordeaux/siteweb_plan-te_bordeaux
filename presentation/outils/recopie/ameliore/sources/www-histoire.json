@@ -1,0 +1,42 @@
+{
+ "path": "/syndicat/histoire",
+ "site": "www",
+ "lang": "fr",
+ "tpl": "page-titre",
+ "head": {
+  "title": "  Histoire",
+  "metas": [
+   {
+    "key": "robots",
+    "attr": "name",
+    "content": "max-image-preview:large"
+   }
+  ],
+  "canonical": "https://www.planete-bordeaux.fr/syndicat/histoire",
+  "alternates": [
+   {
+    "hreflang": "en",
+    "href": "https://www.planete-bordeaux.fr/en/who-are-we/history"
+   },
+   {
+    "hreflang": "fr",
+    "href": "https://www.planete-bordeaux.fr/syndicat/histoire"
+   }
+  ],
+  "jsonld": [],
+  "html_lang": "fr"
+ },
+ "crumb": [],
+ "blocks": [
+  {
+   "id": "main-image",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"main-image\" style=\"background-image: url('https://www.planete-bordeaux.fr/wp-content/uploads/histoire-bordeaux-superieur.png');\">\n<div class=\"container\">\n<div class=\"row\">\n<div class=\"col-xs-12\">\n<h1 class=\"text-uppercase text-underline\">Histoire</h1>\n</div>\n</div>\n</div>\n</div>"
+  },
+  {
+   "id": "single-content",
+   "cls": "container large",
+   "html": "<div class=\"container large\" id=\"single-content\">\n<div class=\"row\">\n<div class=\"col-sm-4 hidden-xs\" id=\"left-nav\">\n<div class=\"col-sm-9 col-sm-offset-3\">\n<ul class=\"list-unstyled single-nav\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/category/syndicat/presentation\">Présentation</a>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/partenaires\">Nos partenaires</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/partenaires\">Nos partenaires</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/nos-appellations\">Nos appellations</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/nos-appellations\">NOS APPELLATIONS</a>\n</li>\n</ul>\n</li>\n<li>\n<a class=\"text-uppercase\" href=\"{{B}}/syndicat/histoire\">Histoire</a>\n<ul class=\"list-unstyled\">\n<li>\n<a class=\"text-uppercase active\" href=\"{{B}}/syndicat/histoire\">HISTORIQUE</a>\n</li>\n</ul>\n</li>\n</ul>\n</div>\n</div>\n<div class=\"col-sm-8 col-xs-12\" id=\"right-content\">\n\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1936\" class=\"img-responsive relative\" src=\"{{B}}/wp-content/uploads/1936.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1936</h2>\n<p>Décret des 6 AOC Bordeaux et Bordeaux Supérieur</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">1967</h2>\n<p>Naissance du Syndicat Viticole Régional des AOC Bordeaux et Bordeaux Supérieur, à Bordeaux.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1967\" class=\"img-responsive relative\" src=\"{{B}}/wp-content/uploads/1967.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1979\" class=\"img-responsive relative\" src=\"{{B}}/wp-content/uploads/1998.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1979</h2>\n<p>Édification de la Maison de la Qualité, à Beychac et Caillau.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">1990</h2>\n<p>Création de l’AOC Crémant de Bordeaux.</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1990\" class=\"img-responsive relative\" src=\"{{B}}/wp-content/uploads/Crémant.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"1998\" class=\"img-responsive relative\" src=\"{{B}}/wp-content/uploads/Photo_Planete_1998.jpg\"/>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-content\">\n<h2 class=\"date relative\">1998</h2>\n<p>Création du site touristique « Planète Bordeaux » au Siège du Syndicat des Bordeaux.</p>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n<div class=\"timeline-date-wrapper flex\">\n<div class=\"clearfix\"></div>\n<div class=\"col-sm-6 col-xs-12 timeline-date left relative order-xs-content\">\n<h2 class=\"date relative\">2014</h2>\n<p>Reconnaissance de l’IG Fine Bordeaux</p>\n</div>\n<div class=\"col-sm-6 col-xs-12 timeline-date right relative order-xs-thumb\">\n<div class=\"thumb relative\">\n<img alt=\"2014\" class=\"img-responsive relative\" src=\"{{B}}/wp-content/uploads/fine-bordeaux.jpg\"/>\n<div class=\"clearfix\"></div>\n<div class=\"shadow\"></div>\n</div>\n</div>\n<div class=\"clearfix\"></div>\n</div>\n</div>\n</div>\n</div>"
+  }
+ ]
+}

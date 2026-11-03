@@ -1685,3 +1685,10 @@ img.theme-ico{display:none!important}
 .g-it{flex:0 0 auto!important;width:auto!important;max-width:100%;aspect-ratio:auto!important;padding:12px;background:var(--paper)!important;border-radius:var(--r2);display:block!important}
 .g-it img{display:block;width:auto!important;height:auto!important;max-width:100%!important;max-height:min(440px,62vh)!important;border-radius:var(--r)}
 .gal-h .g-it,.gal-h .g-it:only-child{flex-basis:auto!important}
+
+/* Contenu amélioré (?contenu=ameliore) : tableaux lisibles, défilement horizontal dans leur cadre sur mobile */
+.t-am{display:block;contain:inline-size;overflow-x:auto;-webkit-overflow-scrolling:touch;width:100%;max-width:min(100%,calc(100vw - 32px));margin:18px 0 24px}
+.t-am table{width:100%;min-width:520px;border-collapse:collapse;font-size:.95em;line-height:1.45}
+.t-am th,.t-am td{padding:10px 12px;text-align:left;vertical-align:top;border-bottom:1px solid rgba(2,2,3,.12)}
+.t-am thead th,.t-am tr:first-child th{font-weight:700;background:rgba(2,2,3,.045)}
+.t-am td:first-child{font-weight:600}
