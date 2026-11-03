@@ -21,10 +21,10 @@ import iso_core as C
 site = sys.argv[1]
 VERB = '--verbose' in sys.argv
 NAVCHK = '--nav' in sys.argv
-HORS_ISO = {'/'}  # accueil FR : design de la DA, pas iso
+HORS_ISO = {'/', '/en'}  # accueils FR et EN : design de la DA, pas iso
 only_tpl = sys.argv[sys.argv.index('--tpl') + 1] if '--tpl' in sys.argv else None
 only_path = sys.argv[sys.argv.index('--path') + 1] if '--path' in sys.argv else None
-pages, chrome = C.load()
+pages, chrome = C.load(traduites=True)  # version anglaise complète : les pages traduites sont jugées sur leur traduction
 B = C.base(site)
 
 def norm(t):

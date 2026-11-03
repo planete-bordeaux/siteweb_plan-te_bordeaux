@@ -208,7 +208,9 @@ def addc(t, *cls):
     return t
 
 # ---------------------------------------------------------------- données
-pages, chrome = C.load()
+pages, chrome = C.load(traduites=True)
+import traduction_en as T
+D_EN = T.charger()
 BYPATH = {p['path']: p for p in pages}
 
 def live_to_local(u):
@@ -225,7 +227,7 @@ def lang_links(page):
     alts = {a['hreflang']: live_to_local(a['href']) for a in (page.get('head') or {}).get('alternates', [])} if page else {}
     pro = page.get('site') == 'pro' if page else False
     fr = alts.get('fr') or B + ('/pro' if pro else '/')
-    en = alts.get('en') or B + ('/pro/en' if pro else '/en')
+    en = alts.get('en') or (B + page['en_path'] if page and page.get('en_path') else B + ('/pro/en' if pro else '/en'))
     return fr, en
 
 def gate_html(lang):
@@ -332,7 +334,7 @@ def page_doc(page, body_cls, main, lang=None, head=None, title_404=None, cur_pat
     hl = C.html_lang(page) if page else lang
     path = cur_path if cur_path is not None else (page['path'] if page else '')
     fr, en = lang_links(page) if page and page.get('head') else (B + '/', B + '/en')
-    if path in K.NEW_PAGES: fr, en = B + path, B + '/en'
+    if path in K.NEW_PAGES: fr, en = B + path, B + '/en' + path
     return f'''<!doctype html>
 <html lang="{hl}">
 <head>
@@ -921,6 +923,12 @@ def tpl_404(lang='fr'):
 <aside class="e4-nav" data-iso>{left}</aside></div></section>'''
     head = '<title>  Page non trouvée</title>'
     fake = {'lang': 'fr', 'head': {'html_lang': 'fr-FR', 'alternates': []}, 'path': '/404'}
+    if lang == 'en':
+        # page introuvable de la version anglaise (servie pour les adresses /en/… inconnues)
+        main = T.traduire_html(main, D_EN).replace('data-lang="fr"', 'data-lang="en"').replace('action="%s/"' % B, 'action="%s/en"' % B)
+        head = '<title>  Page not found</title>'
+        fake = {'lang': 'en', 'head': {'html_lang': 'en-GB', 'alternates': []}, 'path': '/en/404'}
+        return page_doc(fake, 'tpl-404', main, lang='en', head=head, cur_path='')
     return page_doc(fake, 'tpl-404', main, lang='fr', head=head, cur_path='')
 
 # ---------------------------------------------------------------- V4 : espace adhérent (site pro) dans la DA 40
@@ -1255,6 +1263,9 @@ def build(only=None):
                 doc = page_doc(p, cls + ' site-pro', main)
             elif p['path'] == '/':
                 doc = page_doc(p, 'tpl-home', K.home_main(news('/actualites'), news('/pro/news-pro')))
+            elif p['path'] == '/en':
+                # accueil anglais = accueil de la DA, textes traduits
+                doc = page_doc(p, 'tpl-home', T.traduire_html(K.home_main(news('/actualites'), news('/pro/news-pro')), D_EN))
             else:
                 cls, main = DISPATCH[p['tpl']](p)
                 if info and p['tpl'] != 'accueil': main += ''.join(infos_html(b) for b in info)
@@ -1268,10 +1279,15 @@ def build(only=None):
         fn = fns[pth]
         head = '<title>%s</title>\n<meta name="description" content="%s">' % (esc(title), esc(desc))
         fake = {'lang': 'fr', 'head': {'html_lang': 'fr-FR', 'alternates': []}, 'path': pth}
-        C.write(SITE, pth, page_doc(fake, cls, fn(), lang='fr', head=head, cur_path=pth)); n += 1
+        main = fn()
+        C.write(SITE, pth, page_doc(fake, cls, main, lang='fr', head=head, cur_path=pth)); n += 1
+        # version anglaise : mêmes blocs, textes traduits (traductions_en/)
+        fe = {'lang': 'en', 'head': {'html_lang': 'en-GB', 'alternates': [{'hreflang': 'fr', 'href': C.LIVE + pth}, {'hreflang': 'en', 'href': C.LIVE + '/en' + pth}]}, 'path': '/en' + pth}
+        C.write(SITE, '/en' + pth, page_doc(fe, cls, T.traduire_html(main, D_EN), lang='en', head=T.traduire_head(head, D_EN), cur_path='/en' + pth)); n += 1
     if not only:
         f = os.path.join(OUT, '404', 'index.html'); os.makedirs(os.path.dirname(f), exist_ok=True)
         open(f, 'w', encoding='utf-8').write(tpl_404())
+        C.write(SITE, '/en/404', tpl_404('en'))
     K.export_images(os.path.join(OUT, '_da', 'img'))
     print('da40 : %d pages écrites en %.1f s' % (n, time.time() - T0) + (' · erreurs : %d' % len(errs) if errs else ''))
     for e in errs[:10]: print('  ', e)

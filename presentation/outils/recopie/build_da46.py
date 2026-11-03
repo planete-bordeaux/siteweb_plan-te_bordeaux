@@ -231,7 +231,9 @@ def title_fx(h, maxw=9):
     if not brush_word(h): hl_tail(h, 2 if len(words) > 3 else 1)
 
 # ------------------------------------------------------------------ données
-PAGES, CHROME = C.load()
+PAGES, CHROME = C.load(traduites=True)
+import traduction_en as T
+D_EN = T.charger()
 
 def page_title(p):
     t = (p['head'].get('title') or '').strip()
@@ -294,7 +296,7 @@ def ico(name, cls='ico'):
 def lang_links(p):
     alts = {a['hreflang']: live_to_path(a['href']) for a in (p.get('head') or {}).get('alternates', [])}
     fr = alts.get('fr') or B + '/'
-    en = alts.get('en') or B + '/en'
+    en = alts.get('en') or (B + p['en_path'] if p.get('en_path') else B + '/en')
     return fr, en
 
 # ---- menu de la DA, relié aux pages réelles (FR / EN). Chaque entrée : (libellé, adresse, couleur, sous-menu)
@@ -1064,7 +1066,7 @@ def tpl_email(p, lang):
     return main
 
 # ------------------------------------------------------------------ 404
-def page_404():
+def page_404(lang='fr'):
     p = {'path': '/404', 'lang': 'fr', 'tpl': 'page', 'crumb': [],
          'head': {'title': '  Page non trouvée', 'metas': [{'attr': 'name', 'key': 'robots', 'content': 'max-image-preview:large'}], 'alternates': [], 'jsonld': [], 'html_lang': 'fr'}}
     f = soup(C.rewrite(CHROME['fr']['footer_html'], SITE))
@@ -1075,8 +1077,12 @@ def page_404():
 <p>Vous pouvez utiliser le moteur de recherche ci-dessous pour rechercher un article dans le site.</p>
 <div class="search-form-in-content"><form action="%s/" class="search-form" method="get" role="search" data-search="fr"><label class="s404">%s<input class="search-field inp" name="s" placeholder="Recherche" title="Recherche" type="search" value=""></label><button class="btn red" type="submit">Rechercher</button></form></div>
 </div></div>''' % (B, lis, B, ico('search'))).find(True)
-    main = '<main id="contenu" class="page p404"><div class="wrap">%s</div>%s</main>' % (crumb(p, 'fr'), left_page(sc, 'fr'))
-    return shell(p, main, 'page', 'fr', extra_cls='t-404')
+    main = '<main id="contenu" class="page p404"><div class="wrap">%s</div>%s</main>' % (crumb(p, lang), left_page(sc, lang))
+    if lang == 'en':
+        # page introuvable de la version anglaise (servie pour les adresses /en/… inconnues)
+        main = T.traduire_html(main, D_EN).replace('data-search="fr"', 'data-search="en"').replace('action="%s/"' % B, 'action="%s/en"' % B)
+        p = dict(p, path='/en/404', lang='en', head=dict(p['head'], title='  Page not found', html_lang='en-GB'))
+    return shell(p, main, 'page', lang, extra_cls='t-404')
 
 # ------------------------------------------------------------------ pages de la DA (V2) : l'accueil de la maquette et cinq pages nouvelles
 def da_head(title, desc):
@@ -1496,8 +1502,11 @@ def write_da_pages():
     json.dump(red, open(rf, 'w'), ensure_ascii=False, indent=0)
     for path, title, fn in DA_PAGES:
         main, head = fn()
-        p = {'path': path, 'lang': 'fr', 'head': {'html_lang': 'fr'}}
+        p = {'path': path, 'lang': 'fr', 'head': {'html_lang': 'fr'}, 'en_path': '/en' + path}
         C.write(SITE, path, shell(p, main, 'da', 'fr', head=head))
+        # version anglaise : mêmes blocs, textes traduits (traductions_en/)
+        pe = {'path': '/en' + path, 'lang': 'en', 'head': {'html_lang': 'en-GB', 'alternates': [{'hreflang': 'fr', 'href': C.LIVE + path}, {'hreflang': 'en', 'href': C.LIVE + '/en' + path}]}}
+        C.write(SITE, '/en' + path, shell(pe, T.traduire_html(main, D_EN), 'da', 'en', head=T.traduire_head(head, D_EN)))
 
 def home_page(p):
     return shell(p, home_main(), 'accueil', 'fr', extra_cls='t-da')
@@ -1796,6 +1805,8 @@ def render(p):
     tpl = p['tpl']
     if p['path'] == '/':
         return home_page(p)
+    if p['path'] == '/en':
+        return shell(p, T.traduire_html(home_main(), D_EN), 'accueil', 'en', extra_cls='t-da')
     if tpl == 'vide':
         return ''          # page blanche sur le site actuel (200 sans contenu) : fichier vide, à l'identique
     pro = p.get('site') == 'pro'
@@ -1872,6 +1883,7 @@ def main():
         n += 1
     if not only or '/404' in only:
         C.write(SITE, '/404', page_404())
+        C.write(SITE, '/en/404', page_404('en'))
     write_da_pages()
     print('da46 : %d pages écrites en %.1f s' % (n, time.time() - t0))
 

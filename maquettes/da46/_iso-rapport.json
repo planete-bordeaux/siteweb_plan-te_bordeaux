@@ -7,24 +7,24 @@
    "ok": 4
   },
   "email": {
-   "pages": 871,
-   "ok": 871
+   "pages": 1742,
+   "ok": 1742
   },
   "liste": {
-   "pages": 27,
-   "ok": 27
+   "pages": 35,
+   "ok": 35
   },
   "recette": {
-   "pages": 176,
-   "ok": 176
+   "pages": 292,
+   "ok": 292
   },
   "page": {
-   "pages": 145,
-   "ok": 145
+   "pages": 207,
+   "ok": 207
   },
   "actualite": {
-   "pages": 283,
-   "ok": 283
+   "pages": 494,
+   "ok": 494
   },
   "auteur": {
    "pages": 1,
@@ -35,16 +35,16 @@
    "ok": 24
   },
   "concours": {
-   "pages": 8,
-   "ok": 8
+   "pages": 16,
+   "ok": 16
   },
   "contact": {
-   "pages": 3,
-   "ok": 3
+   "pages": 4,
+   "ok": 4
   },
   "page-titre": {
-   "pages": 60,
-   "ok": 60
+   "pages": 98,
+   "ok": 98
   },
   "evenement": {
    "pages": 1,
@@ -55,20 +55,20 @@
    "ok": 2
   },
   "vigneron": {
-   "pages": 44,
-   "ok": 44
+   "pages": 60,
+   "ok": 60
   },
   "page-art": {
    "pages": 2,
    "ok": 2
   },
   "lexique": {
-   "pages": 1,
-   "ok": 1
+   "pages": 2,
+   "ok": 2
   },
   "vide": {
-   "pages": 4,
-   "ok": 4
+   "pages": 8,
+   "ok": 8
   }
  },
  "redirections_manquantes": []

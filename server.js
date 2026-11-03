@@ -285,8 +285,10 @@ function serveIso(req, res, urlPath) {
   essais.push(path.join(dir, 'index.html'));
   const trouve = essais.find((f) => { try { return fs.statSync(f).isFile(); } catch (e) { return false; } });
   if (!trouve) {
-    const f404 = path.join(base, '404', 'index.html');
-    if (fs.existsSync(f404)) { res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }); return res.end(req.method === 'HEAD' ? undefined : avecRemarques('/' + site + '/404/', fs.readFileSync(f404, 'utf8'))); }
+    // version anglaise : page introuvable en anglais pour les adresses /en/… et /pro/en/…
+    const en404 = /^\/(pro\/)?en(\/|$)/.test(rest) && path.join(base, 'en', '404', 'index.html');
+    const f404 = en404 && fs.existsSync(en404) ? en404 : path.join(base, '404', 'index.html');
+    if (fs.existsSync(f404)) { res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }); return res.end(req.method === 'HEAD' ? undefined : avecRemarques('/' + site + '/' + path.relative(base, f404), fs.readFileSync(f404, 'utf8'))); }
     return send(res, 404, 'Page introuvable', { 'Content-Type': 'text/plain; charset=utf-8' });
   }
   serveFile(req, res, '/' + path.relative(ROOT, trouve).split(path.sep).map(encodeURIComponent).join('/'));

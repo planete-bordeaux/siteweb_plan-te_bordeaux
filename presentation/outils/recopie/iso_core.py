@@ -12,15 +12,30 @@ LIVE_PRO = 'https://pro.planete-bordeaux.fr'
 # hôte actuel -> préfixe dans la DA (le site pro / espace adhérent est servi sous /daNN/pro/)
 HOSTS = ((LIVE_PRO, '/pro'), (LIVE, ''), ('https://planete-bordeaux.fr', ''))
 
-def load(pro=True):
-    """Pages des deux sites (www puis pro, champ 'site') et habillages : chrome['fr'], chrome['en'], chrome['pro']."""
+EN_CARTE = {}   # {chemin FR: chemin EN}, rempli par load(traduites=True)
+
+def load(pro=True, traduites=False):
+    """Pages des deux sites (www puis pro, champ 'site') et habillages : chrome['fr'], chrome['en'], chrome['pro'].
+    traduites=True : ajoute la version anglaise complète (traduction_en.py) — pages anglaises nouvelles, pages anglaises
+    restées en français remplacées par leur traduction, et p['en_path'] sur chaque page française."""
     pages = json.load(open(os.path.join(DATA, 'pages.json'), encoding='utf-8'))
     chrome = json.load(open(os.path.join(DATA, 'chrome.json'), encoding='utf-8'))
     for p in pages: p.setdefault('site', 'www')
     if pro and os.path.exists(os.path.join(DATA_PRO, 'pages.json')):
         pages += json.load(open(os.path.join(DATA_PRO, 'pages.json'), encoding='utf-8'))
         chrome.update(json.load(open(os.path.join(DATA_PRO, 'chrome.json'), encoding='utf-8')))
+    if traduites:
+        import traduction_en as T
+        ajout, remplace, carte = T.pages_traduites(pages)
+        pages = [remplace.get(p['path'], p) for p in pages] + ajout
+        for x in T.DA_SEULES: carte.setdefault(x, '/en' + x)
+        for p in pages:
+            if p.get('lang') == 'fr' and p['path'] in carte: p['en_path'] = carte[p['path']]
+        EN_CARTE.clear(); EN_CARTE.update(carte)
     return pages, chrome
+
+def est_en(path):
+    return path == '/en' or path.startswith('/en/') or path.startswith('/en?') or path == '/pro/en' or path.startswith('/pro/en/')
 
 def site_dir(site):
     return os.path.join(PROJ, 'maquettes', site)
@@ -82,6 +97,10 @@ def html_lang(page):
     return (page.get('head') or {}).get('html_lang') or ('en' if page.get('lang') == 'en' else 'fr')
 
 def write(site, path, content):
+    # pages anglaises : liens vers les pages anglaises et derniers libellés de l'habillage traduits
+    if content and EN_CARTE and est_en(path):
+        import traduction_en as T
+        content = T.finir(content, base(site))
     f = out_file(site, path)
     os.makedirs(os.path.dirname(f), exist_ok=True)
     open(f, 'w', encoding='utf-8').write(content)
