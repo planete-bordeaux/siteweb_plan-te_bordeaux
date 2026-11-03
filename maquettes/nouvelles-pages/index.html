@@ -4,164 +4,753 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="robots" content="noindex, nofollow">
-<title>Planète Bordeaux, les nouvelles pages</title>
+<title>Nouvelles pages Planète Bordeaux</title>
+<meta name="description" content="Les types de pages créés pour les sites complets DA 46 et DA 40. Faites vos remarques page par page.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Triaina × Planète Bordeaux">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Votre site, dans les DA 46 et 40">
+<meta property="og:description" content="Les nouveaux types de pages, à comparer dans les deux DA. Faites vos remarques page par page.">
+<meta property="og:url" content="__ORIGIN__/nouvelles-pages/">
+<meta property="og:image" content="__ORIGIN__/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700&family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700&display=swap">
 <style>
-/* Mise en page : une colonne de lecture, un tableau « page / ce qu'on y voit / DA 46 / DA 40 » par rubrique, aux couleurs de la charte BBS */
+/* Habillage Triaina (comme le hub) : nuit #0B1428, famille bleue autour de #2563EB, Syne pour les titres, Manrope pour le texte.
+   Les sites DA 46 / DA 40 gardent la charte Planète Bordeaux ; seules leurs étiquettes reprennent une couleur de chaque DA. */
 :root{
-  --bg:#FFFFFF; --paper:#F7F6F4; --ink:#020203; --ink2:#4A4646; --line:#E4E1DD;
-  --rouge:#BF1818; --rose:#EF8B94; --jaune:#F6D522; --creme:#E0BF8A;
-  --chip46:#FBEDEE; --chip40:#FCF5D6; --chipink:#020203;
-  --fd:"Syne","Schibsted Grotesk",system-ui,sans-serif;
-  --ft:"Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color-scheme:light;
+  --nuit:#0B1428;--bleu:#2563EB;--bleu-1:#1D4ED8;--bleu-3:#60A5FA;--bleu-4:#93C5FD;--bleu-5:#DBEAFE;--bleu-6:#EAF2FF;
+  --ground:#F4F7FD;--surface:#FFFFFF;--text:#0F172A;--muted:#56607A;--rule:rgba(15,23,42,.12);--rule-2:rgba(15,23,42,.2);
+  --label:#1D4ED8;--soft:#EEF3FC;
+  --d46:#BF1818;--d46-bg:#FBEDEE;--d40:#7A6200;--d40-bg:#FCF5D6;
+  --st-a:#B45309;--st-a-bg:#FEF3C7;--st-c:#1D4ED8;--st-c-bg:#DBEAFE;--st-f:#15803D;--st-f-bg:#DCFCE7;--st-e:#56607A;--st-e-bg:#EEF1F6;
+  --ft-bg:#0B1428;--ft-text:#F1F6FF;--ft-muted:rgba(234,242,255,.66);--ft-label:#93C5FD;--ft-rule:rgba(234,242,255,.12);
+  --display:"Syne",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:clamp(16px,3.4vw,56px);--ease:cubic-bezier(.22,.8,.2,1);
 }
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
-  --bg:#141212; --paper:#1D1A1A; --ink:#F4F1EE; --ink2:#BDB6B2; --line:#34302F;
-  --rouge:#E5484D; --chip46:#3A2023; --chip40:#3A3315; --chipink:#F4F1EE; color-scheme:dark}}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);--rule-2:rgba(234,242,255,.22);
+    --label:#93C5FD;--soft:#142142;
+    --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;
+    --st-a:#FCD34D;--st-a-bg:#3A2C0C;--st-c:#93C5FD;--st-c-bg:#16295A;--st-f:#86EFAC;--st-f-bg:#123322;--st-e:rgba(234,242,255,.66);--st-e-bg:#1A2440;
+    --ft-bg:#0D1730;
+  }
+}
 :root[data-theme="dark"]{
-  --bg:#141212; --paper:#1D1A1A; --ink:#F4F1EE; --ink2:#BDB6B2; --line:#34302F;
-  --rouge:#E5484D; --chip46:#3A2023; --chip40:#3A3315; --chipink:#F4F1EE; color-scheme:dark}
-*{box-sizing:border-box}
-body{background:var(--bg);color:var(--ink);font:16px/1.55 var(--ft);margin:0}
-.wrap{max-width:1040px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-.band{height:6px;display:grid;grid-template-columns:repeat(4,1fr)}
-.band i:nth-child(1){background:#BF1818}.band i:nth-child(2){background:#EF8B94}.band i:nth-child(3){background:#F6D522}.band i:nth-child(4){background:#E0BF8A}
-header{padding-block:44px 28px}
-.kick{font:600 12px/1 var(--ft);letter-spacing:.12em;text-transform:uppercase;color:var(--rouge);margin:0 0 14px}
-h1{font:700 clamp(30px,5vw,48px)/1.05 var(--fd);margin:0 0 18px;text-wrap:balance;letter-spacing:-.01em}
-h1 em{font-style:normal;background:linear-gradient(transparent 62%,var(--jaune) 62% 92%,transparent 92%);padding:0 .08em}
-.lead{max-width:62ch;color:var(--ink2);margin:0 0 10px}
-.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:26px 0 8px}
-.site{border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px;background:var(--paper);min-width:0}
-.site h2{font:700 20px/1.2 var(--fd);margin:0 0 4px}
-.site p{margin:0 0 12px;color:var(--ink2);font-size:14px}
-.site .go{display:flex;flex-wrap:wrap;gap:8px}
-a.btn{display:inline-flex;align-items:center;gap:6px;font:600 14px/1 var(--ft);text-decoration:none;padding:10px 14px;border-radius:4px;border:1px solid var(--ink);color:var(--ink)}
-a.btn.red{background:var(--rouge);border-color:var(--rouge);color:#fff}
-a.btn:hover{background:var(--ink);color:var(--bg)} a.btn.red:hover{background:var(--ink);border-color:var(--ink)}
-a:focus-visible{outline:3px solid var(--jaune);outline-offset:2px}
-section{padding-block:30px 6px;border-top:1px solid var(--line);margin-top:22px}
-section h2{font:700 clamp(22px,3vw,28px)/1.15 var(--fd);margin:0 0 6px}
-section > p{color:var(--ink2);max-width:66ch;margin:0 0 18px}
-.list{display:grid;gap:0}
-.row{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,2fr) auto;gap:6px 20px;align-items:start;padding:14px 0;border-bottom:1px solid var(--line)}
-.row h3{font:600 16px/1.3 var(--ft);margin:0}
-.row h3 small{display:block;font-weight:400;color:var(--ink2);font-size:13px;margin-top:2px}
-.row p{margin:0;color:var(--ink2);font-size:14.5px}
-.row p b{color:var(--ink);font-weight:600}
-.links{display:flex;gap:6px;flex-wrap:nowrap}
-.links a{font:600 13px/1 var(--ft);text-decoration:none;color:var(--chipink);padding:9px 11px;border-radius:4px;white-space:nowrap}
-.links a.d46{background:var(--chip46)} .links a.d40{background:var(--chip40)}
-.links a.off{visibility:hidden}
-.links a:hover{outline:1px solid var(--ink)}
-.tag{display:inline-block;font:600 11px/1 var(--ft);letter-spacing:.06em;text-transform:uppercase;padding:4px 6px;border-radius:3px;background:var(--paper);border:1px solid var(--line);color:var(--ink2);margin-left:6px;vertical-align:2px}
-.note{background:var(--paper);border-radius:10px;padding:18px 20px;margin:26px 0 8px}
-.note h2{font:700 18px/1.2 var(--fd);margin:0 0 8px}
-.note ul{margin:0;padding-left:18px;color:var(--ink2)} .note li{margin:4px 0}
-footer{padding-block:28px 40px;color:var(--ink2);font-size:13px}
-@media (max-width:720px){
-  .open{grid-template-columns:1fr}
-  .row{grid-template-columns:1fr}
-  .links{flex-wrap:wrap}
+  color-scheme:dark;
+  --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);--rule-2:rgba(234,242,255,.22);
+  --label:#93C5FD;--soft:#142142;
+  --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;
+  --st-a:#FCD34D;--st-a-bg:#3A2C0C;--st-c:#93C5FD;--st-c-bg:#16295A;--st-f:#86EFAC;--st-f-bg:#123322;--st-e:rgba(234,242,255,.66);--st-e-bg:#1A2440;
+  --ft-bg:#0D1730;
 }
-@media (prefers-reduced-motion:reduce){*{transition:none!important}}
-</style>
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--ground);color:var(--text);font:16px/1.55 var(--body)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--bleu);outline-offset:2px}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:max(var(--gutter),env(safe-area-inset-left,0px)) max(var(--gutter),env(safe-area-inset-right,0px))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[hidden]{display:none!important}
 
+/* ---- Bandeau nuit : marque Triaina, client, titre ---- */
+.tri-band{background:var(--nuit);color:#F1F6FF;position:relative;overflow:hidden}
+.tri-band::before{content:"";position:absolute;inset:-40% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(37,99,235,.38),rgba(37,99,235,0));pointer-events:none}
+.tri-top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px 0}
+.lockup,.ft-sign{display:flex;align-items:center;gap:.7rem;color:#F1F6FF;text-decoration:none;border-radius:8px}
+.lk-mark{width:30px;height:30px;flex:none}
+.lk-txt{display:flex;flex-direction:column;gap:5px}
+.lk-name{font:700 1rem/1 var(--display);letter-spacing:.3em}
+.lk-sub{font:650 .5rem/1 var(--body);letter-spacing:.24em;color:rgba(234,242,255,.66);white-space:nowrap}
+.tri-client{display:flex;align-items:center;gap:12px;font:650 .62rem/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:rgba(234,242,255,.66)}
+.tri-client .logo-svg{height:38px;width:auto;color:#F1F6FF}
+.hd{position:relative;padding-block:clamp(40px,6vw,76px) clamp(36px,5vw,60px)}
+.label{display:flex;align-items:center;gap:.75rem;margin:0 0 18px;font:650 .72rem/1.4 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--bleu-4)}
+.label::before{content:"";flex:none;width:15px;height:11px;filter:drop-shadow(0 0 4px rgba(96,165,250,.9));
+  background:radial-gradient(circle at 2.5px 7.5px,var(--bleu-5) 1.4px,transparent 1.9px),radial-gradient(circle at 7.5px 3px,var(--bleu-3) 1.7px,transparent 2.2px),radial-gradient(circle at 12.5px 7.5px,var(--bleu-5) 1.4px,transparent 1.9px)}
+.hd h1{margin:0;max-width:16ch;font:620 clamp(2.3rem,6.4vw,5rem)/.98 var(--display);letter-spacing:-.04em;text-wrap:balance}
+.hd h1 em{font-style:normal;background:linear-gradient(90deg,#93C5FD,#60A5FA 55%,#DBEAFE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hd-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 56px;align-items:end;margin-top:26px}
+.intro{margin:0;max-width:62ch;color:rgba(234,242,255,.8);font-size:1.05rem}
+.intro + .intro{margin-top:10px}
+.facts{display:flex;gap:28px;margin:0;padding:0;list-style:none}
+.facts li{display:flex;flex-direction:column;gap:4px}
+.facts b{font:620 clamp(1.8rem,3.4vw,2.6rem)/1 var(--display);letter-spacing:-.03em;color:#F1F6FF}
+.facts span{font-size:.8rem;color:rgba(234,242,255,.66);white-space:nowrap}
+.band{height:3px;background:linear-gradient(90deg,#1D4ED8,#60A5FA 45%,#DBEAFE 70%,#2563EB)}
+
+/* ---- Qui êtes-vous ? (bandeau collant) ---- */
+.whobar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.whobar .wrap{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;padding-block:12px}
+.whobar-t{font:700 .78rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--label);white-space:nowrap}
+.who-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.who-row label{position:relative;cursor:pointer}
+.who-row input[type=radio]{position:absolute;opacity:0;pointer-events:none}
+.who-row label span{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface);font:600 .9rem/1 var(--body);transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease)}
+.who-row label span i{width:9px;height:9px;border-radius:50%;flex:none}
+.who-row input:checked + span{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.who-row input:checked + span i{box-shadow:0 0 0 2px #fff}
+.who-row input:focus-visible + span{outline:2px solid var(--bleu);outline-offset:2px}
+.who-other{display:inline-flex;gap:6px;align-items:center}
+.who-other input{width:150px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface)}
+.who-add{min-height:36px;padding:0 13px;border-radius:999px;border:1px dashed var(--rule-2);background:none;cursor:pointer;font-weight:600;font-size:.9rem;color:var(--muted)}
+.who-add:hover{color:var(--text);border-color:var(--text)}
+.whobar-st{margin-left:auto;font-size:.85rem;color:var(--muted)}
+.whobar-st b{color:var(--text)}
+.who-err{color:#B91C1C;font-size:.85rem;margin:0;font-weight:600}
+
+/* ---- Contenu ---- */
+main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
+.how{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 18px;align-items:start;padding:20px 22px;border-radius:18px;background:var(--soft);border:1px solid var(--rule)}
+.how-ic{width:40px;height:40px;border-radius:12px;background:var(--bleu);display:grid;place-items:center}
+.how-ic svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+.how h2{margin:0 0 4px;font:650 1.15rem/1.25 var(--display);letter-spacing:-.01em}
+.how p{margin:0;color:var(--muted);max-width:78ch}
+.how p b{color:var(--text)}
+.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.site{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:18px;background:var(--surface);border:1px solid var(--rule);min-width:0}
+.site-k{display:inline-flex;align-self:flex-start;align-items:center;min-height:24px;padding:0 10px;border-radius:999px;font:700 .72rem/1 var(--body);letter-spacing:.08em}
+.site-46 .site-k{background:var(--d46-bg);color:var(--d46)} .site-40 .site-k{background:var(--d40-bg);color:var(--d40)}
+.site h2{margin:6px 0 0;font:650 1.35rem/1.2 var(--display);letter-spacing:-.02em}
+.site p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+.site-go{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:999px;text-decoration:none;cursor:pointer;font:650 .95rem/1 var(--body);background:linear-gradient(180deg,#3B7BF5 0%,#2563EB 52%,#1F56D8 100%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 24px -12px rgba(37,99,235,.8);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.btn:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 16px 32px -12px rgba(59,130,246,.95)}
+.btn[disabled]{opacity:.6;cursor:progress;transform:none}
+.btn-2{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule-2);text-decoration:none;font:650 .95rem/1 var(--body);background:none;cursor:pointer}
+.btn-2:hover{border-color:var(--text)}
+
+.sec{margin-top:clamp(40px,5vw,64px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin-bottom:14px}
+.sec h2{margin:0;font:620 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);letter-spacing:-.03em}
+.sec-head p{margin:0;color:var(--muted);max-width:70ch}
+.list{border-radius:18px;background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:center;padding:18px 22px;border-top:1px solid var(--rule);scroll-margin-top:80px}
+.row:first-child{border-top:0}
+.row:target{background:var(--soft)}
+.row h3{margin:0 0 3px;font:700 1.02rem/1.3 var(--body)}
+.row h3 small{margin-left:8px;font-weight:500;font-size:.85rem;color:var(--muted)}
+.row-main p{margin:0;color:var(--muted);font-size:.95rem;max-width:72ch}
+.row-main p b{color:var(--text);font-weight:650}
+.row-act{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.links{display:flex;gap:6px}
+.go{display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border-radius:999px;text-decoration:none;font:700 .85rem/1 var(--body);white-space:nowrap;transition:filter .2s var(--ease)}
+.go-46{background:var(--d46-bg);color:var(--d46)} .go-40{background:var(--d40-bg);color:var(--d40)}
+.go:hover{filter:brightness(.95) saturate(1.2)}
+.rq-toggle{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:none;cursor:pointer;font:650 .85rem/1 var(--body);white-space:nowrap}
+.rq-toggle svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.rq-toggle:hover{border-color:var(--text)}
+.rq-toggle[aria-expanded="true"]{background:var(--nuit);border-color:var(--nuit);color:#F1F6FF}
+.rq-n{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--bleu);color:#fff;font-size:.75rem}
+.rq-toggle.has{border-color:var(--bleu);color:var(--label)}
+.rq-toggle.has[aria-expanded="true"]{color:#F1F6FF}
+
+/* ---- Fil de remarques sous une ligne ---- */
+.rq{grid-column:1/-1;padding-top:6px}
+.rq-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
+.rq-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rq-empty{margin:0;padding:14px 16px;border-radius:14px;background:var(--soft);color:var(--muted);font-size:.92rem}
+.it{padding:14px 16px;border-radius:14px;background:var(--soft);border:1px solid var(--rule)}
+.it-h{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;font-size:.82rem;color:var(--muted)}
+.it-h .who{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--text);font-size:.9rem}
+.it-h .who i{width:9px;height:9px;border-radius:50%}
+.tg{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:999px;font:700 .7rem/1 var(--body);letter-spacing:.04em;white-space:nowrap}
+.tg-46{background:var(--d46-bg);color:var(--d46)} .tg-40{background:var(--d40-bg);color:var(--d40)} .tg-2{background:var(--surface);color:var(--muted);border:1px solid var(--rule)}
+.st{margin-left:auto}
+.st-a-traiter{background:var(--st-a-bg);color:var(--st-a)} .st-en-cours{background:var(--st-c-bg);color:var(--st-c)} .st-faite{background:var(--st-f-bg);color:var(--st-f)} .st-ecartee{background:var(--st-e-bg);color:var(--st-e)}
+.it-t{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.it-src{display:block;margin-top:8px;font-size:.82rem;color:var(--label);text-decoration:none;overflow-wrap:anywhere}
+.it-src:hover{text-decoration:underline}
+.it-rep{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--bleu);background:var(--surface);border-radius:0 10px 10px 0;white-space:pre-wrap;font-size:.94rem}
+.it-rep b{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--label);margin-bottom:2px}
+.it-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.it-act select{min-height:34px;padding:0 10px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface);font-size:.85rem}
+.lnk{background:none;border:0;padding:4px 2px;cursor:pointer;font-size:.85rem;font-weight:650;color:var(--label);text-decoration:underline;text-underline-offset:3px}
+.it-act textarea{width:100%;min-height:70px;padding:10px 12px;border-radius:12px;border:1px solid var(--rule-2);background:var(--surface);resize:vertical}
+.form{display:grid;gap:10px;padding:16px;border-radius:14px;border:1px solid var(--rule);background:var(--surface)}
+.form-t{margin:0;font:700 .78rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--label)}
+.form textarea{width:100%;min-height:96px;padding:12px 14px;border-radius:14px;border:1px solid var(--rule-2);background:var(--surface);resize:vertical}
+.form textarea:focus{border-color:var(--bleu);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--bleu) 22%,transparent)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;border:0;margin:0;padding:0}
+.seg legend{float:left;margin-right:6px;font-size:.85rem;color:var(--muted);line-height:34px}
+.seg label{cursor:pointer;position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--rule-2);font:650 .85rem/1 var(--body)}
+.seg input:checked + span{background:var(--nuit);border-color:var(--nuit);color:#F1F6FF}
+:root[data-theme="dark"] .seg input:checked + span{background:var(--bleu);border-color:var(--bleu)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .seg input:checked + span{background:var(--bleu);border-color:var(--bleu)}}
+.seg input:focus-visible + span{outline:2px solid var(--bleu);outline-offset:2px}
+.form-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.sign{font-size:.85rem;color:var(--muted)}
+.sign b{color:var(--text)}
+.msg{margin:0;font-size:.85rem;font-weight:600}
+.msg.err{color:#B91C1C} .msg.ok{color:var(--st-f)}
+
+/* ---- Toutes les remarques ---- */
+.all{margin-top:clamp(48px,6vw,80px);scroll-margin-top:80px}
+.all-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:14px}
+.all-head h2{margin:0;font:620 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);letter-spacing:-.03em}
+.all-head p{margin:6px 0 0;color:var(--muted);max-width:70ch}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface);cursor:pointer;font:650 .85rem/1 var(--body)}
+.chip[aria-pressed="true"]{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.chip em{font-style:normal;opacity:.7}
+.all-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.all-list .it{background:var(--surface)}
+.it-page{display:inline-flex;align-items:center;gap:6px;margin-top:2px;font:700 .95rem/1.3 var(--body);color:var(--text);text-decoration:none}
+.it-page:hover{color:var(--label)}
+
+.note{margin-top:clamp(40px,5vw,64px);padding:22px;border-radius:18px;background:var(--surface);border:1px solid var(--rule)}
+.note h2{margin:0 0 8px;font:650 1.15rem/1.25 var(--display)}
+.note ul{margin:0;padding-left:18px;color:var(--muted)}
+.note li{margin:4px 0}
+.save-warn{margin:14px 0 0;padding:12px 16px;border-radius:12px;background:var(--st-a-bg);color:var(--st-a);font-weight:600;font-size:.9rem}
+
+/* ---- Pied de page ---- */
+.ft{background:var(--ft-bg);color:var(--ft-text);padding-block:clamp(40px,5vw,64px) calc(clamp(40px,5vw,56px) + env(safe-area-inset-bottom,0px))}
+.ft p{margin:0 0 6px;color:var(--ft-muted);font-size:.9rem;max-width:72ch}
+.ft-sign{margin-top:28px}
+
+@media (max-width:900px){
+  .rq-wrap{grid-template-columns:1fr}
+  .all-list{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .hd-row{grid-template-columns:1fr}
+  .sites{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;padding:16px}
+  .row-act{justify-content:flex-start}
+  .row h3 small{display:block;margin:2px 0 0}
+  .whobar{position:static}
+  .whobar-st{margin-left:0;width:100%}
+  .tri-client span{display:none}.tri-client .logo-svg{height:30px}.lk-sub{display:none}
+  .how{grid-template-columns:1fr}
+}
+@media (max-width:420px){.facts{gap:20px}.go,.rq-toggle{padding:0 11px}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
-<div class="band" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
-<div class="wrap">
-<header>
-  <p class="kick">Planète Bordeaux · Triaina · novembre 2026</p>
-  <h1>Votre site, dans les DA <em>46</em> et <em>40</em></h1>
-  <p class="lead">Les deux pistes retenues sont maintenant deux sites complets, où l'on peut cliquer partout. Ils contiennent toutes les pages de votre site grand public et de votre espace adhérent, avec vos textes actuels, chacun dans sa direction artistique.</p>
-  <p class="lead">Ci-dessous, les types de pages que nous avons dû dessiner parce que les maquettes ne les montraient pas. Chaque ligne s'ouvre dans les deux DA, pour comparer.</p>
-  <div class="open">
-    <div class="site">
-      <h2>DA 46 · Le Journal, en plus léger</h2>
-      <p>Blanc, filets et bandeaux légers, photos en quinconce.</p>
-      <div class="go">
-        <a class="btn red" href="../da46/" target="_blank" rel="noopener">Ouvrir le site</a>
-        <a class="btn" href="../da46/pro" target="_blank" rel="noopener">Espace adhérent</a>
-      </div>
+
+<div class="tri-band">
+<div class="tri-top wrap"><a class="lockup" href="https://www.triaina.fr" target="_blank" rel="noopener" aria-label="Triaina, agence SEO, GEO et média"><svg class="lk-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="18" y="5" width="4" height="25" rx="1" fill="#2563EB"/><rect x="10" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/><rect x="27" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/></svg><span class="lk-txt"><span class="lk-name">TRIAINA</span><span class="lk-sub">SEO — GEO — MÉDIA</span></span></a><div class="tri-client"><span>Pour</span><svg class="logo-svg" viewBox="0 0 304 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bordeaux, Bordeaux Supérieur"><path class="word" d="M0 102.384V73.4315H16.8089C22.1568 73.4315 28.5332 74.6821 28.5332 80.6471C28.5332 84.3988 26.3282 86.283 21.1695 86.9576L21.2189 88.5538C27.2332 88.9734 29.6933 90.6929 29.6933 94.4858C29.6933 101.142 22.6834 102.286 18.5038 102.376H18.2158H0V102.384ZM4.68148 98.6819H17.9443C22.5353 98.6819 24.8637 97.0446 24.8637 93.8112C24.8637 88.9898 19.1702 88.9898 17.3026 88.9898H4.68148V98.6901V98.6819ZM4.68148 86.9988H16.6773C22.6916 86.9988 23.5966 83.7653 23.5966 81.8319C23.5966 79.6762 22.453 77.101 17.0064 77.101H4.68148V86.9905V86.9988Z" fill="currentColor"/><path class="word" d="M54.2443 103.01C42.4707 103.01 35.7241 97.5054 35.7241 87.912C35.7241 78.3187 42.4707 72.8145 54.2443 72.8145C66.0179 72.8145 72.7645 78.3187 72.7645 87.912C72.7645 97.5054 66.0179 103.01 54.2443 103.01ZM54.2443 76.739C45.9262 76.739 40.5536 81.1243 40.5536 87.912C40.5536 94.6998 45.9262 99.1591 54.2443 99.1591C62.5623 99.1591 67.7868 94.8479 67.7868 87.912C67.7868 80.9762 62.4718 76.739 54.2443 76.739Z" fill="currentColor"/><path class="word" d="M106.012 102.384L105.996 96.3453C105.979 91.7543 101.915 91.1208 97.5295 91.1208H85.1717V102.384H80.4902V73.4315H100.417C105.395 73.4315 111.335 74.896 111.335 81.8812C111.335 86.0032 109.097 88.2905 104.301 89.0886L104.367 90.6847C109.139 91.0714 110.669 92.3384 110.669 95.9092V102.393H106.004L106.012 102.384ZM85.1717 87.7639H100.417C104.12 87.7639 106.629 85.5507 106.654 82.2679C106.662 80.9515 106.226 79.8079 105.387 78.9687C104.301 77.8662 102.581 77.2902 100.417 77.2902H85.1717V87.7722V87.7639Z" fill="currentColor"/><path class="word" d="M119.505 102.384V73.4315H136.183C147.537 73.4315 153.288 78.2693 153.288 87.8133C153.288 97.3573 147.051 102.384 136.183 102.384H119.505ZM124.187 98.5338H136.034C140.683 98.5338 148.491 97.1433 148.491 87.8051C148.491 83.0002 146.327 77.2738 136.034 77.2738H124.187V98.5338Z" fill="currentColor"/><path class="word" d="M161.03 102.384V73.4315H189.242V77.0681H165.711V86.8095H184.964V89.1132H165.711V98.7477H189.308V102.384H161.03Z" fill="currentColor"/><path class="word" d="M223.049 102.384L219.881 95.432H203.147L199.987 102.384H194.985L208.585 73.4315H214.402L228.117 102.384H223.049ZM204.545 92.3549H218.483L211.498 77.027L204.545 92.3549Z" fill="currentColor"/><path class="word" d="M250.291 103.01C239.397 103.01 233.868 98.7477 233.868 90.3473V73.4397H238.55V89.6891C238.55 98.0154 244.482 99.1344 250.291 99.1344C255.704 99.1344 261.916 98.0565 261.916 89.6891V73.4397H266.598V90.3473C266.598 100.813 257.728 103.01 250.291 103.01Z" fill="currentColor"/><path class="word" d="M298.134 102.384L289.092 90.7012L279.819 102.384H274.282L286.64 87.6734L274.751 73.4315H280.288L289.207 84.621L298.298 73.4315H303.819L291.659 87.6158L304 102.384H298.134Z" fill="currentColor"/><path class="sub" d="M191.883 40.2827C191.809 40.258 187.399 38.5878 181.327 37.436C182.66 33.6101 183.038 28.7147 180.356 25.4731C177.444 21.9517 171.643 21.0631 163.12 22.8403C158.257 23.8523 154.999 24.6339 152.852 25.2098C157.656 22.47 165.9 17.5253 168.665 14.4893C174.161 8.44204 172.836 4.58332 172.014 3.20109C170.236 0.222711 165.744 -0.764596 160.297 0.617634C155.361 1.87645 150.104 5.47189 145.504 10.754C143.818 12.6957 140.181 17.6158 138.363 20.0923C138.708 16.9082 138.387 11.8565 136.059 8.86987C134.718 7.15031 132.891 6.29465 130.621 6.34401H130.292L129.329 10.7293L129.971 10.5894C132.209 10.0958 133.821 10.4578 134.776 11.6837C136.956 14.4893 135.36 21.277 133.854 24.2883C130.407 31.1995 125.034 41.5333 119.003 51.5462L118.913 51.6943L121.653 62.8509L122.146 61.6826C122.253 61.4275 132.982 36.1607 139.943 25.1522C150.408 8.59836 156.266 5.79277 158.792 4.59154C162.651 2.74857 165.744 2.92135 167.069 5.06052C168.55 7.46296 167.447 12.1198 162.486 16.0278C154.95 21.9517 143.02 28.3034 142.904 28.3692L140.469 29.6609L143.184 29.1508C143.39 29.1097 164.008 25.2674 168.286 25.2674C172.26 25.2674 175.305 26.5344 177.09 28.9287C178.653 31.0267 179.155 33.9146 178.497 36.9752C175.255 36.5062 171.709 36.243 168.179 36.4651C157.944 37.0904 149.536 40.3156 143.176 46.042C140.28 48.6501 138.108 52.9449 139.548 56.0961C140.535 58.2681 143.596 60.613 152.514 59.4776C157.377 58.8605 163.605 56.0878 167.34 53.7841C173.264 50.1146 177.592 45.5236 180.225 40.1099C184.651 41.1877 188.469 42.5699 190.205 43.1952L190.871 43.4338L192.336 40.4555L191.908 40.2909L191.883 40.2827ZM174.186 45.2439C171.084 48.8805 162.897 55.4461 151.84 56.96C148.59 57.4042 144.459 56.5486 143.225 54.0885C142.279 52.188 143.291 49.6374 146.154 46.7084C146.985 45.861 154.505 38.6207 169.142 38.6207C169.595 38.6207 170.047 38.6207 170.508 38.6454C172.845 38.7195 175.296 39.065 177.666 39.5422C176.555 42.282 174.91 44.3882 174.177 45.2521L174.186 45.2439Z" fill="currentColor"/><path class="dot dot-1" d="M121.34 39.8466C121.069 39.7068 120.797 39.5833 120.55 39.4435C119.941 39.0897 119.316 38.5302 118.551 38.5302C117.786 38.5302 117.185 39.1226 116.576 39.4764C115.967 39.8302 115.474 40.2827 115.104 40.9162C114.733 41.5497 114.289 42.1503 114.289 42.9073C114.289 43.6642 114.322 44.5281 114.676 45.1452C115.029 45.7622 115.885 46.0667 116.51 46.4287C116.831 46.6179 117.16 46.7578 117.514 46.8565L121.324 39.8466H121.34Z" fill="#EF8C94"/><path class="dot dot-2" d="M123.405 31.7507C123.405 32.6475 123.109 33.388 122.689 34.112C122.27 34.836 121.883 35.6999 121.134 36.136C120.386 36.5721 119.505 36.8436 118.608 36.8436C117.712 36.8436 116.872 36.4322 116.148 36.0126C115.424 35.593 114.75 34.9759 114.322 34.2272C113.894 33.4785 113.738 32.6475 113.738 31.7507C113.738 30.8539 114.108 30.1134 114.528 29.3894C114.947 28.6654 115.408 27.9249 116.148 27.4888C116.889 27.0528 117.703 26.7484 118.6 26.7484C119.497 26.7484 120.262 27.1926 120.978 27.6122C121.694 28.0319 122.36 28.5749 122.788 29.3154C123.216 30.0558 123.38 30.8457 123.38 31.7425L123.405 31.7507Z" fill="#BF3A2B"/><path class="dot dot-3" d="M131.501 21.3593C131.073 20.6106 130.168 19.829 129.419 19.3929C128.671 18.9569 127.79 18.7594 126.894 18.7594C125.997 18.7594 125.223 19.1955 124.499 19.6151C123.775 20.0347 123.076 20.5695 122.648 21.3099C122.22 22.0504 122.13 22.8732 122.13 23.77C122.13 24.6668 122.451 25.3744 122.87 26.0984C123.29 26.8224 123.775 27.4724 124.516 27.9002C125.256 28.328 126.005 28.6736 126.902 28.6736C127.124 28.6736 127.338 28.6489 127.552 28.616L131.509 21.3429L131.501 21.3593Z" fill="#F6D50D"/><path class="dot dot-4" d="M120.509 20.3144C120.509 21.2112 119.991 21.9681 119.579 22.6922C119.168 23.4162 118.584 24.0003 117.843 24.4364C117.103 24.8725 116.362 25.2016 115.466 25.2016C114.569 25.2016 113.795 24.8889 113.071 24.4611C112.347 24.0332 111.862 23.3833 111.434 22.6428C111.006 21.9023 110.29 21.203 110.29 20.3144C110.29 19.4258 111.047 18.7265 111.459 18.0024C111.87 17.2784 112.413 16.7601 113.162 16.324C113.911 15.888 114.569 15.6411 115.457 15.6411C116.346 15.6411 117.218 15.5918 117.934 16.0114C118.65 16.431 119.061 17.2291 119.489 17.9778C119.917 18.7265 120.501 19.4176 120.501 20.3144H120.509Z" fill="#E0C18C"/></svg></div></div>
+<header class="hd wrap">
+  <p class="label">Refonte planete-bordeaux.fr · sites complets DA 46 et DA 40 · novembre 2026</p>
+  <h1>Votre site, dans les DA <em>46</em> et <em>40</em>.</h1>
+  <div class="hd-row">
+    <div>
+      <p class="intro">Les deux pistes retenues sont maintenant deux sites complets, où l’on peut cliquer partout&nbsp;: toutes les pages de votre site grand public et de votre espace adhérent, avec vos textes actuels, chacune dans sa direction artistique.</p>
+      <p class="intro">Ci-dessous, les types de pages que nous avons dû dessiner parce que les maquettes ne les montraient pas. Chaque ligne s’ouvre dans les deux DA, pour comparer, et reçoit vos remarques.</p>
     </div>
-    <div class="site">
-      <h2>DA 40 · Ensemble, tous singuliers</h2>
-      <p>Les visages, les collages, le tampon et la bande 4 couleurs.</p>
-      <div class="go">
-        <a class="btn red" href="../da40/" target="_blank" rel="noopener">Ouvrir le site</a>
-        <a class="btn" href="../da40/pro" target="_blank" rel="noopener">Espace adhérent</a>
-      </div>
-    </div>
+    <ul class="facts" aria-label="En chiffres">
+      <li><b>32</b><span>types de pages</span></li>
+      <li><b>1&nbsp;656</b><span>pages par DA</span></li>
+      <li><b id="f-rq">0</b><span>remarques</span></li>
+    </ul>
   </div>
 </header>
+</div>
+<div class="band" aria-hidden="true"></div>
 
-<section aria-labelledby="t-menu">
-  <h2 id="t-menu">Les pages du menu</h2>
-  <p>Le menu des DA mène à de vraies pages. Celles-ci sont nouvelles : votre site actuel n'en a pas l'équivalent. Elles ne reprennent que des contenus réels (vos pages, votre Drive).</p>
-  <div class="list">
-<div class="row"><h3>Accueil</h3><p>La page d'accueil de chaque maquette, gardée telle quelle, avec les vraies dernières actualités du site et de l'espace adhérent.</p><div class="links"><a class="d46" href="../da46/" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Le Syndicat</h3><p>Une page d'entrée qui mène aux vraies pages du Syndicat, avec leurs vrais titres : présentation, services, délégués, chiffres-clés, histoire, appellations, partenaires.</p><div class="links"><a class="d46" href="../da46/le-syndicat" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/le-syndicat" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>La Cave des Bordeaux</h3><p>La Cave, le choix par couleur et l'accès, puis les renvois vers les recettes, les cépages et les millésimes.</p><div class="links"><a class="d46" href="../da46/la-cave-des-bordeaux" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/la-cave-des-bordeaux" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Location de salles</h3><p>Le gabarit salles de la maquette : « Vous serez combien ? », les six espaces, le matériel et la demande de devis.</p><div class="links"><a class="d46" href="../da46/location-de-salles" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/location-de-salles" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Vous êtes… ?</h3><p>Trois profils (particulier, professionnel, producteur), chacun avec ses vrais raccourcis. Le profil producteur mène à l'espace adhérent.</p><div class="links"><a class="d46" href="../da46/vous-etes" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/vous-etes" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Toutes les pages<small>plan complet du site</small></h3><p>L'index de toutes les pages du site, pour n'en oublier aucune.</p><div class="links"><a class="d46" href="../da46/toutes-les-pages" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/plan-site" target="_blank" rel="noopener">DA 40</a></div></div>
+<div class="whobar">
+  <div class="wrap">
+    <span class="whobar-t" id="who-t">Qui êtes-vous&nbsp;?</span>
+    <div class="who-row" id="who-row" role="radiogroup" aria-labelledby="who-t"></div>
+    <p class="who-err" id="who-err" hidden>Choisissez votre prénom pour signer vos remarques.</p>
+    <a class="whobar-st" id="who-st" href="#remarques"></a>
   </div>
-</section>
-
-<section aria-labelledby="t-site">
-  <h2 id="t-site">Le site grand public</h2>
-  <p>Les maquettes ne montraient que l'accueil, les salles et un article. Voici les autres types de pages de votre site, dessinés dans chaque DA.</p>
-  <div class="list">
-<div class="row"><h3>Article<small>actualités, agenda, vies de vignerons</small></h3><p>Le titre et le visuel d'ouverture côte à côte, les images du texte dans un cadre de la DA (jamais agrandies ni rognées) et les cartes <b>« Vous aimerez aussi »</b>.</p><div class="links"><a class="d46" href="../da46/actualites/bordeaux-claret" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/actualites/talents-des-bordeaux-2019" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Recette<small>176 accords mets et vins</small></h3><p>Les photos qui glissent, les ingrédients dans un encadré, les étapes numérotées et le bloc <b>« Quel vin choisir ? »</b>.</p><div class="links"><a class="d46" href="../da46/accords-mets-vins/acras-bordelais-et-bordeaux-blanc" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/accords-mets-vins/acras-bordelais-et-bordeaux-blanc" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Cépage<small>fiches cépages</small></h3><p>Le nom du cépage et son atout, l'encadré jaune <b>« Le saviez-vous ? »</b> et les autres cépages en cartes.</p><div class="links"><a class="d46" href="../da46/cepages/malbec" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/cepages/malbec" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Portrait de vigneron</h3><p>Le portrait, la vidéo et les questions-réponses mises en forme.</p><div class="links"><a class="d46" href="../da46/vies-vignerons/portrait-de-vigneron-remi-villeneuve" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/vies-vignerons/portrait-de-vigneron-regis-chaigne" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Liste avec filtres<small>recettes, actualités, vignerons</small></h3><p>Un bandeau titre, les filtres en étiquettes et une grille de cartes où rien n'est rogné.</p><div class="links"><a class="d46" href="../da46/accords-mets-vins" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/actualites" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Histoire</h3><p>La frise historique sur un fil vertical, les années en grand et les photos en alternance.</p><div class="links"><a class="d46" href="../da46/syndicat/histoire" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/syndicat/histoire" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Nos appellations</h3><p>Les affiches et leurs textes en rangées, puis « L'art de la dégustation » en bandeau beige.</p><div class="links"><a class="d46" href="../da46/syndicat/nos-appellations" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/syndicat/nos-appellations" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Page avec menu de rubrique<small>partenaires, pages légales…</small></h3><p>Un grand titre, le menu de la rubrique à gauche (replié sur mobile) et le texte au rythme de la DA.</p><div class="links"><a class="d46" href="../da46/syndicat/partenaires" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/mentions-legales" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Millésimes</h3><p>Les années en étiquettes et une fiche par millésime, l'année en grand.</p><div class="links"><a class="d46" href="../da46/millesimes" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/millesimes" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Les mots du vin<small>lexique</small></h3><p>L'alphabet de A à Z qui reste à l'écran et les définitions bien lisibles.</p><div class="links"><a class="d46" href="../da46/lexique-mots-vin" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/lexique-mots-vin" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Contact</h3><p>Le texte et les horaires à gauche, le formulaire dans le cadre de la DA à droite.</p><div class="links"><a class="d46" href="../da46/contact" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/contact" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Concours</h3><p>Les vidéos des finalistes en cartes et le vote.</p><div class="links"><a class="d46" href="../da46/concoursbdxattitude" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/concoursbdxattitude" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Lettre d'information<small>vos newsletters publiées en page</small></h3><p>L'e-mail tel qu'il a été envoyé, dans un cadre léger aux couleurs de la DA.</p><div class="links"><a class="d46" href="../da46/12243-2" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/12243-2" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Page introuvable</h3><p>Le message d'erreur et la recherche de la DA.</p><div class="links"><a class="d46" href="../da46/nimporte-quoi" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/nimporte-quoi" target="_blank" rel="noopener">DA 40</a></div></div>
-  </div>
-</section>
-
-<section aria-labelledby="t-pro">
-  <h2 id="t-pro">L'espace adhérent</h2>
-  <p>Tout votre site pro, au design de chaque DA, avec des photos de votre photothèque.</p>
-  <div class="list">
-<div class="row"><h3>Barre « Espace adhérent »<small>sur toutes les pages pro</small></h3><p>Une barre blanche sous le menu principal, avec le menu de votre site pro : Votre syndicat, Services à l'adhérent, L'Info des Bordeaux, Contacts. Repliée sur mobile.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Accueil de l'espace adhérent</h3><p>« Espace adhérent » en grand avec des photos, les services en cartes, le contact, les actualités pro et les dernières lettres.</p><div class="links"><a class="d46" href="../da46/pro" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Page de rubrique</h3><p>L'en-tête de rubrique avec photo, le menu de la rubrique dans une carte et le texte.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Chiffres-clés</h3><p>Les chiffres du Syndicat en grand, en colonnes, et la Fiche d'identité qui s'agrandit au clic.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/chiffres-cles" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/chiffres-cles" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Les services</h3><p>Une carte par service, avec les horaires et les contacts alignés.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/services/les-services" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/services/les-services" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Organigramme</h3><p>Les membres du bureau en portraits, le nom et le rôle dessous.</p><div class="links"><a class="d46" href="../da46/pro/syndicat/services/organigramme" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/syndicat/services/organigramme" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Documents à télécharger<small>règlements, formulaires, outils</small></h3><p>Les documents en liste claire, chacun avec son étiquette PDF, XLS ou DOC.</p><div class="links"><a class="d46" href="../da46/pro/services/reglement-et-formulaires/reglement-et-formulaires" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/services/reglement-et-formulaires/reglement-et-formulaires" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>L'Info des Bordeaux<small>par année</small></h3><p>Chaque lettre de l'année en carte, avec son numéro et sa date.</p><div class="links"><a class="d46" href="../da46/pro/actus/bordeaux-info/linfo-des-bordeaux-2026" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/actus/bordeaux-info/linfo-des-bordeaux-2026" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Lettre d'information pro</h3><p>Le numéro et la date au-dessus de la lettre telle qu'envoyée, et le retour à l'année.</p><div class="links"><a class="d46" href="../da46/pro/newsletter/lettre-dinformation-pro-44-2026" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/newsletter/lettre-dinformation-pro-44-2026" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Actualités pro<small>liste et article</small></h3><p>La liste avec l'actualité « à la une » en grand, et l'article avec son visuel encadré.</p><div class="links"><a class="d46" href="../da46/pro/news-pro" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/news-pro" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Article pro</h3><p>Exemple : le Week-End Gourmand.</p><div class="links"><a class="d46" href="../da46/pro/news-pro/week-end-gourmand-2022" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/news-pro/week-end-gourmand-2022" target="_blank" rel="noopener">DA 40</a></div></div>
-<div class="row"><h3>Contact de l'espace adhérent</h3><p>Les horaires et contacts, puis le formulaire.</p><div class="links"><a class="d46" href="../da46/pro/contact" target="_blank" rel="noopener">DA 46</a><a class="d40" href="../da40/pro/contact" target="_blank" rel="noopener">DA 40</a></div></div>
-  </div>
-</section>
-
-<div class="note">
-  <h2>Bon à savoir</h2>
-  <ul>
-    <li>Les textes sont ceux de vos sites actuels, sans modification. On les réécrira ensemble plus tard : ici, seul le design compte.</li>
-    <li>Les formulaires (contact, devis, newsletter, vote) n'envoient rien : un message « maquette » s'affiche.</li>
-    <li>Les photos de vos pages actuelles viennent de votre site actuel : elles peuvent mettre une seconde à apparaître.</li>
-    <li>À la première visite, la page sur l'âge légal s'affiche, comme sur le futur site.</li>
-  </ul>
 </div>
 
-<footer>Triaina pour Planète Bordeaux. Sites de travail, non référencés par les moteurs de recherche.</footer>
+<main class="wrap">
+  <div class="how">
+    <div class="how-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg></div>
+    <div>
+      <h2>Vos remarques, page par page</h2>
+      <p>Choisissez votre prénom en haut, puis cliquez <b>«&nbsp;Remarque&nbsp;»</b> sur la ligne d’un type de page. Vous pouvez aussi écrire directement depuis n’importe quelle page des deux sites&nbsp;: le bouton <b>«&nbsp;Remarque&nbsp;»</b> est en bas à gauche de l’écran. Toutes vos remarques arrivent chez Triaina, qui les passe «&nbsp;en cours&nbsp;» puis «&nbsp;faite&nbsp;», avec une réponse. Tout le monde voit les mêmes remarques.</p>
+    </div>
+  </div>
+
+  <div class="sites">
+    <div class="site site-46">
+      <span class="site-k">DA 46</span>
+      <h2>Le Journal, en plus léger</h2>
+      <p>Blanc, filets et bandeaux légers, photos en quinconce.</p>
+      <div class="site-go"><a class="btn" href="../da46/" target="_blank" rel="noopener">Ouvrir le site</a><a class="btn-2" href="../da46/pro" target="_blank" rel="noopener">Espace adhérent</a></div>
+    </div>
+    <div class="site site-40">
+      <span class="site-k">DA 40</span>
+      <h2>Ensemble, tous singuliers</h2>
+      <p>Les visages, les collages, le tampon et la bande quatre couleurs.</p>
+      <div class="site-go"><a class="btn" href="../da40/" target="_blank" rel="noopener">Ouvrir le site</a><a class="btn-2" href="../da40/pro" target="_blank" rel="noopener">Espace adhérent</a></div>
+    </div>
+  </div>
+
+<section class="sec" aria-labelledby="t-menu">
+<div class="sec-head"><h2 id="t-menu">Les pages du menu</h2><p>Le menu des DA mène à de vraies pages. Celles-ci sont nouvelles : votre site actuel n&#x27;en a pas l&#x27;équivalent. Elles ne reprennent que des contenus réels (vos pages, votre Drive).</p></div>
+<div class="list">
+<article class="row" id="menu-accueil" data-cle="menu-accueil" data-titre="Accueil" data-urls="/">
+  <div class="row-main"><h3>Accueil</h3><p>La page d'accueil de chaque maquette, gardée telle quelle, avec les vraies dernières actualités du site et de l'espace adhérent.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-menu-accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-menu-accueil" hidden></div>
+</article>
+<article class="row" id="menu-syndicat" data-cle="menu-syndicat" data-titre="Le Syndicat" data-urls="/le-syndicat">
+  <div class="row-main"><h3>Le Syndicat</h3><p>Une page d'entrée qui mène aux vraies pages du Syndicat, avec leurs vrais titres : présentation, services, délégués, chiffres-clés, histoire, appellations, partenaires.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/le-syndicat" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/le-syndicat" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-menu-syndicat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-menu-syndicat" hidden></div>
+</article>
+<article class="row" id="menu-cave" data-cle="menu-cave" data-titre="La Cave des Bordeaux" data-urls="/la-cave-des-bordeaux">
+  <div class="row-main"><h3>La Cave des Bordeaux</h3><p>La Cave, le choix par couleur et l'accès, puis les renvois vers les recettes, les cépages et les millésimes.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/la-cave-des-bordeaux" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/la-cave-des-bordeaux" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-menu-cave"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-menu-cave" hidden></div>
+</article>
+<article class="row" id="menu-salles" data-cle="menu-salles" data-titre="Location de salles" data-urls="/location-de-salles">
+  <div class="row-main"><h3>Location de salles</h3><p>Le gabarit salles de la maquette : « Vous serez combien ? », les six espaces, le matériel et la demande de devis.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/location-de-salles" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/location-de-salles" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-menu-salles"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-menu-salles" hidden></div>
+</article>
+<article class="row" id="menu-vous-etes" data-cle="menu-vous-etes" data-titre="Vous êtes… ?" data-urls="/vous-etes">
+  <div class="row-main"><h3>Vous êtes… ?</h3><p>Trois profils (particulier, professionnel, producteur), chacun avec ses vrais raccourcis. Le profil producteur mène à l'espace adhérent.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/vous-etes" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/vous-etes" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-menu-vous-etes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-menu-vous-etes" hidden></div>
+</article>
+<article class="row" id="menu-plan" data-cle="menu-plan" data-titre="Toutes les pages" data-urls="/plan-site /toutes-les-pages">
+  <div class="row-main"><h3>Toutes les pages<small>plan complet du site</small></h3><p>L'index de toutes les pages du site, pour n'en oublier aucune.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/toutes-les-pages" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/plan-site" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-menu-plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-menu-plan" hidden></div>
+</article>
 </div>
+</section>
+
+<section class="sec" aria-labelledby="t-site">
+<div class="sec-head"><h2 id="t-site">Le site grand public</h2><p>Les maquettes ne montraient que l&#x27;accueil, les salles et un article. Voici les autres types de pages de votre site, dessinés dans chaque DA.</p></div>
+<div class="list">
+<article class="row" id="www-article" data-cle="www-article" data-titre="Article" data-urls="/actualites/bordeaux-claret /actualites/talents-des-bordeaux-2019">
+  <div class="row-main"><h3>Article<small>actualités, agenda, vies de vignerons</small></h3><p>Le titre et le visuel d'ouverture côte à côte, les images du texte dans un cadre de la DA (jamais agrandies ni rognées) et les cartes <b>« Vous aimerez aussi »</b>.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/actualites/bordeaux-claret" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/actualites/talents-des-bordeaux-2019" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-article"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-article" hidden></div>
+</article>
+<article class="row" id="www-recette" data-cle="www-recette" data-titre="Recette" data-urls="/accords-mets-vins/acras-bordelais-et-bordeaux-blanc">
+  <div class="row-main"><h3>Recette<small>176 accords mets et vins</small></h3><p>Les photos qui glissent, les ingrédients dans un encadré, les étapes numérotées et le bloc <b>« Quel vin choisir ? »</b>.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/accords-mets-vins/acras-bordelais-et-bordeaux-blanc" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/accords-mets-vins/acras-bordelais-et-bordeaux-blanc" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-recette"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-recette" hidden></div>
+</article>
+<article class="row" id="www-cepage" data-cle="www-cepage" data-titre="Cépage" data-urls="/cepages/malbec">
+  <div class="row-main"><h3>Cépage<small>fiches cépages</small></h3><p>Le nom du cépage et son atout, l'encadré jaune <b>« Le saviez-vous ? »</b> et les autres cépages en cartes.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/cepages/malbec" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/cepages/malbec" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-cepage"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-cepage" hidden></div>
+</article>
+<article class="row" id="www-portrait" data-cle="www-portrait" data-titre="Portrait de vigneron" data-urls="/vies-vignerons/portrait-de-vigneron-regis-chaigne /vies-vignerons/portrait-de-vigneron-remi-villeneuve">
+  <div class="row-main"><h3>Portrait de vigneron</h3><p>Le portrait, la vidéo et les questions-réponses mises en forme.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/vies-vignerons/portrait-de-vigneron-remi-villeneuve" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/vies-vignerons/portrait-de-vigneron-regis-chaigne" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-portrait"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-portrait" hidden></div>
+</article>
+<article class="row" id="www-liste" data-cle="www-liste" data-titre="Liste avec filtres" data-urls="/accords-mets-vins /actualites">
+  <div class="row-main"><h3>Liste avec filtres<small>recettes, actualités, vignerons</small></h3><p>Un bandeau titre, les filtres en étiquettes et une grille de cartes où rien n'est rogné.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/accords-mets-vins" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/actualites" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-liste"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-liste" hidden></div>
+</article>
+<article class="row" id="www-histoire" data-cle="www-histoire" data-titre="Histoire" data-urls="/syndicat/histoire">
+  <div class="row-main"><h3>Histoire</h3><p>La frise historique sur un fil vertical, les années en grand et les photos en alternance.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/syndicat/histoire" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/syndicat/histoire" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-histoire"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-histoire" hidden></div>
+</article>
+<article class="row" id="www-appellations" data-cle="www-appellations" data-titre="Nos appellations" data-urls="/syndicat/nos-appellations">
+  <div class="row-main"><h3>Nos appellations</h3><p>Les affiches et leurs textes en rangées, puis « L'art de la dégustation » en bandeau beige.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/syndicat/nos-appellations" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/syndicat/nos-appellations" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-appellations"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-appellations" hidden></div>
+</article>
+<article class="row" id="www-rubrique" data-cle="www-rubrique" data-titre="Page avec menu de rubrique" data-urls="/mentions-legales /syndicat/partenaires">
+  <div class="row-main"><h3>Page avec menu de rubrique<small>partenaires, pages légales…</small></h3><p>Un grand titre, le menu de la rubrique à gauche (replié sur mobile) et le texte au rythme de la DA.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/syndicat/partenaires" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/mentions-legales" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-rubrique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-rubrique" hidden></div>
+</article>
+<article class="row" id="www-millesimes" data-cle="www-millesimes" data-titre="Millésimes" data-urls="/millesimes">
+  <div class="row-main"><h3>Millésimes</h3><p>Les années en étiquettes et une fiche par millésime, l'année en grand.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/millesimes" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/millesimes" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-millesimes"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-millesimes" hidden></div>
+</article>
+<article class="row" id="www-lexique" data-cle="www-lexique" data-titre="Les mots du vin" data-urls="/lexique-mots-vin">
+  <div class="row-main"><h3>Les mots du vin<small>lexique</small></h3><p>L'alphabet de A à Z qui reste à l'écran et les définitions bien lisibles.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/lexique-mots-vin" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/lexique-mots-vin" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-lexique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-lexique" hidden></div>
+</article>
+<article class="row" id="www-contact" data-cle="www-contact" data-titre="Contact" data-urls="/contact">
+  <div class="row-main"><h3>Contact</h3><p>Le texte et les horaires à gauche, le formulaire dans le cadre de la DA à droite.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/contact" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/contact" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-contact" hidden></div>
+</article>
+<article class="row" id="www-concours" data-cle="www-concours" data-titre="Concours" data-urls="/concoursbdxattitude">
+  <div class="row-main"><h3>Concours</h3><p>Les vidéos des finalistes en cartes et le vote.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/concoursbdxattitude" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/concoursbdxattitude" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-concours"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-concours" hidden></div>
+</article>
+<article class="row" id="www-newsletter" data-cle="www-newsletter" data-titre="Lettre d&#x27;information" data-urls="/12243-2">
+  <div class="row-main"><h3>Lettre d&#x27;information<small>vos newsletters publiées en page</small></h3><p>L'e-mail tel qu'il a été envoyé, dans un cadre léger aux couleurs de la DA.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/12243-2" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/12243-2" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-newsletter" hidden></div>
+</article>
+<article class="row" id="www-404" data-cle="www-404" data-titre="Page introuvable" data-urls="/nimporte-quoi">
+  <div class="row-main"><h3>Page introuvable</h3><p>Le message d'erreur et la recherche de la DA.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/nimporte-quoi" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/nimporte-quoi" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-www-404"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-www-404" hidden></div>
+</article>
+</div>
+</section>
+
+<section class="sec" aria-labelledby="t-pro">
+<div class="sec-head"><h2 id="t-pro">L&#x27;espace adhérent</h2><p>Tout votre site pro, au design de chaque DA, avec des photos de votre photothèque.</p></div>
+<div class="list">
+<article class="row" id="pro-barre" data-cle="pro-barre" data-titre="Barre « Espace adhérent »">
+  <div class="row-main"><h3>Barre « Espace adhérent »<small>sur toutes les pages pro</small></h3><p>Une barre blanche sous le menu principal, avec le menu de votre site pro : Votre syndicat, Services à l'adhérent, L'Info des Bordeaux, Contacts. Repliée sur mobile.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-barre"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-barre" hidden></div>
+</article>
+<article class="row" id="pro-accueil" data-cle="pro-accueil" data-titre="Accueil de l&#x27;espace adhérent" data-urls="/pro">
+  <div class="row-main"><h3>Accueil de l&#x27;espace adhérent</h3><p>« Espace adhérent » en grand avec des photos, les services en cartes, le contact, les actualités pro et les dernières lettres.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-accueil"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-accueil" hidden></div>
+</article>
+<article class="row" id="pro-rubrique" data-cle="pro-rubrique" data-titre="Page de rubrique" data-urls="/pro/syndicat/presentation/historique">
+  <div class="row-main"><h3>Page de rubrique</h3><p>L'en-tête de rubrique avec photo, le menu de la rubrique dans une carte et le texte.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/syndicat/presentation/historique" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-rubrique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-rubrique" hidden></div>
+</article>
+<article class="row" id="pro-chiffres" data-cle="pro-chiffres" data-titre="Chiffres-clés" data-urls="/pro/syndicat/chiffres-cles">
+  <div class="row-main"><h3>Chiffres-clés</h3><p>Les chiffres du Syndicat en grand, en colonnes, et la Fiche d'identité qui s'agrandit au clic.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/syndicat/chiffres-cles" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/syndicat/chiffres-cles" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-chiffres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-chiffres" hidden></div>
+</article>
+<article class="row" id="pro-services" data-cle="pro-services" data-titre="Les services" data-urls="/pro/syndicat/services/les-services">
+  <div class="row-main"><h3>Les services</h3><p>Une carte par service, avec les horaires et les contacts alignés.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/syndicat/services/les-services" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/syndicat/services/les-services" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-services"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-services" hidden></div>
+</article>
+<article class="row" id="pro-organigramme" data-cle="pro-organigramme" data-titre="Organigramme" data-urls="/pro/syndicat/services/organigramme">
+  <div class="row-main"><h3>Organigramme</h3><p>Les membres du bureau en portraits, le nom et le rôle dessous.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/syndicat/services/organigramme" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/syndicat/services/organigramme" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-organigramme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-organigramme" hidden></div>
+</article>
+<article class="row" id="pro-documents" data-cle="pro-documents" data-titre="Documents à télécharger" data-urls="/pro/services/reglement-et-formulaires/reglement-et-formulaires">
+  <div class="row-main"><h3>Documents à télécharger<small>règlements, formulaires, outils</small></h3><p>Les documents en liste claire, chacun avec son étiquette PDF, XLS ou DOC.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/services/reglement-et-formulaires/reglement-et-formulaires" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/services/reglement-et-formulaires/reglement-et-formulaires" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-documents"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-documents" hidden></div>
+</article>
+<article class="row" id="pro-info" data-cle="pro-info" data-titre="L&#x27;Info des Bordeaux" data-urls="/pro/actus/bordeaux-info/linfo-des-bordeaux-2026">
+  <div class="row-main"><h3>L&#x27;Info des Bordeaux<small>par année</small></h3><p>Chaque lettre de l'année en carte, avec son numéro et sa date.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/actus/bordeaux-info/linfo-des-bordeaux-2026" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/actus/bordeaux-info/linfo-des-bordeaux-2026" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-info"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-info" hidden></div>
+</article>
+<article class="row" id="pro-newsletter" data-cle="pro-newsletter" data-titre="Lettre d&#x27;information pro" data-urls="/pro/newsletter/lettre-dinformation-pro-44-2026">
+  <div class="row-main"><h3>Lettre d&#x27;information pro</h3><p>Le numéro et la date au-dessus de la lettre telle qu'envoyée, et le retour à l'année.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/newsletter/lettre-dinformation-pro-44-2026" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/newsletter/lettre-dinformation-pro-44-2026" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-newsletter"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-newsletter" hidden></div>
+</article>
+<article class="row" id="pro-actus" data-cle="pro-actus" data-titre="Actualités pro" data-urls="/pro/news-pro">
+  <div class="row-main"><h3>Actualités pro<small>liste</small></h3><p>La liste avec l'actualité « à la une » en grand.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/news-pro" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/news-pro" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-actus"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-actus" hidden></div>
+</article>
+<article class="row" id="pro-article" data-cle="pro-article" data-titre="Article pro" data-urls="/pro/news-pro/week-end-gourmand-2022">
+  <div class="row-main"><h3>Article pro<small>exemple : le Week-End Gourmand</small></h3><p>L'article avec son visuel encadré, la date et le retour aux actualités.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/news-pro/week-end-gourmand-2022" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/news-pro/week-end-gourmand-2022" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-article"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-article" hidden></div>
+</article>
+<article class="row" id="pro-contact" data-cle="pro-contact" data-titre="Contact de l&#x27;espace adhérent" data-urls="/pro/contact">
+  <div class="row-main"><h3>Contact de l&#x27;espace adhérent</h3><p>Les horaires et contacts, puis le formulaire.</p></div>
+  <div class="row-act"><div class="links"><a class="go go-46" href="../da46/pro/contact" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a><a class="go go-40" href="../da40/pro/contact" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div><button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-pro-contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>
+  <div class="rq" id="rq-pro-contact" hidden></div>
+</article>
+</div>
+</section>
+
+  <section class="all" id="remarques" aria-labelledby="t-all">
+    <div class="all-head">
+      <div>
+        <h2 id="t-all">Toutes les remarques</h2>
+        <p>Les remarques faites sur cette page et depuis les pages des deux sites, les plus récentes d’abord.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrer les remarques"></div>
+    </div>
+    <ol class="all-list" id="all-list" aria-live="polite"></ol>
+    <p class="rq-empty" id="all-empty">Pas encore de remarque. La première sera la bienvenue&nbsp;!</p>
+    <p class="save-warn" id="save-warn" hidden></p>
+  </section>
+
+  <div class="note">
+    <h2>Bon à savoir</h2>
+    <ul>
+      <li>Les textes sont ceux de vos sites actuels, sans modification. On les réécrira ensemble plus tard&nbsp;: ici, seul le design compte.</li>
+      <li>Les formulaires des sites (contact, devis, newsletter, vote) n’envoient rien&nbsp;: un message «&nbsp;maquette&nbsp;» s’affiche.</li>
+      <li>Les photos de vos pages actuelles viennent de votre site actuel&nbsp;: elles peuvent mettre une seconde à apparaître.</li>
+      <li>À la première visite, la page sur l’âge légal s’affiche, comme sur le futur site.</li>
+    </ul>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <p>Sites de travail, non référencés par les moteurs de recherche. Textes et photos&nbsp;: Planète Bordeaux.</p>
+    <p>Vos remarques sont enregistrées sur le serveur des maquettes et visibles par Planète Bordeaux et Triaina.</p>
+    <a class="ft-sign" href="https://www.triaina.fr" target="_blank" rel="noopener"><svg class="lk-mark" viewBox="0 0 40 40" aria-hidden="true"><rect x="18" y="5" width="4" height="25" rx="1" fill="#2563EB"/><rect x="10" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/><rect x="27" y="12" width="3" height="15" rx="1" fill="#EAF2FF"/></svg><span class="lk-txt"><span class="lk-name">TRIAINA</span><span class="lk-sub">SEO — GEO — MÉDIA</span></span></a>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const el = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; };
+
+  /* ---- Personnes : mêmes couleurs et même prénom mémorisé que le hub ---- */
+  const PEOPLE = { "Cécile": { org: "Planète Bordeaux", c: "#C2382B" }, "Annabelle": { org: "Planète Bordeaux", c: "#9A5B12" }, "Lucas": { org: "Triaina", c: "#10263F" }, "Swann": { org: "Triaina", c: "#3F6B2A" } };
+  const INVITE_C = ["#6D4C9F", "#2F6F73", "#8C5A2B", "#4F5D95", "#A33B5A", "#3C7A3C", "#7A5C1E", "#5B6B7A"];
+  const WHO_LS = "pb-auteur", NOMS_LS = "pb-noms", MINE_LS = "pb-remarques-v1";
+  const STATUTS = { "a-traiter": "À traiter", "en-cours": "En cours", "faite": "Faite", "ecartee": "Écartée" };
+  const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* sans effet */ } } };
+  function personOf(n) {
+    if (PEOPLE[n]) return PEOPLE[n];
+    let h = 0; for (let i = 0; i < String(n).length; i++) h = (h * 31 + String(n).charCodeAt(i)) >>> 0;
+    return { org: "Invité", c: INVITE_C[h % INVITE_C.length] };
+  }
+  let state = { remarques: [], people: [], team: ["Lucas", "Swann"], supprimes: [] };
+  let auteur = ls.get(WHO_LS) || ""; if (!/^\p{L}[\p{L}\p{M} '’.-]{1,29}$/u.test(auteur)) auteur = "";
+  let noms = []; try { noms = JSON.parse(ls.get(NOMS_LS) || "[]").filter((x) => typeof x === "string"); } catch (e) { noms = []; }
+  let mine = []; try { mine = JSON.parse(ls.get(MINE_LS) || "[]"); if (!Array.isArray(mine)) mine = []; } catch (e) { mine = []; }
+  const saveMine = () => ls.set(MINE_LS, JSON.stringify(mine.slice(-500)));
+  const equipe = () => (state.team || []).includes(auteur);
+
+  function peopleList() {
+    const set = new Set(state.people || []);
+    (state.remarques || []).forEach((r) => r.by && set.add(r.by));
+    noms.forEach((n) => set.add(n)); if (auteur) set.add(auteur);
+    Object.keys(PEOPLE).forEach((n) => set.delete(n));
+    return Object.keys(PEOPLE).concat(Array.from(set).sort((a, b) => a.localeCompare(b, "fr")));
+  }
+  function nomValide(v) {
+    const n = String(v || "").normalize("NFC").replace(/\s+/g, " ").trim();
+    if (n.length < 2 || n.length > 30 || !/^\p{L}[\p{L}\p{M} '’.-]*$/u.test(n)) return "";
+    const deja = peopleList().find((x) => x.toLocaleLowerCase("fr") === n.toLocaleLowerCase("fr"));
+    return deja || n.charAt(0).toLocaleUpperCase("fr") + n.slice(1);
+  }
+  function setAuteur(v) {
+    const n = nomValide(v); if (!n) return false;
+    auteur = n; ls.set(WHO_LS, n);
+    if (!PEOPLE[n] && !noms.includes(n)) { noms.push(n); ls.set(NOMS_LS, JSON.stringify(noms.slice(-30))); }
+    $("#who-err").hidden = true; renderAll(); return true;
+  }
+  function renderWho() {
+    const box = $("#who-row");
+    if (box.contains(document.activeElement) && document.activeElement.type === "text") return;
+    box.innerHTML = "";
+    peopleList().forEach((n) => {
+      const lab = el("label"); const inp = el("input"); inp.type = "radio"; inp.name = "who"; inp.value = n; inp.checked = n === auteur;
+      inp.addEventListener("change", () => setAuteur(n));
+      const sp = el("span"); const dot = el("i"); dot.style.background = personOf(n).c; sp.append(dot, document.createTextNode(n));
+      lab.append(inp, sp); box.appendChild(lab);
+    });
+    const add = el("button", "who-add", "+ Autre prénom"); add.type = "button";
+    add.addEventListener("click", () => {
+      const f = el("span", "who-other"); const inp = el("input"); inp.type = "text"; inp.placeholder = "Votre prénom"; inp.maxLength = 30; inp.setAttribute("aria-label", "Votre prénom");
+      const ok = el("button", "who-add", "OK"); ok.type = "button";
+      const go = () => { if (!setAuteur(inp.value)) { inp.focus(); inp.style.borderColor = "#B91C1C"; } };
+      ok.addEventListener("click", go); inp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); go(); } });
+      f.append(inp, ok); add.replaceWith(f); inp.focus();
+    });
+    box.appendChild(add);
+  }
+
+  /* ---- Lignes et adresses ---- */
+  const rows = $$(".row[data-cle]");
+  const urlToRow = {};
+  rows.forEach((r) => (r.dataset.urls || "").split(" ").filter(Boolean).forEach((u) => { if (!urlToRow[u]) urlToRow[u] = r.dataset.cle; }));
+  const rowOf = (rq) => (rq.cle.charAt(0) === "/" ? urlToRow[rq.cle] : rq.cle) || "";
+  const titreOf = (cle) => { const r = document.getElementById(cle); return r ? r.dataset.titre : ""; };
+  const fmt = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+  const date = (s) => { try { return fmt.format(new Date(s)).replace(":", " h "); } catch (e) { return ""; } };
+
+  /* ---- API ---- */
+  async function api(method, url, body) {
+    const r = await fetch(url, { method, headers: body ? { "Content-Type": "application/json" } : {}, body: body ? JSON.stringify(body) : undefined, cache: "no-store" });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw Object.assign(new Error(j.error || "erreur"), { status: r.status });
+    return j;
+  }
+  let pending = false;
+  async function load() {
+    try {
+      const st = await api("GET", "/api/state");
+      state = { remarques: st.remarques || [], people: st.people || [], team: st.team || [], supprimes: st.supprimes || [] };
+      // Remarques gardées sur cet appareil que le serveur n'a pas (coupure réseau, données perdues) : renvoyées
+      const ids = new Set(state.remarques.map((r) => r.id)), sup = new Set(state.supprimes);
+      const manque = mine.filter((r) => r && r.id && !ids.has(r.id) && !sup.has(r.id));
+      if (manque.length && !pending) {
+        pending = true;
+        try { const st2 = await api("POST", "/api/sync", { remarques: manque }); state.remarques = st2.remarques || state.remarques; state.supprimes = st2.supprimes || state.supprimes; } catch (e) { /* on réessaiera */ }
+        pending = false;
+      }
+      mine = mine.filter((r) => !new Set(state.supprimes).has(r.id));
+      saveMine();
+      $("#save-warn").hidden = true;
+    } catch (e) {
+      const w = $("#save-warn"); w.hidden = false;
+      w.textContent = "Le serveur ne répond pas pour l’instant. Vos nouvelles remarques restent sur cet appareil et partiront dès que la connexion revient.";
+      const ids = new Set(state.remarques.map((r) => r.id));
+      mine.forEach((r) => { if (!ids.has(r.id)) state.remarques.push(r); });
+    }
+    renderAll();
+  }
+
+  /* ---- Affichage d'une remarque ---- */
+  function item(rq, withPage) {
+    const li = el("li", "it"); li.dataset.id = rq.id;
+    const h = el("div", "it-h");
+    const who = el("span", "who"); const dot = el("i"); dot.style.background = personOf(rq.by).c; who.append(dot, document.createTextNode(rq.by)); h.appendChild(who);
+    h.appendChild(el("span", null, date(rq.at)));
+    h.appendChild(el("span", "tg " + (rq.da ? "tg-" + rq.da : "tg-2"), rq.da ? "DA " + rq.da : "Les deux DA"));
+    h.appendChild(el("span", "tg st st-" + rq.statut, STATUTS[rq.statut] || "À traiter"));
+    li.appendChild(h);
+    if (withPage) {
+      const cle = rowOf(rq);
+      const a = el("a", "it-page", cle ? titreOf(cle) : "Page du site");
+      a.href = cle ? "#" + cle : "../da" + (rq.da || "46") + rq.cle;
+      if (!cle) { a.target = "_blank"; a.rel = "noopener"; }
+      li.appendChild(a);
+    }
+    li.appendChild(el("p", "it-t", rq.t));
+    if (rq.cle.charAt(0) === "/") {
+      const a = el("a", "it-src", "Écrite sur la page " + (rq.titre ? "« " + rq.titre + " »" : rq.cle) + " ↗");
+      a.href = "../da" + (rq.da || "46") + rq.cle; a.target = "_blank"; a.rel = "noopener"; li.appendChild(a);
+    }
+    if (rq.reponse) { const p = el("p", "it-rep"); p.appendChild(el("b", null, "Réponse de Triaina")); p.appendChild(document.createTextNode(rq.reponse)); li.appendChild(p); }
+    const act = el("div", "it-act");
+    if (equipe()) {
+      const sel = el("select"); sel.setAttribute("aria-label", "Statut de la remarque");
+      Object.keys(STATUTS).forEach((k) => { const o = el("option", null, STATUTS[k]); o.value = k; o.selected = k === rq.statut; sel.appendChild(o); });
+      sel.addEventListener("change", () => patch(rq, { statut: sel.value }));
+      act.appendChild(sel);
+      const rep = el("button", "lnk", rq.reponse ? "Modifier la réponse" : "Répondre"); rep.type = "button";
+      rep.addEventListener("click", () => {
+        const ta = el("textarea"); ta.value = rq.reponse || ""; ta.setAttribute("aria-label", "Réponse de Triaina");
+        const ok = el("button", "btn", "Enregistrer la réponse"); ok.type = "button";
+        ok.addEventListener("click", () => patch(rq, { reponse: ta.value.trim() }));
+        act.innerHTML = ""; act.append(ta, ok); ta.focus();
+      });
+      act.appendChild(rep);
+    }
+    if ((rq.by === auteur && rq.statut === "a-traiter") || equipe()) {
+      const del = el("button", "lnk", "Retirer"); del.type = "button";
+      del.addEventListener("click", () => { if (confirm("Retirer cette remarque ?")) patch(rq, { supprimer: true }); });
+      act.appendChild(del);
+    }
+    if (act.childNodes.length) li.appendChild(act);
+    return li;
+  }
+  async function patch(rq, body) {
+    try {
+      const j = await api("PATCH", "/api/remarques/" + encodeURIComponent(rq.id), Object.assign({ by: auteur }, body));
+      if (body.supprimer) { state.remarques = state.remarques.filter((x) => x.id !== rq.id); mine = mine.filter((x) => x.id !== rq.id); saveMine(); }
+      else { const i = state.remarques.findIndex((x) => x.id === rq.id); if (i > -1) state.remarques[i] = j.remarque; const k = mine.findIndex((x) => x.id === rq.id); if (k > -1) { mine[k] = j.remarque; saveMine(); } }
+      renderAll();
+    } catch (e) { alert("Impossible pour l’instant : " + e.message); }
+  }
+
+  /* ---- Fil sous une ligne ---- */
+  const forRow = (cle) => state.remarques.filter((r) => rowOf(r) === cle).sort((a, b) => (a.at < b.at ? -1 : 1));
+  function buildPanel(row) {
+    const box = $(".rq", row); const cle = row.dataset.cle;
+    const wrap = el("div", "rq-wrap");
+    const list = el("ol", "rq-list"); list.setAttribute("aria-label", "Remarques sur " + row.dataset.titre);
+    const f = el("form", "form"); f.noValidate = true;
+    f.appendChild(el("p", "form-t", "Nouvelle remarque"));
+    const ta = el("textarea"); ta.placeholder = "Ce qui vous plaît, ce qui ne va pas, ce que vous voulez changer…"; ta.setAttribute("aria-label", "Votre remarque sur " + row.dataset.titre); ta.maxLength = 4000;
+    const seg = el("fieldset", "seg"); seg.appendChild(el("legend", null, "Sur"));
+    [["", "Les deux DA"], ["46", "DA 46"], ["40", "DA 40"]].forEach(([v, t], i) => {
+      const lab = el("label"); const inp = el("input"); inp.type = "radio"; inp.name = "da-" + cle; inp.value = v; inp.checked = i === 0;
+      lab.append(inp, el("span", null, t)); seg.appendChild(lab);
+    });
+    const fr = el("div", "form-row"); const sign = el("span", "sign"); const btn = el("button", "btn", "Ajouter la remarque"); btn.type = "submit";
+    fr.append(sign, btn);
+    const msg = el("p", "msg"); msg.hidden = true; msg.setAttribute("aria-live", "polite");
+    f.append(ta, seg, fr, msg);
+    f.addEventListener("submit", async (ev) => {
+      ev.preventDefault(); msg.hidden = true;
+      if (!auteur) { $("#who-err").hidden = false; $("#who-row").scrollIntoView({ block: "center" }); msg.hidden = false; msg.className = "msg err"; msg.textContent = "Choisissez d’abord votre prénom, en haut de la page."; return; }
+      const t = ta.value.trim(); if (!t) { msg.hidden = false; msg.className = "msg err"; msg.textContent = "Écrivez quelques mots avant d’ajouter la remarque."; ta.focus(); return; }
+      const da = (f.querySelector("input[type=radio]:checked") || {}).value || "";
+      const now = new Date().toISOString();
+      const rq = { id: "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), at: now, maj: now, by: auteur, cle, da, titre: row.dataset.titre, t, statut: "a-traiter", reponse: "", log: [] };
+      mine.push(rq); saveMine(); btn.disabled = true;
+      try {
+        const j = await api("POST", "/api/remarques", rq);
+        const k = mine.findIndex((x) => x.id === rq.id); if (k > -1) mine[k] = j.remarque; saveMine();
+        if (!state.remarques.some((x) => x.id === rq.id)) state.remarques.push(j.remarque);
+        ta.value = ""; msg.hidden = false; msg.className = "msg ok"; msg.textContent = "Remarque enregistrée. Merci !";
+      } catch (e) {
+        if (e.status === 400) { mine = mine.filter((x) => x.id !== rq.id); saveMine(); msg.hidden = false; msg.className = "msg err"; msg.textContent = "Remarque refusée : " + e.message + "."; }
+        else { state.remarques.push(rq); ta.value = ""; msg.hidden = false; msg.className = "msg err"; msg.textContent = "Pas de connexion : la remarque est gardée sur cet appareil et partira dès que possible."; }
+      }
+      btn.disabled = false; renderAll();
+    });
+    wrap.append(list, f); box.appendChild(wrap);
+  }
+  function renderRow(row) {
+    const cle = row.dataset.cle, list = forRow(cle), n = list.length;
+    const tg = $(".rq-toggle", row), nb = $(".rq-n", row);
+    nb.hidden = !n; nb.textContent = n; tg.classList.toggle("has", n > 0);
+    $(".rq-lab", row).textContent = n ? (n > 1 ? "Remarques" : "Remarque") : "Remarque";
+    tg.setAttribute("aria-label", n ? n + (n > 1 ? " remarques" : " remarque") + " sur « " + row.dataset.titre + " »" : "Faire une remarque sur « " + row.dataset.titre + " »");
+    const box = $(".rq", row); if (box.hidden) return;
+    const ol = $(".rq-list", row); ol.innerHTML = "";
+    if (!n) { const p = el("li", "rq-empty", "Pas encore de remarque sur ce type de page."); ol.appendChild(p); }
+    list.forEach((r) => ol.appendChild(item(r, false)));
+    const sign = $(".sign", row); sign.innerHTML = "";
+    if (auteur) { sign.append("Signée "); sign.appendChild(el("b", null, auteur)); } else sign.textContent = "Choisissez votre prénom en haut de la page.";
+  }
+  rows.forEach((row) => {
+    $(".rq-toggle", row).addEventListener("click", function () {
+      const box = $(".rq", row); const open = box.hidden;
+      if (open && !box.firstChild) buildPanel(row);
+      box.hidden = !open; this.setAttribute("aria-expanded", String(open)); renderRow(row);
+      if (open) { const ta = $("textarea", box); if (ta) ta.focus({ preventScroll: true }); }
+    });
+  });
+
+  /* ---- Toutes les remarques ---- */
+  let filtre = "tout";
+  function renderAllList() {
+    const all = state.remarques.slice().sort((a, b) => (a.at < b.at ? 1 : -1));
+    const count = (k) => all.filter((r) => r.statut === k).length;
+    const fl = $("#filters"); fl.innerHTML = "";
+    [["tout", "Toutes", all.length], ["a-traiter", "À traiter", count("a-traiter")], ["en-cours", "En cours", count("en-cours")], ["faite", "Faites", count("faite")]].concat(auteur ? [["moi", "Les miennes", all.filter((r) => r.by === auteur).length]] : []).forEach(([k, t, n]) => {
+      const b = el("button", "chip"); b.type = "button"; b.setAttribute("aria-pressed", String(filtre === k)); b.append(t + " "); b.appendChild(el("em", null, String(n)));
+      b.addEventListener("click", () => { filtre = k; renderAllList(); }); fl.appendChild(b);
+    });
+    const vis = all.filter((r) => filtre === "tout" || (filtre === "moi" ? r.by === auteur : r.statut === filtre));
+    const ol = $("#all-list"); ol.innerHTML = ""; vis.forEach((r) => ol.appendChild(item(r, true)));
+    $("#all-empty").hidden = vis.length > 0;
+    $("#all-empty").textContent = all.length ? "Aucune remarque dans ce filtre." : "Pas encore de remarque. La première sera la bienvenue !";
+    $("#f-rq").textContent = all.length;
+    const st = $("#who-st"); const a = count("a-traiter");
+    st.textContent = ""; if (all.length) { st.append(all.length + (all.length > 1 ? " remarques" : " remarque") + " · "); st.appendChild(el("b", null, a + " à traiter")); }
+  }
+  function renderAll() { renderWho(); rows.forEach(renderRow); renderAllList(); }
+
+  // Arrivée depuis le bouton d'une page des sites (#cle) : la ligne s'ouvre
+  function openFromHash() { const r = location.hash && document.getElementById(location.hash.slice(1)); if (r && r.classList.contains("row")) { const b = $(".rq-toggle", r); if (b.getAttribute("aria-expanded") !== "true") b.click(); } }
+  renderAll(); openFromHash(); window.addEventListener("hashchange", openFromHash);
+  load();
+  setInterval(() => { if (document.visibilityState === "visible" && !document.querySelector(".it-act textarea")) load(); }, 30000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(); });
+})();
+</script>
 </body>
 </html>

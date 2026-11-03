@@ -42,7 +42,7 @@ const PERSISTENT = !!(process.env.RAILWAY_VOLUME_MOUNT_PATH || process.env.DATA_
 // de la dernière sauvegarde versionnée (sauvegardes/…), et les navigateurs renvoient le reste.
 function ouvrir(fichier, people) {
   const file = path.join(DATA_DIR, fichier), seedFile = path.join(__dirname, 'sauvegardes', fichier);
-  let data = { retours: {}, carnet: {}, demandes: [], supprimes: [] };
+  let data = { retours: {}, carnet: {}, demandes: [], remarques: [], supprimes: [] };
   try { data = Object.assign(data, JSON.parse(fs.readFileSync(file, 'utf8'))); }
   catch (e) {
     if (e.code !== 'ENOENT') console.error('Lecture des données impossible :', e.message);
@@ -53,6 +53,7 @@ function ouvrir(fichier, people) {
     } catch (e2) { if (e2.code !== 'ENOENT') console.error('Sauvegarde illisible :', e2.message); }
   }
   if (!Array.isArray(data.demandes)) data.demandes = [];
+  if (!Array.isArray(data.remarques)) data.remarques = []; // remarques page par page sur les sites DA 46 / DA 40 (/nouvelles-pages/ et bouton sur chaque page)
   if (!Array.isArray(data.supprimes)) data.supprimes = []; // identifiants supprimés : jamais réintroduits par une copie
   if (!data.vides || typeof data.vides !== 'object') data.vides = {}; // fiches d'avis vidées (prénom → date) : pas ressuscitées par une copie plus ancienne
   return { file, people, data, saving: Promise.resolve() };
@@ -79,6 +80,7 @@ function connus(S) {
   Object.keys(S.data.retours || {}).forEach((n) => set.add(n));
   Object.keys(S.data.carnet || {}).forEach((n) => set.add(n));
   (S.data.demandes || []).forEach((d) => d.by && set.add(d.by));
+  (S.data.remarques || []).forEach((d) => d.by && set.add(d.by));
   return Array.from(set);
 }
 // Un prénom valide (lettres, espaces, tirets, apostrophes ; 2 à 30 caractères), ramené à l'orthographe
@@ -117,8 +119,21 @@ function cleanDemande(S, x) {
   };
   return d.id && d.by && d.at ? d : null;
 }
+// Remarque sur une page des sites DA 46 / DA 40.
+// cle : un type de page de /nouvelles-pages/ (ex. « pro-chiffres ») ou une adresse vue sur le site (ex. « /pro/contact ») ;
+// da : « 46 », « 40 » ou vide (les deux).
+const cleanCle = (v) => { const c = str(v, 300).trim(); return /^[a-z0-9-]{2,40}$/.test(c) || /^\/[^\s<>"]{0,299}$/.test(c) ? c : ''; };
+const cleanDa = (v) => (['46', '40'].includes(String(v)) ? String(v) : '');
+function cleanRemarque(S, x) {
+  if (!x || typeof x !== 'object') return null;
+  const d = {
+    id: str(x.id, 40), at: str(x.at, 40), maj: str(x.maj, 40) || str(x.at, 40), by: nom(S, x.by), cle: cleanCle(x.cle), da: cleanDa(x.da),
+    titre: str(x.titre, 160), t: str(x.t, 4000), statut: STATUTS.includes(x.statut) ? x.statut : 'a-traiter', reponse: str(x.reponse, 4000), log: cleanLog(x.log)
+  };
+  return d.id && d.by && d.at && d.cle && d.t ? d : null;
+}
 const nextNum = (S) => S.data.demandes.reduce((m, d) => Math.max(m, d.num || 0), 0) + 1;
-const etat = (S) => ({ ok: true, persistent: PERSISTENT, people: connus(S), team: TEAM, retours: S.data.retours, carnet: S.data.carnet, demandes: S.data.demandes, supprimes: S.data.supprimes, vides: S.data.vides });
+const etat = (S) => ({ ok: true, persistent: PERSISTENT, people: connus(S), team: TEAM, retours: S.data.retours, carnet: S.data.carnet, demandes: S.data.demandes, remarques: S.data.remarques, supprimes: S.data.supprimes, vides: S.data.vides });
 
 // Fusion des copies gardées par les navigateurs : rien de ce que le serveur connaît n'est écrasé,
 // ce qu'il a perdu revient (notes par identifiant, demandes par identifiant et date de mise à jour).
@@ -149,7 +164,14 @@ function fusionner(S, copie) {
     if (i < 0) { S.data.demandes.push(d); change = true; }
     else if (d.maj > (S.data.demandes[i].maj || '')) { S.data.demandes[i] = d; change = true; }
   }
-  if (change) S.data.demandes.sort((a, b) => (a.num || 0) - (b.num || 0));
+  const rq = copie && copie.remarques;
+  if (Array.isArray(rq)) for (const raw of rq.slice(0, 3000)) {
+    const d = cleanRemarque(S, raw); if (!d || S.data.supprimes.includes(d.id)) continue;
+    const i = S.data.remarques.findIndex((x) => x.id === d.id);
+    if (i < 0) { S.data.remarques.push(d); change = true; }
+    else if (d.maj > (S.data.remarques[i].maj || '')) { S.data.remarques[i] = d; change = true; }
+  }
+  if (change) { S.data.demandes.sort((a, b) => (a.num || 0) - (b.num || 0)); S.data.remarques.sort((a, b) => (a.at < b.at ? -1 : a.at > b.at ? 1 : 0)); }
   return change;
 }
 
@@ -174,6 +196,13 @@ function readBody(req) {
     req.on('end', () => { try { resolve(JSON.parse(Buffer.concat(chunks).toString('utf8') || '{}')); } catch (e) { reject(e); } });
     req.on('error', reject);
   });
+}
+/* Bouton « Remarque » sur chaque page des sites DA 46 / DA 40 : ajouté à l'envoi, les fichiers recopiés restent iso. */
+const REMARQUES_JS = '<script src="/nouvelles-pages/remarques.js" defer></script>';
+function avecRemarques(rel, html) {
+  if (!/^\/da(46|40)\//.test(rel) || html.includes(REMARQUES_JS)) return html;
+  const i = html.lastIndexOf('</body>');
+  return i < 0 ? html + REMARQUES_JS : html.slice(0, i) + REMARQUES_JS + html.slice(i);
 }
 /* ---------- Fichiers statiques (HTML compressé gardé en mémoire) ---------- */
 const gzCache = new Map();
@@ -201,7 +230,7 @@ function serveFile(req, res, urlPath) {
     if (gzCache.has(key)) return done(gzCache.get(key));
     fs.readFile(file, (e2, raw) => {
       if (e2) return send(res, 500, 'Erreur');
-      const body = isHtml ? Buffer.from(raw.toString('utf8').split('__ORIGIN__').join(origin)) : raw;
+      const body = isHtml ? Buffer.from(avecRemarques(rel, raw.toString('utf8').split('__ORIGIN__').join(origin))) : raw;
       const buf = gzip ? zlib.gzipSync(body) : body;
       if (gzCache.size > 200) gzCache.clear();
       gzCache.set(key, buf); done(buf);
@@ -257,7 +286,7 @@ function serveIso(req, res, urlPath) {
   const trouve = essais.find((f) => { try { return fs.statSync(f).isFile(); } catch (e) { return false; } });
   if (!trouve) {
     const f404 = path.join(base, '404', 'index.html');
-    if (fs.existsSync(f404)) { res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }); return res.end(req.method === 'HEAD' ? undefined : fs.readFileSync(f404)); }
+    if (fs.existsSync(f404)) { res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8', 'X-Robots-Tag': 'noindex, nofollow' }); return res.end(req.method === 'HEAD' ? undefined : avecRemarques('/' + site + '/404/', fs.readFileSync(f404, 'utf8'))); }
     return send(res, 404, 'Page introuvable', { 'Content-Type': 'text/plain; charset=utf-8' });
   }
   serveFile(req, res, '/' + path.relative(ROOT, trouve).split(path.sep).map(encodeURIComponent).join('/'));
@@ -265,7 +294,7 @@ function serveIso(req, res, urlPath) {
 
 /* ---------- API ---------- */
 async function handleApi(req, res, urlPath) {
-  const mm = urlPath.match(/^\/(avis\/)?api\/(state|retours|carnet|demandes|sync)(?:\/([^/?]+))?/);
+  const mm = urlPath.match(/^\/(avis\/)?api\/(state|retours|carnet|demandes|remarques|sync)(?:\/([^/?]+))?/);
   if (!mm) return json(res, 404, { error: 'introuvable' });
   const S = STORES[mm[1] ? 'avis' : 'main'];
   const m = [mm[0], mm[2], mm[3]];
@@ -276,6 +305,49 @@ async function handleApi(req, res, urlPath) {
 
   // Copies des navigateurs renvoyées après une perte de données
   if (m[1] === 'sync' && req.method === 'POST') { if (fusionner(S, body)) await save(S); return json(res, 200, etat(S)); }
+
+  // Remarques page par page (sites DA 46 / DA 40) : même règles que le journal des demandes
+  if (m[1] === 'remarques') {
+    if (S !== STORES.main) return json(res, 404, { error: 'introuvable' });
+    if (req.method === 'POST' && !m[2]) {
+      const by = nom(S, body.by), cle = cleanCle(body.cle), t = str(body.t, 4000).trim();
+      if (!by) return json(res, 400, { error: 'prénom invalide' });
+      if (!cle) return json(res, 400, { error: 'page inconnue' });
+      if (!t) return json(res, 400, { error: 'écrivez la remarque' });
+      const id = str(body.id, 40) || ('r' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6));
+      const deja = S.data.remarques.find((x) => x.id === id);
+      if (deja) return json(res, 200, { ok: true, remarque: deja });
+      if (S.data.remarques.length >= 5000) return json(res, 400, { error: 'trop de remarques' });
+      const d = { id, at, maj: at, by, cle, da: cleanDa(body.da), titre: str(body.titre, 160), t, statut: 'a-traiter', reponse: '', log: [{ at, by, action: 'créée' }] };
+      S.data.remarques.push(d); await save(S);
+      return json(res, 200, { ok: true, remarque: d });
+    }
+    if (req.method === 'PATCH' && m[2]) {
+      const d = S.data.remarques.find((x) => x.id === decodeURIComponent(m[2]));
+      if (!d) return json(res, 404, { error: 'remarque introuvable' });
+      const by = nom(S, body.by);
+      if (!by) return json(res, 400, { error: 'prénom invalide' });
+      const equipe = TEAM.includes(by), auteur = by === d.by;
+      if (body.supprimer) {
+        if (!(auteur && d.statut === 'a-traiter') && !equipe) return json(res, 403, { error: 'suppression réservée à l’auteur (tant que la remarque n’est pas traitée) ou à Triaina' });
+        S.data.remarques = S.data.remarques.filter((x) => x !== d); supprime(S, d.id); await save(S);
+        return json(res, 200, { ok: true });
+      }
+      if (body.statut !== undefined) {
+        if (!STATUTS.includes(body.statut)) return json(res, 400, { error: 'statut inconnu' });
+        if (!equipe) return json(res, 403, { error: 'seule l’équipe Triaina change le statut' });
+        if (body.statut !== d.statut) { d.statut = body.statut; d.log.push({ at, by, action: 'statut : ' + body.statut }); }
+      }
+      if (body.reponse !== undefined) {
+        if (!equipe) return json(res, 403, { error: 'seule l’équipe Triaina répond' });
+        d.reponse = str(body.reponse, 4000); d.log.push({ at, by, action: 'réponse' });
+      }
+      if (body.t !== undefined && auteur && d.statut === 'a-traiter') { const t = str(body.t, 4000).trim(); if (t) { d.t = t; d.log.push({ at, by, action: 'modifiée' }); } }
+      d.log = d.log.slice(-50); d.maj = at; await save(S);
+      return json(res, 200, { ok: true, remarque: d });
+    }
+    return json(res, 405, { error: 'méthode non prise en charge' });
+  }
 
   // Journal des demandes
   if (m[1] === 'demandes') {

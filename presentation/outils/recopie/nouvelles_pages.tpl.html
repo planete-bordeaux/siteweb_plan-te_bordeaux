@@ -1,0 +1,580 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Nouvelles pages Planète Bordeaux</title>
+<meta name="description" content="Les types de pages créés pour les sites complets DA 46 et DA 40. Faites vos remarques page par page.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Triaina × Planète Bordeaux">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Votre site, dans les DA 46 et 40">
+<meta property="og:description" content="Les nouveaux types de pages, à comparer dans les deux DA. Faites vos remarques page par page.">
+<meta property="og:url" content="__ORIGIN__/nouvelles-pages/">
+<meta property="og:image" content="__ORIGIN__/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Syne:wght@500;600;700&display=swap">
+<style>
+/* Habillage Triaina (comme le hub) : nuit #0B1428, famille bleue autour de #2563EB, Syne pour les titres, Manrope pour le texte.
+   Les sites DA 46 / DA 40 gardent la charte Planète Bordeaux ; seules leurs étiquettes reprennent une couleur de chaque DA. */
+:root{
+  color-scheme:light;
+  --nuit:#0B1428;--bleu:#2563EB;--bleu-1:#1D4ED8;--bleu-3:#60A5FA;--bleu-4:#93C5FD;--bleu-5:#DBEAFE;--bleu-6:#EAF2FF;
+  --ground:#F4F7FD;--surface:#FFFFFF;--text:#0F172A;--muted:#56607A;--rule:rgba(15,23,42,.12);--rule-2:rgba(15,23,42,.2);
+  --label:#1D4ED8;--soft:#EEF3FC;
+  --d46:#BF1818;--d46-bg:#FBEDEE;--d40:#7A6200;--d40-bg:#FCF5D6;
+  --st-a:#B45309;--st-a-bg:#FEF3C7;--st-c:#1D4ED8;--st-c-bg:#DBEAFE;--st-f:#15803D;--st-f-bg:#DCFCE7;--st-e:#56607A;--st-e-bg:#EEF1F6;
+  --ft-bg:#0B1428;--ft-text:#F1F6FF;--ft-muted:rgba(234,242,255,.66);--ft-label:#93C5FD;--ft-rule:rgba(234,242,255,.12);
+  --display:"Syne",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --gutter:clamp(16px,3.4vw,56px);--ease:cubic-bezier(.22,.8,.2,1);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);--rule-2:rgba(234,242,255,.22);
+    --label:#93C5FD;--soft:#142142;
+    --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;
+    --st-a:#FCD34D;--st-a-bg:#3A2C0C;--st-c:#93C5FD;--st-c-bg:#16295A;--st-f:#86EFAC;--st-f-bg:#123322;--st-e:rgba(234,242,255,.66);--st-e-bg:#1A2440;
+    --ft-bg:#0D1730;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);--rule-2:rgba(234,242,255,.22);
+  --label:#93C5FD;--soft:#142142;
+  --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;
+  --st-a:#FCD34D;--st-a-bg:#3A2C0C;--st-c:#93C5FD;--st-c-bg:#16295A;--st-f:#86EFAC;--st-f-bg:#123322;--st-e:rgba(234,242,255,.66);--st-e-bg:#1A2440;
+  --ft-bg:#0D1730;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:16px}
+body{margin:0;background:var(--ground);color:var(--text);font:16px/1.55 var(--body)}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--bleu);outline-offset:2px}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{width:100%;max-width:1180px;margin-inline:auto;padding-inline:max(var(--gutter),env(safe-area-inset-left,0px)) max(var(--gutter),env(safe-area-inset-right,0px))}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+[hidden]{display:none!important}
+
+/* ---- Bandeau nuit : marque Triaina, client, titre ---- */
+.tri-band{background:var(--nuit);color:#F1F6FF;position:relative;overflow:hidden}
+.tri-band::before{content:"";position:absolute;inset:-40% -10% auto auto;width:70vw;height:70vw;max-width:900px;max-height:900px;border-radius:50%;background:radial-gradient(closest-side,rgba(37,99,235,.38),rgba(37,99,235,0));pointer-events:none}
+.tri-top{position:relative;display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:22px 0}
+.lockup,.ft-sign{display:flex;align-items:center;gap:.7rem;color:#F1F6FF;text-decoration:none;border-radius:8px}
+.lk-mark{width:30px;height:30px;flex:none}
+.lk-txt{display:flex;flex-direction:column;gap:5px}
+.lk-name{font:700 1rem/1 var(--display);letter-spacing:.3em}
+.lk-sub{font:650 .5rem/1 var(--body);letter-spacing:.24em;color:rgba(234,242,255,.66);white-space:nowrap}
+.tri-client{display:flex;align-items:center;gap:12px;font:650 .62rem/1 var(--body);letter-spacing:.22em;text-transform:uppercase;color:rgba(234,242,255,.66)}
+.tri-client .logo-svg{height:38px;width:auto;color:#F1F6FF}
+.hd{position:relative;padding-block:clamp(40px,6vw,76px) clamp(36px,5vw,60px)}
+.label{display:flex;align-items:center;gap:.75rem;margin:0 0 18px;font:650 .72rem/1.4 var(--body);letter-spacing:.2em;text-transform:uppercase;color:var(--bleu-4)}
+.label::before{content:"";flex:none;width:15px;height:11px;filter:drop-shadow(0 0 4px rgba(96,165,250,.9));
+  background:radial-gradient(circle at 2.5px 7.5px,var(--bleu-5) 1.4px,transparent 1.9px),radial-gradient(circle at 7.5px 3px,var(--bleu-3) 1.7px,transparent 2.2px),radial-gradient(circle at 12.5px 7.5px,var(--bleu-5) 1.4px,transparent 1.9px)}
+.hd h1{margin:0;max-width:16ch;font:620 clamp(2.3rem,6.4vw,5rem)/.98 var(--display);letter-spacing:-.04em;text-wrap:balance}
+.hd h1 em{font-style:normal;background:linear-gradient(90deg,#93C5FD,#60A5FA 55%,#DBEAFE);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hd-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:28px 56px;align-items:end;margin-top:26px}
+.intro{margin:0;max-width:62ch;color:rgba(234,242,255,.8);font-size:1.05rem}
+.intro + .intro{margin-top:10px}
+.facts{display:flex;gap:28px;margin:0;padding:0;list-style:none}
+.facts li{display:flex;flex-direction:column;gap:4px}
+.facts b{font:620 clamp(1.8rem,3.4vw,2.6rem)/1 var(--display);letter-spacing:-.03em;color:#F1F6FF}
+.facts span{font-size:.8rem;color:rgba(234,242,255,.66);white-space:nowrap}
+.band{height:3px;background:linear-gradient(90deg,#1D4ED8,#60A5FA 45%,#DBEAFE 70%,#2563EB)}
+
+/* ---- Qui êtes-vous ? (bandeau collant) ---- */
+.whobar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--surface) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--rule)}
+.whobar .wrap{display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;padding-block:12px}
+.whobar-t{font:700 .78rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--label);white-space:nowrap}
+.who-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.who-row label{position:relative;cursor:pointer}
+.who-row input[type=radio]{position:absolute;opacity:0;pointer-events:none}
+.who-row label span{display:inline-flex;align-items:center;gap:7px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface);font:600 .9rem/1 var(--body);transition:background .2s var(--ease),color .2s var(--ease),border-color .2s var(--ease)}
+.who-row label span i{width:9px;height:9px;border-radius:50%;flex:none}
+.who-row input:checked + span{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.who-row input:checked + span i{box-shadow:0 0 0 2px #fff}
+.who-row input:focus-visible + span{outline:2px solid var(--bleu);outline-offset:2px}
+.who-other{display:inline-flex;gap:6px;align-items:center}
+.who-other input{width:150px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface)}
+.who-add{min-height:36px;padding:0 13px;border-radius:999px;border:1px dashed var(--rule-2);background:none;cursor:pointer;font-weight:600;font-size:.9rem;color:var(--muted)}
+.who-add:hover{color:var(--text);border-color:var(--text)}
+.whobar-st{margin-left:auto;font-size:.85rem;color:var(--muted)}
+.whobar-st b{color:var(--text)}
+.who-err{color:#B91C1C;font-size:.85rem;margin:0;font-weight:600}
+
+/* ---- Contenu ---- */
+main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
+.how{display:grid;grid-template-columns:auto minmax(0,1fr);gap:14px 18px;align-items:start;padding:20px 22px;border-radius:18px;background:var(--soft);border:1px solid var(--rule)}
+.how-ic{width:40px;height:40px;border-radius:12px;background:var(--bleu);display:grid;place-items:center}
+.how-ic svg{width:22px;height:22px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round}
+.how h2{margin:0 0 4px;font:650 1.15rem/1.25 var(--display);letter-spacing:-.01em}
+.how p{margin:0;color:var(--muted);max-width:78ch}
+.how p b{color:var(--text)}
+.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.site{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:18px;background:var(--surface);border:1px solid var(--rule);min-width:0}
+.site-k{display:inline-flex;align-self:flex-start;align-items:center;min-height:24px;padding:0 10px;border-radius:999px;font:700 .72rem/1 var(--body);letter-spacing:.08em}
+.site-46 .site-k{background:var(--d46-bg);color:var(--d46)} .site-40 .site-k{background:var(--d40-bg);color:var(--d40)}
+.site h2{margin:6px 0 0;font:650 1.35rem/1.2 var(--display);letter-spacing:-.02em}
+.site p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
+.site-go{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:0 20px;border:0;border-radius:999px;text-decoration:none;cursor:pointer;font:650 .95rem/1 var(--body);background:linear-gradient(180deg,#3B7BF5 0%,#2563EB 52%,#1F56D8 100%);color:#fff;box-shadow:inset 0 1px 0 rgba(255,255,255,.3),0 10px 24px -12px rgba(37,99,235,.8);transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.btn:hover{transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 16px 32px -12px rgba(59,130,246,.95)}
+.btn[disabled]{opacity:.6;cursor:progress;transform:none}
+.btn-2{display:inline-flex;align-items:center;min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--rule-2);text-decoration:none;font:650 .95rem/1 var(--body);background:none;cursor:pointer}
+.btn-2:hover{border-color:var(--text)}
+
+.sec{margin-top:clamp(40px,5vw,64px)}
+.sec-head{display:grid;grid-template-columns:minmax(0,1fr);gap:6px;margin-bottom:14px}
+.sec h2{margin:0;font:620 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);letter-spacing:-.03em}
+.sec-head p{margin:0;color:var(--muted);max-width:70ch}
+.list{border-radius:18px;background:var(--surface);border:1px solid var(--rule);overflow:hidden}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px 28px;align-items:center;padding:18px 22px;border-top:1px solid var(--rule);scroll-margin-top:80px}
+.row:first-child{border-top:0}
+.row:target{background:var(--soft)}
+.row h3{margin:0 0 3px;font:700 1.02rem/1.3 var(--body)}
+.row h3 small{margin-left:8px;font-weight:500;font-size:.85rem;color:var(--muted)}
+.row-main p{margin:0;color:var(--muted);font-size:.95rem;max-width:72ch}
+.row-main p b{color:var(--text);font-weight:650}
+.row-act{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.links{display:flex;gap:6px}
+.go{display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border-radius:999px;text-decoration:none;font:700 .85rem/1 var(--body);white-space:nowrap;transition:filter .2s var(--ease)}
+.go-46{background:var(--d46-bg);color:var(--d46)} .go-40{background:var(--d40-bg);color:var(--d40)}
+.go:hover{filter:brightness(.95) saturate(1.2)}
+.rq-toggle{display:inline-flex;align-items:center;gap:7px;min-height:38px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:none;cursor:pointer;font:650 .85rem/1 var(--body);white-space:nowrap}
+.rq-toggle svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round}
+.rq-toggle:hover{border-color:var(--text)}
+.rq-toggle[aria-expanded="true"]{background:var(--nuit);border-color:var(--nuit);color:#F1F6FF}
+.rq-n{display:inline-grid;place-items:center;min-width:20px;height:20px;padding:0 6px;border-radius:999px;background:var(--bleu);color:#fff;font-size:.75rem}
+.rq-toggle.has{border-color:var(--bleu);color:var(--label)}
+.rq-toggle.has[aria-expanded="true"]{color:#F1F6FF}
+
+/* ---- Fil de remarques sous une ligne ---- */
+.rq{grid-column:1/-1;padding-top:6px}
+.rq-wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:18px;align-items:start}
+.rq-list{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.rq-empty{margin:0;padding:14px 16px;border-radius:14px;background:var(--soft);color:var(--muted);font-size:.92rem}
+.it{padding:14px 16px;border-radius:14px;background:var(--soft);border:1px solid var(--rule)}
+.it-h{display:flex;align-items:center;flex-wrap:wrap;gap:6px 8px;font-size:.82rem;color:var(--muted)}
+.it-h .who{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--text);font-size:.9rem}
+.it-h .who i{width:9px;height:9px;border-radius:50%}
+.tg{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:999px;font:700 .7rem/1 var(--body);letter-spacing:.04em;white-space:nowrap}
+.tg-46{background:var(--d46-bg);color:var(--d46)} .tg-40{background:var(--d40-bg);color:var(--d40)} .tg-2{background:var(--surface);color:var(--muted);border:1px solid var(--rule)}
+.st{margin-left:auto}
+.st-a-traiter{background:var(--st-a-bg);color:var(--st-a)} .st-en-cours{background:var(--st-c-bg);color:var(--st-c)} .st-faite{background:var(--st-f-bg);color:var(--st-f)} .st-ecartee{background:var(--st-e-bg);color:var(--st-e)}
+.it-t{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.it-src{display:block;margin-top:8px;font-size:.82rem;color:var(--label);text-decoration:none;overflow-wrap:anywhere}
+.it-src:hover{text-decoration:underline}
+.it-rep{margin:10px 0 0;padding:10px 12px;border-left:3px solid var(--bleu);background:var(--surface);border-radius:0 10px 10px 0;white-space:pre-wrap;font-size:.94rem}
+.it-rep b{display:block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--label);margin-bottom:2px}
+.it-act{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+.it-act select{min-height:34px;padding:0 10px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface);font-size:.85rem}
+.lnk{background:none;border:0;padding:4px 2px;cursor:pointer;font-size:.85rem;font-weight:650;color:var(--label);text-decoration:underline;text-underline-offset:3px}
+.it-act textarea{width:100%;min-height:70px;padding:10px 12px;border-radius:12px;border:1px solid var(--rule-2);background:var(--surface);resize:vertical}
+.form{display:grid;gap:10px;padding:16px;border-radius:14px;border:1px solid var(--rule);background:var(--surface)}
+.form-t{margin:0;font:700 .78rem/1.2 var(--body);letter-spacing:.14em;text-transform:uppercase;color:var(--label)}
+.form textarea{width:100%;min-height:96px;padding:12px 14px;border-radius:14px;border:1px solid var(--rule-2);background:var(--surface);resize:vertical}
+.form textarea:focus{border-color:var(--bleu);outline:none;box-shadow:0 0 0 3px color-mix(in srgb,var(--bleu) 22%,transparent)}
+.seg{display:flex;flex-wrap:wrap;gap:6px;border:0;margin:0;padding:0}
+.seg legend{float:left;margin-right:6px;font-size:.85rem;color:var(--muted);line-height:34px}
+.seg label{cursor:pointer;position:relative}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg span{display:inline-flex;align-items:center;min-height:34px;padding:0 12px;border-radius:999px;border:1px solid var(--rule-2);font:650 .85rem/1 var(--body)}
+.seg input:checked + span{background:var(--nuit);border-color:var(--nuit);color:#F1F6FF}
+:root[data-theme="dark"] .seg input:checked + span{background:var(--bleu);border-color:var(--bleu)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .seg input:checked + span{background:var(--bleu);border-color:var(--bleu)}}
+.seg input:focus-visible + span{outline:2px solid var(--bleu);outline-offset:2px}
+.form-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.sign{font-size:.85rem;color:var(--muted)}
+.sign b{color:var(--text)}
+.msg{margin:0;font-size:.85rem;font-weight:600}
+.msg.err{color:#B91C1C} .msg.ok{color:var(--st-f)}
+
+/* ---- Toutes les remarques ---- */
+.all{margin-top:clamp(48px,6vw,80px);scroll-margin-top:80px}
+.all-head{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:end;justify-content:space-between;margin-bottom:14px}
+.all-head h2{margin:0;font:620 clamp(1.6rem,3vw,2.2rem)/1.1 var(--display);letter-spacing:-.03em}
+.all-head p{margin:6px 0 0;color:var(--muted);max-width:70ch}
+.filters{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:0 13px;border-radius:999px;border:1px solid var(--rule-2);background:var(--surface);cursor:pointer;font:650 .85rem/1 var(--body)}
+.chip[aria-pressed="true"]{background:var(--bleu);border-color:var(--bleu);color:#fff}
+.chip em{font-style:normal;opacity:.7}
+.all-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.all-list .it{background:var(--surface)}
+.it-page{display:inline-flex;align-items:center;gap:6px;margin-top:2px;font:700 .95rem/1.3 var(--body);color:var(--text);text-decoration:none}
+.it-page:hover{color:var(--label)}
+
+.note{margin-top:clamp(40px,5vw,64px);padding:22px;border-radius:18px;background:var(--surface);border:1px solid var(--rule)}
+.note h2{margin:0 0 8px;font:650 1.15rem/1.25 var(--display)}
+.note ul{margin:0;padding-left:18px;color:var(--muted)}
+.note li{margin:4px 0}
+.save-warn{margin:14px 0 0;padding:12px 16px;border-radius:12px;background:var(--st-a-bg);color:var(--st-a);font-weight:600;font-size:.9rem}
+
+/* ---- Pied de page ---- */
+.ft{background:var(--ft-bg);color:var(--ft-text);padding-block:clamp(40px,5vw,64px) calc(clamp(40px,5vw,56px) + env(safe-area-inset-bottom,0px))}
+.ft p{margin:0 0 6px;color:var(--ft-muted);font-size:.9rem;max-width:72ch}
+.ft-sign{margin-top:28px}
+
+@media (max-width:900px){
+  .rq-wrap{grid-template-columns:1fr}
+  .all-list{grid-template-columns:1fr}
+}
+@media (max-width:760px){
+  .hd-row{grid-template-columns:1fr}
+  .sites{grid-template-columns:1fr}
+  .row{grid-template-columns:1fr;padding:16px}
+  .row-act{justify-content:flex-start}
+  .row h3 small{display:block;margin:2px 0 0}
+  .whobar{position:static}
+  .whobar-st{margin-left:0;width:100%}
+  .tri-client span{display:none}.tri-client .logo-svg{height:30px}.lk-sub{display:none}
+  .how{grid-template-columns:1fr}
+}
+@media (max-width:420px){.facts{gap:20px}.go,.rq-toggle{padding:0 11px}}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
+</head>
+<body>
+
+<div class="tri-band">
+{{TRI_TOP}}
+<header class="hd wrap">
+  <p class="label">Refonte planete-bordeaux.fr · sites complets DA 46 et DA 40 · novembre 2026</p>
+  <h1>Votre site, dans les DA <em>46</em> et <em>40</em>.</h1>
+  <div class="hd-row">
+    <div>
+      <p class="intro">Les deux pistes retenues sont maintenant deux sites complets, où l’on peut cliquer partout&nbsp;: toutes les pages de votre site grand public et de votre espace adhérent, avec vos textes actuels, chacune dans sa direction artistique.</p>
+      <p class="intro">Ci-dessous, les types de pages que nous avons dû dessiner parce que les maquettes ne les montraient pas. Chaque ligne s’ouvre dans les deux DA, pour comparer, et reçoit vos remarques.</p>
+    </div>
+    <ul class="facts" aria-label="En chiffres">
+      <li><b>{{NB}}</b><span>types de pages</span></li>
+      <li><b>1&nbsp;656</b><span>pages par DA</span></li>
+      <li><b id="f-rq">0</b><span>remarques</span></li>
+    </ul>
+  </div>
+</header>
+</div>
+<div class="band" aria-hidden="true"></div>
+
+<div class="whobar">
+  <div class="wrap">
+    <span class="whobar-t" id="who-t">Qui êtes-vous&nbsp;?</span>
+    <div class="who-row" id="who-row" role="radiogroup" aria-labelledby="who-t"></div>
+    <p class="who-err" id="who-err" hidden>Choisissez votre prénom pour signer vos remarques.</p>
+    <a class="whobar-st" id="who-st" href="#remarques"></a>
+  </div>
+</div>
+
+<main class="wrap">
+  <div class="how">
+    <div class="how-ic" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg></div>
+    <div>
+      <h2>Vos remarques, page par page</h2>
+      <p>Choisissez votre prénom en haut, puis cliquez <b>«&nbsp;Remarque&nbsp;»</b> sur la ligne d’un type de page. Vous pouvez aussi écrire directement depuis n’importe quelle page des deux sites&nbsp;: le bouton <b>«&nbsp;Remarque&nbsp;»</b> est en bas à gauche de l’écran. Toutes vos remarques arrivent chez Triaina, qui les passe «&nbsp;en cours&nbsp;» puis «&nbsp;faite&nbsp;», avec une réponse. Tout le monde voit les mêmes remarques.</p>
+    </div>
+  </div>
+
+  <div class="sites">
+    <div class="site site-46">
+      <span class="site-k">DA 46</span>
+      <h2>Le Journal, en plus léger</h2>
+      <p>Blanc, filets et bandeaux légers, photos en quinconce.</p>
+      <div class="site-go"><a class="btn" href="../da46/" target="_blank" rel="noopener">Ouvrir le site</a><a class="btn-2" href="../da46/pro" target="_blank" rel="noopener">Espace adhérent</a></div>
+    </div>
+    <div class="site site-40">
+      <span class="site-k">DA 40</span>
+      <h2>Ensemble, tous singuliers</h2>
+      <p>Les visages, les collages, le tampon et la bande quatre couleurs.</p>
+      <div class="site-go"><a class="btn" href="../da40/" target="_blank" rel="noopener">Ouvrir le site</a><a class="btn-2" href="../da40/pro" target="_blank" rel="noopener">Espace adhérent</a></div>
+    </div>
+  </div>
+
+{{SECTIONS}}
+
+  <section class="all" id="remarques" aria-labelledby="t-all">
+    <div class="all-head">
+      <div>
+        <h2 id="t-all">Toutes les remarques</h2>
+        <p>Les remarques faites sur cette page et depuis les pages des deux sites, les plus récentes d’abord.</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="Filtrer les remarques"></div>
+    </div>
+    <ol class="all-list" id="all-list" aria-live="polite"></ol>
+    <p class="rq-empty" id="all-empty">Pas encore de remarque. La première sera la bienvenue&nbsp;!</p>
+    <p class="save-warn" id="save-warn" hidden></p>
+  </section>
+
+  <div class="note">
+    <h2>Bon à savoir</h2>
+    <ul>
+      <li>Les textes sont ceux de vos sites actuels, sans modification. On les réécrira ensemble plus tard&nbsp;: ici, seul le design compte.</li>
+      <li>Les formulaires des sites (contact, devis, newsletter, vote) n’envoient rien&nbsp;: un message «&nbsp;maquette&nbsp;» s’affiche.</li>
+      <li>Les photos de vos pages actuelles viennent de votre site actuel&nbsp;: elles peuvent mettre une seconde à apparaître.</li>
+      <li>À la première visite, la page sur l’âge légal s’affiche, comme sur le futur site.</li>
+    </ul>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap">
+    <p>Sites de travail, non référencés par les moteurs de recherche. Textes et photos&nbsp;: Planète Bordeaux.</p>
+    <p>Vos remarques sont enregistrées sur le serveur des maquettes et visibles par Planète Bordeaux et Triaina.</p>
+    {{FT_SIGN}}
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  const $ = (s, r) => (r || document).querySelector(s);
+  const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
+  const el = (tag, cls, txt) => { const n = document.createElement(tag); if (cls) n.className = cls; if (txt != null) n.textContent = txt; return n; };
+
+  /* ---- Personnes : mêmes couleurs et même prénom mémorisé que le hub ---- */
+  const PEOPLE = { "Cécile": { org: "Planète Bordeaux", c: "#C2382B" }, "Annabelle": { org: "Planète Bordeaux", c: "#9A5B12" }, "Lucas": { org: "Triaina", c: "#10263F" }, "Swann": { org: "Triaina", c: "#3F6B2A" } };
+  const INVITE_C = ["#6D4C9F", "#2F6F73", "#8C5A2B", "#4F5D95", "#A33B5A", "#3C7A3C", "#7A5C1E", "#5B6B7A"];
+  const WHO_LS = "pb-auteur", NOMS_LS = "pb-noms", MINE_LS = "pb-remarques-v1";
+  const STATUTS = { "a-traiter": "À traiter", "en-cours": "En cours", "faite": "Faite", "ecartee": "Écartée" };
+  const ls = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* sans effet */ } } };
+  function personOf(n) {
+    if (PEOPLE[n]) return PEOPLE[n];
+    let h = 0; for (let i = 0; i < String(n).length; i++) h = (h * 31 + String(n).charCodeAt(i)) >>> 0;
+    return { org: "Invité", c: INVITE_C[h % INVITE_C.length] };
+  }
+  let state = { remarques: [], people: [], team: ["Lucas", "Swann"], supprimes: [] };
+  let auteur = ls.get(WHO_LS) || ""; if (!/^\p{L}[\p{L}\p{M} '’.-]{1,29}$/u.test(auteur)) auteur = "";
+  let noms = []; try { noms = JSON.parse(ls.get(NOMS_LS) || "[]").filter((x) => typeof x === "string"); } catch (e) { noms = []; }
+  let mine = []; try { mine = JSON.parse(ls.get(MINE_LS) || "[]"); if (!Array.isArray(mine)) mine = []; } catch (e) { mine = []; }
+  const saveMine = () => ls.set(MINE_LS, JSON.stringify(mine.slice(-500)));
+  const equipe = () => (state.team || []).includes(auteur);
+
+  function peopleList() {
+    const set = new Set(state.people || []);
+    (state.remarques || []).forEach((r) => r.by && set.add(r.by));
+    noms.forEach((n) => set.add(n)); if (auteur) set.add(auteur);
+    Object.keys(PEOPLE).forEach((n) => set.delete(n));
+    return Object.keys(PEOPLE).concat(Array.from(set).sort((a, b) => a.localeCompare(b, "fr")));
+  }
+  function nomValide(v) {
+    const n = String(v || "").normalize("NFC").replace(/\s+/g, " ").trim();
+    if (n.length < 2 || n.length > 30 || !/^\p{L}[\p{L}\p{M} '’.-]*$/u.test(n)) return "";
+    const deja = peopleList().find((x) => x.toLocaleLowerCase("fr") === n.toLocaleLowerCase("fr"));
+    return deja || n.charAt(0).toLocaleUpperCase("fr") + n.slice(1);
+  }
+  function setAuteur(v) {
+    const n = nomValide(v); if (!n) return false;
+    auteur = n; ls.set(WHO_LS, n);
+    if (!PEOPLE[n] && !noms.includes(n)) { noms.push(n); ls.set(NOMS_LS, JSON.stringify(noms.slice(-30))); }
+    $("#who-err").hidden = true; renderAll(); return true;
+  }
+  function renderWho() {
+    const box = $("#who-row");
+    if (box.contains(document.activeElement) && document.activeElement.type === "text") return;
+    box.innerHTML = "";
+    peopleList().forEach((n) => {
+      const lab = el("label"); const inp = el("input"); inp.type = "radio"; inp.name = "who"; inp.value = n; inp.checked = n === auteur;
+      inp.addEventListener("change", () => setAuteur(n));
+      const sp = el("span"); const dot = el("i"); dot.style.background = personOf(n).c; sp.append(dot, document.createTextNode(n));
+      lab.append(inp, sp); box.appendChild(lab);
+    });
+    const add = el("button", "who-add", "+ Autre prénom"); add.type = "button";
+    add.addEventListener("click", () => {
+      const f = el("span", "who-other"); const inp = el("input"); inp.type = "text"; inp.placeholder = "Votre prénom"; inp.maxLength = 30; inp.setAttribute("aria-label", "Votre prénom");
+      const ok = el("button", "who-add", "OK"); ok.type = "button";
+      const go = () => { if (!setAuteur(inp.value)) { inp.focus(); inp.style.borderColor = "#B91C1C"; } };
+      ok.addEventListener("click", go); inp.addEventListener("keydown", (ev) => { if (ev.key === "Enter") { ev.preventDefault(); go(); } });
+      f.append(inp, ok); add.replaceWith(f); inp.focus();
+    });
+    box.appendChild(add);
+  }
+
+  /* ---- Lignes et adresses ---- */
+  const rows = $$(".row[data-cle]");
+  const urlToRow = {};
+  rows.forEach((r) => (r.dataset.urls || "").split(" ").filter(Boolean).forEach((u) => { if (!urlToRow[u]) urlToRow[u] = r.dataset.cle; }));
+  const rowOf = (rq) => (rq.cle.charAt(0) === "/" ? urlToRow[rq.cle] : rq.cle) || "";
+  const titreOf = (cle) => { const r = document.getElementById(cle); return r ? r.dataset.titre : ""; };
+  const fmt = new Intl.DateTimeFormat("fr-FR", { timeZone: "Europe/Paris", day: "numeric", month: "short", hour: "numeric", minute: "2-digit" });
+  const date = (s) => { try { return fmt.format(new Date(s)).replace(":", " h "); } catch (e) { return ""; } };
+
+  /* ---- API ---- */
+  async function api(method, url, body) {
+    const r = await fetch(url, { method, headers: body ? { "Content-Type": "application/json" } : {}, body: body ? JSON.stringify(body) : undefined, cache: "no-store" });
+    const j = await r.json().catch(() => ({}));
+    if (!r.ok) throw Object.assign(new Error(j.error || "erreur"), { status: r.status });
+    return j;
+  }
+  let pending = false;
+  async function load() {
+    try {
+      const st = await api("GET", "/api/state");
+      state = { remarques: st.remarques || [], people: st.people || [], team: st.team || [], supprimes: st.supprimes || [] };
+      // Remarques gardées sur cet appareil que le serveur n'a pas (coupure réseau, données perdues) : renvoyées
+      const ids = new Set(state.remarques.map((r) => r.id)), sup = new Set(state.supprimes);
+      const manque = mine.filter((r) => r && r.id && !ids.has(r.id) && !sup.has(r.id));
+      if (manque.length && !pending) {
+        pending = true;
+        try { const st2 = await api("POST", "/api/sync", { remarques: manque }); state.remarques = st2.remarques || state.remarques; state.supprimes = st2.supprimes || state.supprimes; } catch (e) { /* on réessaiera */ }
+        pending = false;
+      }
+      mine = mine.filter((r) => !new Set(state.supprimes).has(r.id));
+      saveMine();
+      $("#save-warn").hidden = true;
+    } catch (e) {
+      const w = $("#save-warn"); w.hidden = false;
+      w.textContent = "Le serveur ne répond pas pour l’instant. Vos nouvelles remarques restent sur cet appareil et partiront dès que la connexion revient.";
+      const ids = new Set(state.remarques.map((r) => r.id));
+      mine.forEach((r) => { if (!ids.has(r.id)) state.remarques.push(r); });
+    }
+    renderAll();
+  }
+
+  /* ---- Affichage d'une remarque ---- */
+  function item(rq, withPage) {
+    const li = el("li", "it"); li.dataset.id = rq.id;
+    const h = el("div", "it-h");
+    const who = el("span", "who"); const dot = el("i"); dot.style.background = personOf(rq.by).c; who.append(dot, document.createTextNode(rq.by)); h.appendChild(who);
+    h.appendChild(el("span", null, date(rq.at)));
+    h.appendChild(el("span", "tg " + (rq.da ? "tg-" + rq.da : "tg-2"), rq.da ? "DA " + rq.da : "Les deux DA"));
+    h.appendChild(el("span", "tg st st-" + rq.statut, STATUTS[rq.statut] || "À traiter"));
+    li.appendChild(h);
+    if (withPage) {
+      const cle = rowOf(rq);
+      const a = el("a", "it-page", cle ? titreOf(cle) : "Page du site");
+      a.href = cle ? "#" + cle : "../da" + (rq.da || "46") + rq.cle;
+      if (!cle) { a.target = "_blank"; a.rel = "noopener"; }
+      li.appendChild(a);
+    }
+    li.appendChild(el("p", "it-t", rq.t));
+    if (rq.cle.charAt(0) === "/") {
+      const a = el("a", "it-src", "Écrite sur la page " + (rq.titre ? "« " + rq.titre + " »" : rq.cle) + " ↗");
+      a.href = "../da" + (rq.da || "46") + rq.cle; a.target = "_blank"; a.rel = "noopener"; li.appendChild(a);
+    }
+    if (rq.reponse) { const p = el("p", "it-rep"); p.appendChild(el("b", null, "Réponse de Triaina")); p.appendChild(document.createTextNode(rq.reponse)); li.appendChild(p); }
+    const act = el("div", "it-act");
+    if (equipe()) {
+      const sel = el("select"); sel.setAttribute("aria-label", "Statut de la remarque");
+      Object.keys(STATUTS).forEach((k) => { const o = el("option", null, STATUTS[k]); o.value = k; o.selected = k === rq.statut; sel.appendChild(o); });
+      sel.addEventListener("change", () => patch(rq, { statut: sel.value }));
+      act.appendChild(sel);
+      const rep = el("button", "lnk", rq.reponse ? "Modifier la réponse" : "Répondre"); rep.type = "button";
+      rep.addEventListener("click", () => {
+        const ta = el("textarea"); ta.value = rq.reponse || ""; ta.setAttribute("aria-label", "Réponse de Triaina");
+        const ok = el("button", "btn", "Enregistrer la réponse"); ok.type = "button";
+        ok.addEventListener("click", () => patch(rq, { reponse: ta.value.trim() }));
+        act.innerHTML = ""; act.append(ta, ok); ta.focus();
+      });
+      act.appendChild(rep);
+    }
+    if ((rq.by === auteur && rq.statut === "a-traiter") || equipe()) {
+      const del = el("button", "lnk", "Retirer"); del.type = "button";
+      del.addEventListener("click", () => { if (confirm("Retirer cette remarque ?")) patch(rq, { supprimer: true }); });
+      act.appendChild(del);
+    }
+    if (act.childNodes.length) li.appendChild(act);
+    return li;
+  }
+  async function patch(rq, body) {
+    try {
+      const j = await api("PATCH", "/api/remarques/" + encodeURIComponent(rq.id), Object.assign({ by: auteur }, body));
+      if (body.supprimer) { state.remarques = state.remarques.filter((x) => x.id !== rq.id); mine = mine.filter((x) => x.id !== rq.id); saveMine(); }
+      else { const i = state.remarques.findIndex((x) => x.id === rq.id); if (i > -1) state.remarques[i] = j.remarque; const k = mine.findIndex((x) => x.id === rq.id); if (k > -1) { mine[k] = j.remarque; saveMine(); } }
+      renderAll();
+    } catch (e) { alert("Impossible pour l’instant : " + e.message); }
+  }
+
+  /* ---- Fil sous une ligne ---- */
+  const forRow = (cle) => state.remarques.filter((r) => rowOf(r) === cle).sort((a, b) => (a.at < b.at ? -1 : 1));
+  function buildPanel(row) {
+    const box = $(".rq", row); const cle = row.dataset.cle;
+    const wrap = el("div", "rq-wrap");
+    const list = el("ol", "rq-list"); list.setAttribute("aria-label", "Remarques sur " + row.dataset.titre);
+    const f = el("form", "form"); f.noValidate = true;
+    f.appendChild(el("p", "form-t", "Nouvelle remarque"));
+    const ta = el("textarea"); ta.placeholder = "Ce qui vous plaît, ce qui ne va pas, ce que vous voulez changer…"; ta.setAttribute("aria-label", "Votre remarque sur " + row.dataset.titre); ta.maxLength = 4000;
+    const seg = el("fieldset", "seg"); seg.appendChild(el("legend", null, "Sur"));
+    [["", "Les deux DA"], ["46", "DA 46"], ["40", "DA 40"]].forEach(([v, t], i) => {
+      const lab = el("label"); const inp = el("input"); inp.type = "radio"; inp.name = "da-" + cle; inp.value = v; inp.checked = i === 0;
+      lab.append(inp, el("span", null, t)); seg.appendChild(lab);
+    });
+    const fr = el("div", "form-row"); const sign = el("span", "sign"); const btn = el("button", "btn", "Ajouter la remarque"); btn.type = "submit";
+    fr.append(sign, btn);
+    const msg = el("p", "msg"); msg.hidden = true; msg.setAttribute("aria-live", "polite");
+    f.append(ta, seg, fr, msg);
+    f.addEventListener("submit", async (ev) => {
+      ev.preventDefault(); msg.hidden = true;
+      if (!auteur) { $("#who-err").hidden = false; $("#who-row").scrollIntoView({ block: "center" }); msg.hidden = false; msg.className = "msg err"; msg.textContent = "Choisissez d’abord votre prénom, en haut de la page."; return; }
+      const t = ta.value.trim(); if (!t) { msg.hidden = false; msg.className = "msg err"; msg.textContent = "Écrivez quelques mots avant d’ajouter la remarque."; ta.focus(); return; }
+      const da = (f.querySelector("input[type=radio]:checked") || {}).value || "";
+      const now = new Date().toISOString();
+      const rq = { id: "r" + Date.now().toString(36) + Math.random().toString(36).slice(2, 6), at: now, maj: now, by: auteur, cle, da, titre: row.dataset.titre, t, statut: "a-traiter", reponse: "", log: [] };
+      mine.push(rq); saveMine(); btn.disabled = true;
+      try {
+        const j = await api("POST", "/api/remarques", rq);
+        const k = mine.findIndex((x) => x.id === rq.id); if (k > -1) mine[k] = j.remarque; saveMine();
+        if (!state.remarques.some((x) => x.id === rq.id)) state.remarques.push(j.remarque);
+        ta.value = ""; msg.hidden = false; msg.className = "msg ok"; msg.textContent = "Remarque enregistrée. Merci !";
+      } catch (e) {
+        if (e.status === 400) { mine = mine.filter((x) => x.id !== rq.id); saveMine(); msg.hidden = false; msg.className = "msg err"; msg.textContent = "Remarque refusée : " + e.message + "."; }
+        else { state.remarques.push(rq); ta.value = ""; msg.hidden = false; msg.className = "msg err"; msg.textContent = "Pas de connexion : la remarque est gardée sur cet appareil et partira dès que possible."; }
+      }
+      btn.disabled = false; renderAll();
+    });
+    wrap.append(list, f); box.appendChild(wrap);
+  }
+  function renderRow(row) {
+    const cle = row.dataset.cle, list = forRow(cle), n = list.length;
+    const tg = $(".rq-toggle", row), nb = $(".rq-n", row);
+    nb.hidden = !n; nb.textContent = n; tg.classList.toggle("has", n > 0);
+    $(".rq-lab", row).textContent = n ? (n > 1 ? "Remarques" : "Remarque") : "Remarque";
+    tg.setAttribute("aria-label", n ? n + (n > 1 ? " remarques" : " remarque") + " sur « " + row.dataset.titre + " »" : "Faire une remarque sur « " + row.dataset.titre + " »");
+    const box = $(".rq", row); if (box.hidden) return;
+    const ol = $(".rq-list", row); ol.innerHTML = "";
+    if (!n) { const p = el("li", "rq-empty", "Pas encore de remarque sur ce type de page."); ol.appendChild(p); }
+    list.forEach((r) => ol.appendChild(item(r, false)));
+    const sign = $(".sign", row); sign.innerHTML = "";
+    if (auteur) { sign.append("Signée "); sign.appendChild(el("b", null, auteur)); } else sign.textContent = "Choisissez votre prénom en haut de la page.";
+  }
+  rows.forEach((row) => {
+    $(".rq-toggle", row).addEventListener("click", function () {
+      const box = $(".rq", row); const open = box.hidden;
+      if (open && !box.firstChild) buildPanel(row);
+      box.hidden = !open; this.setAttribute("aria-expanded", String(open)); renderRow(row);
+      if (open) { const ta = $("textarea", box); if (ta) ta.focus({ preventScroll: true }); }
+    });
+  });
+
+  /* ---- Toutes les remarques ---- */
+  let filtre = "tout";
+  function renderAllList() {
+    const all = state.remarques.slice().sort((a, b) => (a.at < b.at ? 1 : -1));
+    const count = (k) => all.filter((r) => r.statut === k).length;
+    const fl = $("#filters"); fl.innerHTML = "";
+    [["tout", "Toutes", all.length], ["a-traiter", "À traiter", count("a-traiter")], ["en-cours", "En cours", count("en-cours")], ["faite", "Faites", count("faite")]].concat(auteur ? [["moi", "Les miennes", all.filter((r) => r.by === auteur).length]] : []).forEach(([k, t, n]) => {
+      const b = el("button", "chip"); b.type = "button"; b.setAttribute("aria-pressed", String(filtre === k)); b.append(t + " "); b.appendChild(el("em", null, String(n)));
+      b.addEventListener("click", () => { filtre = k; renderAllList(); }); fl.appendChild(b);
+    });
+    const vis = all.filter((r) => filtre === "tout" || (filtre === "moi" ? r.by === auteur : r.statut === filtre));
+    const ol = $("#all-list"); ol.innerHTML = ""; vis.forEach((r) => ol.appendChild(item(r, true)));
+    $("#all-empty").hidden = vis.length > 0;
+    $("#all-empty").textContent = all.length ? "Aucune remarque dans ce filtre." : "Pas encore de remarque. La première sera la bienvenue !";
+    $("#f-rq").textContent = all.length;
+    const st = $("#who-st"); const a = count("a-traiter");
+    st.textContent = ""; if (all.length) { st.append(all.length + (all.length > 1 ? " remarques" : " remarque") + " · "); st.appendChild(el("b", null, a + " à traiter")); }
+  }
+  function renderAll() { renderWho(); rows.forEach(renderRow); renderAllList(); }
+
+  // Arrivée depuis le bouton d'une page des sites (#cle) : la ligne s'ouvre
+  function openFromHash() { const r = location.hash && document.getElementById(location.hash.slice(1)); if (r && r.classList.contains("row")) { const b = $(".rq-toggle", r); if (b.getAttribute("aria-expanded") !== "true") b.click(); } }
+  renderAll(); openFromHash(); window.addEventListener("hashchange", openFromHash);
+  load();
+  setInterval(() => { if (document.visibilityState === "visible" && !document.querySelector(".it-act textarea")) load(); }, 30000);
+  document.addEventListener("visibilitychange", () => { if (document.visibilityState === "visible") load(); });
+})();
+</script>
+</body>
+</html>
