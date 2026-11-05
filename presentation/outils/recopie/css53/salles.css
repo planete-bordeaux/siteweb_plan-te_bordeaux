@@ -1,0 +1,113 @@
+/* ===== DA 53 · location de salles et « Vous êtes… ? » (fusion53_salles.py) ===== */
+.tpl-salles,.tpl-vous{--g53:#F5F5F4;--tint:#F5F5F4}
+
+/* --- hero : chiffres clés sur fond gris clair, au-dessus des boutons --- */
+.s53-key{background:var(--g53);border-radius:var(--r);padding:clamp(18px,2.4vw,28px);display:grid;gap:20px}
+.s53-key .chips4{border-top:0}
+.s53-key .chips4 div{border-bottom:0;padding-top:4px;padding-bottom:4px}
+.s53-key .chips4 b{font-size:clamp(1.35rem,2vw,1.6rem)}
+.s53-key .chips4 span{color:var(--ink2)}
+.s53-key .btns .btn{flex:1 1 auto}
+@media (min-width:700px) and (max-width:1023px){.s53-key{grid-template-columns:minmax(0,1fr) auto;align-items:center}.s53-key .btns{flex-direction:column}}
+@media (min-width:1024px){.s53-key .chips4 div:nth-child(n+3){border-top:1px solid rgba(2,2,3,.1);padding-top:14px}.s53-key .chips4 div:nth-child(-n+2){padding-bottom:14px}}
+
+/* --- les espaces : grille compacte (navigation DA 46, détail des configurations DA 40) --- */
+.esp53{padding:clamp(48px,7vw,96px) 0}
+.esp53 .sh{margin-bottom:clamp(20px,3vw,32px)}
+.r53-nav{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin:0 calc(-1*var(--gut)) 20px;padding:0 var(--gut) 2px}
+.r53-nav::-webkit-scrollbar{display:none}
+.r53-nav a{flex:none;display:inline-flex;align-items:center;min-height:40px;padding:0 13px;border:1.5px solid var(--line2);border-radius:var(--rb);font-weight:600;font-size:.9rem;text-decoration:none;background:#fff;white-space:nowrap}
+.r53-nav a:hover{border-color:var(--noir)}
+@media (min-width:1024px){.r53-nav{display:none}}
+.r53-g{display:grid;gap:clamp(28px,3vw,40px) clamp(16px,2vw,28px)}
+.r53{display:flex;flex-direction:column;gap:16px;min-width:0;scroll-margin-top:calc(var(--hd) + 20px)}
+.r53 .ph{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:3/2;background:var(--g53)}
+.r53 .ph img{width:100%;height:100%;object-fit:cover}
+.r53 .ph .soon{position:absolute;left:10px;top:10px;background:#fff;font:700 .74rem/1 var(--sy);padding:6px 8px 5px;border-radius:2px}
+.r53 .tx{display:flex;flex-direction:column;flex:1}
+.r53 h3{font-size:clamp(1.45rem,2vw,1.75rem);line-height:1.05;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.r53 h3 small{font:600 .9rem/1 var(--tx);letter-spacing:0;color:var(--ink2)}
+.r53 .desc{color:var(--ink2);font-size:.94rem;line-height:1.5;margin-top:8px}
+.r53 .cfg{margin-top:14px;font-size:.9rem}
+.r53 .cfg caption{font-size:.8rem;padding-bottom:6px;color:var(--ink2);font-family:var(--tx);font-weight:600}
+.r53 .cfg tbody tr:first-child th,.r53 .cfg tbody tr:first-child td{border-top:1.5px solid var(--noir)}
+.r53 .cfg th,.r53 .cfg td{padding:7px 0;font-weight:600}
+.r53 .cfg td b{font-size:1rem}
+.r53 .cfg .lay svg{width:22px;height:22px}
+.r53 .mat{margin-top:14px;gap:5px}
+.r53 .mat span{padding:6px 8px;font-size:.8rem}
+.r53 .mat .ico{width:15px;height:15px}
+.r53 .btns{margin-top:auto;padding-top:18px}
+.r53 .btns .btn{min-height:46px;padding:0 16px;font-size:.92rem}
+.r53.help{border-top:3px solid var(--rouge);padding-top:20px}
+.r53.help .desc{font-size:1rem;max-width:56ch}
+.r53.help .btns{margin-top:4px}
+@media (min-width:700px){
+ .r53-g{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .r53.r53-xl{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,2.4vw,32px);align-items:start}
+ .r53.r53-xl .ph{aspect-ratio:auto;height:100%;min-height:340px}
+ .r53.help{grid-column:1/-1}
+}
+@media (min-width:1024px){
+ .r53-g{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .r53.r53-xl{grid-column:span 2}
+ .r53.help{grid-column:span 2;align-self:start}
+}
+
+/* --- « Vous êtes… ? » : trois profils, leurs liens directs (logique DA 46) --- */
+.tpl-vous .vous-h{padding-bottom:0}
+.v53-q{padding-top:clamp(24px,3vw,36px)}
+.v53-qg{display:grid;gap:8px}
+.v53-qg>a{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;min-height:64px;padding:12px 16px;border:1.5px solid var(--line2);border-left:4px solid var(--c);border-radius:var(--rb);background:#fff;text-decoration:none}
+.v53-qg>a:hover{border-color:var(--noir);border-left-color:var(--c)}
+.v53-qg .rd{color:var(--c);width:14px;height:14px}
+.v53-qg b{display:block;font:700 1.12rem/1.1 var(--sy)}
+.v53-qg span span{font-size:.86rem;color:var(--ink2)}
+.v53-qg .ico{color:var(--ink3)}
+@media (min-width:700px){.v53-qg{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (min-width:1024px){.v53-q{display:none}}
+.v53{padding:clamp(28px,4vw,48px) 0 clamp(64px,8vw,112px)}
+.v53-g{display:grid;gap:clamp(20px,2vw,28px)}
+.v53-p{display:flex;flex-direction:column;border:1px solid var(--line);border-top:4px solid var(--c);border-radius:var(--r);overflow:hidden;background:#fff;scroll-margin-top:calc(var(--hd) + 16px)}
+.v53-p .ph{aspect-ratio:2/1;overflow:hidden;background:var(--g53)}
+.v53-p .ph img{width:100%;height:100%;object-fit:cover}
+.v53-p .tx{padding:clamp(18px,2vw,26px);display:flex;flex-direction:column;gap:10px}
+.v53-p h2{font-size:clamp(1.6rem,2.4vw,2rem);line-height:1.05;display:flex;align-items:baseline;gap:10px}
+.v53-p h2 .rd{color:var(--c);width:14px;height:14px}
+.v53-p .tx>p{color:var(--ink2);font-size:.96rem;line-height:1.5}
+.v53-p ul{list-style:none;margin:4px 0 0;padding:0;border-top:1.5px solid var(--noir)}
+.v53-p li a{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;padding:10px 0;border-bottom:1px solid var(--line);text-decoration:none;font-weight:600;font-size:.96rem;line-height:1.3}
+.v53-p li a small{display:block;font-weight:400;font-size:.82rem;color:var(--ink2);margin-top:3px}
+.v53-p li a .ico{width:18px;height:18px;color:var(--ink3);transition:transform .2s var(--ease)}
+@media (hover:hover) and (pointer:fine){.v53-p li a:hover .ico{transform:translateX(4px);color:var(--c)}.v53-p li a:hover{color:var(--ink)}}
+@media (min-width:1024px){.v53-g{grid-template-columns:repeat(3,minmax(0,1fr));align-items:start}}
+.v53-help{display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;margin-top:clamp(28px,3vw,40px);padding-top:22px;border-top:1px solid var(--line)}
+.v53-help b{font:700 1.1rem/1.2 var(--sy)}
+.v53-help span{color:var(--ink2)}
+.v53-help .btn{min-height:44px;padding:0 16px}
+.tpl-salles .t2{font-size:clamp(1.9rem,4vw,2.8rem)}
+/* l'Espace Bordeaux, en large : configurations sur deux colonnes, photo à la hauteur du texte */
+@media (min-width:700px){
+ .r53.r53-xl{align-items:stretch}
+ .r53.r53-xl .ph{min-height:300px}
+ .r53.r53-xl .tx{padding:4px 0}
+ .r53.r53-xl h3{font-size:clamp(1.7rem,2.6vw,2.2rem)}
+ .r53.r53-xl .cfg tbody{display:grid;grid-template-columns:1fr 1fr;column-gap:24px;border-top:1.5px solid var(--noir)}
+ .r53.r53-xl .cfg tr{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}
+ .r53.r53-xl .cfg th,.r53.r53-xl .cfg td{border:0!important}
+ .r53.r53-xl .btns{margin-top:0}
+}
+@media (min-width:700px){.r53.r53-xl{align-self:start;align-items:start}.r53.r53-xl .ph{height:auto;min-height:0;aspect-ratio:4/3}}
+/* mobile : configurations sur deux colonnes (moins de défilement), matériel en liste */
+@media (max-width:699px){
+ .r53 .cfg tbody{display:grid;grid-template-columns:1fr 1fr;column-gap:18px;border-top:1.5px solid var(--noir)}
+ .r53 .cfg tr{display:flex;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px solid var(--line)}
+ .r53 .cfg th,.r53 .cfg td{border:0!important}
+ .r53 .cfg .lay{gap:7px;font-size:.86rem}
+ .tpl-salles .eq-g{grid-template-columns:1fr;gap:8px}
+ .tpl-salles .eq{display:grid;grid-template-columns:28px 1fr;column-gap:14px;row-gap:2px;min-height:0;padding:16px}
+ .tpl-salles .eq .ico{grid-row:1/3}
+}
+.v53{padding-bottom:clamp(56px,6vw,80px)}
+@media (max-width:699px){.v53-p .ph{aspect-ratio:5/2}}
+.v53-help p{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 24px;margin:0}

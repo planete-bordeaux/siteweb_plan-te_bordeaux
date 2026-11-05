@@ -1,0 +1,98 @@
+/* ===== DA 53 · listes, fiches cépages, millésimes (fusion53_listes.py) ===== */
+
+/* ---------- listes (actualités, agenda, accords, cépages, vignerons, news pro) : les filtres dans une colonne verticale à gauche ---------- */
+.l53{padding:clamp(24px,3.5vw,44px) 0 0}
+.l53-g{display:grid;gap:22px}
+.l53-m,.l53-f{min-width:0}
+.l53-fi{display:none;margin-top:10px}
+.l53-f.open .l53-fi{display:block}
+.l53-f .l53-t{border-color:var(--line2)}
+.l53-f.open .l53-t{border-color:var(--noir)}
+.l53-f .flt-in form{display:grid;gap:16px;align-items:stretch;border:0;padding:0}
+.l53-f .flt-in form>div{display:grid;gap:16px;align-items:stretch;flex:none;min-width:0}
+.l53-f .flt-in form>div:first-of-type:has(.filter-search){flex:none}
+.l53-f .filter-search{min-width:0;width:100%;height:46px;font-size:1.02rem}
+.l53-f .fgrp{gap:8px}
+.l53-f .fgrp+.fgrp{padding-top:14px;border-top:1px solid var(--line)}
+.l53-f .fk{font-size:.74rem;color:var(--ink2)}
+.l53-f input.fk{height:44px;width:100%;padding:0 12px;border:1.5px solid var(--line2);border-radius:var(--rb);background:#fff;font:600 .9rem/1 var(--tx);letter-spacing:.04em;color:var(--ink)}
+.l53-f input.fk:focus{outline:none;border-color:var(--noir)}
+.l53-f .chips a{min-height:38px;font-size:.88rem}
+.l53-f .fbtn{width:100%;justify-content:center}
+.l53 .flt-note{margin-top:20px}
+.l53 .arch-in .more-w{margin-top:8px}
+
+@media (min-width:1024px){
+ .l53{padding-top:clamp(36px,4vw,56px)}
+ .l53-g{grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(40px,4.2vw,64px);align-items:start}
+ .l53-fi{display:block;margin-top:0}
+ /* colonne collante au défilement (règle .lnav de la DA 40 : sticky + défilement interne si plus haute que l'écran) */
+ .l53-f{padding-right:4px;overscroll-behavior:contain}
+ .l53-f .flt-in form{padding-top:16px;border-top:1.5px solid var(--noir)}
+ /* une liste verticale, l'actif marqué d'un filet rouge (accent, pas d'aplat) */
+ .l53-f .chips{display:grid;gap:1px}
+ .l53-f .chips a{width:100%;min-height:36px;padding:0 12px;border:0;border-radius:0 6px 6px 0;background:transparent;font-weight:500;font-size:.93rem;color:var(--ink)}
+ .l53-f .chips a:hover{background:var(--tint)}
+ .l53-f .chips a.active,.l53-f .chips a[aria-pressed=true]{background:color-mix(in srgb,var(--rouge) 8%,#fff);color:var(--rouge);font-weight:700;box-shadow:inset 3px 0 0 var(--rouge)}
+ /* accords : trois familles de filtres, sur deux colonnes pour tenir dans la hauteur de l'écran */
+ .l53-f.multi .chips{grid-template-columns:repeat(2,minmax(0,1fr));gap:1px 4px}
+ .l53-f.multi .chips a{padding:0 8px;font-size:.88rem;line-height:1.15}
+ .l53 .arch-g{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 24px}
+ .l53 .arch-in .highlight{grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:18px 32px}
+}
+@media (min-width:1280px){.l53 .arch-g{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* ---------- fiche cépage : lecture directe, photo en appui, fiches côte à côte, autres cépages en accès rapide ---------- */
+.cp53{padding-top:clamp(24px,4vw,56px)}
+.cp53 .cp-g{grid-template-areas:"i" "p" "d";gap:24px}
+.cp53 .cp-ph{aspect-ratio:6/5;border-radius:12px;max-height:none}
+.cp53 .cp-intro{gap:12px}
+.cp53 .cp-intro h1{font-size:clamp(2.2rem,5vw,3.8rem);line-height:1.02;letter-spacing:-.03em}
+.cp53 .cp-intro h1 .cp53-at{display:block;margin-top:.22em;font:700 .5em/1.1 var(--sy);letter-spacing:-.015em;color:var(--rouge)}
+.cp53 .cp-intro>h3{font-size:clamp(1.12rem,1.6vw,1.32rem);max-width:52ch;margin-top:10px}
+.cp53 .cp-intro>p{max-width:64ch}
+.cp53-facts{display:grid;gap:18px;margin-top:14px}
+.cp53-fact{display:grid;gap:8px;align-content:start;padding-top:14px;border-top:1.5px solid var(--noir)}
+.cp53-fact h4{font:700 .78rem/1 var(--sy);text-transform:uppercase;letter-spacing:.06em;color:var(--ink2)}
+.cp53-fact p{color:var(--ink2);line-height:1.6}
+.cp53 .cp-dyk{padding:20px 22px;gap:8px;max-width:72ch}
+.cp53 .cp-dyk h3{font-size:1.12rem}
+.cp53 .cp-dyk h3::before{width:9px;height:9px;border-radius:2px}
+.cp53 .cp-dyk p{font-size:.95rem}
+@media (min-width:700px){.cp53-facts{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px}}
+@media (min-width:1024px){
+ .cp53 .cp-g{grid-template-columns:minmax(0,1fr) minmax(0,340px);grid-template-areas:"i p" "d p";column-gap:clamp(48px,6vw,96px);row-gap:32px;align-items:start}
+ .cp53 .cp-ph{aspect-ratio:1;position:sticky;top:calc(var(--hd) + 24px)}
+}
+/* autres cépages : petites vignettes en liste, toute la vignette est cliquable */
+.cp53-x{padding-top:clamp(48px,6vw,88px)}
+.cp53-x .sh{margin-bottom:16px}
+.cp53-x .sh h2,.cp53-x .sh h3{font-size:clamp(1.3rem,2.2vw,1.75rem);line-height:1.1}
+.cp53-xl{display:grid;gap:10px;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr))}
+.cp53-xl .face{position:relative;display:grid;grid-template-columns:64px minmax(0,1fr);gap:14px;align-items:center;padding:10px;border:1px solid var(--line);border-radius:10px;background:#fff;transition:border-color .2s ease,background-color .2s ease}
+.cp53-xl .face .ph{aspect-ratio:1;border-radius:6px}
+.cp53-xl .face .content{gap:4px}
+.cp53-xl .face .title{font-size:1rem;line-height:1.2}
+.cp53-xl .face .title strong{display:block}
+.cp53-xl .face .title::after{content:"";position:absolute;inset:0;border-radius:10px}
+.cp53-xl .face .more{display:none}
+@media (hover:hover) and (pointer:fine){.cp53-xl .face:hover{border-color:var(--noir);background:var(--tint)}.cp53-xl .face:hover .ph img{transform:none}}
+.cp53-xl .face:focus-within{border-color:var(--noir)}
+
+/* ---------- millésimes : mise en page de la DA 46 ---------- */
+.ml53-page .yrs{padding:0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:rgba(255,255,255,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);margin-top:clamp(28px,4vw,48px)}
+.ml53-page .yrs-in .carousel-inner,.ml53-page .yrs-in .item{border-top:0;padding:12px 0}
+.ml53-page .yrs-in .carousel-inner .item{padding:0}
+.ml53-page .yrs-in a{min-width:62px;min-height:40px;border:0;box-shadow:inset 0 0 0 1.5px var(--line2);font-variant-numeric:tabular-nums;transition:background-color .2s ease,color .2s ease,box-shadow .2s ease}
+.ml53-page .yrs-in a.active{background:var(--noir);color:#fff;box-shadow:none}
+@media (hover:hover) and (pointer:fine){.ml53-page .yrs-in a:not(.active):hover{box-shadow:inset 0 0 0 1.5px var(--rouge);color:var(--rouge)}}
+.ml53-page .vts{padding-top:clamp(30px,4vw,56px)}
+.ml53-page .vts-in .vt{background:transparent;border-radius:0;padding:0;margin:0}
+.ml53-page .vts-in .vt>div:first-child{gap:14px}
+.ml53-page .vts-in .vt h2{font:700 clamp(2.4rem,4.2vw,3.6rem)/.9 var(--sy);letter-spacing:-.05em;color:var(--rouge);margin:0 0 10px}
+.ml53-page .vts-in .information{display:grid;align-content:start;min-height:150px;padding:84px 18px 18px;border:0;border-radius:var(--r);background:var(--tint) var(--bg) 18px 18px/auto 52px no-repeat;text-align:left;font-weight:600;line-height:1.45}
+.ml53-page .vts-in .vintage-content{margin-top:26px}
+.ml53-page .vts-in blockquote{margin:0;padding:0;border:0;font:700 clamp(1.15rem,1.8vw,1.5rem)/1.32 var(--sy);letter-spacing:-.016em;max-width:62ch}
+.ml53-page .vts-in blockquote::before{content:"";display:block;width:48px;height:5px;border-radius:1px;background:var(--jaune);margin-bottom:16px}
+.ml53-page .vts-in blockquote::after,.ml53-page .vts-in .pq p::before,.ml53-page .vts-in .pq p::after{content:none}
+@media (min-width:800px){.ml53-page .vts-in .vt>div:first-child{grid-template-columns:repeat(3,minmax(0,1fr))}}

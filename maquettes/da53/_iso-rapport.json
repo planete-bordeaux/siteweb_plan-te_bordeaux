@@ -1,0 +1,75 @@
+{
+ "site": "da53",
+ "pages": {},
+ "par_gabarit": {
+  "accueil": {
+   "pages": 4,
+   "ok": 4
+  },
+  "email": {
+   "pages": 1742,
+   "ok": 1742
+  },
+  "liste": {
+   "pages": 35,
+   "ok": 35
+  },
+  "recette": {
+   "pages": 292,
+   "ok": 292
+  },
+  "page": {
+   "pages": 207,
+   "ok": 207
+  },
+  "actualite": {
+   "pages": 494,
+   "ok": 494
+  },
+  "auteur": {
+   "pages": 1,
+   "ok": 1
+  },
+  "cepage": {
+   "pages": 24,
+   "ok": 24
+  },
+  "concours": {
+   "pages": 16,
+   "ok": 16
+  },
+  "contact": {
+   "pages": 4,
+   "ok": 4
+  },
+  "page-titre": {
+   "pages": 98,
+   "ok": 98
+  },
+  "evenement": {
+   "pages": 1,
+   "ok": 1
+  },
+  "millesimes": {
+   "pages": 2,
+   "ok": 2
+  },
+  "vigneron": {
+   "pages": 60,
+   "ok": 60
+  },
+  "page-art": {
+   "pages": 2,
+   "ok": 2
+  },
+  "lexique": {
+   "pages": 2,
+   "ok": 2
+  },
+  "vide": {
+   "pages": 8,
+   "ok": 8
+  }
+ },
+ "redirections_manquantes": []
+}

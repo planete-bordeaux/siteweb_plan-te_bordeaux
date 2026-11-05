@@ -10,7 +10,7 @@
 <meta property="og:site_name" content="Triaina × Planète Bordeaux">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:title" content="Votre site, dans les DA 46 et 40">
-<meta property="og:description" content="Les nouveaux types de pages, à comparer dans les deux DA. Faites vos remarques page par page.">
+<meta property="og:description" content="Les nouveaux types de pages, à comparer dans chaque DA. Faites vos remarques page par page.">
 <meta property="og:url" content="__ORIGIN__/nouvelles-pages/">
 <meta property="og:image" content="__ORIGIN__/og-image.jpg">
 <meta property="og:image:width" content="1200">
@@ -27,7 +27,7 @@
   --nuit:#0B1428;--bleu:#2563EB;--bleu-1:#1D4ED8;--bleu-3:#60A5FA;--bleu-4:#93C5FD;--bleu-5:#DBEAFE;--bleu-6:#EAF2FF;
   --ground:#F4F7FD;--surface:#FFFFFF;--text:#0F172A;--muted:#56607A;--rule:rgba(15,23,42,.12);--rule-2:rgba(15,23,42,.2);
   --label:#1D4ED8;--soft:#EEF3FC;
-  --d46:#BF1818;--d46-bg:#FBEDEE;--d40:#7A6200;--d40-bg:#FCF5D6;
+  --d46:#BF1818;--d46-bg:#FBEDEE;--d40:#7A6200;--d40-bg:#FCF5D6;--d53:#1D4ED8;--d53-bg:#DBEAFE;
   --st-a:#B45309;--st-a-bg:#FEF3C7;--st-c:#1D4ED8;--st-c-bg:#DBEAFE;--st-f:#15803D;--st-f-bg:#DCFCE7;--st-e:#56607A;--st-e-bg:#EEF1F6;
   --ft-bg:#0B1428;--ft-text:#F1F6FF;--ft-muted:rgba(234,242,255,.66);--ft-label:#93C5FD;--ft-rule:rgba(234,242,255,.12);
   --display:"Syne",system-ui,sans-serif;--body:"Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -38,7 +38,7 @@
     color-scheme:dark;
     --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);--rule-2:rgba(234,242,255,.22);
     --label:#93C5FD;--soft:#142142;
-    --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;
+    --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;--d53:#93C5FD;--d53-bg:#16295A;
     --st-a:#FCD34D;--st-a-bg:#3A2C0C;--st-c:#93C5FD;--st-c-bg:#16295A;--st-f:#86EFAC;--st-f-bg:#123322;--st-e:rgba(234,242,255,.66);--st-e-bg:#1A2440;
     --ft-bg:#0D1730;
   }
@@ -47,7 +47,7 @@
   color-scheme:dark;
   --ground:#0B1428;--surface:#101A33;--text:#F1F6FF;--muted:rgba(234,242,255,.66);--rule:rgba(234,242,255,.12);--rule-2:rgba(234,242,255,.22);
   --label:#93C5FD;--soft:#142142;
-  --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;
+  --d46:#F3A0A6;--d46-bg:#3A1C22;--d40:#F1D86A;--d40-bg:#332B10;--d53:#93C5FD;--d53-bg:#16295A;
   --st-a:#FCD34D;--st-a-bg:#3A2C0C;--st-c:#93C5FD;--st-c-bg:#16295A;--st-f:#86EFAC;--st-f-bg:#123322;--st-e:rgba(234,242,255,.66);--st-e-bg:#1A2440;
   --ft-bg:#0D1730;
 }
@@ -115,10 +115,11 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
 .how h2{margin:0 0 4px;font:650 1.15rem/1.25 var(--display);letter-spacing:-.01em}
 .how p{margin:0;color:var(--muted);max-width:78ch}
 .how p b{color:var(--text)}
-.sites{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:22px}
+.sites{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:22px}
 .site{display:flex;flex-direction:column;gap:6px;padding:22px;border-radius:18px;background:var(--surface);border:1px solid var(--rule);min-width:0}
 .site-k{display:inline-flex;align-self:flex-start;align-items:center;min-height:24px;padding:0 10px;border-radius:999px;font:700 .72rem/1 var(--body);letter-spacing:.08em}
-.site-46 .site-k{background:var(--d46-bg);color:var(--d46)} .site-40 .site-k{background:var(--d40-bg);color:var(--d40)}
+.site-46 .site-k{background:var(--d46-bg);color:var(--d46)} .site-40 .site-k{background:var(--d40-bg);color:var(--d40)} .site-53 .site-k{background:var(--d53-bg);color:var(--d53)}
+.site-53{border-color:color-mix(in srgb,var(--d53) 45%,transparent);box-shadow:0 0 0 3px color-mix(in srgb,var(--d53) 12%,transparent)}
 .site h2{margin:6px 0 0;font:650 1.35rem/1.2 var(--display);letter-spacing:-.02em}
 .site p{margin:0 0 10px;color:var(--muted);font-size:.95rem}
 .site-go{display:flex;flex-wrap:wrap;gap:8px;margin-top:auto}
@@ -143,7 +144,7 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
 .row-act{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .links{display:flex;gap:6px}
 .go{display:inline-flex;align-items:center;min-height:38px;padding:0 13px;border-radius:999px;text-decoration:none;font:700 .85rem/1 var(--body);white-space:nowrap;transition:filter .2s var(--ease)}
-.go-46{background:var(--d46-bg);color:var(--d46)} .go-40{background:var(--d40-bg);color:var(--d40)}
+.go-46{background:var(--d46-bg);color:var(--d46)} .go-40{background:var(--d40-bg);color:var(--d40)} .go-53{background:var(--d53-bg);color:var(--d53)}
 .go:hover{filter:brightness(.95) saturate(1.2)}
 .am{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
 .am-k{font:700 .72rem/1 var(--body);letter-spacing:.06em;text-transform:uppercase;color:var(--label);white-space:nowrap}
@@ -166,7 +167,7 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
 .it-h .who{display:inline-flex;align-items:center;gap:6px;font-weight:700;color:var(--text);font-size:.9rem}
 .it-h .who i{width:9px;height:9px;border-radius:50%}
 .tg{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:999px;font:700 .7rem/1 var(--body);letter-spacing:.04em;white-space:nowrap}
-.tg-46{background:var(--d46-bg);color:var(--d46)} .tg-40{background:var(--d40-bg);color:var(--d40)} .tg-2{background:var(--surface);color:var(--muted);border:1px solid var(--rule)}
+.tg-46{background:var(--d46-bg);color:var(--d46)} .tg-40{background:var(--d40-bg);color:var(--d40)} .tg-53{background:var(--d53-bg);color:var(--d53)} .tg-2{background:var(--surface);color:var(--muted);border:1px solid var(--rule)}
 .st{margin-left:auto}
 .st-a-traiter{background:var(--st-a-bg);color:var(--st-a)} .st-en-cours{background:var(--st-c-bg);color:var(--st-c)} .st-faite{background:var(--st-f-bg);color:var(--st-f)} .st-ecartee{background:var(--st-e-bg);color:var(--st-e)}
 .it-t{margin:8px 0 0;white-space:pre-wrap;overflow-wrap:anywhere}
@@ -226,6 +227,7 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
   .rq-wrap{grid-template-columns:1fr}
   .all-list{grid-template-columns:1fr}
 }
+@media (max-width:1000px){.sites{grid-template-columns:1fr 1fr}}
 @media (max-width:760px){
   .hd-row{grid-template-columns:1fr}
   .sites{grid-template-columns:1fr}
@@ -246,12 +248,12 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
 <div class="tri-band">
 {{TRI_TOP}}
 <header class="hd wrap">
-  <p class="label">Refonte planete-bordeaux.fr · sites complets DA 46 et DA 40 · novembre 2026</p>
+  <p class="label">Refonte planete-bordeaux.fr · sites complets DA 46, DA 40 et DA 53 · novembre 2026</p>
   <h1>Votre site, dans les DA <em>46</em> et <em>40</em>.</h1>
   <div class="hd-row">
     <div>
-      <p class="intro">Les deux pistes retenues sont maintenant deux sites complets, où l’on peut cliquer partout&nbsp;: toutes les pages de votre site grand public et de votre espace adhérent, avec vos textes actuels, chacune dans sa direction artistique.</p>
-      <p class="intro">Ci-dessous, les types de pages que nous avons dû dessiner parce que les maquettes ne les montraient pas. Chaque ligne s’ouvre dans les deux DA, pour comparer, et reçoit vos remarques.</p>
+      <p class="intro">Les deux pistes retenues sont maintenant deux sites complets, où l’on peut cliquer partout&nbsp;: toutes les pages de votre site grand public et de votre espace adhérent, avec vos textes actuels, chacune dans sa direction artistique. Nouveau&nbsp;: la DA&nbsp;53 applique les remarques d’Annabelle du 4&nbsp;novembre.</p>
+      <p class="intro">Ci-dessous, les types de pages que nous avons dû dessiner parce que les maquettes ne les montraient pas. Chaque ligne s’ouvre dans chaque DA, pour comparer, et reçoit vos remarques.</p>
     </div>
     <ul class="facts" aria-label="En chiffres">
       <li><b>{{NB}}</b><span>types de pages</span></li>
@@ -295,6 +297,12 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
       <p>Les visages, les collages, le tampon et la bande quatre couleurs.</p>
       <div class="site-go"><a class="btn" href="../da40/" target="_blank" rel="noopener">Ouvrir le site</a><a class="btn-2" href="../da40/pro" target="_blank" rel="noopener">Espace adhérent</a></div>
     </div>
+    <div class="site site-53">
+      <span class="site-k">DA 53 · nouvelle</span>
+      <h2>Selon les remarques d’Annabelle</h2>
+      <p>La fusion des DA 40 et 46 demandée dans ses remarques&nbsp;: la structure de la DA 40, la légèreté de la DA 46, sans beige, sans tampon, la couleur en accent.</p>
+      <div class="site-go"><a class="btn" href="../da53/" target="_blank" rel="noopener">Ouvrir le site</a><a class="btn-2" href="../da53/pro" target="_blank" rel="noopener">Espace adhérent</a></div>
+    </div>
   </div>
 
 {{SECTIONS}}
@@ -303,7 +311,7 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
     <div class="all-head">
       <div>
         <h2 id="t-all">Toutes les remarques</h2>
-        <p>Les remarques faites sur cette page et depuis les pages des deux sites, les plus récentes d’abord.</p>
+        <p>Les remarques faites sur cette page et depuis les pages des sites, les plus récentes d’abord.</p>
       </div>
       <div class="filters" id="filters" role="group" aria-label="Filtrer les remarques"></div>
     </div>
@@ -443,7 +451,7 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
     const h = el("div", "it-h");
     const who = el("span", "who"); const dot = el("i"); dot.style.background = personOf(rq.by).c; who.append(dot, document.createTextNode(rq.by)); h.appendChild(who);
     h.appendChild(el("span", null, date(rq.at)));
-    h.appendChild(el("span", "tg " + (rq.da ? "tg-" + rq.da : "tg-2"), rq.da ? "DA " + rq.da : "Les deux DA"));
+    h.appendChild(el("span", "tg " + (rq.da ? "tg-" + rq.da : "tg-2"), rq.da ? "DA " + rq.da : "Toutes les DA"));
     h.appendChild(el("span", "tg st st-" + rq.statut, STATUTS[rq.statut] || "À traiter"));
     li.appendChild(h);
     if (withPage) {
@@ -501,7 +509,7 @@ main{padding-block:clamp(32px,4vw,52px) clamp(48px,6vw,80px)}
     f.appendChild(el("p", "form-t", "Nouvelle remarque"));
     const ta = el("textarea"); ta.placeholder = "Ce qui vous plaît, ce qui ne va pas, ce que vous voulez changer…"; ta.setAttribute("aria-label", "Votre remarque sur " + row.dataset.titre); ta.maxLength = 4000;
     const seg = el("fieldset", "seg"); seg.appendChild(el("legend", null, "Sur"));
-    [["", "Les deux DA"], ["46", "DA 46"], ["40", "DA 40"]].forEach(([v, t], i) => {
+    [["", "Toutes les DA"], ["46", "DA 46"], ["40", "DA 40"], ["53", "DA 53"]].forEach(([v, t], i) => {
       const lab = el("label"); const inp = el("input"); inp.type = "radio"; inp.name = "da-" + cle; inp.value = v; inp.checked = i === 0;
       lab.append(inp, el("span", null, t)); seg.appendChild(lab);
     });

@@ -9,7 +9,11 @@ import os, re, json, base64, html
 HERE = os.path.dirname(os.path.abspath(__file__))
 PROJ = os.path.abspath(os.path.join(HERE, '..', '..', '..'))
 SRC = os.path.join(PROJ, 'sources')
-B = '/da40'
+# DA 53 « selon les remarques d'Annabelle » : même code que la DA 40, avec ses changements (style_da53.css, script_da53.js,
+# blocs marqués FUSION). Lancée par build_da53.py (variable PB_DA=da53).
+SITE_DA = os.environ.get('PB_DA', 'da40')
+FUSION = SITE_DA == 'da53'
+B = '/' + SITE_DA
 DA = B + '/_da'
 
 def _read(p):
@@ -67,7 +71,11 @@ def css():
     if a > 0 and b > a: st = st[:a] + st[b:]
     # le menu de la recopie est plus long : il passe en burger sous 1280 px
     st = st.replace('@media (min-width:1100px){\n .nav{display:flex', '@media (min-width:1280px){\n .nav{display:flex', 1)
-    return st + '\n' + _read(os.path.join(HERE, 'style_da40.css'))
+    st = st + '\n' + _read(os.path.join(HERE, 'style_da40.css'))
+    if FUSION:
+        import fusion53
+        st += '\n' + _read(os.path.join(HERE, 'style_da53.css')) + '\n' + fusion53.css()
+    return st
 
 def js():
     sh = _read(os.path.join(SRC, 'shared.js')) if os.path.exists(os.path.join(SRC, 'shared.js')) else ''
@@ -75,7 +83,9 @@ def js():
         m = re.search(r'<script>(window\.PB=.*?)</script>', _read(os.path.join(PROJ, 'maquettes', '40-ensemble-tous-singuliers.html')), re.S)
         sh = m.group(1) if m else ''
     sh = sh.replace("{act:'cave',date:'2026-11-02',why:'inventaire'},", '')  # fermeture « inventaire » inventée par la maquette
-    return sh + '\n' + _read(os.path.join(HERE, 'script_da40.js'))
+    sh = sh + '\n' + _read(os.path.join(HERE, 'script_da40.js'))
+    if FUSION: sh += '\n' + _read(os.path.join(HERE, 'script_da53.js'))
+    return sh
 
 # ------------------------------------------------------------------ navigation
 FR, EN = 'fr', 'en'
@@ -149,7 +159,7 @@ def header(lang, cur, fr_href, en_href, exists):
     home = B + ('/en' if lang == EN else '/')
     q = L(lang, 'Que cherchez-vous ?', 'What are you looking for?')
     ph = L(lang, 'Cépages, salle Merlot, contact, mentions légales…', 'Grape varieties, contact, news…')
-    return f'''<a class="skip" href="#main">{L(lang, 'Aller au contenu', 'Skip to content')}</a>
+    out = f'''<a class="skip" href="#main">{L(lang, 'Aller au contenu', 'Skip to content')}</a>
 <header class="hd" id="hd">
  <div class="hd-in">
   <a class="brand" href="{home}" aria-label="{L(lang, 'Planète Bordeaux, accueil', 'Planète Bordeaux, home')}">{fill('{{LOGO_SVG}}')}</a>
@@ -182,6 +192,10 @@ def header(lang, cur, fr_href, en_href, exists):
  <div class="mtools"><a href="{B}{'/en/contact' if lang == EN else '/contact'}">Contact</a>{lng}</div>
  <a class="btn" href="{PRO}"><svg class="ico"><use href="#i-user"/></svg>{adh}</a>
 </div>'''
+    if FUSION:
+        import fusion53_chrome
+        out = fusion53_chrome.header53(out, lang)
+    return out
 
 SOC = [('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts', 'i-fb'), ('Twitter', 'https://twitter.com/planetebordeaux', 'i-tw'),
        ('Instagram', 'https://www.instagram.com/planeteBordeaux/', 'i-ig'), ('Pinterest', 'https://fr.pinterest.com/planetebordeaux/', 'i-pi')]
@@ -351,7 +365,11 @@ def home_main(news_www, news_pro):
                   '<a class="btn" href="https://goo.gl/maps/J8ZyMx7Dx7A2" target="_blank" rel="noopener"><svg class="ico"><use href="#i-pin"/></svg>Itinéraire</a>', 1)
     h = relink(fill(unstar(h)), B + '/')
     h = h.replace('href="%s/#' % B, 'href="#')
-    return '<div class="tpl" id="accueil">' + h + '\n</div>'
+    h = '<div class="tpl" id="accueil">' + h + '\n</div>'
+    if FUSION:
+        import fusion53_accueil
+        h = fusion53_accueil.home53(h, news_www, news_pro)
+    return h
 
 def _crumb(label):
     return '<nav class="crumb" aria-label="Fil d’Ariane"><a href="%s/">Accueil</a><span aria-hidden="true">/</span><span>%s</span></nav>' % (B, label)

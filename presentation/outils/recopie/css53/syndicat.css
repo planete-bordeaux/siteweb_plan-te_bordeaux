@@ -1,0 +1,123 @@
+/* ===== DA 53 · rubrique « Le Syndicat » (fusion53_syndicat.py) — pages marquées .syn53 =====
+   Rôles et missions et Délégués : DA 46 · Histoire : frise DA 40, couleurs DA 46 · Chiffres-clés : DA 40 sans beige
+   · Organigramme : DA 40, noir et blanc · Services : DA 46 aérée · Contact : bloc rapide sous le menu, formulaire masqué. */
+
+/* --- commun : pas de tampon, menu de rubrique en filets (DA 46) --- */
+.syn53 .pp-stamp{display:none}
+.syn53 .pp-nav .lnav-in{background:none;border-radius:0;padding:0}
+.syn53 .lnav-in .single-nav,.syn53 .pp-nav .lnav-in .single-nav{border-top:1.5px solid var(--ink)}
+.syn53 .pp-nav .lnav-in .single-nav>li:last-child{border-bottom:1px solid var(--line)}
+.syn53 .lnav-in ul ul{border-left:1px solid var(--line);margin-left:0}
+
+/* --- bloc contact rapide, sous le menu de rubrique --- */
+.qc53{margin-top:20px;background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 18px 16px;box-shadow:inset 0 3px 0 var(--sup);display:grid;gap:10px}
+.qc53 .qc53-t{font:700 1.08rem/1.15 var(--sy);letter-spacing:-.01em;margin:0}
+.qc53 .qc53-o,.qc53 .qc53-h{font:700 .74rem/1.35 var(--tx);letter-spacing:.03em;color:var(--sup);margin:0}
+.qc53 ul{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.qc53 li{display:flex;gap:10px;align-items:flex-start;font-size:.88rem;line-height:1.45;color:var(--ink);min-width:0}
+.qc53 li span{min-width:0;overflow-wrap:anywhere}
+.qc53 li em{color:var(--ink2)}
+.qc53 li .ico{flex:none;width:16px;height:16px;margin-top:2px;color:var(--sup)}
+.qc53 li a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--line2);text-underline-offset:3px}
+.qc53 li a:hover{color:var(--rouge);text-decoration-color:currentColor}
+.qc53 .qc53-a{display:inline-flex;align-items:center;gap:6px;justify-self:start;font:700 .88rem/1 var(--tx);color:var(--ink);text-decoration:none;padding-top:4px}
+.qc53 .qc53-a .ico{width:14px;height:14px;transition:transform .2s var(--ease)}
+.qc53 .qc53-a:hover{color:var(--rouge)}.qc53 .qc53-a:hover .ico{transform:translateX(3px)}
+@media (max-width:1023px){
+ .qc53{margin-top:12px;padding:14px 16px}
+ .qc53 ul{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:8px 18px}
+}
+
+/* --- Rôles et missions : blocs DA 46 (carte blanche, filet de couleur à gauche) --- */
+.syn53-roles .pp-prose .rm53{background:#fff;border:1px solid var(--line);border-left:3px solid var(--c);border-radius:10px;padding:clamp(22px,2.8vw,34px);margin:0 0 18px}
+.syn53-roles .pp-prose .rm53.c0{--c:var(--sup)}.syn53-roles .pp-prose .rm53.c1{--c:var(--jaune)}.syn53-roles .pp-prose .rm53.c2{--c:var(--rouge)}
+.syn53-roles .pp-prose .rm53 h2{font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.2;margin:0 0 18px}
+.syn53-roles .pp-prose .rm53 h2::before,.syn53-delegues .pp-prose h2::before,.syn53-services .pp-prose .sv53>.content>h2::before{display:none}
+.syn53-roles .pp-prose .rm53 h2,.syn53-delegues .pp-prose h2,.syn53-services .pp-prose .sv53>.content>h2{padding-left:0}
+.syn53-roles .pp-prose .rm53 h3{font:700 1.02rem/1.3 var(--sy);color:var(--rouge);margin:1.6em 0 .5em}
+.syn53-roles .pp-prose .rm53 h2+h3{margin-top:0}
+.syn53-roles .pp-prose .rm53 h4{font:700 .7rem/1.2 var(--tx);letter-spacing:.08em;text-transform:uppercase;color:var(--ink2);margin:1.2em 0 .35em}
+.syn53-roles .pp-prose .rm53 p:last-child{margin-bottom:0}
+.syn53-roles .pp-prose .rm53 ul li::marker{color:var(--rouge)}
+
+/* --- Délégués : DA 46 --- */
+.syn53-delegues .pp-prose h2{font-size:clamp(1.35rem,2.2vw,1.75rem);line-height:1.2;max-width:30ch}
+.syn53-delegues .pp-prose h2+p{margin-top:.6em}
+
+/* --- Histoire / Historique : frise centrale alternée (DA 40), couleurs sobres (DA 46) --- */
+.syn53-hist .prose .tl::before{background:var(--line2);width:2px;left:14px}
+.syn53-hist .prose .tl>.timeline-date:has(h2)::before{width:13px;height:13px;border:0!important;border-radius:2px;background:var(--rouge);left:8.5px;margin-top:.55em;box-shadow:0 0 0 5px #fff}
+.syn53-hist .prose .tl h2.date{color:var(--ink);font-size:clamp(2rem,3.6vw,2.8rem)}
+.syn53-hist .prose .tl .timeline-date p{color:var(--ink2)}
+.syn53-hist .prose .tl .thumb img{border-radius:8px}
+.syn53-hist .prose .tl53-vide{display:none}
+@media (min-width:900px){
+ .syn53-hist .prose .tl::before{left:calc(50% - 1px)}
+ .syn53-hist .prose .tl>.timeline-date:has(h2)::before{left:calc(50% - 6.5px)}
+ .syn53-hist .prose .tl1{min-height:0;padding-bottom:36px}
+}
+
+/* --- Chiffres-clés : disposition DA 40 avec les pictos, cartes blanches (pas de beige) --- */
+.syn53-chiffres .pp-prose .kfig,.syn53-chiffres .pp-prose .kfig:first-child{background:#fff!important;box-shadow:none!important;border:1px solid var(--line);border-top:4px solid var(--sup);color:var(--ink)!important}
+.syn53-chiffres .pp-prose .kfig:nth-child(4n+2){border-top-color:var(--jaune)}
+.syn53-chiffres .pp-prose .kfig:nth-child(4n+3){border-top-color:var(--rouge)}
+.syn53-chiffres .pp-prose .kfig:nth-child(4n){border-top-color:var(--rose)}
+.syn53-chiffres .pp-prose .kfig strong{color:var(--ink)}
+.syn53-chiffres .pp-prose .fid53 .thumb{background:#fff;border:1px solid var(--line);border-radius:10px;padding:clamp(8px,1.4vw,16px)}
+
+/* --- Organigramme : DA 40, toutes les photos en noir et blanc (série homogène) --- */
+.syn53-orga .pp-prose .mbr img{filter:grayscale(1)}
+
+/* --- Services : cartes DA 46 sur deux colonnes, la suite repliée, horaires et contacts compacts --- */
+.syn53-services .sv53-g{display:grid;gap:16px;margin:0 0 8px}
+@media (min-width:1200px){.syn53-services .sv53-g{grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch}}
+.syn53-services .pp-prose .sv53{background:#fff;border:1px solid var(--line);border-left:3px solid var(--c,var(--sup));border-radius:10px;padding:clamp(20px,2.4vw,28px);margin:0;display:flex;flex-direction:column;gap:6px;min-width:0}
+.syn53-services .pp-prose .sv53:nth-child(4n+1){--c:var(--sup)}.syn53-services .pp-prose .sv53:nth-child(4n+2){--c:var(--jaune)}
+.syn53-services .pp-prose .sv53:nth-child(4n+3){--c:var(--rouge)}.syn53-services .pp-prose .sv53:nth-child(4n){--c:var(--rose)}
+.syn53-services .pp-prose .sv53>.content>h2{font-size:clamp(1.2rem,1.7vw,1.4rem);margin:0 0 6px}
+.syn53-services .pp-prose .sv53>.content p{font-size:.96rem;line-height:1.6;margin:0 0 .7em}
+.syn53-services .sv53-more{margin:0 0 .4em}
+.syn53-services .sv53-more>summary{display:inline-flex;align-items:center;gap:8px;cursor:pointer;list-style:none;font:700 .86rem/1 var(--tx);color:var(--ink);padding:6px 0;border-bottom:1.5px solid var(--c,var(--sup))}
+.syn53-services .sv53-more>summary::-webkit-details-marker{display:none}
+.syn53-services .sv53-more>summary::after{content:"+";font:700 1rem/1 var(--tx)}
+.syn53-services .sv53-more[open]>summary{margin-bottom:12px}
+.syn53-services .sv53-more[open]>summary::after{content:"–"}
+.syn53-services .sv53-more>summary:hover{color:var(--rouge)}
+.syn53-services .sv53-m{margin-top:auto;padding-top:4px}
+.syn53-services .pp-prose .sv53 .kv{grid-template-columns:92px minmax(0,1fr);gap:4px 14px;padding:10px 0;margin-top:0;border-top:1px solid var(--line)}
+.syn53-services .pp-prose .sv53 .kv .title p{font-size:.68rem}
+.syn53-services .pp-prose .sv53 .kv .content p{font-size:.88rem;line-height:1.5}
+.syn53-services .pp-prose .sv53 .kv .content p+p{margin-top:2px}
+.syn53-services .pp-prose .sv53 .kv a{overflow-wrap:anywhere}
+
+/* --- Contact : formulaire masqué, horaires et coordonnées en petites cartes --- */
+.syn53-contact .ct-r{display:none}
+.syn53-contact .ct-g{grid-template-columns:minmax(0,1fr)}
+.syn53-contact .ct-l .prose{max-width:none}
+.syn53-contact .ct53-i>h2{max-width:28ch;margin-top:0}
+.syn53-contact .ct53-i>p,.syn53-contact .ct53-i>ul{max-width:72ch}
+.ct53-s{display:grid;gap:12px;align-content:start}
+.ct53-q,.ct53-hg{display:grid;gap:12px;margin:0}
+.ct53-2 .ct53-s{margin-top:28px}
+@media (min-width:700px){.ct53-q,.ct53-hg{grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}}
+@media (min-width:1024px){
+ .syn53-contact .ct53-2{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(40px,5vw,80px);align-items:start}
+ .ct53-2 .ct53-s{margin-top:0}
+ .ct53-2 .ct53-q,.ct53-2 .ct53-hg{grid-template-columns:minmax(0,1fr)}
+}
+.ct53-c{background:#fff;border:1px solid var(--line);border-radius:10px;padding:18px 20px;display:grid;gap:6px;align-content:start;min-width:0}
+.ct53-c.ph{box-shadow:inset 0 3px 0 var(--sup)}
+.ct53-c.ad{box-shadow:inset 0 3px 0 var(--rouge)}
+.ct53-c.hr{background:var(--tint)}
+.ct53-c p{margin:0;font-size:.94rem;line-height:1.55;overflow-wrap:anywhere}
+.ct53-c p+p{margin-top:4px}
+.ct53-c p strong{font-family:var(--sy);letter-spacing:-.01em}
+.ct53-c em{color:var(--ink2)}
+.ct53-c .contact-address.ct53-ad{margin:0;background:none;border:0;padding:0;display:grid;gap:8px}
+.ct53-c.ph p strong{display:inline-block;margin-bottom:4px;color:var(--sup)}
+.syn53-hist .pp-prose .tl h2.date{padding-left:0}
+.syn53-hist .pp-prose .tl h2.date::before{display:none}
+.syn53-hist .pp-prose .tl{margin-top:0}
+/* coordinateur : libellé « Lire la suite » en CSS (hors texte iso), séparateurs masqués */
+.sv53-more>summary::before{content:attr(data-l)}
+.sep53-h{display:none!important}

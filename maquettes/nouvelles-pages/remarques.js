@@ -4,7 +4,7 @@
 (function () {
   "use strict";
   if (window.__pbRemarques) return; window.__pbRemarques = true;
-  const m = location.pathname.match(/^\/da(46|40)(\/.*)?$/); if (!m) return;
+  const m = location.pathname.match(/^\/da(46|40|53)(\/.*)?$/); if (!m) return;
   const DA = m[1];
   let cle = (m[2] || "/").replace(/\/+$/, "") || "/";
   if (location.search) cle += location.search;
@@ -38,7 +38,7 @@
   .p{position:fixed;left:max(12px,env(safe-area-inset-left));bottom:calc(var(--fb,16px) + 56px + env(safe-area-inset-bottom,0px));width:min(400px,calc(100vw - 24px));max-height:min(640px,calc(100vh - var(--fb,16px) - 80px));display:flex;flex-direction:column;border-radius:18px;background:#fff;box-shadow:0 0 0 1px rgba(15,23,42,.1),0 28px 60px -20px rgba(11,20,40,.55);overflow:hidden}
   .hd{padding:16px 18px 14px;background:#0B1428;color:#F1F6FF;position:relative}
   .k{display:flex;align-items:center;gap:8px;margin:0 0 6px;font:700 11px/1 Manrope,system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#93C5FD}
-  .k b{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:999px;background:${DA === "46" ? "#FBEDEE" : "#FCF5D6"};color:${DA === "46" ? "#BF1818" : "#7A6200"};letter-spacing:.06em}
+  .k b{display:inline-flex;align-items:center;min-height:20px;padding:0 8px;border-radius:999px;background:${({"46":"#FBEDEE","40":"#FCF5D6","53":"#DBEAFE"})[DA]};color:${({"46":"#BF1818","40":"#7A6200","53":"#1D4ED8"})[DA]};letter-spacing:.06em}
   .t{margin:0;padding-right:32px;font:650 17px/1.25 Syne,Manrope,system-ui,sans-serif;letter-spacing:-.01em;overflow-wrap:anywhere}
   .x{position:absolute;top:10px;right:10px;width:36px;height:36px;border:0;border-radius:999px;background:rgba(234,242,255,.1);color:#F1F6FF;font-size:20px;line-height:1;cursor:pointer}
   .x:hover{background:rgba(234,242,255,.2)}
@@ -49,7 +49,7 @@
   .who{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:13.5px;color:#0F172A}
   .who i,.pill i{width:9px;height:9px;border-radius:50%;flex:none}
   .tg{display:inline-flex;align-items:center;min-height:18px;padding:0 7px;border-radius:999px;font-weight:700;font-size:11px}
-  .tg46{background:#FBEDEE;color:#BF1818}.tg40{background:#FCF5D6;color:#7A6200}
+  .tg46{background:#FBEDEE;color:#BF1818}.tg40{background:#FCF5D6;color:#7A6200}.tg53{background:#DBEAFE;color:#1D4ED8}
   .st{margin-left:auto}.st-a-traiter{background:#FEF3C7;color:#B45309}.st-en-cours{background:#DBEAFE;color:#1D4ED8}.st-faite{background:#DCFCE7;color:#15803D}.st-ecartee{background:#EEF1F6;color:#56607A}
   .tx{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:14px}
   .rep{margin:8px 0 0;padding:8px 10px;border-left:3px solid #2563EB;background:#fff;border-radius:0 8px 8px 0;font-size:13.5px;white-space:pre-wrap}
@@ -196,7 +196,7 @@
   const amel = $(".amel");
   function amelUi(liste) {
     const base = location.pathname.replace(/\/+$/, "") || "/";
-    const p = base.replace(/^\/da(46|40)/, "") || "/";
+    const p = base.replace(/^\/da(46|40|53)/, "") || "/";
     if (AMEL) {
       amel.hidden = false; amel.classList.add("on"); amel.href = base;
       amel.innerHTML = "<b>✦</b>Contenu amélioré · voir le contenu actuel";

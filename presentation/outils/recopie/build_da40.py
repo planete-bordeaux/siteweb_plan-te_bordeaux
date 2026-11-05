@@ -15,7 +15,10 @@ sys.path.insert(0, HERE)
 import iso_core as C
 import chrome_da40 as K
 
-SITE = 'da40'
+SITE = K.SITE_DA   # da40, ou da53 (build_da53.py)
+FUSION = K.FUSION
+if FUSION:
+    import fusion53 as F53
 B = C.base(SITE)
 PROJ = C.PROJ
 SRC = os.path.join(PROJ, 'sources')
@@ -1260,15 +1263,17 @@ def build(only=None):
             elif p.get('site') == 'pro' and p['tpl'] in PRO_TPL:
                 cls, main = PRO_TPL[p['tpl']](p)
                 if info and p['tpl'] != 'accueil': main += ''.join(infos_html(b) for b in info)
+                if FUSION: cls, main = F53.apres_page(p, cls, main, p.get('lang') or 'fr')
                 doc = page_doc(p, cls + ' site-pro', main)
             elif p['path'] == '/':
-                doc = page_doc(p, 'tpl-home', K.home_main(news('/actualites'), news('/pro/news-pro')))
+                doc = page_doc(p, 'tpl-home', K.home_main(news('/actualites', 9 if FUSION else 4), news('/pro/news-pro', 4)))
             elif p['path'] == '/en':
                 # accueil anglais = accueil de la DA, textes traduits
-                doc = page_doc(p, 'tpl-home', T.traduire_html(K.home_main(news('/actualites'), news('/pro/news-pro')), D_EN))
+                doc = page_doc(p, 'tpl-home', T.traduire_html(K.home_main(news('/actualites', 9 if FUSION else 4), news('/pro/news-pro', 4)), D_EN))
             else:
                 cls, main = DISPATCH[p['tpl']](p)
                 if info and p['tpl'] != 'accueil': main += ''.join(infos_html(b) for b in info)
+                if FUSION: cls, main = F53.apres_page(p, cls, main, p.get('lang') or 'fr')
                 doc = page_doc(p, cls + (' site-pro' if p.get('site') == 'pro' else ''), main)
             C.write(SITE, p['path'], doc); n += 1
         except Exception as e:
@@ -1280,6 +1285,7 @@ def build(only=None):
         head = '<title>%s</title>\n<meta name="description" content="%s">' % (esc(title), esc(desc))
         fake = {'lang': 'fr', 'head': {'html_lang': 'fr-FR', 'alternates': []}, 'path': pth}
         main = fn()
+        if FUSION: main = F53.apres_da(pth, main, 'fr')
         C.write(SITE, pth, page_doc(fake, cls, main, lang='fr', head=head, cur_path=pth)); n += 1
         # version anglaise : mêmes blocs, textes traduits (traductions_en/)
         fe = {'lang': 'en', 'head': {'html_lang': 'en-GB', 'alternates': [{'hreflang': 'fr', 'href': C.LIVE + pth}, {'hreflang': 'en', 'href': C.LIVE + '/en' + pth}]}, 'path': '/en' + pth}
@@ -1289,7 +1295,7 @@ def build(only=None):
         open(f, 'w', encoding='utf-8').write(tpl_404())
         C.write(SITE, '/en/404', tpl_404('en'))
     K.export_images(os.path.join(OUT, '_da', 'img'))
-    print('da40 : %d pages écrites en %.1f s' % (n, time.time() - T0) + (' · erreurs : %d' % len(errs) if errs else ''))
+    print(SITE + ' : %d pages écrites en %.1f s' % (n, time.time() - T0) + (' · erreurs : %d' % len(errs) if errs else ''))
     for e in errs[:10]: print('  ', e)
 
 if __name__ == '__main__':

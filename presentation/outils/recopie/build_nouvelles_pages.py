@@ -78,14 +78,15 @@ def row(cle, titre, sous, desc, u46, u40):
     if cle in AM:
         am = ('<div class="am"><span class="am-k">✦ Contenu amélioré</span>'
               '<a class="go go-am" href="../da46%s%s" target="_blank" rel="noopener">DA 46<span aria-hidden="true"> ↗</span></a>'
-              '<a class="go go-am" href="../da40%s%s" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a></div>') % (AM[cle], Q_AM, AM[cle], Q_AM)
+              '<a class="go go-am" href="../da40%s%s" target="_blank" rel="noopener">DA 40<span aria-hidden="true"> ↗</span></a>'
+              '<a class="go go-am" href="../da53%s%s" target="_blank" rel="noopener">DA 53<span aria-hidden="true"> ↗</span></a></div>') % (AM[cle], Q_AM, AM[cle], Q_AM, AM[cle], Q_AM)
     return ('<article class="row" id="%s" data-cle="%s" data-titre="%s"%s>\n'
             '  <div class="row-main"><h3>%s%s</h3><p>%s</p></div>\n'
-            '  <div class="row-act"><div class="links">%s%s</div>' + am +
+            '  <div class="row-act"><div class="links">%s%s%s</div>' + am +
             '<button type="button" class="rq-toggle" aria-expanded="false" aria-controls="rq-%s"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4h0A1.5 1.5 0 0 1 4 14.5z"/></svg><span class="rq-lab">Remarque</span><span class="rq-n" hidden></span></button></div>\n'
             '  <div class="rq" id="rq-%s" hidden></div>\n'
             '</article>') % (cle, cle, e(titre), urls, e(titre), ('<small>%s</small>' % e(sous)) if sous else '', desc,
-                             lien('46', l46, '46'), lien('40', l40, '40'), cle, cle)
+                             lien('46', l46, '46'), lien('40', l40, '40'), lien('53', l40, '53'), cle, cle)
 
 body_sections = []
 for sid, h2, intro, rows in SECTIONS:
