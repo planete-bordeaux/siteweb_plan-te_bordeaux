@@ -1,4 +1,14 @@
 {
+ "ok": true,
+ "persistent": true,
+ "people": [
+  "Raphaël",
+  "Cécile"
+ ],
+ "team": [
+  "Lucas",
+  "Swann"
+ ],
  "retours": {
   "Raphaël": {
    "notes": {

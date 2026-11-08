@@ -28,7 +28,8 @@ def _images():
     global _IM
     if _IM is None:
         _IM = {}
-        for f in ('images.json', 'images_client.json'):
+        # images_drive_nov.json : photos d'Emma Tournier du Drive client (6 nov. 2026), utilisées par la DA 53
+        for f in ('images.json', 'images_client.json', 'images_drive_nov.json'):
             p = os.path.join(SRC, f)
             if os.path.exists(p): _IM.update(json.load(open(p, encoding='utf-8')))
     return _IM

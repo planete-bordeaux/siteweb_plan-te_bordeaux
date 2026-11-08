@@ -5,7 +5,7 @@
 # Les styles vont dans css53/<partie>.css (chargés après style_da40.css et style_da53.css).
 import importlib, os, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
-PARTIES = ['fusion53_salles', 'fusion53_cave', 'fusion53_syndicat', 'fusion53_listes']
+PARTIES = ['fusion53_salles', 'fusion53_cave', 'fusion53_syndicat', 'fusion53_listes', 'fusion53_photos']
 _mods = None
 def mods():
     global _mods

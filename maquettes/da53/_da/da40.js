@@ -288,3 +288,9 @@ document.querySelectorAll('.vpanel.pv').forEach(p=>{
   p.querySelectorAll('a').forEach(a=>{a.addEventListener('mouseenter',()=>show(a));a.addEventListener('focus',()=>show(a));});
 });
 })();
+/* agenda (DA 34) : « Aujourd’hui », « Demain », « Dans N jours » selon la date de l’événement */
+(function(){const PBX=window.PB;const n=PBX&&PBX.paris?PBX.paris():new Date();n.setHours(0,0,0,0);
+ const en=document.body.dataset.lang==='en';
+ document.querySelectorAll('#ag53 a[data-date]').forEach(a=>{const d=new Date(a.dataset.date+'T00:00:00'),k=Math.round((d-n)/864e5),cs=a.querySelector('.cs');if(!cs)return;
+  let t=null;if(k===0)t=en?'Today':'Aujourd’hui';else if(k===1)t=en?'Tomorrow':'Demain';else if(k>1&&k<=14)t=(en?'In ':'Dans ')+k+(en?' days':' jours');
+  if(t)cs.insertAdjacentHTML('afterbegin','<span class="chip53 ev">'+t+'</span>');});})();

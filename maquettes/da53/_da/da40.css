@@ -1874,6 +1874,46 @@ h2 .edo,h3 .edo,.t2 .edo,.carts .edo,.gq .edo,.edo53,.s5 .tx .t2 .edo{font-famil
 .tf53-f p,.tf53-s p,.ev53 p{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
 .ev53 p{-webkit-line-clamp:2;font-size:.9rem}
 
+/* ce qui se passe à Beychac — disposition DA 34 (8 nov.) : à la une à gauche, agenda daté et actualités à droite */
+.une53-g{display:grid;gap:40px}
+@media (min-width:1000px){.une53-g{grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:56px}}
+.une53{display:flex;flex-direction:column;text-decoration:none;color:var(--ink)}
+.une53 .ph{display:block;aspect-ratio:4/3;border-radius:12px;overflow:hidden;background:var(--tint)}
+.une53 .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%;transition:transform .8s var(--ease)}
+.une53:hover .ph img{transform:scale(1.03)}
+.meta53{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin-top:16px;font-size:.88rem;color:var(--ink2)}
+.une53 h3{margin-top:12px;font-size:clamp(1.6rem,2.6vw,2.35rem);letter-spacing:-.024em;line-height:1.06}
+.une53 .x{margin:12px 0 0;color:var(--ink2);max-width:56ch;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+.une53 .lk{margin-top:16px;align-self:flex-start}
+.chip53{display:inline-flex;align-items:center;height:24px;padding:0 8px;border-radius:4px;font:700 .76rem/1 var(--tx);white-space:nowrap;
+  color:color-mix(in srgb,var(--c) 82%,#000);background:color-mix(in srgb,var(--c) 14%,#fff)}
+.chip53.ev{background:var(--rouge);color:#fff}
+.sub53{display:flex;justify-content:space-between;align-items:baseline;gap:12px;font:700 1.3rem/1.2 var(--sy);padding-bottom:12px;box-shadow:inset 0 -1.5px 0 var(--ink);margin:0}
+.sub53 a{font:700 .9rem/1 var(--tx);color:var(--ink);text-decoration:underline;text-underline-offset:4px}
+#ag53 a{display:grid;grid-template-columns:60px minmax(0,1fr);gap:4px 16px;align-items:start;padding:14px 0;box-shadow:inset 0 -1px 0 var(--line);text-decoration:none;color:var(--ink)}
+#ag53 .dt{grid-row:span 3;display:grid;place-items:center;align-content:center;width:60px;height:64px;border-radius:6px;background:color-mix(in srgb,var(--rose) 22%,#fff);line-height:1}
+#ag53 .dt b{font:700 1.55rem/1 var(--sy);letter-spacing:-.03em}
+#ag53 .dt span{font-size:.74rem;font-weight:700;margin-top:4px}
+#ag53 strong,.news53 strong{font-weight:700;font-size:1.02rem;line-height:1.3}
+#ag53 em{font-style:normal;color:var(--ink2);font-size:.9rem;line-height:1.4}
+#ag53 .cs{display:flex;gap:6px;flex-wrap:wrap;margin-top:4px}
+#ag53 a:hover strong,.news53 a:hover strong{color:var(--rouge)}
+.news53{margin-top:34px}
+.news53>a{display:grid;grid-template-columns:88px minmax(0,1fr);gap:4px 16px;align-items:start;padding:14px 0;box-shadow:inset 0 -1px 0 var(--line);text-decoration:none;color:var(--ink)}
+.news53 .th{grid-row:span 3;aspect-ratio:4/3;border-radius:8px;overflow:hidden;background:var(--tint)}
+.news53 .th img{width:100%;height:100%;object-fit:cover}
+.news53 .meta53{margin-top:0;font-size:.84rem}
+.une53{display:flex!important;flex-direction:column!important}
+.une53>*{width:auto!important}
+.une53 .ph,.une53 .ph.ph-fit{display:block!important;aspect-ratio:auto;width:100%!important}
+.une53 .ph img{height:auto;object-fit:contain}
+.sub53 a{white-space:nowrap;border:0;padding:0}
+.news53 .th.ph-fit,.news53 .th{display:block!important}
+.news53 .th{aspect-ratio:2/1;align-self:center}
+.news53 .th img{object-fit:cover}
+.news53>a{align-items:center}
+.sub53 a{display:inline;box-shadow:none;padding:0;flex:none}
+
 /* ===== DA 53 · La Cave des Bordeaux et Le Syndicat (pages propres à la DA) — fusion53_cave.py ===== */
 
 /* --- La Cave · hero DA 40 sur fond blanc, le rouge en accent --- */

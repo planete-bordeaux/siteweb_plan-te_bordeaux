@@ -39,7 +39,7 @@ def activites():
     cartes = [
         ('rouge', 'Pour tous', 'La Cave des Bordeaux', 'Plus de 500 vins des producteurs, au prix du domaine. On goûte avant de choisir.', 'Venir à la Cave', B + '/la-cave-des-bordeaux', 'c_cave_08_cave', 'Le caveau de la Cave des Bordeaux, ses barriques blanches'),
         ('rose', 'Entreprises et particuliers', 'Location de salles', 'Six espaces, de la réunion à 10 au mariage à 250, au milieu des vignes.', 'Voir les salles', B + '/location-de-salles', 'c_salle_03_salle', 'Une salle lumineuse ouverte sur les vignes'),
-        ('sup', 'Producteurs adhérents', 'Le Syndicat', 'Il défend les AOP Bordeaux, Bordeaux Supérieur et Crémant, et accompagne 4 100 adhérents.', 'Le Syndicat', B + '/le-syndicat', 'c_vignoble_01_raisin', 'Grappe de raisin blanc doré sur un vieux cep'),
+        ('sup', 'Producteurs adhérents', 'Le Syndicat', 'Il défend les AOP Bordeaux, Bordeaux Supérieur et Crémant, et accompagne 4 100 adhérents.', 'Le Syndicat', B + '/le-syndicat', 'n_v013', 'Une grappe de raisin noir tenue à la main au-dessus d’une caisse de vendange pleine'),
         ('jaune', 'Producteurs de toutes les AOP', 'Service capsules', 'Capsules, CRD, BIB et habillage, à retirer au comptoir.', 'Le service', B + '/pro/services/service-capsules', 'c_cave_05_cave', 'Les rayonnages de la Cave des Bordeaux'),
     ]
     li = ''.join('''<a class="ac53 a%d" href="%s" style="--c:var(--%s)"><span class="ph"><img src="%s" alt="%s" loading="lazy"></span>
@@ -53,36 +53,52 @@ def activites():
  </div>
 </section>''' % li
 
+MOIS_N = {'janvier': 1, 'février': 2, 'mars': 3, 'avril': 4, 'mai': 5, 'juin': 6, 'juillet': 7, 'août': 8, 'septembre': 9, 'octobre': 10, 'novembre': 11, 'décembre': 12}
+def _quand(n):
+    """Date d'un événement tirée de son texte réel : (jour, mois abrégé, phrase « Samedi 13 et dimanche 14 décembre 2025 », date ISO ou '')."""
+    t = n.get('ex') or ''
+    m = re.search(r'((?:(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)\s+)?(\d{1,2})(?:er)?(?:\s+(?:et|au|-)\s+(?:\w+\s+)?\d{1,2})?\s+(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre)(?:\s+(20\d\d))?)', t, re.I)
+    if not m: return None
+    ya = re.search(r'\b(20\d\d)\b', n.get('title') or '')
+    an = m.group(4) or (ya.group(1) if ya else '')
+    mois = m.group(3).lower()
+    phrase = m.group(1)[0].upper() + m.group(1)[1:] + ('' if (m.group(4) or not an) else ' ' + an)
+    iso = '%s-%02d-%02d' % (an, MOIS_N[mois], int(m.group(2))) if an else ''
+    return m.group(2), MOIS[mois], phrase, iso
+
 def agenda(news_www, news_pro):
+    """« Ce qui se passe à Beychac » façon DA 34 (demande de Lucas, 8 nov.) : l'actualité à la une à gauche,
+    à droite « À l'agenda » (vrais événements datés, pastille « Dans N jours » calculée à l'affichage) et « Actualités »."""
     if not news_www: return ''
-    f, side = news_www[0], news_www[1:3]
-    feat = '''<a class="tf53-f" href="%s"><span class="ph">%s</span><span class="tags"><span class="tag53 rouge">Actualité</span></span><h3>%s</h3><p>%s</p></a>''' % (
-        esc(f['href']), _img(f, lazy=False), esc(f['title']), esc(f['ex']))
-    sides = ''.join('''<a class="tf53-s" href="%s"><span class="ph">%s</span><span><span class="tag53 rose">Actualité</span><h3>%s</h3><p>%s</p></span></a>''' % (
-        esc(n['href']), _img(n), esc(n['title']), esc(n['ex'])) for n in side)
-    # événements : les actualités suivantes qui donnent une date
+    f = news_www[0]
+    qf = _quand(f)
+    une = ('<a class="une53" href="%s"><span class="ph">%s</span><span class="meta53"><span class="chip53 ev">À la une</span>'
+           '<span class="chip53" style="--c:var(--rouge)">Actualité</span>%s</span><h3>%s</h3><p class="x">%s</p>'
+           '<span class="lk">Lire l’article <svg class="ico"><use href="#i-arrow"/></svg></span></a>') % (
+        esc(f['href']), _img(f, lazy=False), ('<span>%s</span>' % esc(qf[2])) if qf else '', esc(f['title']), esc(f['ex']))
     evs = []
-    for n in news_www[3:]:
-        d = _date(n['ex'])
-        if d: evs.append((n, d))
-        if len(evs) == 3: break
-    if len(evs) < 3:
-        evs += [(n, None) for n in news_www[3:] if n not in [e[0] for e in evs]][:3 - len(evs)]
-    ev = ''.join('''<a class="ev53" href="%s"><span class="ph">%s%s</span><h4>%s</h4><p>%s</p></a>''' % (
-        esc(n['href']), _img(n), ('<span class="dt"><b>%s</b>%s</span>' % d) if d else '', esc(n['title']), esc(n['ex'])) for n, d in evs)
-    pro = ''.join('''<a class="ap53" href="%s"><span class="ph">%s</span><span><span class="tag53 sup">Espace adhérent</span><h4>%s</h4></span></a>''' % (
-        esc(n['href']), _img(n), esc(n['title'])) for n in news_pro[:3])
+    for n in news_www[1:]:
+        q = _quand(n)
+        if q: evs.append((n, q))
+        if len(evs) == 4: break
+    ag = ''.join(('<a href="%s"%s><span class="dt"><b>%s</b><span>%s</span></span><strong>%s</strong><em>%s</em>'
+                  '<span class="cs"><span class="chip53" style="--c:var(--rose)">Planète Bordeaux</span></span></a>') % (
+        esc(n['href']), (' data-date="%s"' % q[3]) if q[3] else '', esc(q[0]), esc(q[1]), esc(n['title']), esc(q[2])) for n, q in evs)
+    nw = ''.join(('<a href="%s"><span class="th">%s</span><span class="meta53"><span class="chip53" style="--c:var(--sup)">Le Syndicat</span></span>'
+                  '<strong>%s</strong></a>') % (esc(n['href']), _img(n), esc(n['title'])) for n in news_pro[:3])
     return '''<section class="sec ag53" id="une" aria-labelledby="agT53">
  <div class="wrap">
   <div class="sh53"><div><p class="kick53">À la une</p><h2 class="t2" id="agT53">Ce qui se passe à Beychac</h2></div>
-  <a class="lk" href="%s/actualites">Toutes les actualités <svg class="ico"><use href="#i-arrow"/></svg></a></div>
-  <div class="tf53">%s<div class="tf53-side">%s</div></div>
-  <div class="ag53-g">
-   <div class="ev53-c"><h3 class="k53">Événements <a href="%s/actualites">Tout voir</a></h3><div class="ev53-g">%s</div></div>
-   <div class="ap53-c"><h3 class="k53">Espace adhérent <a href="%s/pro/news-pro">Toutes les actus</a></h3>%s</div>
+  <p>À la une, les prochaines dates et les dernières nouvelles de la maison, pour le public comme pour les producteurs.</p></div>
+  <div class="une53-g">%s
+   <div class="side53">
+    <h3 class="sub53">À l’agenda <a href="%s/actualites">Tout l’agenda</a></h3>
+    <div class="ag53" id="ag53">%s</div>
+    <div class="news53"><h3 class="sub53">Actualités <a href="%s/pro/news-pro">Tout voir</a></h3>%s</div>
+   </div>
   </div>
  </div>
-</section>''' % (B, feat, sides, B, ev, B, pro)
+</section>''' % (une, B, ag, B, nw)
 
 def president():
     return '''<section class="sec pr53" id="president" aria-labelledby="prT">
@@ -99,9 +115,9 @@ def president():
 
 def syndicat():
     tuiles = [('Rôles et missions', 'Défendre les appellations, accompagner les adhérents', B + '/pro/syndicat/presentation/roles-missions', 'c_inst_batimentplanetebordeaux', 'Le bâtiment de Planète Bordeaux à Beychac-et-Caillau'),
-              ('Les services', 'Technique, juridique, économique : un service pour chaque question', B + '/pro/syndicat/services/les-services', 'c_vin_010_cuve', 'Cuves dans un chai'),
+              ('Les services', 'Technique, juridique, économique : un service pour chaque question', B + '/pro/syndicat/services/les-services', 'n_e068', 'Une cuve inox numérotée, avec son ardoise de suivi'),
               ('Chiffres-clés', 'Tout savoir sur Bordeaux et Bordeaux Supérieur', B + '/pro/syndicat/chiffres-cles', 'c_vignoble_brouillard_paysage_13_favoreat', 'Vignoble dans la brume'),
-              ('Espace adhérent', 'Règlements, formulaires, L’Info des Bordeaux', B + '/pro', 'c_vignoble_06_raisin', 'Grappes de raisin noir')]
+              ('Espace adhérent', 'Règlements, formulaires, L’Info des Bordeaux', B + '/pro', 'n_v086', 'Un vigneron souriant vide une caisse de raisin dans la trémie, au chai')]
     t = ''.join('<a class="sy53-t" href="%s"><img src="%s" alt="%s" loading="lazy"><span><b>%s</b><span>%s</span></span></a>' % (h, IM(im), esc(alt), esc(l), esc(d)) for l, d, h, im, alt in tuiles)
     groupes = [('Le Syndicat', [('Historique', '/pro/syndicat/presentation/historique'), ('Délégués de secteur', '/pro/syndicat/delegues-cantonaux'), ('Organigramme', '/pro/syndicat/services/organigramme'), ('Nos appellations', '/syndicat/nos-appellations'), ('Nos partenaires', '/syndicat/partenaires')]),
                ('Services à l’adhérent', [('Service capsules', '/pro/services/service-capsules'), ('Règlements et formulaires', '/pro/services/reglement-et-formulaires'), ('GDON', '/pro/services/gdon'), ('Boîte à outils', '/pro/services/boite-a-outils')]),
@@ -156,6 +172,38 @@ def venir_lettre():
  </div>
 </section>''' % IM('c_salle_01_voile')
 
+
+# ------------------------------------------------------------------ nouvelles photos (Drive client, Emma Tournier, 6 nov. 2026)
+def _alt(k): return esc(K._images().get(k, {}).get('alt', ''))
+
+def photos_hero(hero):
+    """Collage du hero : le rang en perspective (au lieu du verre servi à la cuve), une grappe dans la lumière, un vigneron au rang."""
+    for cls, k in (('t-c', 'n_v130'), ('t-e', 'n_v107'), ('t-f', 'n_v109')):
+        fig = hero.select_one('figure.tile.' + cls)
+        if not fig: continue
+        im = fig.find('img')
+        im['src'] = IM(k); im['alt'] = K._images()[k]['alt']
+        for a in ('width', 'height', 'style', 'id'):
+            if im.has_attr(a): del im[a]
+        cr = fig.select_one('.cr')
+        if cr: cr.string = 'Photo Emma Tournier'
+        else: fig.append(_s('<span class="cr">Photo Emma Tournier</span>').find('span'))
+
+VISAGES53 = [('n_v032', 'var(--rouge)', 'Vendanges', 'Les vendangeuses', 'Vendanges au Château Carsin'),
+             ('n_v109', 'var(--sup)', 'Vignerons', 'Au rang, sécateur en main', 'Vendanges au Château de Piote'),
+             ('n_v073', 'var(--rose)', 'Au chai', 'Le tri de la vendange', 'Table de tri au Château Carsin'),
+             ('n_e062', 'var(--jaune)', 'Au chai', 'L’élevage en jarres', 'Au Château de Piote')]
+def photos_visages(vis):
+    track = vis.select_one('.vis-track')
+    if not track: return
+    faces = track.select('figure.face')
+    ref = faces[1] if len(faces) > 1 else None
+    for k, c, tag, t, role in VISAGES53:
+        f = _s('<figure class="face" style="--c:%s"><div class="ph"><img alt="%s" src="%s" loading="lazy"><span class="tag" style="--c:%s;--tc:#fff">%s</span><span class="cr">Photo Emma Tournier</span></div>'
+               '<figcaption><h3><svg class="rd"><use href="#raisin"></use></svg>%s</h3><p class="role">%s</p></figcaption></figure>' % (c, _alt(k), IM(k), c, esc(tag), esc(t), esc(role))).find('figure')
+        if ref is not None: ref.insert_after(f); ref = f
+        else: track.append(f)
+
 # ------------------------------------------------------------------ assemblage
 def home53(h, news_www, news_pro):
     s = _s(h)
@@ -166,6 +214,7 @@ def home53(h, news_www, news_pro):
     hero = secs.get('hero')
     # hero : sans tampon ni bandeau horaires (il passe sous l'en-tête), « Vous êtes » discret sous les boutons
     for x in hero.select('.stamp, .hours'): x.decompose()
+    photos_hero(hero)
     btns = hero.select_one('.hl .btns')
     if btns:
         ve = _s('<p class="ve53q">Vous êtes&nbsp;<a href="%s/vous-etes#particulier">particulier</a><a href="%s/vous-etes#professionnel">professionnel</a><a href="%s/vous-etes#producteur">producteur</a></p>' % (B, B, B))
@@ -188,6 +237,7 @@ def home53(h, news_www, news_pro):
         if sp: sp.string = 'Trois appellations, une indication géographique, quatre couleurs et onze vins. Choisissez une couleur pour en voir le détail.'
         coul = '<section class="sec cl53" id="couleurs">' + str(shelf) + '</section>'
     visages = secs.get('visages')
+    if visages: photos_visages(visages)
     salles = secs.get('salles-home')
     profils = secs.get('profils')
     out = [str(hero), activites(), agenda(news_www, news_pro), str(cave) if cave else '', coul, str(visages) if visages else '',
