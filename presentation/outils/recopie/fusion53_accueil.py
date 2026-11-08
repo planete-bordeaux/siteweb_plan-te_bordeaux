@@ -1,7 +1,7 @@
 # DA 53 · accueil selon les remarques d'Annabelle (4 nov. 2026). Part de l'accueil DA 40 déjà construit (home_main) et :
 #  - hero DA 40 sans tampon, « Vous êtes : particulier · professionnel · producteur » discret sous les boutons (DA 46) ;
 #  - « Un lieu, quatre activités » façon DA 46, sans bouteilles en autocollant ;
-#  - « Ce qui se passe à Beychac » façon DA 49 (3 temps forts, événements datés, actualités de l'espace adhérent), remonté ;
+#  - « Ce qui se passe à Beychac » façon DA 34 (article à la une, agenda daté, actualités de l’espace adhérent), remonté ;
 #  - bandeau Cave DA 40 (seul aplat gardé) ;
 #  - « Toutes les couleurs sont dans notre nature » : titre et cartes DA 46 + aperçu rapide de la DA 40 au clic ;
 #  - « Ceux qui font nos vins » : disposition DA 40, placé plus bas (comme la DA 46) ;

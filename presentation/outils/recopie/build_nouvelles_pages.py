@@ -14,7 +14,7 @@ FT_SIGN = re.search(r'<a class="ft-sign".*?</a>', HUB, re.S).group(0)
 SECTIONS = [
   ('menu', 'Les pages du menu',
    "Le menu des DA mène à de vraies pages. Celles-ci sont nouvelles : votre site actuel n'en a pas l'équivalent. Elles ne reprennent que des contenus réels (vos pages, votre Drive).", [
-    ('menu-accueil', 'Accueil', '', "La page d'accueil de chaque maquette, gardée telle quelle, avec les vraies dernières actualités du site et de l'espace adhérent.", '/', '/'),
+    ('menu-accueil', 'Accueil', '', "La page d'accueil de chaque maquette, avec les vraies dernières actualités du site et de l'espace adhérent. Celle de la DA 53 suit les remarques d'Annabelle, avec l'agenda de la DA 34 et les photos d'Emma Tournier.", '/', '/'),
     ('menu-syndicat', 'Le Syndicat', '', "Une page d'entrée qui mène aux vraies pages du Syndicat, avec leurs vrais titres : présentation, services, délégués, chiffres-clés, histoire, appellations, partenaires.", '/le-syndicat', '/le-syndicat'),
     ('menu-cave', 'La Cave des Bordeaux', '', "La Cave, le choix par couleur et l'accès, puis les renvois vers les recettes, les cépages et les millésimes.", '/la-cave-des-bordeaux', '/la-cave-des-bordeaux'),
     ('menu-salles', 'Location de salles', '', "Le gabarit salles de la maquette : « Vous serez combien ? », les six espaces, le matériel et la demande de devis.", '/location-de-salles', '/location-de-salles'),
