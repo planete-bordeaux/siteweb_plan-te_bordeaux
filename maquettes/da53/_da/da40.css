@@ -1913,6 +1913,16 @@ h2 .edo,h3 .edo,.t2 .edo,.carts .edo,.gq .edo,.edo53,.s5 .tx .t2 .edo{font-famil
 .news53 .th img{object-fit:cover}
 .news53>a{align-items:center}
 .sub53 a{display:inline;box-shadow:none;padding:0;flex:none}
+/* Sous-menus : on peut descendre vers le panneau, même en diagonale, sans qu'il se ferme.
+   La passerelle invisible passe au-dessus de la bande quatre couleurs de l'en-tête et couvre la largeur du panneau ;
+   le panneau reste visible un court instant après la sortie de la souris. */
+@media (hover:hover) and (pointer:fine) and (min-width:1280px){
+  .nav .vous:hover::before{left:-8px;right:auto;width:min(640px,92vw);top:calc(100% - 2px);height:24px;z-index:2}
+  .nav .vous>.vpanel{display:grid;visibility:hidden;opacity:0;transform:translateY(-4px);animation:none;
+    transition:opacity .16s ease .18s,transform .16s ease .18s,visibility 0s linear .34s}
+  .nav .vous:hover>.vpanel,.nav .vous>.vpanel.open{visibility:visible;opacity:1;transform:none;
+    transition:opacity .16s ease,transform .16s ease,visibility 0s}
+}
 
 /* ===== DA 53 · La Cave des Bordeaux et Le Syndicat (pages propres à la DA) — fusion53_cave.py ===== */
 
