@@ -23,6 +23,7 @@ SERIES_NOUVELLES = {
     'annabelle2': {'label': 'Pour Annabelle', 'date': '26 oct.'},
     'michemin': {'label': 'À mi-chemin', 'date': '26 oct.'},
     'remarques': {'label': 'D’après les remarques d’Annabelle', 'date': '5 nov.'},
+    'arbo': {'label': 'Votre arborescence', 'date': '27 nov.'},
 }
 NOMBRES = {2: 'Deux', 3: 'Trois', 4: 'Quatre', 5: 'Cinq', 6: 'Six', 7: 'Sept', 8: 'Huit', 9: 'Neuf', 10: 'Dix', 11: 'Onze', 12: 'Douze', 13: 'Treize', 14: 'Quatorze', 15: 'Quinze', 16: 'Seize', 17: 'Dix-sept', 18: 'Dix-huit', 19: 'Dix-neuf', 20: 'Vingt'}
 

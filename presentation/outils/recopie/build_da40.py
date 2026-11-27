@@ -1266,10 +1266,10 @@ def build(only=None):
                 if FUSION: cls, main = F53.apres_page(p, cls, main, p.get('lang') or 'fr')
                 doc = page_doc(p, cls + ' site-pro', main)
             elif p['path'] == '/':
-                doc = page_doc(p, 'tpl-home', K.home_main(news('/actualites', 9 if FUSION else 4), news('/pro/news-pro', 4)))
+                doc = page_doc(p, 'tpl-home', K.home_main(news('/actualites', 10 if K.ARBO else 9 if FUSION else 4), news('/pro/news-pro', 4)))
             elif p['path'] == '/en':
                 # accueil anglais = accueil de la DA, textes traduits
-                doc = page_doc(p, 'tpl-home', T.traduire_html(K.home_main(news('/actualites', 9 if FUSION else 4), news('/pro/news-pro', 4)), D_EN))
+                doc = page_doc(p, 'tpl-home', T.traduire_html(K.home_main(news('/actualites', 10 if K.ARBO else 9 if FUSION else 4), news('/pro/news-pro', 4)), D_EN))
             else:
                 cls, main = DISPATCH[p['tpl']](p)
                 if info and p['tpl'] != 'accueil': main += ''.join(infos_html(b) for b in info)

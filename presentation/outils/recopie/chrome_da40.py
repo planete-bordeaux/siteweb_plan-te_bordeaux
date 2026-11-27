@@ -12,7 +12,9 @@ SRC = os.path.join(PROJ, 'sources')
 # DA 53 « selon les remarques d'Annabelle » : même code que la DA 40, avec ses changements (style_da53.css, script_da53.js,
 # blocs marqués FUSION). Lancée par build_da53.py (variable PB_DA=da53).
 SITE_DA = os.environ.get('PB_DA', 'da40')
-FUSION = SITE_DA == 'da53'
+FUSION = SITE_DA in ('da53', 'da54')
+# DA 54 « l'arborescence du 23 novembre » : la DA 53 + l'arborescence validée par Annabelle et Cécile (fusion54_arbo.py)
+ARBO = SITE_DA == 'da54'
 B = '/' + SITE_DA
 DA = B + '/_da'
 
@@ -76,6 +78,8 @@ def css():
     if FUSION:
         import fusion53
         st += '\n' + _read(os.path.join(HERE, 'style_da53.css')) + '\n' + fusion53.css()
+    if ARBO:
+        st += '\n' + _read(os.path.join(HERE, 'style_da54.css'))
     return st
 
 def js():
@@ -86,6 +90,7 @@ def js():
     sh = sh.replace("{act:'cave',date:'2026-11-02',why:'inventaire'},", '')  # fermeture « inventaire » inventée par la maquette
     sh = sh + '\n' + _read(os.path.join(HERE, 'script_da40.js'))
     if FUSION: sh += '\n' + _read(os.path.join(HERE, 'script_da53.js'))
+    if ARBO and os.path.exists(os.path.join(HERE, 'script_da54.js')): sh += '\n' + _read(os.path.join(HERE, 'script_da54.js'))
     return sh
 
 # ------------------------------------------------------------------ navigation
@@ -96,6 +101,9 @@ def nav_model(lang, exists):
     """Menu de la DA 40 relié aux vraies pages. exists(path) dit si une page existe dans la recopie."""
     def p(fr, en=None):
         return B + (en if (lang == EN and en and exists(en)) else fr)
+    if ARBO:
+        import fusion54_arbo
+        return fusion54_arbo.nav(lang, p)
     return [
         {'label': L(lang, 'Le Syndicat', 'The Syndicate'), 'href': p('/le-syndicat'), 'c': 'var(--beige)', 'kids': [
             (L(lang, 'Le Syndicat', 'The Syndicate'), p('/le-syndicat')),
@@ -204,6 +212,9 @@ SOC = [('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts', 'i-fb')
 def footer(lang, exists, about_links, nl, pro=False, intro='', promenu=()):
     """Pied de la DA 40 (quatre pôles) + une rangée pour les rubriques du site actuel (Nos Bordeaux, à propos, newsletter, réseaux)."""
     def p(fr, en=None): return B + (en if (lang == EN and en and exists(en)) else fr)
+    if ARBO:
+        import fusion54_arbo
+        return fusion54_arbo.footer(lang, p, pro)
     nb = ''.join('<li><a href="%s">%s</a></li>' % (esc(h), esc(l)) for l, h in nav_model(lang, exists)[4]['kids'])
     ab = ''.join('<li><a href="%s">%s</a></li>' % (esc(h), esc(l)) for l, h in about_links)
     soc = ''.join('<li><a href="%s" target="_blank" rel="noopener"><svg class="ico" aria-hidden="true"><use href="#%s"/></svg> %s</a></li>' % (h, i, l) for l, h, i in SOC)
@@ -370,6 +381,9 @@ def home_main(news_www, news_pro):
     if FUSION:
         import fusion53_accueil
         h = fusion53_accueil.home53(h, news_www, news_pro)
+    if ARBO:
+        import fusion54_arbo
+        h = fusion54_arbo.home54(h, news_www, news_pro)
     return h
 
 def _crumb(label):

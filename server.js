@@ -123,7 +123,7 @@ function cleanDemande(S, x) {
 // cle : un type de page de /nouvelles-pages/ (ex. « pro-chiffres ») ou une adresse vue sur le site (ex. « /pro/contact ») ;
 // da : « 46 », « 40 » ou vide (les deux).
 const cleanCle = (v) => { const c = str(v, 300).trim(); return /^[a-z0-9-]{2,40}$/.test(c) || /^\/[^\s<>"]{0,299}$/.test(c) ? c : ''; };
-const cleanDa = (v) => (['46', '40', '53'].includes(String(v)) ? String(v) : '');
+const cleanDa = (v) => (['46', '40', '53', '54'].includes(String(v)) ? String(v) : '');
 function cleanRemarque(S, x) {
   if (!x || typeof x !== 'object') return null;
   const d = {
@@ -244,7 +244,7 @@ function serveFile(req, res, urlPath) {
    - adresses avec paramètres (ex. /actualites?ft=98&fs=) : fichier index--<paramètres>.html à côté ;
    - redirections du site actuel reproduites (da46/_redirects.json) ;
    - médias (wp-content/…) : mêmes chemins, renvoyés vers les fichiers du site actuel. */
-const ISO = /^\/(da46|da40|da53)(?=[/?]|$)/;
+const ISO = /^\/(da46|da40|da53|da54)(?=[/?]|$)/;
 const redirCache = new Map();
 function redirections(site) {
   const f = path.join(ROOT, site, '_redirects.json');

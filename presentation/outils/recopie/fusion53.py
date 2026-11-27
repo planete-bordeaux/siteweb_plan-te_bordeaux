@@ -6,6 +6,7 @@
 import importlib, os, glob
 HERE = os.path.dirname(os.path.abspath(__file__))
 PARTIES = ['fusion53_salles', 'fusion53_cave', 'fusion53_syndicat', 'fusion53_listes', 'fusion53_photos']
+if os.environ.get('PB_DA') == 'da54': PARTIES.append('fusion54_arbo')   # DA 54 : l'arborescence du 23 nov., en dernier
 _mods = None
 def mods():
     global _mods

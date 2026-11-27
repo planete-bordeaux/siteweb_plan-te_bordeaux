@@ -1,0 +1,93 @@
+#!/usr/bin/env python3
+# DA 54 « l'arborescence du 23 novembre » : la DA 53 (même recopie iso, FR et EN) avec l'arborescence validée
+# par Annabelle et Cécile : fusion54_arbo.py (menu, accueil, pied de page, salles, Syndicat, pages archivées)
+# et style_da54.css. L'espace adhérent devient une seule page à faire défiler, montée ici après la construction
+# à partir des vraies pages pro déjà écrites (documents, capsules, équipe).
+#   python3 presentation/outils/recopie/build_da54.py      ->   maquettes/da54/
+import os, sys, runpy, re
+os.environ['PB_DA'] = 'da54'
+HERE = os.path.dirname(os.path.abspath(__file__))
+argv = sys.argv[1:]
+sys.argv = [os.path.join(HERE, 'build_da40.py')] + argv
+runpy.run_path(sys.argv[0], run_name='__main__')
+
+from bs4 import BeautifulSoup
+OUT = os.path.abspath(os.path.join(HERE, '..', '..', '..', 'maquettes', 'da54'))
+B = '/da54'
+
+def _f(path):
+    return os.path.join(OUT, path.strip('/'), 'index.html')
+
+def _prose(path):
+    f = _f(path)
+    if not os.path.exists(f): return None
+    s = BeautifulSoup(open(f, encoding='utf-8').read(), 'html.parser')
+    return s.select_one('.pp-prose')
+
+def _sec(id_, kick, titre, chapo, corps):
+    return ('<section class="sec pro54" id="%s" aria-labelledby="%sT"><div class="wrap pro54-g"><div class="pro54-h"><p class="kick53">%s</p>'
+            '<h2 class="t2" id="%sT">%s</h2><p>%s</p></div><div>%s</div></div></section>') % (id_, id_, kick, id_, titre, chapo, corps)
+
+def page_pro():
+    f = _f('/pro')
+    if not os.path.exists(f): return
+    h = open(f, encoding='utf-8').read()
+    if 'class="pro54-nav"' in h: return
+    s = BeautifulSoup(h, 'html.parser')
+    main = s.find('main')
+    hero = main.select_one('section.ph-hero')
+    svc = main.select_one('section.pro-svc2')
+    news = main.select_one('section.ph-news')
+    kit = hero.select_one('.pk-card a[href]') if hero else None
+    # 1. base documentaire : la page « Règlements et formulaires », plus le kit de la campagne
+    doc = _prose('/pro/services/reglement-et-formulaires/reglement-et-formulaires')
+    doc_h = ''.join(str(c) for c in doc.contents) if doc else ''
+    if kit:
+        doc_h += ('<div class="card54" style="margin-top:20px"><h3>Kit communication</h3><p>Les visuels de la campagne sont à votre disposition.</p>'
+                  '<a class="lk54" href="%s">Téléchargez le kit <svg class="ico"><use href="#i-arrow"/></svg></a></div>') % kit['href']
+    secs = [_sec('documents', 'Base documentaire', 'Règlements et formulaires',
+                 'De la Déclaration d’identification au registre unique de manipulation, tous les documents nécessaires aux adhérents des Bordeaux et Bordeaux Supérieur sont téléchargeables.',
+                 '<div class="prose pp-prose">%s</div>' % doc_h)]
+    # 2. mettre son vin à la Cave
+    secs.append(_sec('cave', 'La Cave des Bordeaux', 'Mettre son vin à la Cave', 'Dépôt-vente, 36 bouteilles minimum.',
+                     '<div class="cards54"><div class="card54"><h3>La Cave des Bordeaux</h3><p>Du lundi au vendredi, 10&nbsp;h–12&nbsp;h&nbsp;30 et 14&nbsp;h–18&nbsp;h&nbsp;30</p>'
+                     '<p><a href="tel:+33557971935">05 57 97 19 35</a></p><a class="lk54" href="%s/la-cave-des-bordeaux">La Cave des Bordeaux <svg class="ico"><use href="#i-arrow"/></svg></a></div></div>' % B))
+    # 3. service capsules : magasin (horaires) et catalogue
+    hor = _prose('/pro/services/service-capsules/horaires')
+    cat = _prose('/pro/services/service-capsules/gammes-tarifs')
+    cap_h = '<div class="cards54"><div class="card54 prose">%s</div><div class="card54 prose"><h3>Catalogue</h3>%s<p><a href="tel:+33557971933">Comptoir · 05 57 97 19 33</a></p></div></div>' % (
+        ''.join(str(c) for c in hor.contents) if hor else '', ''.join(str(c) for c in cat.contents) if cat else '')
+    secs.append(_sec('capsules', 'Services à l’adhérent', 'Service capsules', 'Capsules, CRD, BIB, pions fiscaux et habillage pour les producteurs de toutes les AOP.', cap_h))
+    # 4. L'Info des Bordeaux : le bloc des actualités et des lettres de la page actuelle
+    if news:
+        news['id'] = 'info'; news['class'] = news.get('class', []) + ['pro54']
+    # 5. agenda pro : rubrique demandée dans l'arborescence, à alimenter
+    secs_after = [_sec('agenda-pro', 'Agenda pro', 'Les dates de la filière',
+                       'Dates limites, réunions de secteur, rendez-vous du Syndicat.',
+                       '<p class="note54">Rubrique à créer avec vous&nbsp;: l’agenda des producteurs n’existe pas sur le site actuel. Elle se remplira avec vos dates.</p>')]
+    # 6. l'équipe du Syndicat (sans horaires ni contacts)
+    org = _prose('/pro/syndicat/services/organigramme')
+    lien = None
+    if org:
+        for a in org.select('a[href]'):
+            if 'personnel' in a.get_text().lower(): lien = a; break
+    eq = ('<div class="card54"><h3>Personnel du Syndicat des Bordeaux</h3>%s<a class="lk54" href="%s/pro/syndicat/services/organigramme">Les élus et l’organigramme <svg class="ico"><use href="#i-arrow"/></svg></a></div>') % (
+        ('<p><a href="%s">%s</a></p>' % (lien['href'], lien.get_text(' ', strip=True))) if lien else '', B)
+    secs_after.append(_sec('equipe', 'Le Syndicat', 'L’équipe', 'Les permanents qui travaillent à l’année dans les différents services&nbsp;: adhérents, technique, promotion.', eq))
+    nav = [('documents', 'Base documentaire'), ('cave', 'Mettre son vin à la Cave'), ('capsules', 'Service capsules'), ('info', 'L’Info des Bordeaux'),
+           ('agenda-pro', 'Agenda pro'), ('equipe', 'L’équipe'), ('contact', 'Nous contacter')]
+    nav_h = '<nav class="pro54-nav" aria-label="Sur cette page"><div class="wrap">%s</div></nav>' % ''.join('<a href="#%s">%s</a>' % (i, l) for i, l in nav)
+    # contact : la carte « Nous contacter » de la page actuelle, sans la liste des services (ils sont sur la page)
+    if svc:
+        svc['id'] = 'contact'; svc['class'] = svc.get('class', []) + ['pro54']
+        l = svc.select_one('.svc2-l')
+        if l: l.decompose()
+    hero.insert_after(BeautifulSoup(nav_h + ''.join(secs), 'html.parser'))
+    if news:
+        news.insert_after(BeautifulSoup(''.join(secs_after), 'html.parser'))
+        if svc: secs_after_end = svc.extract(); main.select('section.pro54')[-1].insert_after(secs_after_end)
+    open(f, 'w', encoding='utf-8').write(str(s))
+    print('da54 : espace adhérent en une seule page')
+
+if not argv or '/pro' in argv:
+    page_pro()
