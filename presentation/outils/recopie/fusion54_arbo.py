@@ -72,6 +72,7 @@ def nav(lang, p):
         {'label': T(lang, 'Agenda', 'Diary'), 'href': p('/agenda', '/en/agenda'), 'c': 'var(--claret)', 'kids': [
             (T(lang, 'Agenda', 'Diary'), p('/agenda', '/en/agenda')),
             (T(lang, 'Articles', 'Articles'), p('/actualites', '/en/actualites')),
+            (T(lang, 'Proposer un événement', 'Submit an event'), B + '/proposer-un-evenement'),
         ]},
     ]
 
@@ -149,22 +150,32 @@ def _hero(hero):
     if cm: cm.string = 'Photos Favoreat design · CIVB, Emma Tournier, Christophe Gaye'
 
 def _agenda(news_www):
+    """Disposition validée avec le parcours « Publier dans l'agenda » (maquette Figma, écran « Rendu public · Accueil ») :
+    l'événement à la une en grand, la liste « À l'agenda » à côté, et l'accès au formulaire."""
     evs = []
     for n in news_www:
         q = FA._quand(n)
         if q: evs.append((n, q))
-        if len(evs) == 4: break
-    ag = ''.join(('<a href="%s"%s><span class="dt"><b>%s</b><span>%s</span></span><strong>%s</strong><em>%s</em>'
-                  '<span class="cs"><span class="chip53" style="--c:var(--rose)">Planète Bordeaux</span></span></a>') % (
-        esc(n['href']), (' data-date="%s"' % q[3]) if q[3] else '', esc(q[0]), esc(q[1]), esc(n['title']), esc(q[2])) for n, q in evs)
+        if len(evs) == 5: break
+    if not evs: return ''
+    (f, qf), rest = evs[0], evs[1:]
+    une = ('<a class="un54" href="%s"><span class="ph">%s<span class="dd"><b>%s</b>%s</span></span>'
+           '<span class="cgs"><span class="cg54 ev">Événement</span><span class="mt">%s</span></span><h3>%s</h3><p>%s</p>'
+           '<span class="lk">Voir la fiche <svg class="ico"><use href="#i-arrow"/></svg></span></a>') % (
+        esc(f['href']), FA._img(f, lazy=False), esc(qf[0]), esc(qf[1]), esc(qf[2]), esc(f['title']), esc(FA._cut(f.get('ex'), 160)))
+    ag = ''.join(('<a href="%s"%s><span class="dt"><b>%s</b><span>%s</span></span><span class="cs"><span class="cg54 ev">Événement</span></span>'
+                  '<strong>%s</strong><em>%s</em></a>') % (
+        esc(n['href']), (' data-date="%s"' % q[3]) if q[3] else '', esc(q[0]), esc(q[1]), esc(n['title']), esc(q[2])) for n, q in rest)
     return '''<section class="sec ag54" id="agenda" aria-labelledby="agT54">
- <div class="wrap ag54-g">
-  <div class="ag54-h"><p class="kick53">Agenda</p><h2 class="t2" id="agT54">Ce qui se passe à Beychac</h2>
-  <p>Les prochaines dates de la maison, pour le public comme pour les producteurs.</p>
-  <a class="lk" href="%s/agenda">Tout l’agenda <svg class="ico"><use href="#i-arrow"/></svg></a></div>
-  <div class="ag53" id="ag53">%s</div>
+ <div class="wrap">
+  <div class="ag54-top"><h2 class="t2" id="agT54"><span class="mk54">À la une</span> cette semaine</h2><a class="lk" href="%s/actualites">Toutes les actualités <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+  <div class="ag54-g">%s
+   <div><h3 class="sub53">À l’agenda <a href="%s/agenda">Tout l’agenda</a></h3>
+    <div class="ag53" id="ag53">%s</div>
+    <p class="pe54">Vous organisez un événement à la propriété&nbsp;? <a href="%s/proposer-un-evenement">Proposez-le à l’agenda <svg class="ico"><use href="#i-arrow"/></svg></a></p></div>
+  </div>
  </div>
-</section>''' % (B, ag)
+</section>''' % (B, une, B, ag, B)
 
 def _lettre():
     return '''<section class="nl54" id="lettre" aria-labelledby="nlT54">

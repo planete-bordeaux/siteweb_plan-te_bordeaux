@@ -511,3 +511,8 @@ NEW_PAGES = {
     '/vous-etes': ('Vous êtes… – Planète Bordeaux', 'Particulier, producteur ou professionnel : ce que Planète Bordeaux vous propose.', None, 'tpl-da tpl-vous'),
     '/le-syndicat': ('Le Syndicat – Planète Bordeaux', 'Les pages du Syndicat des Bordeaux et Bordeaux Supérieur : présentation, services, délégués, chiffres-clés, histoire, appellations, partenaires.', None, 'tpl-da tpl-syndicat'),
 }
+FR_SEUL = ()
+if ARBO:   # DA 54 : le parcours « Publier dans l'agenda » (maquette Figma « Formulaire événements V2 », 30 nov.)
+    import fusion54_agenda
+    NEW_PAGES.update(fusion54_agenda.PAGES)
+    FR_SEUL = tuple(fusion54_agenda.PAGES)

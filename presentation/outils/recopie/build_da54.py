@@ -62,9 +62,12 @@ def page_pro():
     if news:
         news['id'] = 'info'; news['class'] = news.get('class', []) + ['pro54']
     # 5. agenda pro : rubrique demandée dans l'arborescence, à alimenter
-    secs_after = [_sec('agenda-pro', 'Agenda pro', 'Les dates de la filière',
-                       'Dates limites, réunions de secteur, rendez-vous du Syndicat.',
-                       '<p class="note54">Rubrique à créer avec vous&nbsp;: l’agenda des producteurs n’existe pas sur le site actuel. Elle se remplira avec vos dates.</p>')]
+    secs_after = [_sec('agenda-pro', 'Agenda', 'Publier dans l’agenda',
+                       'Vos événements et offres œnotouristiques dans l’agenda de Planète Bordeaux, sans compte&nbsp;: votre adresse e-mail suffit.',
+                       ('<div class="cards54"><div class="card54"><h3>Proposer un événement</h3><p>Un rendez-vous à date précise ou une offre toute l’année. Relu par l’équipe sous 3 jours ouvrés.</p>'
+                        '<a class="lk54" href="%s/proposer-un-evenement">Proposer un événement <svg class="ico"><use href="#i-arrow"/></svg></a></div>'
+                        '<div class="card54"><h3>Suivi de mes propositions</h3><p>Retrouvez, corrigez ou actualisez vos publications.</p>'
+                        '<a class="lk54" href="%s/suivi-de-mes-propositions">Mes propositions <svg class="ico"><use href="#i-arrow"/></svg></a></div></div>') % (B, B))]
     # 6. l'équipe du Syndicat (sans horaires ni contacts)
     org = _prose('/pro/syndicat/services/organigramme')
     lien = None
@@ -75,7 +78,7 @@ def page_pro():
         ('<p><a href="%s">%s</a></p>' % (lien['href'], lien.get_text(' ', strip=True))) if lien else '', B)
     secs_after.append(_sec('equipe', 'Le Syndicat', 'L’équipe', 'Les permanents qui travaillent à l’année dans les différents services&nbsp;: adhérents, technique, promotion.', eq))
     nav = [('documents', 'Base documentaire'), ('cave', 'Mettre son vin à la Cave'), ('capsules', 'Service capsules'), ('info', 'L’Info des Bordeaux'),
-           ('agenda-pro', 'Agenda pro'), ('equipe', 'L’équipe'), ('contact', 'Nous contacter')]
+           ('agenda-pro', 'Publier dans l’agenda'), ('equipe', 'L’équipe'), ('contact', 'Nous contacter')]
     nav_h = '<nav class="pro54-nav" aria-label="Sur cette page"><div class="wrap">%s</div></nav>' % ''.join('<a href="#%s">%s</a>' % (i, l) for i, l in nav)
     # contact : la carte « Nous contacter » de la page actuelle, sans la liste des services (ils sont sur la page)
     if svc:

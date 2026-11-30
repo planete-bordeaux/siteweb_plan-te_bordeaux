@@ -337,7 +337,7 @@ def page_doc(page, body_cls, main, lang=None, head=None, title_404=None, cur_pat
     hl = C.html_lang(page) if page else lang
     path = cur_path if cur_path is not None else (page['path'] if page else '')
     fr, en = lang_links(page) if page and page.get('head') else (B + '/', B + '/en')
-    if path in K.NEW_PAGES: fr, en = B + path, B + '/en' + path
+    if path in K.NEW_PAGES: fr, en = B + path, (B + '/en' if path in getattr(K, 'FR_SEUL', ()) else B + '/en' + path)
     return f'''<!doctype html>
 <html lang="{hl}">
 <head>
@@ -1281,12 +1281,13 @@ def build(only=None):
             errs.append((p['path'], repr(e)))
     fns = {'/la-cave-des-bordeaux': K.page_cave, '/location-de-salles': K.page_salles, '/vous-etes': K.page_vous, '/le-syndicat': page_syndicat}
     for pth, (title, desc, _fn, cls) in K.NEW_PAGES.items():
-        fn = fns[pth]
+        fn = fns.get(pth) or _fn
         head = '<title>%s</title>\n<meta name="description" content="%s">' % (esc(title), esc(desc))
         fake = {'lang': 'fr', 'head': {'html_lang': 'fr-FR', 'alternates': []}, 'path': pth}
         main = fn()
         if FUSION: main = F53.apres_da(pth, main, 'fr')
         C.write(SITE, pth, page_doc(fake, cls, main, lang='fr', head=head, cur_path=pth)); n += 1
+        if pth in getattr(K, 'FR_SEUL', ()): continue   # pages de la DA 54 réservées aux producteurs : en français seulement
         # version anglaise : mêmes blocs, textes traduits (traductions_en/)
         fe = {'lang': 'en', 'head': {'html_lang': 'en-GB', 'alternates': [{'hreflang': 'fr', 'href': C.LIVE + pth}, {'hreflang': 'en', 'href': C.LIVE + '/en' + pth}]}, 'path': '/en' + pth}
         C.write(SITE, '/en' + pth, page_doc(fe, cls, T.traduire_html(main, D_EN), lang='en', head=T.traduire_head(head, D_EN), cur_path='/en' + pth)); n += 1
