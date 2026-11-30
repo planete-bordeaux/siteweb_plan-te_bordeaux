@@ -862,494 +862,754 @@
   {
    "id": "rmw2ebf3a5d5g",
    "at": "2026-11-04T17:33:44.701Z",
-   "maj": "2026-11-04T17:33:44.701Z",
+   "maj": "2026-11-30T20:46:15.418Z",
    "by": "Annabelle",
    "cle": "menu-accueil",
    "da": "",
    "titre": "Accueil",
    "t": "+18 : préférence collective pour la version pop-up centré plus petite comme sur la DA46\n\nHeader : Préférence sur le menu et ses animations de la DA40 sans blocs couleurs mais avec bandeau horaires placé comme dans DA46\n\nHero : DA40 plus dynamique et aéré, j'aime bien par contre le \"Vous êtes ...\" sous les boutons CTA principaux présents discrètement sur DA46 (ça désengorge le menu)\n\n1 lieu 4 activités : DA46 proposition plus légère visuellement, je préfère mais sans les bouteilles en stickers mais j'aime beaucoup la disposition moins rigide que DA40\n\nAgenda/Actu : pas convaincue de la disposition pour les deux DA40/DA46 je vais retrouver sur les archives ce qui me plaisait\n\nCave : DA40 ma préférée qui contraste bien là où la DA46 se confond trop parmi toutes ces infos\n\nCouleurs de vins : J'aime bien le titre et la disposition de la DA46, mais j'aime aussi sur la DA40 qu'on puisse avoir un quick look sur la catégorie avec quelques détails supplémentaires sans avoir à entrer dans une page distincte directement \n\nCeux qui font le vin : disposition de la DA40 mais au même niveau que la DA46 sur la page plus bas\n\nPrésident DA46 : idem que l'agenda je vais retrouver les anciennes où ça me plaisait +\n\nSalles : préférence pour DA40 plus simple la DA46 est trop lourde et détaillée \n\nLe syndicat : DA40 j'aime bien la mise en forme mais pas les blocs aplats de couleurs, peut-être partit sur 4/6 photos pour les pages principales les plus utiles + menu accès rapide texte avec le reste pages comme sur la DA46 \n\nCapsules : Bandeau DA46 c'est pas mal il sépare bien, sinon l'inclure dans syndicat sinon en bandeau les 2 me vont   \n\nNous trouver : je préfère la DA46 mais trop imposante la taille allouée sur la DA40 est plus adaptée (j'aime pas du tout les flèches en effet script à la main au global, c'est pas à la charte et ça fait un peu vieillot)\n\nNewsletter : pourquoi pas garder la disposition DA40 mais avec design comme DA46\n\nFooter : DA46 car il est blanc simple il fait exactement ce qu'on attend d'un footer ni plus ni moins",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : pop-up +18 petite et centrée, menu et animations de la DA 40 sans aplats avec le bandeau horaires sous l’en-tête, « Vous êtes… » sous les boutons du hero, « 1 lieu, 4 activités » façon DA 46 sans bouteilles, Cave DA 40, couleurs DA 46 avec l’aperçu rapide DA 40, visages plus bas, salles DA 40, Syndicat en photos + accès rapide texte, bandeau capsules DA 46, Nous trouver à la taille DA 40 sans flèche, lettre DA 40 au style DA 46, pied de page DA 46. La DA 54 reprend tout cela avec votre arborescence du 23 novembre.",
    "log": [
     {
      "at": "2026-11-04T17:33:44.701Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:15.418Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:15.418Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2eip0rikya",
    "at": "2026-11-04T17:39:24.156Z",
-   "maj": "2026-11-04T17:39:24.156Z",
+   "maj": "2026-11-30T20:46:15.767Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "",
    "titre": "Le Syndicat",
    "t": "Histoire : DA40 je préfère la frise centrale avec l'alternance infos G/D, les deux ne sont pas tant différentes sur la forme mais la DA46 semble plus épurée et intemporelle sur les couleurs",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : frise centrale alternée de la DA 40, avec les couleurs sobres de la DA 46. (Dans la DA 54, Historique est archivée comme prévu dans votre arborescence.)",
    "log": [
     {
      "at": "2026-11-04T17:39:24.156Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:15.767Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:15.767Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2em0oa6150",
    "at": "2026-11-04T17:41:59.239Z",
-   "maj": "2026-11-04T17:41:59.239Z",
+   "maj": "2026-11-30T20:46:16.117Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "",
    "titre": "Le Syndicat",
    "t": "Rôles et missions : je préfère la DA46 les blocs facilitent la lecture (donne envie de lire malgré le contenu raconté qui est peu intéressant car très institutionnel)",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : Rôles et missions en blocs façon DA 46.",
    "log": [
     {
      "at": "2026-11-04T17:41:59.239Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:16.117Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:16.117Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2enb6vh1m5",
    "at": "2026-11-04T17:42:59.669Z",
-   "maj": "2026-11-04T17:42:59.669Z",
+   "maj": "2026-11-30T20:46:16.356Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "40",
    "titre": "Le Syndicat",
    "t": "Le beige.... j'ai du mal.",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait : plus de beige nulle part dans les DA 53 et 54, le bordeaux remplace le beige pour le Syndicat.",
    "log": [
     {
      "at": "2026-11-04T17:42:59.669Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:16.356Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:16.356Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2eoihh0z3q",
    "at": "2026-11-04T17:43:55.631Z",
-   "maj": "2026-11-04T17:43:55.631Z",
+   "maj": "2026-11-30T20:46:16.631Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "46",
    "titre": "Le Syndicat",
    "t": "Menu sobre, peut-être rajouter un peu de surbrillance au passage de la souris en couleurs pour égayer",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans les DA 53 et 54 : surbrillance colorée au survol du menu, à la couleur de chaque rubrique.",
    "log": [
     {
      "at": "2026-11-04T17:43:55.631Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:16.631Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:16.631Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2f872v3kwb",
    "at": "2026-11-04T17:59:14.039Z",
-   "maj": "2026-11-04T17:59:14.039Z",
+   "maj": "2026-11-30T20:46:16.957Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "",
    "titre": "Le Syndicat",
    "t": "Contact : pour les 2 l'intégrer directement sous le menu un petit bloc rapide les formulaires ne sont pas utiles",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans les DA 53 et 54 : formulaire retiré, un petit bloc « Nous contacter » sous le menu de rubrique. Dans la DA 54, c’est même le seul bloc gardé dans la colonne de gauche, comme dans votre arborescence.",
    "log": [
     {
      "at": "2026-11-04T17:59:14.039Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:16.957Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:16.957Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2f9rgmk8ol",
    "at": "2026-11-04T18:00:27.032Z",
-   "maj": "2026-11-04T18:00:27.032Z",
+   "maj": "2026-11-30T20:46:17.244Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "",
    "titre": "Le Syndicat",
    "t": "Services : préférence sur DA46 même un peu trop d'infos on peut alléger",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : cartes DA 46 sur deux colonnes, la suite des longs textes repliée (« Lire la suite »), horaires et contacts compacts.",
    "log": [
     {
      "at": "2026-11-04T18:00:27.032Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:17.244Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:17.244Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fc1o58tcl",
    "at": "2026-11-04T18:02:13.573Z",
-   "maj": "2026-11-04T18:02:13.573Z",
+   "maj": "2026-11-30T20:46:17.648Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "",
    "titre": "Le Syndicat",
    "t": "Organigramme : DA40 mon préféré, simple et sobre + le noir et blanc ramène de la cohérence visuelle pratique car on a pas une série homogène de photos",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : disposition DA 40, toutes les photos en noir et blanc.",
    "log": [
     {
      "at": "2026-11-04T18:02:13.573Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:17.648Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:17.648Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fcz59lc9i",
    "at": "2026-11-04T18:02:56.957Z",
-   "maj": "2026-11-04T18:02:56.957Z",
+   "maj": "2026-11-30T20:46:18.060Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "",
    "titre": "Le Syndicat",
    "t": "Délégués : DA46 préféré",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : Délégués façon DA 46.",
    "log": [
     {
      "at": "2026-11-04T18:02:56.957Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:18.060Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:18.060Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2feypwf1kn",
    "at": "2026-11-04T18:04:29.742Z",
-   "maj": "2026-11-04T18:04:29.742Z",
+   "maj": "2026-11-30T20:46:18.391Z",
    "by": "Annabelle",
    "cle": "menu-syndicat",
    "da": "",
    "titre": "Le Syndicat",
    "t": "Chiffres clés : je préfère la disposition DA40 mais sans le beige, avec les petites icônes qui rendent plus visuel mêmes remarques sur la fiche ID",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : disposition DA 40 avec les pictos, cartes blanches sans beige, fiche d’identité dans un cadre blanc.",
    "log": [
     {
      "at": "2026-11-04T18:04:29.742Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:18.391Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:18.391Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fjctoyx0p",
    "at": "2026-11-04T18:07:54.677Z",
-   "maj": "2026-11-04T18:07:54.677Z",
+   "maj": "2026-11-30T20:46:18.667Z",
    "by": "Annabelle",
    "cle": "menu-cave",
    "da": "",
    "titre": "La Cave des Bordeaux",
    "t": "Hero : à l'inverse de la page principale je trouve là que le rouge de la DA40 est trop intense pour une page mais je reste dubitative sur le rouge en transparence pour le fond que je substituerais pour du blanc. Niveau disposition et hiérarchie du texte je reste sur ma préférence de la DA40 plus synthétique mais qui guide l'utilisateur à scroll down plus facilement",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : hero de la DA 40 (même hiérarchie de texte) sur fond blanc, le rouge seulement en accent.",
    "log": [
     {
      "at": "2026-11-04T18:07:54.677Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:18.667Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:18.667Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fkuifc90q",
    "at": "2026-11-04T18:09:04.201Z",
-   "maj": "2026-11-04T18:09:04.201Z",
+   "maj": "2026-11-30T20:46:19.091Z",
    "by": "Annabelle",
    "cle": "menu-cave",
    "da": "",
    "titre": "La Cave des Bordeaux",
    "t": "Couleurs vins : pourquoi pas garder à l'intérieur de la page la DA40 et garder la DA46 sur la home page",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait : sur l’accueil, titre et cartes DA 46 ; dans la page de la Cave, le bloc des couleurs DA 40 avec l’aperçu rapide.",
    "log": [
     {
      "at": "2026-11-04T18:09:04.201Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:19.091Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:19.091Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fm2ue06lp",
    "at": "2026-11-04T18:10:01.658Z",
-   "maj": "2026-11-04T18:10:01.658Z",
+   "maj": "2026-11-30T20:46:19.435Z",
    "by": "Annabelle",
    "cle": "menu-cave",
    "da": "40",
    "titre": "La Cave des Bordeaux",
    "t": "Accès rapide aux catégories bienvenu dirige les utilisateurs",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Gardé dans les DA 53 et 54 : l’accès rapide aux catégories reste en haut de la page Cave.",
    "log": [
     {
      "at": "2026-11-04T18:10:01.658Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:19.435Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:19.435Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fpgabeetu",
    "at": "2026-11-04T18:12:39.045Z",
-   "maj": "2026-11-04T18:12:39.045Z",
+   "maj": "2026-11-30T20:46:19.696Z",
    "by": "Annabelle",
    "cle": "menu-salles",
    "da": "",
    "titre": "Location de salles",
    "t": "Hero : préférence pour DA40 plus incarnée, le titre et les photos sont bien visibles mais je préfère les quelques détails sur fond gris clair au dessus des boutons CTA que sur fond blanc où ils se perdent",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : hero DA 40, et les chiffres sur fond gris clair au-dessus des boutons. Dans la DA 54, plus de tarif « à partir de », comme dans votre arborescence.",
    "log": [
     {
      "at": "2026-11-04T18:12:39.045Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:19.696Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:19.696Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fsdpquiuq",
    "at": "2026-11-04T18:14:55.683Z",
-   "maj": "2026-11-04T18:14:55.683Z",
+   "maj": "2026-11-30T20:46:20.024Z",
    "by": "Annabelle",
    "cle": "menu-salles",
    "da": "",
    "titre": "Location de salles",
    "t": "Espaces : DA46 plus simple à naviguer on voit presque tout sans avoir à scroller, les curseurs de sélection du nb de convives rajoutent une étape peu utile sur DA40 mais je préfère la manière dont le détail de configuration (banquet, cocktail,...) est détaillé",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : plus de curseur, les six espaces en grille compacte façon DA 46, avec le détail des configurations de la DA 40 (théâtre, classe, banquet, cocktail, en U).",
    "log": [
     {
      "at": "2026-11-04T18:14:55.683Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:20.024Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:20.024Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fsziuykwb",
    "at": "2026-11-04T18:15:23.964Z",
-   "maj": "2026-11-04T18:15:23.964Z",
+   "maj": "2026-11-30T20:46:20.322Z",
    "by": "Annabelle",
    "cle": "menu-salles",
    "da": "",
    "titre": "Location de salles",
    "t": "Matériel : plus simple et efficace sur la DA40",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Gardé dans les DA 53 et 54 : le matériel façon DA 40.",
    "log": [
     {
      "at": "2026-11-04T18:15:23.964Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:20.322Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:20.322Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fujlh3fiq",
    "at": "2026-11-04T18:16:36.618Z",
-   "maj": "2026-11-04T18:16:36.618Z",
+   "maj": "2026-11-30T20:46:20.591Z",
    "by": "Annabelle",
    "cle": "menu-salles",
    "da": "",
    "titre": "Location de salles",
    "t": "Formulaire : DA40 pour sa simplicité on visualise l'ensemble ce qui amène plus facilement à le compléter on arrive à projeter le temps qu'on va mettre à le remplir.",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Gardé dans la DA 53 : formulaire DA 40 sur une seule vue. Dans la DA 54, il devient une « Demande de renseignements » (sans devis ni « Pour quel moment »), comme dans votre arborescence.",
    "log": [
     {
      "at": "2026-11-04T18:16:36.618Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:20.591Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:20.591Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2fxh0an44w",
    "at": "2026-11-04T18:18:53.238Z",
-   "maj": "2026-11-04T18:18:53.238Z",
+   "maj": "2026-11-30T20:46:20.918Z",
    "by": "Annabelle",
    "cle": "menu-vous-etes",
    "da": "46",
    "titre": "Vous êtes… ?",
    "t": "Je préfère ce format bouton accès rapide avec les menus personnalisés selon profils directement, moins de scroll l'info arrive rapidement à nous",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : trois profils côte à côte avec leurs liens directs, et des boutons d’accès rapide sur mobile.",
    "log": [
     {
      "at": "2026-11-04T18:18:53.238Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:20.918Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:20.918Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2g1vuuoml9",
    "at": "2026-11-04T18:22:19.097Z",
-   "maj": "2026-11-04T18:22:19.097Z",
+   "maj": "2026-11-30T20:46:21.191Z",
    "by": "Annabelle",
    "cle": "menu-plan",
    "da": "",
    "titre": "Toutes les pages",
    "t": "Actualités : je préfère DA40 mais intégrer les filtres de recherche à la verticale sur la droite ou gauche",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : liste de la DA 40 avec les filtres à la verticale sur le côté (repliés sous un bouton sur mobile).",
    "log": [
     {
      "at": "2026-11-04T18:22:19.097Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:21.191Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:21.191Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2g4oi16vob",
    "at": "2026-11-04T18:24:29.538Z",
-   "maj": "2026-11-04T18:24:29.538Z",
+   "maj": "2026-11-30T20:46:21.552Z",
    "by": "Annabelle",
    "cle": "menu-plan",
    "da": "",
    "titre": "Toutes les pages",
    "t": "Cépages : DA40 c'est une page d'information, on doit simplifier l'accès, j'essayerais bien une autres mise en page encore plus simple",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : fiche cépage simplifiée. Dans la DA 54, Cépages est archivée comme prévu dans votre arborescence (toujours en ligne, plus dans les menus).",
    "log": [
     {
      "at": "2026-11-04T18:24:29.538Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:21.552Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:21.552Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2g5u3vbeak",
    "at": "2026-11-04T18:25:23.456Z",
-   "maj": "2026-11-04T18:25:23.456Z",
+   "maj": "2026-11-30T20:46:21.868Z",
    "by": "Annabelle",
    "cle": "menu-plan",
    "da": "",
    "titre": "Toutes les pages",
    "t": "Millésimes : DA46 très bien",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : Millésimes façon DA 46. (Archivée dans la DA 54, selon votre arborescence.)",
    "log": [
     {
      "at": "2026-11-04T18:25:23.456Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:21.868Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:21.868Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2g7lnwphva",
    "at": "2026-11-04T18:26:45.821Z",
-   "maj": "2026-11-04T18:26:45.821Z",
+   "maj": "2026-11-30T20:46:22.183Z",
    "by": "Annabelle",
    "cle": "menu-plan",
    "da": "",
    "titre": "Toutes les pages",
    "t": "Accords : DA40 plus facile à naviguer, mais ici aussi intégrer les filtres de recherche à la verticale sur la droite ou gauche",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : Accords de la DA 40 avec les filtres à la verticale sur le côté. (Archivée dans la DA 54, selon votre arborescence.)",
    "log": [
     {
      "at": "2026-11-04T18:26:45.821Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:22.183Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:22.183Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2gju2lxtcy",
    "at": "2026-11-04T18:36:16.594Z",
-   "maj": "2026-11-04T18:36:16.594Z",
+   "maj": "2026-11-30T20:46:22.470Z",
    "by": "Annabelle",
    "cle": "menu-accueil",
    "da": "",
    "titre": "Accueil",
    "t": "Agenda/Actu : je préfère ce qui avait été fait dans l'archive DA35 ou bien DA49 en remontant bloc Agenda à la place de Syndicat et Confrérie",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait : dans la DA 53, l’agenda est remonté avec la disposition « À la une + agenda + actualités » ; dans la DA 54, l’accueil reprend votre maquette du parcours agenda (« À la une cette semaine », l’événement en grand et la liste à côté).",
    "log": [
     {
      "at": "2026-11-04T18:36:16.594Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:22.470Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:22.470Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2glwl83ppi",
    "at": "2026-11-04T18:37:53.167Z",
-   "maj": "2026-11-04T18:37:53.167Z",
+   "maj": "2026-11-30T20:46:23.164Z",
    "by": "Annabelle",
    "cle": "menu-accueil",
    "da": "",
    "titre": "Accueil",
    "t": "Mot du Président : reprendre DA48 dans les archives",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans la DA 53 : le mot du président façon DA 48, avec une vraie citation. Dans la DA 54, il passe dans le menu Le Syndicat, comme dans votre arborescence.",
    "log": [
     {
      "at": "2026-11-04T18:37:53.167Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:23.164Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:23.164Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2gqr4c219w",
    "at": "2026-11-04T18:41:39.435Z",
-   "maj": "2026-11-04T18:41:39.435Z",
+   "maj": "2026-11-30T20:46:23.430Z",
    "by": "Annabelle",
    "cle": "menu-accueil",
    "da": "",
    "titre": "Accueil",
    "t": "Est-ce qu'on peut faire un test avec le menu repris de la DA48 épuré avec un aperçu au survol accompagné d'une image ?",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait dans les DA 53 et 54 : sous-menus avec un aperçu illustré de la page survolée.",
    "log": [
     {
      "at": "2026-11-04T18:41:39.435Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:23.430Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:23.430Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   },
   {
    "id": "rmw2gu6h5h2q6",
    "at": "2026-11-04T18:44:19.240Z",
-   "maj": "2026-11-04T18:44:19.240Z",
+   "maj": "2026-11-30T20:46:23.775Z",
    "by": "Annabelle",
    "cle": "menu-accueil",
    "da": "",
    "titre": "Accueil",
    "t": "Au global : \n- Pas de beige\n- Pas de flèche script rouge \n- Pas de stickers rond logo B avec slogan \n- De la couleur mais en accent pas d'aplat (hors transparence) sauf bandeau cave home page \n- Mots en brush rouge ponctuels, harmoniser avec font Syne",
-   "statut": "a-traiter",
-   "reponse": "",
+   "statut": "faite",
+   "reponse": "Fait partout dans les DA 53 et 54 : pas de beige, pas de flèche manuscrite, pas de pastille « B », la couleur en accent (seul le bandeau Cave en aplat sur l’accueil), un seul mot au pinceau dans le grand titre.",
    "log": [
     {
      "at": "2026-11-04T18:44:19.240Z",
      "by": "Annabelle",
      "action": "créée"
+    },
+    {
+     "at": "2026-11-30T20:46:23.775Z",
+     "by": "Lucas",
+     "action": "statut : faite"
+    },
+    {
+     "at": "2026-11-30T20:46:23.775Z",
+     "by": "Lucas",
+     "action": "réponse"
     }
    ]
   }
