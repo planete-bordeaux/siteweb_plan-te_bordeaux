@@ -2932,3 +2932,11 @@ aside .pc54+.gr54,aside .gr54+.gr54{margin-top:16px}
  .cf54-ph-v{aspect-ratio:4/5}
  .cf54-tx .t2{max-width:none}
 }
+.pr54-c:hover .t{color:var(--rouge)}
+
+/* --- 1er déc. (Cécile, Mac en demi-écran) : de 1024 à ~1400 px, « Bienvenue » était rogné sous la mosaïque et
+   « BORDEAUX » se coupait en deux lignes. Le titre suit désormais la largeur de sa colonne (5/12 de la grille). --- */
+@media (min-width:1024px){
+ .hero h1.t1{font-size:clamp(2.75rem,6.1vw,5.6rem)}
+ .hero h1 .edo{overflow-wrap:normal;white-space:nowrap}
+}
