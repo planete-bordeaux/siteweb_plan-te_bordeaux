@@ -1,0 +1,93 @@
+/* ===== DA 54 · page « La Confrérie » (fusion54_confrerie.py) — classes cf54, body.tpl-cf54 =====
+   En-tête des pages DA (art-h ls53-h) · histoire + chiffres clés · rôle et missions (cartes à filet, DA 53) ·
+   chapitres et intronisations (frise) · rejoindre l'Ordre (bande bordeaux, couleur du Syndicat). */
+
+.tpl-cf54 .cf54-h{padding-bottom:clamp(8px,2vw,24px)}
+.tpl-cf54 .cf54-h .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.tpl-cf54 .cf54-h .btn .ico,.cf54-30 .btn .ico{width:16px;height:16px}
+
+/* --- grilles texte + photo --- */
+.cf54-g{display:grid;gap:clamp(28px,4vw,64px);align-items:center}
+@media (min-width:1000px){
+ .cf54-g{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .cf54-g-r{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}
+}
+.cf54-tx{min-width:0}
+.cf54-tx>p:not(.kick53){max-width:60ch;margin:0 0 1em;color:var(--ink2);line-height:1.62}
+.cf54-tx .t2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.08;margin:0 0 20px;max-width:22ch}
+.cf54-tx .t2 .edo53,.cf54-mh .t2 .edo53{color:var(--rouge)}
+
+.cf54-ph{position:relative;margin:0;border-radius:10px;overflow:hidden;background:var(--tint2,#EFEEEC);aspect-ratio:3/2}
+.cf54-ph img{display:block;width:100%;height:100%;object-fit:cover}
+.cf54-ph-v{aspect-ratio:4/5;max-height:640px;width:100%}
+.cf54-ph .cr{position:absolute;left:10px;right:auto;bottom:8px;top:auto;font-size:.66rem;line-height:1;color:#fff;text-shadow:0 1px 3px rgba(2,2,3,.6);letter-spacing:.02em;display:block}
+
+/* --- 1 · histoire --- */
+.cf54-hi{padding-top:clamp(40px,5vw,72px)}
+.cf54-adr{display:grid;gap:4px;margin:22px 0 0!important;padding:14px 0 0;border-top:1px solid var(--line);font-size:.95rem;color:var(--ink)!important}
+.cf54-adr b{font:700 .74rem/1.2 var(--tx);letter-spacing:.06em;text-transform:uppercase;color:var(--sup)}
+.cf54-k{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0;border-top:1.5px solid var(--ink)}
+.cf54-k li{display:grid;align-content:start;gap:8px;padding:22px 20px 4px 0;min-width:0}
+.cf54-k li+li{padding-left:20px;border-left:1px solid var(--line)}
+.cf54-k b{font:700 clamp(1.9rem,3.4vw,2.8rem)/1 var(--sy);letter-spacing:-.02em;color:var(--sup)}
+.cf54-k span{font-size:.92rem;line-height:1.4;color:var(--ink2);max-width:26ch}
+@media (min-width:900px){.cf54-k{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (max-width:899px){
+ .cf54-k li:nth-child(3){padding-left:0;border-left:0}
+ .cf54-k li:nth-child(n+3){border-top:1px solid var(--line);margin-top:14px}
+}
+
+/* --- 2 · rôle et missions --- */
+.cf54-mi{background:var(--tint,#F5F5F4)}
+.cf54-mh{max-width:780px;margin-bottom:clamp(28px,3.5vw,44px)}
+.cf54-mh .t2{font-size:clamp(1.7rem,3vw,2.4rem);line-height:1.08;margin:0 0 18px}
+.cf54-mh>p:not(.kick53){font-size:clamp(1.04rem,1.4vw,1.16rem);line-height:1.6;color:var(--ink2);margin:0;max-width:62ch}
+.cf54-cards{display:grid;gap:18px}
+@media (min-width:800px){.cf54-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.cf54-c{background:#fff;border:1px solid var(--line);border-left:3px solid var(--c);border-radius:10px;padding:clamp(22px,2.8vw,34px)}
+.cf54-c.c0{--c:var(--sup)}.cf54-c.c1{--c:var(--rouge)}
+.cf54-c h3{font:700 clamp(1.12rem,1.6vw,1.32rem)/1.2 var(--sy);letter-spacing:-.01em;margin:0 0 14px}
+.cf54-c p{margin:0 0 .9em;color:var(--ink2);line-height:1.6}
+.cf54-c p:last-child{margin-bottom:0}
+
+/* --- 3 · chapitres et intronisations --- */
+.cf54-ch .cf54-g{align-items:start}
+@media (min-width:1000px){.cf54-ch .cf54-ph{position:sticky;top:calc(var(--hd,72px) + 24px)}}
+.cf54-st{font:700 .78rem/1 var(--tx);letter-spacing:.06em;text-transform:uppercase;color:var(--ink);margin:30px 0 14px}
+.cf54-tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line2)}
+.cf54-tl li{position:relative;padding:0 0 20px 24px}
+.cf54-tl li:last-child{padding-bottom:0}
+.cf54-tl li::before{content:"";position:absolute;left:-7.5px;top:.32em;width:13px;height:13px;border-radius:2px;background:var(--rouge);box-shadow:0 0 0 4px #fff}
+.cf54-tl time{display:block;font:700 1.02rem/1.25 var(--sy);color:var(--ink);margin-bottom:4px}
+.cf54-tl p{margin:0;color:var(--ink2);font-size:.97rem;line-height:1.55;max-width:58ch}
+
+/* --- 4 · rejoindre l'Ordre (bande bordeaux) --- */
+.cf54-jo{background:var(--sup);color:#fff}
+.cf54-jo .kick53{color:var(--rose)}
+.cf54-jo .cf54-tx .t2{color:#fff}
+.cf54-jo .t2 .edo{color:var(--rose)}
+.cf54-jo .cf54-tx>p:not(.kick53){color:rgba(255,255,255,.86)}
+.cf54-ct{display:grid;gap:10px;margin:24px 0 0;padding:18px 0 0;border-top:1px solid rgba(255,255,255,.24)}
+.cf54-ct p{display:grid;gap:4px;margin:0;font-size:.92rem;color:rgba(255,255,255,.8)}
+.cf54-ct p b{font:700 .74rem/1.2 var(--tx);letter-spacing:.06em;text-transform:uppercase;color:#fff}
+.cf54-ct ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 24px}
+.cf54-ct a{color:#fff;font-weight:700;text-decoration:underline;text-decoration-color:rgba(255,255,255,.45);text-underline-offset:3px;overflow-wrap:anywhere}
+.cf54-ct a:hover{text-decoration-color:currentColor}
+.cf54-30{margin-top:26px;padding:20px 22px;border-radius:10px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.18);display:grid;gap:16px;justify-items:start}
+.cf54-30 p{margin:0;color:rgba(255,255,255,.86);font-size:.96rem;line-height:1.55}
+.cf54-30 p b{display:block;font:700 1.08rem/1.2 var(--sy);color:#fff;margin-bottom:6px}
+.cf54-jo .cf54-30 .btn.red{background:#fff;border-color:#fff;color:var(--sup)}
+.cf54-jo .cf54-30 .btn.red:hover{background:var(--rose);border-color:var(--rose);color:var(--ink)}
+.cf54-jo .cf54-ph{background:rgba(255,255,255,.1)}
+
+/* --- mobile (390 px) --- */
+@media (max-width:640px){
+ .tpl-cf54 .cf54-h .btns{display:grid;grid-template-columns:1fr}
+ .tpl-cf54 .cf54-h .btn,.cf54-30 .btn{width:100%;white-space:normal;text-align:center}
+ .cf54-30{justify-items:stretch;padding:18px}
+ .cf54-k li{padding-right:12px}
+ .cf54-k li+li{padding-left:12px}
+ .cf54-k li:nth-child(3){padding-left:0}
+ .cf54-ph-v{aspect-ratio:4/5}
+ .cf54-tx .t2{max-width:none}
+}

@@ -109,6 +109,9 @@ UI = {
         'photos': 'Photos', 'langs': 'Language', 'home': 'Planète Bordeaux, home', 'social': 'Social networks',
     },
 }
+if K.ARBO:   # DA 54, remarques du 1er déc. : « producteurs » au lieu de « vignerons » dans la pop-up d'âge
+    UI['fr']['gate_p'] = 'Ce site parle de vins, de producteurs et de dégustation. Il est réservé aux personnes majeures.'
+    UI['en']['gate_p'] = UI['en']['gate_p'].replace('winegrowers', 'producers')
 EVIN_GATE = 'L’abus d’alcool est dangereux pour la santé, à consommer avec modération.'
 
 # ---------------------------------------------------------------- outils HTML

@@ -33,6 +33,7 @@ def _arch(href):
     return href[len(B):].split('#')[0].rstrip('/') in ARCHIVES
 
 def _cr(k):
+    if k.startswith('d_'): return K._images().get(k, {}).get('credit', '')
     if k.startswith('n_') or 'tournier' in k: return 'Photo Emma Tournier'
     if 'favoreat' in k: return '© Favoreat design · CIVB'
     if 'gaye' in k: return '© Christophe Gaye'
@@ -41,7 +42,7 @@ def _cr(k):
 # ------------------------------------------------------------------ menu
 APERCU54 = {'/pro/syndicat/presentation': 'c_inst_planete_bordeaux', '/pro/syndicat/presentation/roles-missions': 'c_inst_batimentplanetebordeaux',
             '/pro/syndicat/services/organigramme': 'c_confrerie_22_gaye', '/pro/info-speciale-le-mot-du-president': 'c_inst_president_3',
-            '/syndicat/nos-appellations': 'c_vignoble_06_raisin', '/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur': 'c_confrerie_1170_gaye',
+            '/syndicat/nos-appellations': 'c_vignoble_06_raisin', '/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur': 'c_confrerie_1170_gaye', '/la-confrerie': 'c_confrerie_1170_gaye',
             '/la-cave-des-bordeaux': 'c_cave_08_cave', '/octobre-le-mot-de-la-cave-des-bordeaux': 'c_cave_06_cave',
             '/location-de-salles': 'c_salle_03_salle', '/agenda': 'c_salle_02_salle', '/actualites': 'n_v073', '/en/agenda': 'c_salle_02_salle',
             '/en/actualites': 'n_v073', '/le-syndicat': 'c_inst_batimentplanetebordeaux', '/en/who-are-we/our-appellations': 'c_vignoble_06_raisin'}
@@ -58,7 +59,7 @@ def nav(lang, p):
             (T(lang, 'Le mot du président', 'A word from the President'), p('/pro/info-speciale-le-mot-du-president')),
             (T(lang, 'Nos AOP', 'Our appellations'), p('/syndicat/nos-appellations', '/en/who-are-we/our-appellations')),
             (T(lang, 'Les couleurs', 'The colours'), home + '#couleurs'),
-            (T(lang, 'La Confrérie', 'The Brotherhood'), p('/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur')),
+            (T(lang, 'La Confrérie', 'The Brotherhood'), p('/la-confrerie')),
         ]},
         {'label': T(lang, 'La Cave', 'The Wine Shop'), 'href': p('/la-cave-des-bordeaux'), 'c': 'var(--rouge)', 'kids': [
             (T(lang, 'Présentation', 'Presentation'), p('/la-cave-des-bordeaux')),
@@ -72,7 +73,6 @@ def nav(lang, p):
         {'label': T(lang, 'Agenda', 'Diary'), 'href': p('/agenda', '/en/agenda'), 'c': 'var(--claret)', 'kids': [
             (T(lang, 'Agenda', 'Diary'), p('/agenda', '/en/agenda')),
             (T(lang, 'Articles', 'Articles'), p('/actualites', '/en/actualites')),
-            (T(lang, 'Proposer un événement', 'Submit an event'), B + '/proposer-un-evenement'),
         ]},
     ]
 
@@ -80,38 +80,31 @@ def nav(lang, p):
 SOC54 = [('Instagram', 'https://www.instagram.com/planeteBordeaux/'), ('Facebook', 'https://www.facebook.com/planetebordeaux/?fref=ts')]
 
 def footer(lang, p, pro=False):
+    """Pied de page (remarques du 1er déc.) : l'arborescence exacte du menu, « La Cave » écrit en toutes lettres,
+    le contact de l'accueil seul, « Espace adhérent » et « Kit presse » en boutons, en bas à droite."""
     t = lambda fr, en: T(lang, fr, en)
     home = B + ('/en' if lang == 'en' else '/')
     def ul(items):
         return '<ul>%s</ul>' % ''.join('<li><a href="%s"%s>%s</a></li>' % (esc(h), ' target="_blank" rel="noopener"' if h.startswith('http') else '', esc(l)) for l, h in items)
-    cave = [(t('Venir à la Cave', 'Visit the Wine Shop'), p('/la-cave-des-bordeaux') + '#venir'), (t('Les couleurs et les AOP', 'Colours and appellations'), home + '#couleurs'),
-            (t('Dégustations et ateliers', 'Tastings and workshops'), p('/la-cave-des-bordeaux') + '#cave'), (t('Mettre son vin à la Cave', 'Sell your wine at the Shop'), B + '/pro#cave')]
-    lieu = [(t('Location de salles', 'Venue hire'), p('/location-de-salles')), (t('Demande de renseignements', 'Enquiries'), p('/location-de-salles') + '#devis'),
-            (t('Agenda et actualités', 'Diary and news'), p('/agenda', '/en/agenda')), (t('Nous trouver', 'Find us'), home + '#venir')]
-    prod = [(t('Le Syndicat', 'The Syndicate'), p('/le-syndicat')), (t('Service capsules', 'Capsule service'), B + '/pro#capsules'),
-            (t('Espace adhérent', 'Member area'), B + '/pro'), ('L’Info des Bordeaux', B + '/pro#info')]
-    suivre = [('Newsletter', home + '#lettre')] + SOC54
+    cols = ''.join('<div><h3><a href="%s">%s</a></h3>%s</div>' % (esc(m['href']), esc(m['label']), ul(m['kids'])) for m in nav(lang, p))
+    soc = ''.join('<a href="%s" target="_blank" rel="noopener">%s</a>' % (esc(h), esc(l)) for l, h in SOC54)
     legal = [(t('Mentions légales', 'Legal notice'), p('/mentions-legales')), (t('Plan du site', 'Site map'), p('/plan-site')),
              ('Cookies', p('/cookies')), (t('Politique de confidentialité', 'Privacy policy'), p('/politique-de-confidentialite'))]
-    leg = '<span class="kp54" title="%s">%s</span>' % (t('Page à créer avec vos documents', 'Page to be created with your documents'), t('Kit presse (à venir)', 'Press kit (coming soon)'))
-    leg += ''.join('<a href="%s">%s</a>' % (esc(h), esc(l)) for l, h in legal)
+    leg = ''.join('<a href="%s">%s</a>' % (esc(h), esc(l)) for l, h in legal)
     return f'''<footer class="ft54">
  <div class="ft54-band" aria-hidden="true"><i style="--c:var(--sup)"></i><i style="--c:var(--jaune)"></i><i style="--c:var(--rouge)"></i><i style="--c:var(--rose)"></i></div>
  <div class="wrap ft54-g">
   <div class="ft54-id">
    <a class="ft54-brand" href="{home}" aria-label="{t('Planète Bordeaux, accueil', 'Planète Bordeaux, home')}">{K.fill('{{LOGO_SVG}}')}<span><b>Planète Bordeaux</b><small>Beychac-et-Caillau</small></span></a>
    <address>{t('Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux', 'Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux')}<br>1, route de Pasquina · 33750 Beychac-et-Caillau<br>RN 89, {t('sortie 5', 'exit 5')}</address>
-   <p class="tel"><span><b>{t('Accueil et salles', 'Reception and venues')}</b> · <a href="tel:+33557971920">05 57 97 19 20</a></span><span><b>{t('La Cave', 'The Wine Shop')}</b> · <a href="tel:+33557971935">05 57 97 19 35</a></span><span><b>Capsules</b> · <a href="tel:+33557971933">05 57 97 19 33</a></span></p>
+   <p class="tel"><span><b>{t('Accueil', 'Reception')}</b> · <a href="tel:+33557971920">05 57 97 19 20</a></span><span><a href="mailto:accueil@planete-bordeaux.pro">accueil@planete-bordeaux.pro</a></span></p>
+   <p class="soc54">{soc}</p>
   </div>
-  <div class="ft54-cols">
-   <div><img class="cv54" src="{IM('c_logo_cave_h')}" alt="{t('La Cave des Bordeaux', 'La Cave des Bordeaux')}" width="851" height="143" loading="lazy">{ul(cave)}</div>
-   <div><h3>{t('Le lieu', 'The venue')}</h3>{ul(lieu)}</div>
-   <div><h3>{t('Producteurs', 'Producers')}</h3>{ul(prod)}</div>
-   <div><h3>{t('Suivre', 'Follow')}</h3>{ul(suivre)}<a class="adh54" href="{B}/pro"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>{t('Espace adhérent', 'Member area')}</a></div>
-  </div>
+  <div class="ft54-cols ft54-m">{cols}</div>
  </div>
  <p class="evin">L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>
- <div class="wrap ft54-legal"><span>© 2026 Planète Bordeaux</span><nav aria-label="{t('Liens légaux', 'Legal links')}">{leg}</nav></div>
+ <div class="wrap ft54-legal"><span>© 2026 Planète Bordeaux</span><nav aria-label="{t('Liens légaux', 'Legal links')}">{leg}</nav>
+  <p class="ft54-bt"><a class="btn line sm" href="{B}/pro"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg>{t('Espace adhérent', 'Member area')}</a><span class="btn line sm kp54" aria-disabled="true" title="{t('Page à créer avec vos documents', 'Page to be created with your documents')}">{t('Kit presse', 'Press kit')}<small>{t('à venir', 'coming soon')}</small></span></p></div>
  <div class="ft-pad" aria-hidden="true"></div>
 </footer>'''
 
@@ -121,9 +114,9 @@ import fusion53_accueil as FA
 HERO54 = {   # tuile du collage -> activité (photo, titre, sous-titre, lien)
     't-b': ('c_cave_08_cave', 'Le caveau de la Cave des Bordeaux, ses barriques blanches', 'La Cave des Bordeaux', 'Plus de 500 vins au prix du domaine', '/la-cave-des-bordeaux'),
     't-c': ('c_salle_03_salle', 'Une salle lumineuse ouverte sur les vignes', 'Location de salles', 'Six espaces, jusqu’à 250 personnes', '/location-de-salles'),
-    't-a': (None, None, 'Le Syndicat', 'Stéphane Gabard, président', '/le-syndicat'),
+    't-a': ('d_piote_035', 'Des vendangeurs rient autour des caisses de raisin noir, dans les rangs de vigne', 'Le Syndicat', '4 100 producteurs adhérents', '/le-syndicat'),
     't-f': ('c_cave_05_cave', 'Des bouteilles couchées dans les casiers, coiffées de leurs capsules', 'Service capsules', 'Capsules, CRD et BIB', '/pro#capsules'),
-    't-d': (None, None, 'L’Ordre des Vignerons', 'la Confrérie, depuis 1996', '/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur'),
+    't-d': (None, None, 'L’Ordre des Vignerons', 'la Confrérie, depuis 1996', '/la-confrerie'),
 }
 
 def _hero(hero):
@@ -142,6 +135,22 @@ def _hero(hero):
         fig['class'] = fig.get('class', []) + ['act54']
         fig.append(_s('<figcaption><b>%s<svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></b><span>%s</span></figcaption>' % (esc(titre), esc(sous))).find('figcaption'))
         fig.append(_s('<a class="tl54" href="%s%s"><span class="sr">%s</span></a>' % (B, href, esc(titre))).find('a'))
+    # remarques du 1er déc. : la photo de la main dans la vigne (tuile de droite) est retirée
+    for fig in hero.select('figure.tile.t-e'): fig.decompose()
+    h1 = hero.select_one('h1')
+    if h1:
+        h1.clear(); h1.append(_s('Bienvenue chez les <span class="edo rv">Bordeaux</span>'))
+    lead = hero.select_one('.hl .lead')
+    if lead:
+        lead.string = ('Planète Bordeaux, c’est la maison des producteurs de vin en AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux. '
+                       'Vous y trouverez leur Cave au prix producteur ouverte au public, 6\u00a0salles à louer pour vos événements privés ou professionnels, '
+                       'leur Syndicat professionnel\u00a0: tout est sous le même toit, à Beychac-et-Caillau.')
+    for q in hero.select('.ve53q'): q.decompose()
+    sub = hero.select_one('.hl .sub')
+    if sub:
+        ic = sub.find('svg'); sub.clear()
+        if ic: sub.append(ic)
+        sub.append('RN 89, sortie 5, Beychac-et-Caillau · à 20 minutes de Bordeaux')
     btns = hero.select_one('.hl .btns')
     if btns:
         btns.clear()
@@ -168,14 +177,14 @@ def _agenda(news_www):
         esc(n['href']), (' data-date="%s"' % q[3]) if q[3] else '', esc(q[0]), esc(q[1]), esc(n['title']), esc(q[2])) for n, q in rest)
     return '''<section class="sec ag54" id="agenda" aria-labelledby="agT54">
  <div class="wrap">
-  <div class="ag54-top"><h2 class="t2" id="agT54"><span class="mk54">À la une</span> cette semaine</h2><a class="lk" href="%s/actualites">Toutes les actualités <svg class="ico"><use href="#i-arrow"/></svg></a></div>
+  <div class="ag54-top"><h2 class="t2" id="agT54">À la une cette <span class="edo rv">semaine</span></h2></div>
   <div class="ag54-g">%s
    <div><h3 class="sub53">À l’agenda <a href="%s/agenda">Tout l’agenda</a></h3>
     <div class="ag53" id="ag53">%s</div>
-    <p class="pe54">Vous organisez un événement à la propriété&nbsp;? <a href="%s/proposer-un-evenement">Proposez-le à l’agenda <svg class="ico"><use href="#i-arrow"/></svg></a></p></div>
+   </div>
   </div>
  </div>
-</section>''' % (B, une, B, ag, B)
+</section>''' % (une, B, ag)
 
 def _lettre():
     return '''<section class="nl54" id="lettre" aria-labelledby="nlT54">
@@ -188,15 +197,19 @@ def _lettre():
  </div>
 </section>'''
 
-def _couleurs(coul):
-    for a in coul.select('a[href]'):
-        if _arch(a['href']):
-            par = a.parent
-            a.decompose()
-    box = coul.select_one('.shelf-links, .sh-links, .lks')
-    # lien vers « Nos AOP » à la place des pages archivées
-    last = coul.select('.wrap')[-1] if coul.select('.wrap') else coul
-    last.append(_s('<p class="cl54-l"><a class="btn line" href="%s/syndicat/nos-appellations">Nos AOP <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></a></p>' % B).find('p'))
+_COUL46 = None
+def _couleurs46():
+    """« Toutes les couleurs » de la DA 46 (remarques du 1er déc.), sans ses boutons vers les pages archivées et Nos AOP."""
+    global _COUL46
+    if _COUL46 is None:
+        h = open(os.path.join(PROJ, 'maquettes', 'da46', 'index.html'), encoding='utf-8').read()
+        i = h.find('id="couleurs"'); a = h.rfind('<section', 0, i); e = h.find('</section>', i) + len('</section>')
+        sec = _s(h[a:e]).find('section')
+        sec['class'] = ['sec', 'cl46']
+        for d in sec.select('.da-more'): d.decompose()
+        IM('c_bouteilles')                               # le dessin des bouteilles (fond CSS) : à exporter avec la DA
+        _COUL46 = str(sec).replace('/da46/', B + '/')
+    return _COUL46
 
 def _actus(vis, news_www):
     vis['id'] = 'actualites'; vis['aria-labelledby'] = 'acT54'
@@ -240,6 +253,10 @@ def _trouver():
         for a in sec.select('.addr .btns a'):
             if 'Itinéraire' in a.get_text(): a['href'] = 'https://goo.gl/maps/J8ZyMx7Dx7A2'; a['target'] = '_blank'; a['rel'] = 'noopener'
             else: a['href'] = 'tel:+33557971920'
+        # remarques du 1er déc. : texte raccourci, plus de flèche « c'est ici » sur la carte
+        rt = sec.select_one('.sh .rt')
+        if rt: rt.string = 'Entre Bordeaux et Libourne, au bord de la RN 89. Grand parking gratuit.'
+        for x in sec.select('text.hand, path.harr'): x.decompose()
         _TROUVER = str(sec).replace('/da46/', B + '/')
     return _TROUVER
 
@@ -252,18 +269,49 @@ def home54(h, news_www, news_pro):
     hero = secs.get('hero')
     _hero(hero)
     coul = secs.get('couleurs')
-    if coul: _couleurs(coul)
     vis = secs.get('visages')
     if vis: _actus(vis, news_www)
     cave = secs.get('cave')
-    if cave: _vin_cave(cave)
-    out = [str(hero), _agenda(news_www), str(cave) if cave else '', _lettre(), str(coul) if coul else '', str(vis) if vis else '', _trouver()]
-    return '<div class="tpl" id="accueil">' + '\n'.join(out) + '\n</div>'
+    if cave: _cave(cave)
+    out = [str(hero), _agenda(news_www), str(cave) if cave else '', _lettre(), _couleurs46() if coul else '', str(vis) if vis else '', _trouver()]
+    h = '<div class="tpl" id="accueil">' + '\n'.join(out) + '\n</div>'
+    import fusion54_en; fusion54_en.inscrire(h, EN_ACC)
+    return h
+
+EN_ACC = [   # textes de l'accueil ajoutés le 1er déc.
+    ('Bienvenue chez les <span class="edo rv">Bordeaux</span>', 'Welcome to the home of <span class="edo rv">Bordeaux</span>'),
+    ('Planète Bordeaux, c’est la maison des producteurs de vin en AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux. Vous y trouverez leur Cave au prix producteur ouverte au public, 6\u00a0salles à louer pour vos événements privés ou professionnels, leur Syndicat professionnel\u00a0: tout est sous le même toit, à Beychac-et-Caillau.',
+     'Planète Bordeaux is the home of the wine producers of the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux appellations. Here you will find their Wine Shop, open to the public at producer prices, 6 rooms to hire for your private or business events, and their professional Syndicate: all under one roof, in Beychac-et-Caillau.'),
+    ('4 100 producteurs adhérents', '4,100 member producers'),
+    ('Des vendangeurs rient autour des caisses de raisin noir, dans les rangs de vigne', 'Grape pickers laughing around crates of black grapes, between the rows of vines'),
+    ('RN 89, sortie 5, Beychac-et-Caillau · à 20 minutes de Bordeaux', 'RN 89, exit 5, Beychac-et-Caillau · 20 minutes from Bordeaux'),
+    ('À la une cette <span class="edo rv">semaine</span>', 'Featured this <span class="edo rv">week</span>'),
+    ('Plus de 500 vins produits en AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, vendus au prix du domaine. <b>Dégustation offerte avant achat</b> pour rentrer avec les bons conseils.',
+     'More than 500 wines from the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux appellations, sold at estate prices. <b>Free tasting before you buy</b>, so you go home with the right advice.'),
+    ('<b>Événements privés</b> sur rendez-vous · 05 57 97 19 20', '<b>Private events</b> by appointment · 05 57 97 19 20'),
+    ('En savoir plus', 'Find out more'),
+    ('Entre Bordeaux et Libourne, au bord de la RN 89. Grand parking gratuit.', 'Between Bordeaux and Libourne, on the RN 89. Large free car park.'),
+]
 
 def _vin_cave(node):
     """« Mettre son vin à la Cave » est rangé dans l'espace adhérent (arborescence) : le bouton y mène."""
     for a in node.select('a[href]'):
         if 'Mettre son vin' in a.get_text(): a['href'] = B + '/pro#cave'
+
+def _cave(node):
+    """Bloc Cave de l'accueil (remarques du 1er déc.)."""
+    lead = node.select_one('p.lead')
+    if lead:
+        lead.clear()
+        lead.append(_s('Plus de 500 vins produits en AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, vendus au prix du domaine. '
+                       '<b>Dégustation offerte avant achat</b> pour rentrer avec les bons conseils.'))
+    for sp in node.select('.facts li span'):
+        for t in sp.find_all(string=True):
+            if '05 57 97 19 35' in t: t.replace_with(t.replace('05 57 97 19 35', '05 57 97 19 20'))
+    btns = node.select_one('.btns')
+    if btns:
+        btns.clear()
+        btns.append(_s('<a class="btn white" href="%s/la-cave-des-bordeaux">En savoir plus <svg class="ico"><use href="#i-arrow"/></svg></a>' % B).find('a'))
 
 # ------------------------------------------------------------------ pages de la recopie
 SYN = ('/pro/syndicat/', '/syndicat/', '/en/who-are-we/')
@@ -328,8 +376,14 @@ def _syndicat(main):
     return main
 
 def apres_da(path, main, lang='fr'):
-    if path == '/location-de-salles': return _salles(main)
+    if path == '/location-de-salles':
+        import fusion54_salles
+        return fusion54_salles.salles(_salles(main))
     if path == '/le-syndicat': return _syndicat(main)
+    if path == '/la-confrerie':
+        import fusion54_en, fusion54_confrerie
+        fusion54_en.inscrire(main, fusion54_confrerie.EN)
+        return main
     if path == '/la-cave-des-bordeaux':
         s = _s(main); _vin_cave(s); return str(s)
     return main

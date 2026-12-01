@@ -31,7 +31,7 @@ def _images():
     if _IM is None:
         _IM = {}
         # images_drive_nov.json : photos d'Emma Tournier du Drive client (6 nov. 2026), utilisées par la DA 53
-        for f in ('images.json', 'images_client.json', 'images_drive_nov.json'):
+        for f in ('images.json', 'images_client.json', 'images_drive_nov.json', 'images_drive_dec.json'):
             p = os.path.join(SRC, f)
             if os.path.exists(p): _IM.update(json.load(open(p, encoding='utf-8')))
     return _IM
@@ -80,6 +80,8 @@ def css():
         st += '\n' + _read(os.path.join(HERE, 'style_da53.css')) + '\n' + fusion53.css()
     if ARBO:
         st += '\n' + _read(os.path.join(HERE, 'style_da54.css'))
+        for c in sorted(os.listdir(os.path.join(HERE, 'css54'))) if os.path.isdir(os.path.join(HERE, 'css54')) else ():
+            if c.endswith('.css'): st += '\n' + _read(os.path.join(HERE, 'css54', c))
     return st
 
 def js():
@@ -516,3 +518,5 @@ if ARBO:   # DA 54 : le parcours « Publier dans l'agenda » (maquette Figma « 
     import fusion54_agenda
     NEW_PAGES.update(fusion54_agenda.PAGES)
     FR_SEUL = tuple(fusion54_agenda.PAGES)
+    import fusion54_confrerie   # corrections du 1er déc. : la page de la Confrérie (FR et EN)
+    NEW_PAGES.update(fusion54_confrerie.PAGES)

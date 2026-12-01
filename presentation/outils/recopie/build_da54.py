@@ -9,9 +9,19 @@ os.environ['PB_DA'] = 'da54'
 HERE = os.path.dirname(os.path.abspath(__file__))
 argv = sys.argv[1:]
 sys.argv = [os.path.join(HERE, 'build_da40.py')] + argv
-runpy.run_path(sys.argv[0], run_name='__main__')
+G = runpy.run_path(sys.argv[0], run_name='__main__')
 
 from bs4 import BeautifulSoup
+import html
+import chrome_da40 as K
+# les six blocs de l'en-tête (photos choisies par Annabelle ; « Agenda pro » : la photo proposée montrait un verre
+# servi, loi Evin : remplacée par des bouteilles couchées du même reportage)
+PR54 = [('documents', 'sup', 'd_raisin_samuel', 'Base documentaire', 'Les documents'),
+        ('capsules', 'jaune', 'd_cave_samuel', 'Service capsules', 'Le service'),
+        ('cave', 'rouge', 'd_am220576', 'Mettre son vin à la Cave', 'Le dépôt-vente'),
+        ('info', 'claret', 'd_piote_076', 'Newsletter · L’Info des Bordeaux', 'Les lettres'),
+        ('agenda-pro', 'rose', 'd_bonhoste_108', 'Agenda pro', 'Publier un événement'),
+        ('equipe', 'sup', 'd_carsin_024', 'L’équipe du Syndicat', 'Les permanents')]
 OUT = os.path.abspath(os.path.join(HERE, '..', '..', '..', 'maquettes', 'da54'))
 B = '/da54'
 
@@ -32,7 +42,7 @@ def page_pro():
     f = _f('/pro')
     if not os.path.exists(f): return
     h = open(f, encoding='utf-8').read()
-    if 'class="pro54-nav"' in h: return
+    if 'class="pr54-g"' in h: return
     s = BeautifulSoup(h, 'html.parser')
     main = s.find('main')
     hero = main.select_one('section.ph-hero')
@@ -79,7 +89,18 @@ def page_pro():
     secs_after.append(_sec('equipe', 'Le Syndicat', 'L’équipe', 'Les permanents qui travaillent à l’année dans les différents services&nbsp;: adhérents, technique, promotion.', eq))
     nav = [('documents', 'Base documentaire'), ('cave', 'Mettre son vin à la Cave'), ('capsules', 'Service capsules'), ('info', 'L’Info des Bordeaux'),
            ('agenda-pro', 'Publier dans l’agenda'), ('equipe', 'L’équipe'), ('contact', 'Nous contacter')]
-    nav_h = '<nav class="pro54-nav" aria-label="Sur cette page"><div class="wrap">%s</div></nav>' % ''.join('<a href="#%s">%s</a>' % (i, l) for i, l in nav)
+    # remarques du 1er déc. : plus de barre de boutons ; en tête, six blocs photo en quinconce qui mènent aux sections
+    nav_h = ''
+    if hero:
+        sub = hero.select_one('.ph-sub')
+        if sub: sub.string = 'Syndicat viticole des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux et IG Fine Bordeaux'
+        g = hero.select_one('.ph-g')
+        if g:
+            g.replace_with(BeautifulSoup('<div class="pr54-g">%s</div>' % ''.join(
+                ('<a class="pr54-c" href="#%s" style="--c:var(--%s)"><span class="ph"><img src="%s" alt="%s" loading="lazy"></span>'
+                 '<span class="t"><i aria-hidden="true"></i>%s</span><span class="lk">%s <svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg></span></a>') % (
+                    a, c, K.img_url(k), html.escape(K._images().get(k, {}).get('alt', ''), quote=True), t, l)
+                for a, c, k, t, l in PR54), 'html.parser'))
     # contact : la carte « Nous contacter » de la page actuelle, sans la liste des services (ils sont sur la page)
     if svc:
         svc['id'] = 'contact'; svc['class'] = svc.get('class', []) + ['pro54']
@@ -94,3 +115,23 @@ def page_pro():
 
 if not argv or '/pro' in argv:
     page_pro()
+
+# ------------------------------------------------------------------ corrections du 1er déc. sur les pages écrites
+import fusion54_apres as AP
+if not argv or any(a in argv for a in ('/actualites', '/en/actualites', '/agenda', '/en/agenda', '/contact', '/en/contact')):
+    AP.tout(G['news']('/actualites', 400), G.get('D_EN'))
+
+def sans_probar():
+    # le bandeau « Espace adhérent » répète le menu et renvoie au site grand public : retiré des pages adhérents
+    n = 0
+    for root, _d, files in os.walk(OUT):
+        if 'index.html' not in files: continue
+        f = os.path.join(root, 'index.html'); h = open(f, encoding='utf-8').read()
+        if '<nav class="probar"' not in h and 'class="probar"' not in h: continue
+        h2 = re.sub(r'<nav[^>]*class="probar"[^>]*>.*?</nav>', '', h, count=1, flags=re.S)
+        if h2 != h: open(f, 'w', encoding='utf-8').write(h2); n += 1
+    print('da54 : bandeau « Espace adhérent » retiré de %d pages' % n)
+sans_probar()
+AP.telephones()
+# photos ajoutées après la construction (en-têtes, espace adhérent) : exportées avec les autres
+K.export_images(os.path.join(OUT, '_da', 'img'))
