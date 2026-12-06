@@ -18,7 +18,15 @@ Principe retenu : mise en ligne partielle, les textes changent ensuite au fil de
 
 Le DNS du domaine est toujours chez OVH (ns103.ovh.net) : www et pro pointent vers l'ancien serveur 149.202.178.76.
 
-## Bloquants techniques : à régler avant de basculer le DNS
+## Fait le 6 décembre (voir `production/LISEZMOI.md`)
+
+- **Version de production autonome** dans `production/site.nosync/`, générée par `production/build_production.py`. Elle est servie à la racine, sans /da54, sans éléments de maquette, avec son sitemap et son robots.txt. La DA 54 reste intacte sur le hub.
+- **Médias de l'ancien site rapatriés :** 9 784 fichiers, 2,9 Go. Le contrôle ne trouve aucun appel restant à www ou pro.planete-bordeaux.fr. Seuls 17 médias et 247 liens étaient déjà morts sur l'ancien site.
+- **Serveur de production** `production/server.js` : il redirige pro.planete-bordeaux.fr/x vers www…/pro/x, et le domaine sans www vers www. Il applique aussi les redirections de l'ancien site et les 404.
+- **Relevé DNS** fait (`production/dns-avant-bascule-2026-12-06.txt`). La messagerie est sur Microsoft 365, à recopier à l'identique.
+- **Reste à faire sur place :** formulaires, hébergement, bascule DNS. Le CMS n'est pas branché pour l'instant.
+
+## Bloquants techniques : à régler avant de basculer le DNS (état du 6 au matin)
 
 1. **Images et documents.** La maquette ne contient pas les médias. 9 820 fichiers (dont 1 833 PDF) sont renvoyés vers www.planete-bordeaux.fr et pro.planete-bordeaux.fr. Au moment de la bascule, ces adresses pointeront sur le nouveau site, et ces fichiers seront alors perdus. Il faut les copier avant, soit environ 1 Go.
 2. **Version de production.** Aujourd'hui, toutes les adresses commencent par /da54/, et la page porte des éléments de maquette :
