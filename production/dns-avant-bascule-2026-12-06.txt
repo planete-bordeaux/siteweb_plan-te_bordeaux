@@ -1,0 +1,20 @@
+planete-bordeaux.fr A: 149.202.178.76 
+planete-bordeaux.fr MX: 10 planetebordeaux-fr01i.mail.protection.outlook.com. 
+planete-bordeaux.fr TXT: "MS=ms64068849" "facebook-domain-verification=oeiu3qui9gcm2a38klegto95s60s53" "google-site-verification=uNguCc0NLuT_eB2bBSN_-QWDt9VcRF33YiBdMB6gzjw" "MS=ms26617833" "v=spf1 a mx a:mail.planete-bordeaux.pro ip4:62.106.138.52 ip4:62.106.138.50 ip4:217.128.101.58 ip4:163.172.83.114 ip4:62.106.138.55 include:spf.protection.outlook.com ~all" 
+planete-bordeaux.fr NS: dns103.ovh.net. ns103.ovh.net. 
+www.planete-bordeaux.fr A: 149.202.178.76 
+pro.planete-bordeaux.fr A: 149.202.178.76 
+autodiscover.planete-bordeaux.fr CNAME: autodiscover.outlook.com. 
+autodiscover.planete-bordeaux.fr TXT: autodiscover.outlook.com. autodiscover.outlook.cloud.microsoft. acdcatm.autodiscover.mira.tm.svc.cloud.microsoft. autod.ms-acdc-autod.office.com. 
+autodiscover.planete-bordeaux.fr A: autodiscover.outlook.com. autodiscover.outlook.cloud.microsoft. acdcatm.autodiscover.mira.tm.svc.cloud.microsoft. autod.ms-acdc-autod.office.com. 52.98.228.24 40.99.155.56 40.99.153.136 52.97.233.8 
+autodiscover.planete-bordeaux.fr SRV: autodiscover.outlook.com. autodiscover.outlook.cloud.microsoft. acdcatm.autodiscover.mira.tm.svc.cloud.microsoft. autod.ms-acdc-autod.office.com. 
+selector1._domainkey.planete-bordeaux.fr CNAME: selector1-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. 
+selector1._domainkey.planete-bordeaux.fr TXT: selector1-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAraXuyWuFW8QeH8en8HNd1a8sM3lh0IDijfezHpOgnWpWjaQLecX5+mE9WK0qOqTcmUHdmUPgjqpcoL/TmzxmSP25ozFsy9fqd3APVdRTnkFPpPKsPUZeQPuU6EvS6C+FXo0EtTRNsLNmDbNt7JqQEmPjrGND7j0CU0zstmUZ/zAuIUhI42mHm9w9RDtR5vW9x" "v73/mxJSITaWQzy9yRipObktU4u9fo0+UEnsT5paxv3PbdrbQg80ftNukpwVkZ/9gbZkn1Mjw5FFZsDTe7osU1cB4+BcUZH15OMeqVyLCEzZA/DnPz70rNDjVmiY80+RG88GA3uvla+7Y/0Pu+HkQIDAQAB;" 
+selector1._domainkey.planete-bordeaux.fr A: selector1-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. 
+selector1._domainkey.planete-bordeaux.fr SRV: selector1-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. 
+selector2._domainkey.planete-bordeaux.fr CNAME: selector2-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. 
+selector2._domainkey.planete-bordeaux.fr TXT: selector2-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. "v=DKIM1; k=rsa; p=MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAs4S1PrCAc30P4AnFrTXfUox6dOM6pnwUOUBt3NyIv0axvNudXbR5Uxfn09v8CyFPcfkaeTHe2eNjaZbBw5E+rEeNE8kwwqxXuVizFCQEsVP0Qs5dPKtD4pZHQsBpK1cBJKjcmp3Lx/fmwytn3J9X89CigdTwjgvfj+IYuEysmFmDxwW3nlMALZTfjrmpzjEdN" "FP2oGJ6vXsbLIgIc3elximialu+f85tzjjadteKLqfkwFJnjRcMOhf2OUTMd+S4vYEdQlBu5gpUwNNyU7jjfG8grBOq5emE6iBDCQwkOPaISOImk9/kJG6exT1eUAjzkRi7YbTI/nYlaXywO4slSQIDAQAB;" 
+selector2._domainkey.planete-bordeaux.fr A: selector2-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. 
+selector2._domainkey.planete-bordeaux.fr SRV: selector2-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com. 
+_dmarc.planete-bordeaux.fr TXT: "v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc_rua@planete-bordeaux.fr; ruf=mailto:dmarc_ruf@planete-bordeaux.fr; fo=1; pct=100;" 
+mail.planete-bordeaux.fr A: 85.69.176.146 
