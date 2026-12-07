@@ -78,6 +78,90 @@ content:
           - name: apercu
             label: Photo d’aperçu
             type: image
+      - name: decalage
+        label: Position (ordinateur)
+        type: object
+        collapsed: true
+        description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+        fields:
+        - name: x
+          label: Horizontal (px)
+          type: number
+        - name: y
+          label: Vertical (px)
+          type: number
+      - name: apparence
+        label: Style
+        type: object
+        collapsed: true
+        fields:
+        - name: taille
+          label: Taille
+          type: number
+          min: 60
+          max: 160
+          step: 5
+          unit: '%'
+          slider: true
+        - name: largeur
+          label: Largeur du bloc
+          type: number
+          min: 120
+          max: 1400
+          step: 10
+          unit: px
+          slider: true
+        - name: hauteur
+          label: Hauteur minimale
+          type: number
+          min: 0
+          max: 1200
+          step: 10
+          unit: px
+          slider: true
+      - name: colonne_decalage
+        label: Position de la colonne du pied de page
+        type: object
+        collapsed: true
+        description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+        fields:
+        - name: x
+          label: Horizontal (px)
+          type: number
+        - name: y
+          label: Vertical (px)
+          type: number
+        hidden: true
+      - name: colonne_apparence
+        label: Style
+        type: object
+        collapsed: true
+        fields:
+        - name: taille
+          label: Taille
+          type: number
+          min: 60
+          max: 160
+          step: 5
+          unit: '%'
+          slider: true
+        - name: largeur
+          label: Largeur du bloc
+          type: number
+          min: 120
+          max: 1400
+          step: 10
+          unit: px
+          slider: true
+        - name: hauteur
+          label: Hauteur minimale
+          type: number
+          min: 0
+          max: 1200
+          step: 10
+          unit: px
+          slider: true
+        hidden: true
   - name: pied
     label: Pied de page
     type: object
@@ -88,11 +172,97 @@ content:
     - name: lieu
       label: Lieu
       type: string
+    - name: marque_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: marque_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
     - name: adresse
       label: Adresse
       type: richtext
       format: html
       inline: true
+    - name: adresse_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: adresse_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
     - name: accueil
       label: Libellé du téléphone
       type: string
@@ -102,6 +272,49 @@ content:
     - name: email
       label: E-mail
       type: email
+    - name: telephone_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: telephone_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
     - name: reseaux
       label: Réseaux sociaux
       type: list
@@ -116,12 +329,141 @@ content:
         - name: lien
           label: Lien
           type: string
+    - name: reseaux_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: reseaux_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
     - name: mention
       label: Mention sanitaire
       type: string
+    - name: mention_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: mention_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
     - name: copyright
       label: Copyright
       type: string
+    - name: copyright_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: copyright_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
     - name: liens_legaux
       label: Liens légaux
       type: list
@@ -136,9 +478,95 @@ content:
         - name: lien
           label: Lien
           type: string
+    - name: liens_legaux_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: liens_legaux_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
     - name: espace_adherent
       label: Bouton « Espace adhérent »
       type: string
+    - name: espace_adherent_decalage
+      label: Position (ordinateur)
+      type: object
+      collapsed: true
+      description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+      fields:
+      - name: x
+        label: Horizontal (px)
+        type: number
+      - name: y
+        label: Vertical (px)
+        type: number
+      hidden: true
+    - name: espace_adherent_apparence
+      label: Style
+      type: object
+      collapsed: true
+      fields:
+      - name: taille
+        label: Taille
+        type: number
+        min: 60
+        max: 160
+        step: 5
+        unit: '%'
+        slider: true
+      - name: largeur
+        label: Largeur du bloc
+        type: number
+        min: 120
+        max: 1400
+        step: 10
+        unit: px
+        slider: true
+      - name: hauteur
+        label: Hauteur minimale
+        type: number
+        min: 0
+        max: 1200
+        step: 10
+        unit: px
+        slider: true
+      hidden: true
 - name: page-accueil
   label: Bienvenue chez les Bordeaux
   type: file

@@ -44,6 +44,34 @@ def ajoute(champs, chemin):
     return True
 
 
+# Menu et pied de page (rendus par construire.mjs, fonction chrome) : rubriques du menu = éléments de liste (decalage,
+# apparence, comme les autres listes) + leur colonne du pied (colonne_decalage / _apparence) ; blocs du pied réglables.
+BLOCS_PIED = [('marque', 'lieu'), ('adresse', 'adresse'), ('telephone', 'email'), ('reseaux', 'reseaux'), ('mention', 'mention'),
+              ('copyright', 'copyright'), ('liens_legaux', 'liens_legaux'), ('espace_adherent', 'espace_adherent')]
+
+
+def commun(champs):
+    n = 0
+    menu = next((f for f in champs if f['name'] == 'menu'), None)
+    if menu:
+        rubrique = menu['item']['fields']
+        noms = {f['name'] for f in rubrique}
+        for c in [dict(copy.deepcopy(POSITION)), dict(copy.deepcopy(STYLE)),
+                  champ_cache(POSITION, 'colonne_decalage'), champ_cache(STYLE, 'colonne_apparence')]:
+            if c['name'] not in noms: rubrique.append(c); n += 1
+        for f in rubrique:
+            if f['name'] == 'colonne_decalage': f['label'] = 'Position de la colonne du pied de page'
+    pied = next((f for f in champs if f['name'] == 'pied'), None)
+    if pied:
+        for bloc, apres in BLOCS_PIED:
+            noms = {f['name'] for f in pied['fields']}
+            if bloc + '_decalage' in noms: continue
+            i = next((k for k, f in enumerate(pied['fields']) if f['name'] == apres), len(pied['fields']) - 1)
+            pied['fields'][i + 1:i + 1] = [champ_cache(POSITION, bloc + '_decalage'), champ_cache(STYLE, bloc + '_apparence')]
+            n += 1
+    return n
+
+
 def main():
     texte = open(CONFIG, encoding='utf-8').read()
     lignes = texte.split('\n')
@@ -56,8 +84,11 @@ def main():
     ajoutees, introuvables = 0, []
     for entree in cfg['content']:
         base = entree['path'].replace('site/contenu/', '')
+        if entree['name'] == 'commun':
+            ajoutees += commun(entree['fields'])
+            continue
         if entree['type'] == 'file':
-            if '{locale}' in base: continue  # menu et pied de page : rendus à part (construire.mjs, chrome)
+            if '{locale}' in base: continue
             gabarits = [base.replace('.json', '.html')]
         else:
             dossier = base.replace('{locale}', '')

@@ -104,7 +104,10 @@ réglages « Style » de l'élément sélectionné (taille en %, largeur, hauteu
 - Textes seuls (titres, paragraphes, citations), images et boutons : champs voisins `<champ>_decalage` et
   `<champ>_apparence`, masqués du formulaire. La règle est dans `site/boites.mjs` (repères posés par
   `construire.mjs`) ; `python3 site/outils/boites.py` ajoute les champs à `triaina.config.yml` (relançable).
-- Le menu et le pied de page n'ont pas de position libre (rendus à part, sur toutes les pages).
+- Menu et pied de page (contenu « Menu et pied de page », rendu par `chrome()` dans `construire.mjs`) : textes et liens
+  repérés ; chaque rubrique du menu (ordinateur) est un élément de liste avec `decalage` / `apparence`, sa colonne du
+  pied a `colonne_decalage` / `colonne_apparence` ; les blocs du pied (marque, adresse, téléphone, réseaux, mention,
+  copyright, liens légaux, bouton) ont `<bloc>_decalage` / `<bloc>_apparence`. Ils se règlent depuis ce contenu.
 - CSS commune dans `construire.mjs` (`--triaina-x/-y`, `zoom` pour la taille, `width` / `min-height`).
 
 ## Limites connues

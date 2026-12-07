@@ -190,42 +190,57 @@ const couleur = (c) => `var(--${/^[a-z0-9-]+$/i.test(c || '') ? c : 'sup'})`;
 const cible = (h) => (/^https?:/.test(h || '') ? ' target="_blank" rel="noopener"' : '');
 const telHref = (t) => { const d = String(t || '').replace(/[^\d+]/g, ''); return d.startsWith('0') ? '+33' + d.slice(1) : d; };
 
+// Repères du CMS sur le menu et le pied de page (chemins du contenu « commun ») : textes, liens, éléments de liste,
+// position libre et style réglable (champs decalage / apparence des rubriques, <champ>_decalage / _apparence du pied).
+const stylesAttrs = (a) => (a && typeof a === 'object' ? Object.entries(a).filter(([k, x]) => !vide(x) && /^[a-z][a-z0-9_-]*$/i.test(k)).map(([k, x]) => ` data-triaina-${k}="${ea(x)}"`).join('') : '');
+function reglable(off, sty, decalage, apparence, style = '') {
+  const v = variables({ decalage, apparence });
+  const css = [style, ...v].filter(Boolean).join(';');
+  return `${css ? ` style="${css}"` : ''} data-triaina-offset="${off}" data-triaina-style="${sty}"${stylesAttrs(apparence)}`;
+}
+const boiteCommune = (p, nom) => reglable(`pied.${nom}_decalage`, `pied.${nom}_apparence`, p[nom + '_decalage'], p[nom + '_apparence']);
+
 function chrome(h, cur, lang) {
   const c = COMMUN[lang];
   if (!c) return h;
   const on = (x) => x === cur;
   const menu = Array.isArray(c.menu) ? c.menu : [];
   const fn = (s, re, f) => s.replace(re, f);
+  const lien = (chemin) => `${chemin}.texte ${chemin}.lien@href`;
   // menu ordinateur
-  h = fn(h, /(<nav\b[^>]*\bclass="nav"[^>]*>)(\s*)([\s\S]*?)(\s*)(<\/nav>)/, (_, o, s1, __, s2, f) => o + s1 + menu.map((it) => {
+  h = fn(h, /(<nav\b[^>]*\bclass="nav"[^>]*)(>)(\s*)([\s\S]*?)(\s*)(<\/nav>)/, (_, o, gt, s1, __, s2, f) => o + ' data-triaina-list="menu"' + gt + s1 + menu.map((it, i) => {
+    const m = `menu.${i}`;
     const kids = Array.isArray(it.sous_menu) ? it.sous_menu : [];
     const ac = on(it.lien) ? ' aria-current="page"' : '';
-    if (!kids.length) return `<a href="${ea(it.lien)}"${ac}>${e(it.texte)}</a>`;
-    const sub = kids.map((k) => `<a href="${ea(k.lien)}"${k.apercu ? ` data-pv="${ea(k.apercu)}"` : ''}${on(k.lien) ? ' aria-current="page"' : ''} style="--c:${couleur(it.couleur)}"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>${e(k.texte)}</a>`).join('');
+    const item = ` data-triaina-item="${m}"` + reglable(`${m}.decalage`, `${m}.apparence`, it.decalage, it.apparence);
+    if (!kids.length) return `<a href="${ea(it.lien)}"${item} data-triaina="${lien(m)}"${ac}>${e(it.texte)}</a>`;
+    const sub = kids.map((k, j) => `<a href="${ea(k.lien)}"${k.apercu ? ` data-pv="${ea(k.apercu)}"` : ''}${on(k.lien) ? ' aria-current="page"' : ''} style="--c:${couleur(it.couleur)}" data-triaina-item="${m}.sous_menu.${j}" data-triaina="${m}.sous_menu.${j}.lien@href"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg><span data-triaina="${m}.sous_menu.${j}.texte">${e(k.texte)}</span></a>`).join('');
     const pv = (kids.find((k) => k.apercu) || {}).apercu || '';
-    return `<div class="vous dd${kids.some((k) => on(k.lien)) ? ' on' : ''}"><a href="${ea(it.lien)}"${ac}>${e(it.texte)}</a><button class="vb" type="button" aria-expanded="false" aria-label="${ea(SOUS_MENU[lang] + (it.texte || ''))}"><svg class="ico"><use href="#i-down"/></svg></button><div class="vpanel pv"><div class="pv53-l">${sub}</div><div class="pv53" aria-hidden="true"><img src="${ea(pv)}" alt="" loading="lazy"><span></span></div></div></div>`;
+    return `<div class="vous dd${kids.some((k) => on(k.lien)) ? ' on' : ''}"${item}><a href="${ea(it.lien)}" data-triaina="${lien(m)}"${ac}>${e(it.texte)}</a><button class="vb" type="button" aria-expanded="false" aria-label="${ea(SOUS_MENU[lang] + (it.texte || ''))}"><svg class="ico"><use href="#i-down"/></svg></button><div class="vpanel pv"><div class="pv53-l" data-triaina-list="${m}.sous_menu">${sub}</div><div class="pv53" aria-hidden="true"><img src="${ea(pv)}" alt="" loading="lazy"><span></span></div></div></div>`;
   }).join('') + s2 + f);
-  // menu mobile
-  h = fn(h, /(<nav\b[^>]*aria-label="(?:Navigation mobile|Mobile navigation)"[^>]*>)([\s\S]*?)(<\/nav>)/, (_, o, __, f) => o + menu.map((it) => {
+  // menu mobile (textes et liens seulement : la position libre ne vaut que sur ordinateur)
+  h = fn(h, /(<nav\b[^>]*aria-label="(?:Navigation mobile|Mobile navigation)"[^>]*>)([\s\S]*?)(<\/nav>)/, (_, o, __, f) => o + menu.map((it, i) => {
+    const m = `menu.${i}`;
     const kids = Array.isArray(it.sous_menu) ? it.sous_menu : [];
-    if (!kids.length) return `<a href="${ea(it.lien)}">${e(it.texte)}<svg class="ico"><use href="#i-arrow"/></svg></a>`;
-    const m2 = kids.filter((k) => !(k.lien === it.lien && [it.texte, 'Toutes les actualités', 'All the news'].includes(k.texte)))
-      .map((k) => `<a href="${ea(k.lien)}">${e(k.texte)}</a>`).join('');
-    return `<a class="has-sub" href="${ea(it.lien)}">${e(it.texte)}<svg class="ico"><use href="#i-arrow"/></svg></a><div class="m2">${m2}</div>`;
+    if (!kids.length) return `<a href="${ea(it.lien)}" data-triaina="${m}.lien@href"><span data-triaina="${m}.texte">${e(it.texte)}</span><svg class="ico"><use href="#i-arrow"/></svg></a>`;
+    const m2 = kids.map((k, j) => [k, j]).filter(([k]) => !(k.lien === it.lien && [it.texte, 'Toutes les actualités', 'All the news'].includes(k.texte)))
+      .map(([k, j]) => `<a href="${ea(k.lien)}" data-triaina="${lien(`${m}.sous_menu.${j}`)}">${e(k.texte)}</a>`).join('');
+    return `<a class="has-sub" href="${ea(it.lien)}" data-triaina="${m}.lien@href"><span data-triaina="${m}.texte">${e(it.texte)}</span><svg class="ico"><use href="#i-arrow"/></svg></a><div class="m2">${m2}</div>`;
   }).join('') + f);
   // pied de page
   const p = c.pied || {};
   h = fn(h, /<footer class="ft54"[^>]*>[\s\S]*?<\/footer>/, (ft) => {
-    ft = fn(ft, /(<a\b[^>]*class="ft54-brand"[^>]*>[\s\S]*?<span><b>)[\s\S]*?(<\/b><small>)[\s\S]*?(<\/small>)/, (_, a, b, d) => a + e(p.nom) + b + e(p.lieu) + d);
-    ft = fn(ft, /(<address>)[\s\S]*?(<\/address>)/, (_, a, b) => a + (p.adresse || '') + b);
-    ft = fn(ft, /<p class="tel">[\s\S]*?<\/p>/, () => `<p class="tel"><span>${p.accueil ? `<b>${e(p.accueil)}</b> · ` : ''}<a href="tel:${ea(telHref(p.telephone))}">${e(p.telephone)}</a></span>${p.email ? `<span><a href="mailto:${ea(p.email)}">${e(p.email)}</a></span>` : ''}</p>`);
-    ft = fn(ft, /<p class="soc54">[\s\S]*?<\/p>/, () => `<p class="soc54">${(p.reseaux || []).map((r) => `<a href="${ea(r.lien)}" target="_blank" rel="noopener">${e(r.texte)}</a>`).join('')}</p>`);
-    ft = fn(ft, /(<div class="ft54-cols ft54-m">)[\s\S]*?(<\/div>)(?=\s*<\/div>\s*<p class="evin")/, (_, a, b) => a + menu.map((m) =>
-      `<div><h3><a href="${ea(m.lien)}">${e(m.texte)}</a></h3><ul>${(m.sous_menu || []).map((k) => `<li><a href="${ea(k.lien)}"${cible(k.lien)}>${e(k.texte)}</a></li>`).join('')}</ul></div>`).join('') + b);
-    ft = fn(ft, /(<p class="evin">)[\s\S]*?(<\/p>)/, (_, a, b) => a + e(p.mention) + b);
-    ft = fn(ft, /(<div class="wrap ft54-legal"><span>)[\s\S]*?(<\/span>)/, (_, a, b) => a + e(p.copyright) + b);
-    ft = fn(ft, /(<div class="wrap ft54-legal">[\s\S]*?<nav\b[^>]*>)[\s\S]*?(<\/nav>)/, (_, a, b) => a + (p.liens_legaux || []).map((l) => `<a href="${ea(l.lien)}">${e(l.texte)}</a>`).join('') + b);
-    ft = fn(ft, /(<p class="ft54-bt"><a\b[^>]*>\s*<svg[\s\S]*?<\/svg>)[^<]*(<\/a>)/, (_, a, b) => a + e(p.espace_adherent) + b);
+    ft = fn(ft, /(<a\b[^>]*class="ft54-brand"[^>]*)(>[\s\S]*?<span>)<b>[\s\S]*?<\/b><small>[\s\S]*?<\/small>/, (_, a, b) =>
+      a + boiteCommune(p, 'marque') + b + `<b data-triaina="pied.nom">${e(p.nom)}</b><small data-triaina="pied.lieu">${e(p.lieu)}</small>`);
+    ft = fn(ft, /<address>[\s\S]*?<\/address>/, () => `<address data-triaina="pied.adresse"${boiteCommune(p, 'adresse')}>${p.adresse || ''}</address>`);
+    ft = fn(ft, /<p class="tel">[\s\S]*?<\/p>/, () => `<p class="tel"${boiteCommune(p, 'telephone')}><span>${p.accueil ? `<b data-triaina="pied.accueil">${e(p.accueil)}</b> · ` : ''}<a href="tel:${ea(telHref(p.telephone))}" data-triaina="pied.telephone">${e(p.telephone)}</a></span>${p.email ? `<span><a href="mailto:${ea(p.email)}" data-triaina="pied.email">${e(p.email)}</a></span>` : ''}</p>`);
+    ft = fn(ft, /<p class="soc54">[\s\S]*?<\/p>/, () => `<p class="soc54" data-triaina-list="pied.reseaux"${boiteCommune(p, 'reseaux')}>${(p.reseaux || []).map((r, k) => `<a href="${ea(r.lien)}" target="_blank" rel="noopener" data-triaina-item="pied.reseaux.${k}" data-triaina="${lien(`pied.reseaux.${k}`)}">${e(r.texte)}</a>`).join('')}</p>`);
+    ft = fn(ft, /(<div class="ft54-cols ft54-m">)[\s\S]*?(<\/div>)(?=\s*<\/div>\s*<p class="evin")/, (_, a, b) => a + menu.map((m, i) =>
+      `<div${reglable(`menu.${i}.colonne_decalage`, `menu.${i}.colonne_apparence`, m.colonne_decalage, m.colonne_apparence)}><h3><a href="${ea(m.lien)}" data-triaina="${lien(`menu.${i}`)}">${e(m.texte)}</a></h3><ul>${(m.sous_menu || []).map((k, j) => `<li><a href="${ea(k.lien)}"${cible(k.lien)} data-triaina="${lien(`menu.${i}.sous_menu.${j}`)}">${e(k.texte)}</a></li>`).join('')}</ul></div>`).join('') + b);
+    ft = fn(ft, /<p class="evin">[\s\S]*?<\/p>/, () => `<p class="evin" data-triaina="pied.mention"${boiteCommune(p, 'mention')}>${e(p.mention)}</p>`);
+    ft = fn(ft, /(<div class="wrap ft54-legal">)<span>[\s\S]*?<\/span>/, (_, a) => `${a}<span data-triaina="pied.copyright"${boiteCommune(p, 'copyright')}>${e(p.copyright)}</span>`);
+    ft = fn(ft, /(<div class="wrap ft54-legal">[\s\S]*?<nav\b[^>]*)(>)[\s\S]*?(<\/nav>)/, (_, a, gt, b) => a + ' data-triaina-list="pied.liens_legaux"' + boiteCommune(p, 'liens_legaux') + gt + (p.liens_legaux || []).map((l, k) => `<a href="${ea(l.lien)}" data-triaina-item="pied.liens_legaux.${k}" data-triaina="${lien(`pied.liens_legaux.${k}`)}">${e(l.texte)}</a>`).join('') + b);
+    ft = fn(ft, /(<p class="ft54-bt"><a\b[^>]*)(>\s*<svg[\s\S]*?<\/svg>)[^<]*(<\/a>)/, (_, a, b, d) => a + boiteCommune(p, 'espace_adherent') + b + `<span data-triaina="pied.espace_adherent">${e(p.espace_adherent)}</span>` + d);
     return ft;
   });
   return h;
