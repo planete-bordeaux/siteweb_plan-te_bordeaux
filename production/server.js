@@ -203,6 +203,19 @@ function admin(req, res, rest) {
   texte(res, 404, 'Introuvable');
 }
 
+// médias de l'ancien site (www ou pro), relayés tels quels ; mis en cache une journée par le navigateur
+function relaie(req, res, rest, extra) {
+  const pro = rest.startsWith('/pro/');
+  const src = 'https://' + (pro ? 'pro.planete-bordeaux.fr' : 'www.planete-bordeaux.fr') + encodeURI(decodeURIComponent(pro ? rest.slice(4) : rest));
+  fetch(src, { headers: { 'user-agent': 'PlaneteBordeaux-Relais/1.0' } }).then(async (r) => {
+    const type = r.headers.get('content-type') || '';
+    if (!r.ok || type.startsWith('text/html')) return texte(res, 404, 'Introuvable');
+    const corps = Buffer.from(await r.arrayBuffer());
+    res.writeHead(200, { 'Content-Type': type || 'application/octet-stream', 'Content-Length': corps.length, 'Cache-Control': 'public, max-age=86400', ...SEC, ...(extra || {}) });
+    res.end(req.method === 'HEAD' ? undefined : corps);
+  }).catch(() => texte(res, 502, 'Média indisponible'));
+}
+
 // fichiers absents des pages construites (PAGES_DIR) : médias du volume, à plat ou dans une recopie www/ et pro/
 function secours(rest) {
   const essais = [path.join(ROOT, rest)];
@@ -270,11 +283,9 @@ http.createServer((req, res) => {
   essais.push(path.join(dir, 'index.html'));
   let f = essais.find(isFile);
   if (!f && PAGES && path.extname(rest)) f = secours(rest);
-  // Avant la bascule (adresse Railway) : médias de l'ancien site absents du volume → servis par l'ancien site en ligne.
-  if (!f && PAGES && ailleurs && /^\/(pro\/)?wp-content\//.test(rest)) {
-    const pro = rest.startsWith('/pro/');
-    return moved(res, 302, 'https://' + (pro ? 'pro.planete-bordeaux.fr' : 'www.planete-bordeaux.fr') + (pro ? rest.slice(4) : rest) + (q ? '?' + q : ''));
-  }
+  // Avant la bascule (adresse Railway) : médias de l'ancien site absents du volume → relayés depuis l'ancien site en
+  // ligne (pas de redirection : l'aperçu du CMS ne suit pas une redirection vers un autre site).
+  if (!f && PAGES && ailleurs && /^\/(pro\/)?wp-content\//.test(rest)) return relaie(req, res, rest, extra);
   if (f) return sendFile(req, res, f, 200, extra);
   const en = /^\/(pro\/)?en(\/|$)/.test(rest) && path.join(S.root, 'en', '404', 'index.html');
   const f404 = en && isFile(en) ? en : path.join(S.root, '404', 'index.html');
