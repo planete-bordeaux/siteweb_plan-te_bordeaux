@@ -1,0 +1,456 @@
+{
+  "titre": "Lettre d’information pro 9 – 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-9-2025",
+  "date": "2025-02-24",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 9 – 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-9-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°9-2025 du 27 février",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RAPPEL – LES DIFFICULTÉS FINANCIÈRES DANS VOS ENTREPRISES S’ACCUMULENT ? IL NE FAUT PAS ATTENDRE LA CESSATION DE PAIEMENT POUR RÉAGIR</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont la nôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Une permanence se tiendra le<strong> 21 mars 2025</strong> après-midi au Syndicat des Bordeaux. 3 créneaux disponibles : 14h30 – 15h30 – 16h 30",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces consultations sont confidentielles, gratuites et durent une heure.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<b>Prise de rendez-vous obligatoire par email ou téléphone</b>. ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk240638\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">DELAIS DE FABRICATION </span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous informons que les délais de fabrication de capsules se sont un peu allongés. Comptez entre 4 à 8 semaines selon le capsulier pour le réassort de vos capsules personnalisées. Prenez vos précautions !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Sylvie DUTRAIN</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:capsules@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">capsules@planete-bordeaux.pro</a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<b>05 57 97 19 33</b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb414347e"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "34<sup>e</sup> CONCOURS NATIONAL DES CREMANTS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Venez présenter vos vins !</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "texte": "La 34<sup>e</sup> édition du concours national des Crémants aura lieu à Beaune. Une délégation de chaque région productrice de crémants sera présente pour être membre du jury.",
+        "uls": [
+          {
+            "element": "<b>Période d’inscription :</b> du 21 février au 11 avril (date limite d’inscription)",
+            "element_2": "<b>Date limite de dépôt des échantillons :</b> 14 avril",
+            "modele": "m7f3d9815"
+          },
+          {
+            "element": "<b>Quantité : </b>6 bouteilles par référence inscrite",
+            "modele": "m748b6348"
+          },
+          {
+            "element": "<b>Lieu :</b> Planète Bordeaux",
+            "modele": "m748b6348"
+          }
+        ],
+        "x_msonormals": [
+          {
+            "texte": "1 route de Pasquina",
+            "modele": "m24578000"
+          },
+          {
+            "texte": "33750 Beychac et Caillau",
+            "modele": "m0623452f"
+          }
+        ],
+        "element": "<b>Règlement par chèque : </b>57 € par référence à l’ordre de <b>Syndicat des AOC Bordeaux et Bordeaux Supérieur</b>",
+        "texte_2": "<b><u>Nous insistons sur le fait que le numéro de lot précisé à l’inscription doit apparaître sur la bouteille échantillon et correspondre à l’analyse.</u></b>",
+        "x_msonormals_2": [
+          {
+            "texte": "<b>LE REGLEMENT (à lire impérativement) : <a href=\"/pro/wp-content/uploads/Reglement-Concours-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></b>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<b>INSCRIPTIONS : <a data-auth=\"NotApplicable\" data-linkindex=\"2\" href=\"https://cremants.com/concours-national-des-cremants/\" rel=\"noopener\" target=\"_blank\" title=\"https://cremants.com/concours-national-des-cremants/\">CLIQUEZ ICI</a></b>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/bf250c5b-3081-497e-aaaf-e9a27ea52eaf-300x99.png",
+            "image_alt": "",
+            "modele": "mf69d4e86"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Raphaël NÉMOND</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.fr\">raphael.nemond@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m0aabdbf4"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "VOS QUESTIONS SUR L’ARRACHAGE DES PIEDS CONTAMINES",
+        "liste_p": [
+          {
+            "modele": "m3033f193"
+          },
+          {
+            "texte": "<b>Que dois-je faire de mes ceps arrachés ?  </b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b></b>Il est conseillé de les broyer ou de les brûler (se renseigner auprès de sa mairie et prendre connaissance de la réglementation en vigueur) car des œufs de cicadelles peuvent avoir été pondus dans les écorces du pied ou des bois de 2 ans ou plus. Il n’y a pas d’obligation réglementaire sur le devenir des pieds arrachés, le phytoplasme étant mort une fois le pied arraché.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>LA FAQ DU GDON : <a href=\"https://www.gdon-bordeaux.fr/maladies/foire-aux-questions/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/logo_GDON_bonne-qualite-300x153.jpg",
+            "image_alt": "",
+            "modele": "m49de5699"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma53b223a"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "APPEL STOCK OUTIL CIVB",
+        "liste_p": [
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Le Stock Outil du CIVB sélectionne les vins de Bordeaux utilisés sur les actions de marketing, de presse et de communication, en France et en Europe pour représenter des cuvées classiques comme les plus audacieuses.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Le prochain appel d’offre, spécial blancs secs et rosés, concerne nos appellations suivantes :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>BORDEAUX BLANC 2024 et antérieurs</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<b>BORDEAUX ROSE 2024</b>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Inscription en ligne <strong>avant le 7 mars.</strong> Les échantillons devront être <u>déposés au CIVB</u> avant le <strong>14 mars.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<b>INSCRIPTIONS : </b><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.office.com/pages/responsepage.aspx?id=GhGtSji2BkuM-V52px1sFMdSemC4RbFJl7X4rP7BfnFUQ0dIWUtXUjhVREE0UDdRT1ZWWk5aWVBQVC4u&amp;route=shorturl\" id=\"anchor-239362b3-f85e-c589-7f09-dcdd9f514340\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.office.com/pages/responsepage.aspx?id=GhGtSji2BkuM-V52px1sFMdSemC4RbFJl7X4rP7BfnFUQ0dIWUtXUjhVREE0UDdRT1ZWWk5aWVBQVC4u&amp;route=shorturl\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1Atmosphereshots201.151305-1.png",
+            "image_alt": "",
+            "modele": "mb7a58d2b"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : CIVB</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:civb@vins-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><b>civb@vins-bordeaux.fr</b></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 56 00 22 66</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9cab8021"
+      },
+      {
+        "sous_titre": "EVENEMENTS INDEPENDANTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<strong>TASTED BY ANDREAS LARSSON</strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La prochaine session de dégustation de Tasted, réalisée par le sommelier Andréas Larsson, aura lieu à <b>Bordeaux du 10 au 14 mars 2025</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS et INSCRIPTION : <a href=\"https://mailchi.mp/9c382cf0b7f2/andreas-larsson-dguste-votre-vin-9341609\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/image001-3.jpg",
+            "image_alt": "",
+            "modele": "mf76f50cc"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Sarah POPULUS</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"1\" data-olk-copy-source=\"MessageBody\" href=\"mailto:info@andreas-larsson.com\" title=\"mailto:info@andreas-larsson.com\">info@andreas-larsson.com</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>06 67 97 83 26 / 07 60 00 05 04</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma12be5be"
+      },
+      {
+        "titre": "RAPPEL – DECANTER WORLD WINE AWARDS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les inscriptions pour la nouvelle édition du concours Decanter World Wine Award sont ouvertes<span data-olk-copy-source=\"MessageBody\"> jusqu’au 18 mars 2025.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>PLUS D’INFOS et INSCRIPTIONS : <a href=\"https://enter.decanter.com/a/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Coût de participation au concours : 209 €/référence.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "image": "/pro/wp-content/uploads/DWWA-280x300.jpg",
+            "image_alt": "",
+            "modele": "md161a5c4"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Pantea SARMADI</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:Pantea.Sarmadi@decanter.com\" rel=\"noopener\" target=\"_blank\">pantea.sarmadi@decanter.com</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m64794590"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

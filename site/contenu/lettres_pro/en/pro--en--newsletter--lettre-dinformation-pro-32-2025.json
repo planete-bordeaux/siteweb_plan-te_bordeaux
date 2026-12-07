@@ -1,0 +1,391 @@
+{
+  "titre": "Pro newsletter 32– 2025",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-32-2025",
+  "date": "2025-07-28",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Pro newsletter 32– 2025",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-32-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 32-2025 of 7 August",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "MEMBERS",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "PLANTING RIGHTS",
+        "texte": "From now on<strong>, applications for replanting authorisations </strong>can be submitted until the end of the <b>5th wine-growing season following the season of grubbing-up, </b>following the publication of the decree of 31 July 2025 amending provisions of the code rural et de la pêche maritime (rural and maritime fishing code) concerning<b><span data-olk-copy-source=\"MessageBody\"> the management of vineyard potential.</span></b>",
+        "liste_p": [
+          {
+            "texte": "This decision has finally been taken, after several years of lobbying by our sector.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DECREE: <a href=\"https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000052032741\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m29c4114a"
+      },
+      {
+        "titre": "TRUMP TARIFFS USA",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">The United States has published an executive order bringing into force a <strong>15% customs duty</strong> on most European products, as of today, including<strong> French and European wines and spirits.</strong></span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Through the FEVS (Fédération des Vins et Spiritueux), we deplore this news (see press release below) and call on the government and the European Union to give our industry very concrete support.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>FEVS PRESS RELEASE</strong>: <a href=\"/pro/wp-content/uploads/20250801-CP-FEVS-Aout-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfce26855"
+      },
+      {
+        "sous_titre": "CAPSULES",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "SERVICE OPEN ALL SUMMER",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Your Capsule service is here for you<strong> throughout August at the usual opening hours</strong>!",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "We are open <strong>Monday to Thursday from 8:30 to 12:00 </strong>and from<strong> 14:00 to 16:30</strong>, as well as <strong>Friday morning, from 8:30 to 12:00</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "You can browse our catalogue:<strong> <a href=\"/pro/wp-content/uploads/Catalogue-Capsules-Beychac-V2024-2.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Capsules-225x300.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:capsules@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>capsules@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 33</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "maf531e80"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/tournee-1-300x225.jpg",
+            "image_alt": "",
+            "modele": "mbbef8e11"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "MONTALIVET TOURNÉE REVIEW",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "From 14 to 18 July, the AOC Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux went <strong>out to meet tourists and locals at the campsites of Montalivet, Soulac and Hourtin</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Over the week, the Bordeaux village welcomed more than <strong>1,500 visitors and served 3,117 tasting glasses. Around ten </strong><strong>members </strong>came along to promote our AOCs to an interested and curious public! <strong>86 masterclasses</strong> were led by a professional trainer for 700 people, who were introduced to all the colours of our AOCs.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Many thanks once again to our winegrowers who took part in this 2025 tour!",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2bcf1b2f"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – SÉLECTIONS MONDIALES DES VINS DU CANADA",
+        "liste_p": [
+          {
+            "texte": "<strong>Open to all, whether or not already on the market</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The 32<sup>nd</sup> edition of the <strong>Sélections Mondiales des Vins (SMV) Canada international competition</strong> will take place in Montreal from 8 to 11 October 2025. This 2025 edition puts <strong> Bordeaux wine in the spotlight</strong>, in partnership with the CIVB.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>MORE INFO ON THE COMPETITION: <a href=\"https://mailchi.mp/smvcanada/lancement2025-fr-rappel?e=fa71b07e09\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Each operator can register directly, with the promotion code <strong>A3Q15</strong>, giving <span>15% off the regular rate</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://selectionsmondiales.ca/inscriptions/\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Online registration until 1 September.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image004-300x81.png",
+            "image_alt": "",
+            "modele": "m2edd0220"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<span><strong>Shipment</strong></span><strong>:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "To send your wines, you can:",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "1_Send directly to Montreal: follow the instructions given when you registered.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "OR",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "2_Be part of the shipment offered by the Syndicate:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Shipping costs</strong> (which will be re-invoiced to you): <strong>estimated at €100/reference, customs clearance included </strong>(do not pay customs fees on the SMV website)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Sign up for the group order: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScf4xNp-75YxeqzQ17plLV_ecakezQrcmMzO1YmsEVIfKvy6w/viewform\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>DAE (electronic accompanying document) compulsory</strong>, to be sent to us (<a href=\"https://connexion.douane.gouv.fr/?url=aHR0cHM6Ly93d3cuZG91YW5lLmdvdXYuZnIvY29ubmV4aW9u\" rel=\"noopener\" target=\"_blank\">official website</a>)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Delivery</strong> of the wines (2 bottles/reference entered) required before <strong>1<sup>st</sup> September 2025,</strong> 6.30pm, in Beychac.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Cécile FRÉMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc4f03e21"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "FLAVESCENCE DORÉE",
+        "liste_p": [
+          {
+            "texte": "<strong>Triggering of the adulticide treatment (+1)</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The results of the first week of trap checks are available. To find out whether you are concerned by the adulticide treatment against the flavescence dorée leafhopper:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "View the map by cadastral section: <a href=\"https://www.gdon-bordeaux.fr/carte-traitement/\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Or select your municipalities: <a href=\"https://www.gdon-bordeaux.fr/toutes-vos-communes/\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Trap checks will take place until 8 August; the next results (final for the season) will be available on Friday 8 August.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Organic farming: this information does not concern you, as you have applied all the treatments against the larvae.</em>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Semaine-du-4-aout-Releve_Piege-300x240.jpg",
+            "image_alt": "",
+            "modele": "m8415d372"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m481f4b8f"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

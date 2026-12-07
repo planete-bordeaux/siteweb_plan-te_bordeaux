@@ -1,0 +1,378 @@
+{
+  "titre": "N°20 – 14 mai 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-20-2026",
+  "date": "2026-05-12",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°20 – 14 mai 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-20-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°20 - 2026 du 15 mai 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ÉDITO DU PRÉSIDENT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "texte": "<strong>Chers confrères,</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un nouvel outil apparait, un <strong>Établissement Public Foncier.</strong><br/>\nUn des objectifs, nous acheter des actifs fonciers agricoles pour nous aider. <br/>\nPuis reconstituer un univers agricole local. Ce dispositif est ouvert à tous, sans restriction.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Est ce que cela va être intéressant ? <br/>\nQuelle valeur des terres ? Quelle pourrait être la valeur des vignes arrachées sous le régime de la jachère ? Quel délai ? etc<br/>\nOn ne sait pas.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans un premier temps, il s’agit d’un Appel à Manifestation d’Intérêt (AMI).<br/>\nProposez, et cela ne vous engage pas. Si l’Etablissement vous fait une proposition ferme, alors, vous pourrez dire oui ou dire non.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A ce jour, les Syndicats ODG n’ont pas été directement impliqués dans la démarche.<br/>\nSoyons attentifs et constructifs.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Bon courage, amitiés.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Votre président, Michel-Éric Jacquin",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Michel-Eric-JACQUIN.png",
+            "image_alt": "",
+            "modele": "mf1d11bfa"
+          }
+        ],
+        "modele": "m23b5f7b5"
+      },
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RAPPEL – Foncière d’Avenir en Gironde : répondez à l’AMI</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Ce dispositif expérimental a pour objectif d’<strong>accompagner la restructuration du vignoble girondin</strong>, à redonner des perspectives économiques aux exploitations et à favoriser l’émergence de projets de diversification et de revalorisation des terres.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\"><br/>\nL’appel à manifestation d’intérêt (AMI) est ouvert aux propriétaires exploitants et non exploitants, qui souhaitent vendre des terres nues issues d’arrachage viticole et de vignes cultivées vouées à l’arrachage en 2026.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\"><br/>\nIl a pour finalité d<strong>‘identifier les parcelles agricoles que les propriétaires fonciers souhaiteraient vendre, acheter, ou échanger</strong>. Les résultats de l’AMI permettront de cartographier les secteurs prioritaires et de définir les priorités d’acquisition pertinentes.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\"><br/>\n<strong>IMPORTANT :</strong></span><strong> </strong>La <strong>réponse à l’AMI </strong>ne vaut pas demande d’aide ni accord pour bénéficier du dispositif.<br/>\n<strong>Les dossiers doivent être déposés avant le 7 juin 2026</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>RÉPONDRE À L’AMI : <a href=\"https://demarche.numerique.gouv.fr/commencer/ami-fonciere-davenir-en-gironde\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"https://www.gironde.gouv.fr/Actualites/Breves/Dispositif-de-restructuration-fonciere-des-vignobles-en-Gironde\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">COUPURES TÉLÉPHONIQUES</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Suite au changement de nos outils de téléphonie, nous avons eu quelques coupures de téléphone en début de semaine. </span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Nous sommes désolés pour les désagréments occasionnés. Votre Syndicat est maintenant joignable.</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/telephone-300x197.png",
+            "image_alt": "",
+            "modele": "m7fc2a4a6"
+          },
+          {
+            "texte": "Crédit photo : @magnific",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9e7439c0"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">CONTR</span>Ô<span data-olk-copy-source=\"MessageBody\">LE DES PARCELLES</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Afin de simplifier les contrôles de l’ODG sur les exploitations, le Conseil d’Administration du Syndicat a demandé aux <strong>techniciens</strong> de <strong>ne plus prendre de rendez-vous</strong> pour les audits afin ne pas bloquer les producteurs toute une journée, mais de seulement contrôler les parcelles (date de taille, nombre de bourgeons par pied, état sanitaire, état d’entretien…).</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Vous serez donc <strong>informés par mail</strong> qu’un technicien passera sur vos parcelles dans les jours à venir.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ainsi des sections cadastrales sur différentes communes seront contrôlées en totalité.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "De plus, cela permettra de vérifier que des parcelles engagées dans le plan d’arrachage, avec la possibilité de produire cette année, respectent les cahiers des charges*.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ce mode de contrôle est mis en place de début juin jusqu’à l’automne.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<em>*en cas de non-respect des cahiers des charges, vous pouvez nous adresser une renonciation à produire.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : s</strong><strong>ervice technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:technique@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>technique@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m43d4d401"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "NOUVEL APPEL – WINE ENTHUSIAST",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert aux vins présents ou non sur le marché américain. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour ceux n’ayant pas pu s’inscrire à la précédente dégustation d’avril, votre Syndicat des Bordeaux continue jusqu’à mi-juin son partenariat avec le média Wine Enthusiast. Ouvert à toutes les couleurs des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "65$ par référence.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réduit à 52$ avec le code : <strong>BDXOST0526 </strong>(valable jusqu’au 12 juin).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong>  : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span>IMPORTANT</span></strong> : <b>Le Syndicat se chargera de faire parvenir les bouteilles à Roger Voss.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez participer, inscrivez vous en ligne et livrez 2 bouteilles de la référence, au Syndicat des Bordeaux, <span>avant le mardi 12 juin 18h30</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "____",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat, soit 25 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur. Facture à adresser au Syndicat des Bordeaux avec justificatif d’inscription (QR code) sur la plateforme.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" rel=\"noopener\" target=\"_blank\"><strong>CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4324d801"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/larve-300x300.jpg",
+            "image_alt": "",
+            "modele": "m20cfab9d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">NOMBRE ET DATES DE TRAITEMENTS – MISE À JOUR</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Suite à notre communication de la semaine dernière, une mise à jour a été apportée sur les dates de traitements pour les viticulteurs en<b> Agriculture Biologique</b>.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Consultez notre site internet pour prendre connaissance de ces modifications.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"https://www.gdon-bordeaux.fr/documentations/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mca510776"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

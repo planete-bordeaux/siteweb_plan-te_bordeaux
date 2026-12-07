@@ -1,0 +1,82 @@
+{
+  "page": "History",
+  "url": "/en/who-are-we/history",
+  "seo": {
+    "title": "History"
+  },
+  "pg_hero": {
+    "titre": "History"
+  },
+  "lp": {
+    "bouton": "In this section",
+    "liste_li": [
+      {
+        "lien": "Presentation",
+        "lien_adresse": "/en/category/who-are-we/presentation-en",
+        "element": "<a href=\"/en/contact\">Contact</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Partners",
+        "lien_adresse": "/en/who-are-we/partners",
+        "element": "<a href=\"/en/who-are-we/partners\">Partners</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Our appellations",
+        "lien_adresse": "/en/who-are-we/our-appellations",
+        "element": "<a href=\"/en/who-are-we/our-appellations\">OUR APPELLATIONS</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Contact us",
+    "texte_2": "SYNDICAT DES BORDEAUX (reception)",
+    "element": "<span>Tel.: <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+    "lien": "Contact",
+    "lien_adresse": "/en/contact",
+    "corps": [
+      {
+        "image": "/wp-content/uploads/1936.jpg",
+        "image_alt": "1936",
+        "titre": "1936",
+        "texte": "The decree introducing the Bordeaux and Bordeaux Supérieur appellations",
+        "modele": "mb83a15d2"
+      },
+      {
+        "titre": "1967",
+        "texte": "The founding of the AOC Bordeaux and Bordeaux Supérieur Regional Wine-growers’ Syndicate",
+        "image": "/wp-content/uploads/1967.jpg",
+        "image_alt": "1967",
+        "modele": "m6af56c52"
+      },
+      {
+        "image": "/wp-content/uploads/1998.jpg",
+        "image_alt": "1979",
+        "titre": "1979",
+        "texte": "Construction of the “Maison de la Qualité”, in Beychac-et-Caillau",
+        "modele": "mb83a15d2"
+      },
+      {
+        "titre": "1990",
+        "texte": "Creation of AOC Crémant de Bordeaux",
+        "image": "/wp-content/uploads/Crémant.jpg",
+        "image_alt": "1990",
+        "modele": "m6af56c52"
+      },
+      {
+        "image": "/wp-content/uploads/Photo_Planete_1998.jpg",
+        "image_alt": "1998",
+        "titre": "1998",
+        "texte": "Creation of the “Planète Bordeaux” tourist site at the Bordeaux Syndicate Headquarters",
+        "modele": "mb83a15d2"
+      },
+      {
+        "titre": "2014",
+        "texte": "Recognition of the Fine Bordeaux Geographical Indication",
+        "image": "/wp-content/uploads/fine-bordeaux.jpg",
+        "image_alt": "2014",
+        "modele": "m6af56c52"
+      }
+    ]
+  }
+}

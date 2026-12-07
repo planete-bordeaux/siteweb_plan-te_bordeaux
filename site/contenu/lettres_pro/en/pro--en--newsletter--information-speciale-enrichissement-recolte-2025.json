@@ -1,0 +1,109 @@
+{
+  "titre": "Planète Bordeaux Pro newsletter",
+  "url": "/pro/en/newsletter/information-speciale-enrichissement-recolte-2025",
+  "date": "2025-08-22",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Planète Bordeaux Pro newsletter",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/information-speciale-enrichissement-recolte-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "Special info - 22 August 2025",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "titre": "ENRICHMENT – 2025 HARVEST",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The prefectoral order</strong> on “<em>increasing the natural alcoholic strength by volume for the production of still dry white and rosé AOC wines of Gironde, AOC Crémant de Bordeaux white and rosé, and wines without geographical indication for the department of Gironde from the 2025 harvest</em>” was published on <strong>21 August 2025</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "It authorises enrichment by dry sugaring up to:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "1.5% vol for rosé and white wines of AOC Crémant de Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "0.5% vol for rosé, white and clairet wines in AOC Bordeaux",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Prefectoral order: <a href=\"/pro/wp-content/uploads/Arrete-prefectoral-du-21.08.2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "mf1d58240"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/fermeture-exceptionnelle-pour-inventaire",
+  "date": "2025-09-18",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Bandeau-cave-Fermeture-inventaire-scaled.png",
+  "image_3_alt": "Planète Bordeaux",
+  "titre_2": "Chers clients,",
+  "liste_p": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Nous vous informons que la cave de Planète Bordeaux sera <strong>exceptionnellement fermée les lundi 29 et mardi 30 septembre</strong> afin de procéder à notre inventaire annuel.",
+      "modele": "m53fa09ca"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "<strong>La réouverture aura lieu dès le mercredi 1 octobre aux horaires habituels.</strong>",
+      "modele": "m53fa09ca"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Nous vous invitons donc à anticiper vos achats de vins avant cette date.",
+      "modele": "m53fa09ca"
+    },
+    {
+      "texte": "Nous restons à votre disposition pour vous conseiller et préparer vos commandes.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Merci de votre compréhension et de votre fidélité,",
+      "modele": "m53fa09ca"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "texte_3": "<b>L’équipe de la Cave des BORDEAUX</b>",
+  "liste_p_2": [
+    {
+      "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Du lundi au vendredi",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "10h – 12h30 / 14h – 18h30",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "<strong>Fermeture exceptionnelle du 29 au 30 septembre</strong>",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "image_4": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+  "image_4_alt": "",
+  "texte_4": "<span><sup>Crédit photo du bandeau : @Freepik</sup></span>",
+  "texte_5": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_5": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_5_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

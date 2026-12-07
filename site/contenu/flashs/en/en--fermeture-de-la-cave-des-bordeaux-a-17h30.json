@@ -1,0 +1,96 @@
+{
+  "titre": "Flash Newsletter - Planète Bordeaux",
+  "url": "/en/fermeture-de-la-cave-des-bordeaux-a-17h30",
+  "date": "2026-08-04",
+  "seo": {
+    "title": "Flash Newsletter - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Open this newsletter in your browser</a>",
+  "lien": "/en",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "News flash from the Bordeaux and Bordeaux Supérieur AOCs",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "lien": "",
+      "image": "/wp-content/uploads/Slider-fermeture-17H30-4.png",
+      "image_alt": "Planète Bordeaux Pro",
+      "modele": "m55cc7c88"
+    },
+    {
+      "liste_p": [
+        {
+          "texte": "<strong>Unfortunately, your wine shop will not be able to provide: </strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Tastings,",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Cellar advice,",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Converting points.",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "<strong>We apologise for any inconvenience caused.</strong>",
+          "modele": "ma258356e"
+        }
+      ],
+      "modele": "mdf5b989c"
+    },
+    {
+      "texte": "<b>The Cave des BORDEAUX team</b>",
+      "liste_p": [
+        {
+          "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "m4f8bbf36"
+    }
+  ],
+  "texte_3": "ALCOHOL ABUSE IS DANGEROUS FOR YOUR HEALTH. DRINK IN MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "follow us",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

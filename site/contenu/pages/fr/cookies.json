@@ -1,0 +1,179 @@
+{
+  "page": "Cookies",
+  "url": "/cookies",
+  "seo": {
+    "title": "Cookies"
+  },
+  "pg_hero": {
+    "titre": "Cookies"
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "lien": "Planète Bordeaux",
+    "lien_adresse": "/",
+    "element": "<a href=\"/contact\">Contact</a>",
+    "element_2": "<a href=\"/mentions-legales\">Mentions légales</a>",
+    "element_3": "<a href=\"/plan-site\">Plan du site</a>",
+    "element_4": "<a aria-current=\"page\" href=\"/cookies\">Cookies</a>",
+    "element_5": "<a href=\"/politique-de-confidentialite\">Politique de confidentialité</a>",
+    "corps": [
+      {
+        "titre": "1. Déclaration relative aux cookies",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "<strong>1.1. À propos des cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Les sites Web ont recours à des techniques utiles et judicieuses pour accroître la convivialité et rendre le site le plus intéressant possible pour chaque visiteur. Les cookies sont l’une des techniques les plus connues. Ils peuvent être utilisés par des propriétaires de sites Web ou par des tiers, tels que les publicitaires, qui communiquent via le site Web que vous consultez.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Les cookies sont de petits fichiers texte stockés par les sites Web sur les ordinateurs des utilisateurs. Les informations contenues dans les cookies peuvent également être utilisées pour suivre votre navigation sur les différents sites Web qui utilisent le même cookie.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Les cookies sont classés par durée et par source.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Nous estimons qu’il est indispensable de vous fournir des informations sur les cookies utilisés sur notre site Web ainsi que sur leur finalité. L’objectif est triple : garantir la protection de votre vie privée, rendre notre site Web plus convivial et assurer son développement. Les informations suivantes vous permettront d’en savoir davantage sur les cookies utilisés sur notre site Web et leur finalité.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "2. Utilisation des cookies par nos soins",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Nous utilisons des cookies pour recueillir des statistiques sur le nombre de visiteurs et enregistrer des informations sur vos préférences lorsque vous naviguez sur les sites Web. Nous utilisons les cookies afin d’améliorer votre utilisation du site lors de votre navigation.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "3. Les différents cookies et leurs fonctionnalités",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Nous utilisons différents types de cookies en fonction de leur finalité.<br/>Vous trouverez ci-dessous une liste des cookies les plus courants ainsi qu’une description de leur finalité.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>3.1. Cookies de session</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Un cookie de session est stocké de manière temporaire dans la mémoire de votre ordinateur lorsque vous naviguez sur un site. Ils ne sont pas stockés pendant une longue période sur votre ordinateur, et disparaissent dès que vous fermez votre navigateur Web.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>3.2. Cookies d’origine</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Ces cookies sont installés par le site Web lui-même (le même domaine que celui qui figure dans la barre d’adresse du navigateur) et ne peuvent être lus que par ce site. Ces cookies sont généralement utilisés pour stocker des informations, par exemple vos préférences, qui seront utilisées lors de votre prochaine visite sur le site.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>3.4. Cookies tiers</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Les cookies tiers sont installés par un domaine différent de celui qui figure dans la barre d’adresse du navigateur, c’est-à-dire par une autre organisation que le propriétaire du site.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Par exemple, les cookies utilisés pour recueillir des statistiques Web peuvent être des cookies tiers.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Les cookies tiers permettant de générer des enquêtes plus approfondies sur les habitudes de navigation de l’utilisateur, ils sont jugés plus sensibles en termes d’intégrité. C’est la raison pour laquelle la plupart des navigateurs Web vous permettent de modifier vos paramètres de manière à les refuser.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "4. Gestion des cookies",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "<strong>4.1. Affichage des cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Les cookies étant de simples fichiers texte, ils peuvent être consultés avec la plupart des éditeurs de texte ou des programmes de traitement de texte. Vous pouvez cliquer sur un cookie pour l’ouvrir. La liste ci-après vous explique comment afficher les cookies dans différents navigateurs. Si vous utilisez un navigateur différent, consultez les informations sur les cookies propres à ce navigateur. Si vous utilisez un téléphone portable, reportez-vous à son mode d’emploi pour obtenir plus d’informations.",
+        "modele": "ma258356e"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "Firefox : <a href=\"https://support.mozilla.org/en-US/kb/cookies-information-Websites-store-on-your-computer\" rel=\"noopener\" target=\"_blank\">https://support.mozilla.org/en-US/kb/cookies-information-Websites-store-on-your-computer</a>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Chrome : <a href=\"https://support.google.com/chrome/bin/answer.py?hl=en&amp;answer=95647&amp;topic=14666&amp;ctx=topic\" rel=\"noopener\" target=\"_blank\">https://support.google.com/chrome/bin/answer.py?hl=en&amp;answer=95647&amp;topic=14666&amp;ctx=topic</a>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Internet Explorer 8 et + : <a href=\"http://windows.microsoft.com/en-US/internet-explorer/delete-manage-cookies\" rel=\"noopener\" target=\"_blank\">http://windows.microsoft.com/en-US/internet-explorer/delete-manage-cookies</a>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m9639f419"
+      },
+      {
+        "texte": "<strong>4.2. Désactivation/activation ou suppression des cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour restreindre ou bloquer des cookies, vous devez accéder à vos paramètres de navigateur.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Si vous refusez qu’un site Web installe un cookie sur votre ordinateur, votre navigateur peut être paramétré pour vous avertir avant qu’un cookie ne soit installé. Votre navigateur peut être également paramétré pour refuser tous les cookies, ou uniquement les cookies tiers. De la même façon, vous pouvez supprimer n’importe quel cookie déjà installé sur votre ordinateur. Notez qu’il vous faudra modifier séparément les paramètres pour chaque navigateur et chaque ordinateur que vous utilisez.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Sachez également que si vous n’acceptez pas les cookies, nous ne serons plus en mesure de garantir le bon fonctionnement de notre site Web. Certaines fonctions du site pourront devenir inaccessibles, ou vous risquez de ne plus pouvoir accéder à certains sites Web.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Chaque navigateur utilise une méthode différente pour modifier les paramètres. Le cas échéant, consultez la fonctionnalité d’aide de votre navigateur pour définir les paramètres appropriés.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour désactiver des cookies sur votre téléphone portable, reportez-vous à son mode d’emploi pour obtenir plus d’informations.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour en savoir plus sur les cookies et Internet, accédez au site <a href=\"http://www.aboutcookies.org/\" rel=\"noopener\" target=\"_blank\">www.aboutcookies.org</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "5. Cookies inattendus/autres",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Compte tenu du fonctionnement d’Internet et des sites Web, nous ne disposons pas toujours des informations sur les cookies installés par des tiers sur notre site Web. Ceci est particulièrement vrai lorsque notre page Web contient des éléments intégrés, notamment des textes, documents, images ou films courts stockés sur un site tiers mais diffusés sur ou via notre site Web.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "N’hésitez donc pas à nous contacter si vous rencontrez un cookie de ce type non répertorié dans la liste ci-dessus sur notre site Web. Vous pouvez également contacter directement le site tiers en question pour obtenir plus d’informations sur les cookies installés, leur finalité et leur durée, mais également pour savoir dans quelle mesure le respect de votre vie privée est garanti.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "6. Contact",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "La présente Déclaration peut être modifiée de façon périodique, en fonction des modifications apportées à notre site Web ou aux réglementations relatives aux cookies. Nous sommes autorisés à modifier à tout moment et sans préavis le contenu de la présente Déclaration ainsi que les cookies répertoriés. Vous pouvez consulter cette page Web pour connaître la dernière version.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour toute question ou remarque, veuillez nous contacter.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<em>Juillet 2016</em>",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

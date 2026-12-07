@@ -1,0 +1,461 @@
+{
+  "titre": "N°40 – 1 octobre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-40-2026",
+  "date": "2026-09-29",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°40 – 1 octobre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-40-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°40 - 2026 du 1 octobre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "tables": [
+          {
+            "titre": "RAPPEL – SÉLECTION DES BORDEAUX",
+            "liste_p": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Après la sélection des Bordeaux frais réalisée au printemps, nous lançons celle dédiée aux <b>Bordeaux rouge &amp; Bordeaux Supérieur rouge (hors Claret)</b> pour élire les ambassadeurs rouges qui seront mis en avant sur l’année 2027.<br/>",
+                "modele": "m8876c23d"
+              },
+              {
+                "texte": "<strong>4 catégories sont proposées :</strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "liste_li": [
+              {
+                "element": "<b>LES INCONTOURNABLES</b> – Tradition & savoir-faire",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INCROYABLES</b> – Prestige & excellence",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INSOLITES</b> – Originalité & audace",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INFORMELS</b> – Fruit & convivialité",
+                "modele": "mbfd5a2c4"
+              }
+            ],
+            "liste_p_2": [
+              {
+                "texte": "<strong>Millésimes autorisés</strong> : 2023 et 2024",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<b>Si vous souhaitez participer, merci de livrer 3 bouteilles</b> (permettant de faire la pré-sélection et la finale pour ceux qui seront sélectionnés) <b>à l’accueil du Syndicat avant le 15 octobre et de les déposer dans les cartons correspondant à votre catégorie.</b>",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<b>INSCRIPTION : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/jMEroXW6UDZUkmen8\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/jMEroXW6UDZUkmen8\">CLIQUEZ ICI</a></b>",
+                "modele": "ma258356e"
+              }
+            ],
+            "liste_p_3": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "modele": "m47ef534c"
+              }
+            ],
+            "modele": "mce986caf"
+          },
+          {
+            "modele": "mcd8e154f"
+          },
+          {
+            "liste_p": [
+              {
+                "image": "/pro/wp-content/uploads/telecharger-2-300x76.png",
+                "image_alt": "",
+                "modele": "m533ac2f3"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Votre contact : Raphaël NEMOND </strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.pro\">raphael.nemond@planete-bordeaux.pro</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m04d142e6"
+          }
+        ],
+        "modele": "mf0a69b03"
+      },
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_div": [
+          {
+            "modele": "mfb81a701"
+          },
+          {
+            "modele": "mfb81a701"
+          },
+          {
+            "liste_p": [
+              {
+                "image": "/pro/wp-content/uploads/AdobeStock_2040101330-1-300x200.jpeg",
+                "image_alt": "",
+                "modele": "m3f60fba7"
+              },
+              {
+                "modele": "m47ef534c"
+              }
+            ],
+            "modele": "m5d48b546"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"OWAcdbe150f-7507-0ff0-ca97-948485061ca2\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.pro</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong>05 57 97 19 20 </strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "ma5969fe5"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RAPPEL – RENCONTRES JURIDIQUES</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Deux <b>permanences avec un avocat </b>seront disponibles pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces rendez-vous sont à titre informatif et ne vous engagent dans aucune démarche juridique.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "3 créneaux horaires d’<strong>1 heure par RDV sont proposés, ces entretiens sont confidentiels. Inscription obligatoire.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<b><u>Vendredi 16 octobre</u> :</b> <b>14h, 15h et 16h.</b>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<b><u>Vendredi 27 novembre</u> : 14h, 15h et 16h.</b>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "ma3ad838e"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – VERRES À PIED LOGOTYPÉS – DISPONIBLES À LA VENTE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous proposons à la vente des verres à pied logotypés à prix professionnel :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Pour le vin tranquille</strong> : verres logotypés <em>« Bordeaux – Bordeaux Supérieur »</em>, modèle Allegra de chez Pasabahçe, 35 cl.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Pour le Crémant</strong> : flûtes logotypées <em>« Crémant de Bordeaux »</em>, modèle Opale de chez Lehmann, 17 cl.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Tarif</strong> : 15 € HT / boîte de 6 verres (soit 2,50 € HT le verre).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span>Disponibles à la vente au Service Capsules de Planète Bordeaux. </span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Ouvert du </strong><strong>lundi au jeudi</strong><span> de </span><strong>8h30 à 12h et de 14h à 16h30</strong><span> et le</span><strong> vendredi</strong><span> de </span><strong>8h30 à 12h</strong><span>.</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/verres-pro-1-235x300.png",
+            "image_alt": "",
+            "modele": "mf75d1e8f"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:capsules@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">capsules@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 33</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m31d6dde0"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/SymptomesFD_SB-2-300x300.jpg",
+            "image_alt": "",
+            "modele": "ma7278399"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RECENSEMENT DE PIEDS",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des parcelles avec plus de 50 pieds de flavescence dorée ont été recensées sur ces communes : Bagas, Blaye, Casseuil, Fossès-et-Baleyssac, Langoiran, Loupiac, Morizès, Quinsac, Rions, Ste-Croix-du-Mont, Ste-Foy-La-Longue, St-Laurent-du-Bois, St-Martial, La Sauve, Verdelais.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Soyez vigilants et contactez le GDON si vous repérez des ceps douteux. Un prélèvement sera effectué et le GDON prendra en charge l’analyse du laboratoire pour confirmer la présence de flavescence dorée ou de bois noir.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour vous aider à repérer les symptômes dans vos vignes, téléchargez les posters sur le site internet du GDON :",
+            "modele": "m9f6a8f54"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Pour les cépages noirs : <a href=\"https://www.gdon-bordeaux.fr/uploads/format-A1-eventail-des-symptomes-gdon-rouge-web.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Pour les cépages blancs : <a href=\"https://www.gdon-bordeaux.fr/uploads/format-A1-eventail-des-symptomes-gdon-blanc-web.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "md46b40b9"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RÉFÉRENCEZ VOTRE OFFRE SUR BORDEAUX.COM",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous souhaitez créer ou faire évoluer les <strong>informations concernant vos vins, votre château ou vos événements</strong> sur le site grand public des vins de Bordeaux <strong>Bordeaux.com</strong>?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Selon le type de contenu concerné, votre demande ne sera pas traitée par le même interlocuteur.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>SUIVEZ LE TUTO : <a href=\"https://www.bordeaux.com/fr/modifier-les-informations-de-votre-propriete-ou-de-votre-vin-sur-le-site-bordeaux-com/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/oenotourisme-1-300x300.png",
+            "image_alt": "",
+            "modele": "md5e2c414"
+          }
+        ],
+        "modele": "m699f87c9"
+      },
+      {
+        "sous_titre": "INFORMATION INDÉPENDANTE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "LE GRAND DIRECT 2026 REVIENT LE 1er DÉCEMBRE À VINITECH-SIFEL À BORDEAUX !",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La CNAOC – Maison des Vignerons, donne rendez-vous à toute la filière viticole le <strong>mardi 1er décembre, de 14h30 à 18h</strong>, au cœur du salon Vinitech-Sifel, à Bordeaux, pour la 2ᵉ édition du Grand Direct autour d’un thème fil rouge : <strong>« Les raisons d’y croire ».</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une après-midi pour poser vos questions, interpeller les intervenants et faire émerger ensemble des solutions concrètes pour l’avenir de la viticulture.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "👉 Le programme en détail : <strong><a href=\"https://dorl9.r.sp1-brevo.net/mk/cl/f/sh/6rqJfgq8dIPRQNwck9ouuncnDcN/NBR_Z2_JO3rk\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "👉 Le lien d’inscription : <a href=\"https://dorl9.r.sp1-brevo.net/mk/cl/f/sh/6rqJfgq8dIR6SqEmETESqOkiqvP/TyHs1VSCjQpO\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "📅 Rendez-vous le <strong>1er décembre 2026, de 14h30 à 18h</strong>, au salon Vinitech-Sifel à Bordeaux.<br/>\n📍 Participez <strong>sur place ou à distance, en visioconférence</strong>.<br/>\n💬 Dès votre inscription, vous pouvez soumettre la question que vous souhaitez voir posée en direct.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "lien": "https://luma.com/54ybqbgh",
+            "image": "/pro/wp-content/uploads/grand-direct-298x300.png",
+            "image_alt": "",
+            "modele": "m88974682"
+          }
+        ],
+        "modele": "m415ace28"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

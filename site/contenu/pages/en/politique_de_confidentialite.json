@@ -1,0 +1,77 @@
+{
+  "page": "PRIVACY POLICY",
+  "url": "/en/politique-de-confidentialite",
+  "seo": {
+    "title": "PRIVACY POLICY"
+  },
+  "lnav": {
+    "bouton": "In this section",
+    "lien": "Planète Bordeaux",
+    "lien_adresse": "/en",
+    "element": "<a href=\"/en/contact\">Contact</a>",
+    "element_2": "<a href=\"/en/legal-notice\">Legal notice</a>",
+    "element_3": "<a href=\"/en/plan-site\">Site map</a>",
+    "element_4": "<a href=\"/en/cookies\">Cookies</a>",
+    "element_5": "<a aria-current=\"page\" href=\"/en/politique-de-confidentialite\">Privacy policy</a>"
+  },
+  "lp_main": {
+    "corps": [
+      {
+        "titre": "PRIVACY POLICY",
+        "modele": "mf3679ac1"
+      },
+      {
+        "sous_titre": "Personal Data",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "All data collected on the site comes from the recording of the details of people who have communicated them directly to <strong>planete-bordeaux.fr</strong> in order to receive the <strong>planete-bordeaux.fr</strong> newsletter or to benefit from the services and features offered by the<strong> planete-bordeaux.fr</strong> site. <strong>planete-bordeaux.fr </strong> guarantees that the information recorded on the site is treated in strict confidence.<br/> Purpose: The data you give us is necessary to process your requests for information or to send you our newsletter. It also allows us to get to know you better and to meet the needs you have expressed to us.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "For any questions on this subject, you can contact us by email at the dedicated address <a href=\"mailto:com@planete-bordeaux.fr\">com@planete-bordeaux.fr</a> or by post at the following address: <br/> Planète Bordeaux – service communication – RN 89 – sortie 5 – 33 750 Beychac et Caillau",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Right of access, modification and deletion",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "In accordance with the provisions of the Data Protection Act of 6 January 1978, you have the right to access, rectify and delete the data concerning you, and you may ask to unsubscribe at any time.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "To do so, simply send us a request online by<a href=\"/en/demande-de-suppression-dexportation-de-vos-donnees-personnelles\"> <strong>clicking here</strong></a><strong> </strong>or by post, giving us your surname, first name and address.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "The company <strong>planete-bordeaux.fr</strong> guarantees that it will only use your personal data, and possibly make it available to its partners, members or third parties, if you have given your prior and express consent, in accordance with the stated purposes.",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Data collected when browsing the site",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "Our site may collect data on the date, the pages viewed, the time spent viewing, as well as the internet service provider, the search engine and the link from which the visit originated. This collection helps us improve the usability of our site and simplify your access to it.",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Intellectual property",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "<strong>planete-bordeaux.fr</strong> is the sole holder of the copyright on the content of its website <strong>planete-bordeaux.fr</strong>. Any full or partial reproduction or representation made without the consent of <strong>planete-bordeaux.fr</strong> constitutes an infringement punishable by law.",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Liability for hyperlinks",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "Hypertext links set up by <strong>planete-bordeaux.fr</strong> to other sites shall not engage the liability of <strong>planete-bordeaux.fr</strong>, which guarantees that it exercises no control over the content of these sites. <strong>planete-bordeaux.fr</strong> cannot be held responsible for the content of these sites. <strong>planete-bordeaux.fr</strong> cannot guarantee web users the accuracy and completeness of information of any kind provided on the site. Consequently, <strong>planete-bordeaux.fr</strong> cannot be held liable for the use of the information provided on this site.",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

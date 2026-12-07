@@ -1,0 +1,173 @@
+{
+  "page": "Actualités",
+  "url": "/pro/news-pro",
+  "seo": {
+    "title": "Animations dédiées aux professionnels | Planète Bordeaux",
+    "description": "Découvrez les animations pour les professionnels, proposées par le Syndicat des vins AOC de Bordeaux & Bordeaux Supérieur et ses partenaires.",
+    "og_title": "Animations dédiées aux professionnels | Planète Bordeaux",
+    "og_description": "Découvrez les animations pour les professionnels, proposées par le Syndicat des vins AOC de Bordeaux & Bordeaux Supérieur et ses partenaires."
+  },
+  "pp_hero": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "Actualités",
+    "lien_2_adresse": "/pro/news-pro",
+    "titre": "Actualités",
+    "image": "/_da/img/n_v013.webp",
+    "image_alt": "Une grappe de raisin noir tenue à la main au-dessus d’une caisse de vendange pleine",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "arch": {
+    "bouton": "Rechercher et filtrer",
+    "liste_div": [
+      {
+        "modele": "m59001889"
+      },
+      {
+        "texte": "FILTRER PAR",
+        "lien": "Tous",
+        "lien_adresse": "#",
+        "liste_li": [
+          {
+            "element": "<a aria-pressed=\"false\" data-term-id=\"13\" href=\"#\" role=\"button\">Actu Professionnelle</a>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<a aria-pressed=\"false\" data-term-id=\"22\" href=\"#\" role=\"button\">Planète Bordeaux</a>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "bouton": "valider",
+        "modele": "m5d695c75"
+      }
+    ],
+    "titre": "à la une",
+    "lien": "/pro/news-pro/bordeaux-claret",
+    "image": "/pro/wp-content/uploads/Bordeaux-claret-1-800x390.png",
+    "image_alt": "BORDEAUX CLARET",
+    "sous_titre": "<a href=\"/pro/news-pro/bordeaux-claret\">BORDEAUX CLARET</a>",
+    "texte": "Bordeaux est une terre de traditions vivantes. Depuis des siècles, son vignoble n’a cessé d’évoluer, d’innover et de se réinventer sans jamais renier son histoire.   En 2025, l’AOP Bordeaux remet à l’honneur l’un de ses styles les plus emblématiques et pourtant quasiment disparu : le CLARET. Vin rouge clair et léger, le CLARET […]",
+    "lien_2": "lire plus",
+    "lien_2_adresse": "/pro/news-pro/bordeaux-claret",
+    "items": [
+      {
+        "lien": "/pro/news-pro/week-end-gourmand-2022",
+        "image": "/pro/wp-content/uploads/Ouvre-ses-portes-We-decembre-800x390.png",
+        "image_alt": "Week-End Gourmand 2022",
+        "sous_titre": "<a href=\"/pro/news-pro/week-end-gourmand-2022\">Week-End Gourmand 2022</a>",
+        "texte": "Notre Week-End Gourmand aura lieu les samedi 17 et dimanche 18 décembre 2022, à Planète Bordeaux.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/week-end-gourmand-2022",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/salon-du-bien-etre-2022le-salon-du-bien",
+        "image": "/pro/wp-content/uploads/Salon-BienEtre2022-800x390.jpg",
+        "image_alt": "Salon du Bien-Être 2022",
+        "sous_titre": "<a href=\"/pro/news-pro/salon-du-bien-etre-2022le-salon-du-bien\">Salon du Bien-Être 2022</a>",
+        "texte": "Le salon du Bien-Être a lieu les 15 et 16 octobre 2022.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/salon-du-bien-etre-2022le-salon-du-bien",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/degustation-virtuelle",
+        "image": "/pro/wp-content/uploads/Visuel-The-Wine-Merchant_Site-internet-copie-800x390.jpg",
+        "image_alt": "Dégustation virtuelle",
+        "sous_titre": "<a href=\"/pro/news-pro/degustation-virtuelle\">Dégustation virtuelle</a>",
+        "texte": "Les appellations Bordeaux Blanc et Bordeaux Rosé dégustées au Royaume-Uni.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/degustation-virtuelle",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/le-rapport-dactivite-2021",
+        "image": "/pro/wp-content/uploads/Rapport-dActivite-2021-Page-de-Garde-1-e1660228698572-800x390.png",
+        "image_alt": "Le Rapport d’Activité 2021",
+        "sous_titre": "<a href=\"/pro/news-pro/le-rapport-dactivite-2021\">Le Rapport d’Activité 2021</a>",
+        "texte": "Voici le rapport d’activités 2021 de votre Syndicat, publié lors de l’Assemblée Générale du 8 juillet 2022.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/le-rapport-dactivite-2021",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/le-syndicat-des-bordeaux-et-bordeaux-superieur-vous-souhaitent-a-tous-de-bonnes-fetes",
+        "image": "/pro/wp-content/uploads/Joyeuses-fetes-2-800x390.png",
+        "image_alt": "Le Syndicat des Bordeaux et Bordeaux Supérieur vous souhaitent à tous de bonnes fêtes !",
+        "sous_titre": "<a href=\"/pro/news-pro/le-syndicat-des-bordeaux-et-bordeaux-superieur-vous-souhaitent-a-tous-de-bonnes-fetes\">Le Syndicat des Bordeaux et Bordeaux Supérieur vous souhaitent à tous de bonnes fêtes !</a>",
+        "texte": "Le Syndicat des Bordeaux et Bordeaux Supérieur vous souhaite de belles fêtes de fin d’année !",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/le-syndicat-des-bordeaux-et-bordeaux-superieur-vous-souhaitent-a-tous-de-bonnes-fetes",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/talents-des-bordeaux-2021",
+        "image": "/pro/wp-content/uploads/Talents-800x390.jpg",
+        "image_alt": "Talents des Bordeaux 2021",
+        "sous_titre": "<a href=\"/pro/news-pro/talents-des-bordeaux-2021\">Talents des Bordeaux 2021</a>",
+        "texte": "Les 12 lauréats en Bordeaux rouge et Bordeaux Supérieur rouge, millésime 2019, ont été élus, ils deviennent les ambassadeurs 2021 de leur appellation.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/talents-des-bordeaux-2021",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/__trashed",
+        "image": "/pro/wp-content/uploads/Photo-Stephane-GABARD-NB-3-800x390.jpg",
+        "image_alt": "Réélection de Stéphane Gabard à la tête du Syndicat",
+        "sous_titre": "<a href=\"/pro/news-pro/__trashed\">Réélection de Stéphane Gabard à la tête du Syndicat</a>",
+        "texte": "Ce 31 août 2021, M. Stéphane Gabard a été réélu à la tête du Syndicat des Bordeaux et Bordeaux Supérieur.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/__trashed",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/les-oscars-des-bordeaux-de-lete-2021",
+        "image": "/pro/wp-content/uploads/AOC-BORDEAUX-ROSE_2-1-scaled-e1626851421556-800x390.jpg",
+        "image_alt": "Les Oscars des Bordeaux de l’Eté 2021",
+        "sous_titre": "<a href=\"/pro/news-pro/les-oscars-des-bordeaux-de-lete-2021\">Les Oscars des Bordeaux de l’Eté 2021</a>",
+        "texte": "Les résultats de l’édition 2021 des Oscars des Bordeaux de l’été sont enfin là ! Découvrez dès maintenant les pépites de l’été…",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/les-oscars-des-bordeaux-de-lete-2021",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/pro/news-pro/certification-collective-hve",
+        "image": "/pro/wp-content/uploads/Visuel-principal-actu-HVE.jpg",
+        "image_alt": "Certification collective HVE",
+        "sous_titre": "<a href=\"/pro/news-pro/certification-collective-hve\">Certification collective HVE</a>",
+        "texte": "La certification collective HVE c’est maintenant !",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/pro/news-pro/certification-collective-hve",
+        "modele": "m05f78d55"
+      }
+    ],
+    "bouton_2": "Voir plus d'actualités",
+    "bouton_2_adresse": "/pro/news-pro/page/2",
+    "texte_2": "Maquette : ce filtre interroge le site en ligne, il sera branché sur le site final."
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

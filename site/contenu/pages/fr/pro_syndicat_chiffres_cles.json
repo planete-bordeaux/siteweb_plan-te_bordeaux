@@ -1,0 +1,229 @@
+{
+  "page": "Tout savoir sur Bordeaux Bordeaux Supérieur",
+  "url": "/pro/syndicat/chiffres-cles",
+  "seo": {
+    "title": "Chiffres-clés sur Bordeaux Bordeaux Supérieur & votre Syndicat",
+    "description": "Tout ce qu'il faut savoir sur Bordeaux Bordeaux Supérieur résumé en chiffres-clés : histoire, nombre d'appellations, nombre de vins AOC ...",
+    "og_title": "Chiffres-clés sur Bordeaux Bordeaux Supérieur & votre Syndicat",
+    "og_description": "Tout ce qu'il faut savoir sur Bordeaux Bordeaux Supérieur résumé en chiffres-clés : histoire, nombre d'appellations, nombre de vins AOC ...",
+    "og_image": "https://www.planete-bordeaux.fr/pro/wp-content/uploads/chiffres-cles-planete-bordeaux.png"
+  },
+  "pp_hero": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "Votre syndicat",
+    "lien_2_adresse": "/pro/syndicat",
+    "titre": "Tout savoir sur Bordeaux Bordeaux <span class=\"edo rv\">Supérieur</span>",
+    "image": "/_da/img/c_vignoble_brouillard_paysage_13_favoreat.webp",
+    "image_alt": "",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "liste_li": [
+      {
+        "lien": "Présentation",
+        "lien_adresse": "/pro/syndicat/presentation",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/contact\">Contact</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Services",
+        "lien_adresse": "/pro/syndicat/services",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/syndicat/services/les-services\">Les services</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/syndicat/services/organigramme\">Organigramme</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Délégués de secteur",
+        "lien_adresse": "/pro/syndicat/delegues-cantonaux",
+        "element": "<a href=\"/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Chiffres-clés",
+        "lien_adresse": "/pro/syndicat/chiffres-cles",
+        "element": "<a class=\"active\" href=\"/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Nous contacter",
+    "texte_2": "SYNDICAT DES BORDEAUX (accueil et services aux professionnels)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tél. : <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Email : <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a></span>",
+        "modele": "mb35acd76"
+      },
+      {
+        "element": "<span>Du lundi au vendredi de 9h00 à 12h30 et de 14h00 à 17h30.</span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contacts",
+    "lien_adresse": "/pro/contact",
+    "corps": [
+      {
+        "texte": "<a href=\"http://bit.ly/2ImGnRi\">Pour en savoir encore plus</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Les AOC Bordeaux et Bordeaux Supérieur c'est :",
+        "modele": "mf3679ac1"
+      },
+      {
+        "image": "/pro/wp-content/uploads/001-chiffre-vignoble-bordelais.jpg",
+        "image_alt": "49 %",
+        "liste_p": [
+          {
+            "texte": "<strong>49 %</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "du vignoble girondin",
+            "modele": "ma258356e"
+          }
+        ],
+        "image_2": "/pro/wp-content/uploads/002-chiffre-hectares-bordeaux.jpg",
+        "image_2_alt": "53 357",
+        "liste_p_2": [
+          {
+            "texte": "<strong>53 357</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "hectares",
+            "modele": "ma258356e"
+          }
+        ],
+        "image_3": "/pro/wp-content/uploads/003-chiffre-hectolitres-vin-bordeaux.jpg",
+        "image_3_alt": "1,539 millions",
+        "liste_p_3": [
+          {
+            "texte": "<strong>1,539 millions</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "de litres par an",
+            "modele": "ma258356e"
+          }
+        ],
+        "image_4": "/pro/wp-content/uploads/005-chiffre-bouteilles-vin-bordeaux.jpg",
+        "image_4_alt": "2,52 millions",
+        "liste_p_4": [
+          {
+            "texte": "<strong>2,52 millions</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "de bouteilles",
+            "modele": "ma258356e"
+          }
+        ],
+        "image_5": "/pro/wp-content/uploads/004-chiffre-adherents.jpg",
+        "image_5_alt": "4 100",
+        "liste_p_5": [
+          {
+            "texte": "<strong>4 100</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Adhérents",
+            "modele": "ma258356e"
+          }
+        ],
+        "image_6": "/pro/wp-content/uploads/006-chiffre-caves-cooperatives.jpg",
+        "image_6_alt": "24",
+        "liste_p_6": [
+          {
+            "texte": "<strong>24</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "caves coopératives",
+            "modele": "ma258356e"
+          }
+        ],
+        "image_7": "/pro/wp-content/uploads/007-chiffre-maisons-negoce.jpg",
+        "image_7_alt": "300",
+        "liste_p_7": [
+          {
+            "texte": "<strong>300</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "maisons de négoce",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mbe8f4692"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "titre": "Fiche d'identité",
+        "image": "/pro/wp-content/uploads/Plan-de-travail-1-11.png",
+        "image_alt": "Fiche d'identité",
+        "modele": "m04e1a6ff"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

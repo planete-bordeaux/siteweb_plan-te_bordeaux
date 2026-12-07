@@ -1,0 +1,163 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/12861-2",
+  "date": "2025-04-28",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Bandeau-cave.png",
+  "image_3_alt": "Planète Bordeaux",
+  "h3s": [
+    {
+      "modele": "mc39db357"
+    },
+    {
+      "sous_titre": "Chers clients,",
+      "modele": "m1e0a1947"
+    }
+  ],
+  "liste_p": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "La CAVE des Bordeaux reste ouverte le<strong> vendredi 9 mai</strong> pour vous accueillir avec le sourire.",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Au programme :",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "cellule": "<strong>Dégustations gratuites de toutes les couleurs de vins 🍷</strong>",
+  "liste_p_2": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Venez découvrir toute notre gamme de vins en appellations Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Que vous recherchiez du rouge, blanc, rosé, crémant, sec ou moelleux, venez les déguster !",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "cellule_2": "<strong>Conseils de caviste 🌸</strong>",
+  "liste_p_3": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Vous avez des questions sur le vin ou besoin de recommandations ?",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Nos cavistes sont là pour vous offrir des conseils personnalisés et vous guider dans vos choix.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "cellule_3": "<strong>Notre épicerie fine made in Sud-Ouest 🍇</strong>",
+  "liste_p_4": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Venez découvrir nos produits du terroir 100% Sud-Ouest : foies gras, rillettes, fromages et bien plus encore.",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Des délices pour accompagner vos repas ou offrir en cadeau.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "À vendredi pour une journée gourmande et conviviale.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "texte_3": "<b>L’équipe de la Cave des BORDEAUX</b>",
+  "liste_p_5": [
+    {
+      "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Du lundi au vendredi",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "10h – 12h30 / 14h – 18h30",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "image_4": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+  "image_4_alt": "",
+  "texte_4": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_5": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_5_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

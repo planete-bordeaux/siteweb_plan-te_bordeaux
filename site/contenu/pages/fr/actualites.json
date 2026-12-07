@@ -1,0 +1,135 @@
+{
+  "page": "Articles",
+  "url": "/actualites",
+  "seo": {
+    "title": "Actualités"
+  },
+  "pg_hero": {
+    "titre": "Articles",
+    "texte": "Tous les articles d’actualités des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux. Résultats de notre Sélection des Bordeaux, offres de la Cave des Bordeaux et temps forts au cœur du vignoble…"
+  },
+  "arch": {
+    "bouton": "Rechercher et filtrer",
+    "liste_div": [
+      {
+        "modele": "m59001889"
+      },
+      {
+        "modele": "m5e4abc0a"
+      }
+    ],
+    "items": [
+      {
+        "lien": "/actualites/bordeaux-claret",
+        "image": "/wp-content/uploads/Accueil-slide-Bordeaux-CLARET-800x390.png",
+        "image_alt": "Bordeaux CLARET",
+        "sous_titre": "<a href=\"/actualites/bordeaux-claret\">Bordeaux CLARET</a>",
+        "texte": "Le nouvel apéro set   Bordeaux Claret est un vin rouge qui va vous surprendre. C’est un rouge fruité, léger et plein de gourmandise. Pas de tanins forts, pas de bois marqué, juste du fruit et une belle fraicheur ! Servis frais, il se savoure à tout moment, notamment à l’apéritif. Parfait compagnon d’un afterwork […]",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/bordeaux-claret",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/le-marche-de-noel-des-bordeaux-2025",
+        "image": "/wp-content/uploads/Flyer-Le-Marche-de-Noel-des-Bordeaux-2025_Recto-800x390.png",
+        "image_alt": "Le Marché de Noël des Bordeaux 2025",
+        "sous_titre": "<a href=\"/actualites/le-marche-de-noel-des-bordeaux-2025\">Le Marché de Noël des Bordeaux 2025</a>",
+        "texte": "Samedi 13 et dimanche 14 décembre*, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, pour préparer vos fêtes de Noël dans une ambiance chaleureuse et festive.   AU PROGRAMME : un marché de Noël avec plus de 30 producteurs et artisans locaux, des dégustations avec les […]",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/le-marche-de-noel-des-bordeaux-2025",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/la-guinguette-des-bordeaux-2025",
+        "image": "/wp-content/uploads/Bandeau-net-800x390.png",
+        "image_alt": "La guinguette des Bordeaux 2025",
+        "sous_titre": "<a href=\"/actualites/la-guinguette-des-bordeaux-2025\">La guinguette des Bordeaux 2025</a>",
+        "texte": "Week-end guinguette à Planète Bordeaux (Beychac) le 5 et 6 juillet 2025 !   Samedi 5 et dimanche 6 juillet, rendez-vous à Planète Bordeaux, la maison des vignerons  AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, pour fêter l’été ! Le temps d’un week-end, des vignerons vont faire régner l’esprit guinguette à Beychac et Caillau. (15 minute […]",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/la-guinguette-des-bordeaux-2025",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2024",
+        "image": "/wp-content/uploads/Slider-mobile-2-e1732282149238-798x390.png",
+        "image_alt": "Le Marché de Noël des Bordeaux 2024",
+        "sous_titre": "<a href=\"/actualites/le-village-de-noel-des-bordeaux-2024\">Le Marché de Noël des Bordeaux 2024</a>",
+        "texte": "Samedi 14 et dimanche 15 décembre*, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux et Bordeaux Supérieur, pour préparer vos fêtes de Noël dans une ambiance chaleureuse et festive.   AU PROGRAMME : un marché de Noël avec plus de 30 producteurs et artisans, des dégustations avec les vignerons, des ateliers œnologiques, […]",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/le-village-de-noel-des-bordeaux-2024",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/la-tournee-des-bordeaux-de-lete-2024",
+        "image": "/wp-content/uploads/Tournee-des-BDX-1-e1721894919210-800x390.png",
+        "image_alt": "La tournée des Bordeaux de l’été 2024",
+        "sous_titre": "<a href=\"/actualites/la-tournee-des-bordeaux-de-lete-2024\">La tournée des Bordeaux de l’été 2024</a>",
+        "texte": "Cette année encore, les vins en AOC Bordeaux s’installent sur la côte Atlantique pour rencontrer aussi bien les néophytes, les amateurs ou les passionnés. Du 31 juillet au 11 août prochains, animations et dégustations gratuites seront au rendez-vous à BISCAROSSE et LACANAU ! Venez nombreux !     Les animations seront déployées au sein de […]",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/la-tournee-des-bordeaux-de-lete-2024",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2023",
+        "image": "/wp-content/uploads/accroche-1-800x390.png",
+        "image_alt": "Le village de Noël des Bordeaux 2023",
+        "sous_titre": "<a href=\"/actualites/le-village-de-noel-des-bordeaux-2023\">Le village de Noël des Bordeaux 2023</a>",
+        "texte": "Samedi 16 et dimanche 17 décembre, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux et Bordeaux Supérieur, pour préparer vos fêtes de Noël dans une ambiance chaleureuse et festive. Samedi de 10h à 23h / Dimanche de 11h à 20h   AU PROGRAMME : un marché de Noël avec plus de […]",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/le-village-de-noel-des-bordeaux-2023",
+        "modele": "mb9e701c9"
+      },
+      {
+        "lien": "/actualites/tournee-des-bordeaux-de-lete",
+        "image": "/wp-content/uploads/Bandeau-V1-800x390.png",
+        "image_alt": "La tournée des Bordeaux de l’été 2023",
+        "sous_titre": "<a href=\"/actualites/tournee-des-bordeaux-de-lete\">La tournée des Bordeaux de l’été 2023</a>",
+        "texte": "Cette année encore, les vins en AOC Bordeaux s’installent sur la côte Atlantique pour rencontrer aussi bien les néophytes, les amateurs ou les passionnés.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/tournee-des-bordeaux-de-lete",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/selection-in-2023",
+        "image": "/wp-content/uploads/Selection-In-2023-copie-800x390.jpg",
+        "image_alt": "Sélection « In » 2023",
+        "sous_titre": "<a href=\"/actualites/selection-in-2023\">Sélection « In » 2023</a>",
+        "texte": "Une centaine d’experts ont dégusté plus de 500 vins pour élire ces 36 vins lauréats.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/selection-in-2023",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/la-guinguette-des-bordeaux-2023",
+        "image": "/wp-content/uploads/Bandeau-net-800x390.png",
+        "image_alt": "La guinguette des Bordeaux 2023",
+        "sous_titre": "<a href=\"/actualites/la-guinguette-des-bordeaux-2023\">La guinguette des Bordeaux 2023</a>",
+        "texte": "Week-end guinguette à Planète Bordeaux (Beychac) le 8 et 9 juillet 2023 !     Samedi 8 et dimanche 9 juillet, rendez-vous à Planète Bordeaux, la maison des AOC Bordeaux et Bordeaux Supérieur, pour fêter l’été !   Le temps d’un week-end, des vignerons vont faire régner l’esprit guinguette à Beychac et Caillau (20 minute en voiture de […]",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/la-guinguette-des-bordeaux-2023",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/la-tournee-de-bordeaux-de-lete-2022",
+        "image": "/wp-content/uploads/Flyer-Tournee-de-lete-2022-Recto-V5-1-e1660227079615-800x390.jpg",
+        "image_alt": "la Tournée de Bordeaux de l’été 2022",
+        "sous_titre": "<a href=\"/actualites/la-tournee-de-bordeaux-de-lete-2022\">la Tournée de Bordeaux de l’été 2022</a>",
+        "texte": "Les vins frais de Bordeaux s’invitent sur le littoral atlantique pour rencontrer les vacanciers.",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/la-tournee-de-bordeaux-de-lete-2022",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/actualites/cave-1001-chateaux",
+        "image": "/wp-content/uploads/Cave-1001-chateaux-1-bis.png",
+        "image_alt": "La Cave des Bordeaux",
+        "sous_titre": "<a href=\"/actualites/cave-1001-chateaux\">La Cave des Bordeaux</a>",
+        "texte": "Planète Bordeaux : un vignoble, des appellations, des Hommes… et du vin !",
+        "lien_2": "lire plus",
+        "lien_2_adresse": "/actualites/cave-1001-chateaux",
+        "modele": "m05f78d55"
+      }
+    ],
+    "texte": "Maquette : ce filtre interroge le site en ligne, il sera branché sur le site final."
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "titre": "Flash Newsletter - Planète Bordeaux",
+  "url": "/en/octobre-le-mot-de-la-cave-des-bordeaux",
+  "date": "2026-09-24",
+  "seo": {
+    "title": "Flash Newsletter - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Open this newsletter in your browser</a>",
+  "lien": "/en",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "News flash from the Bordeaux and Bordeaux Supérieur AOCs",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/20261028_Fermeture-exceptionnelle-La-Cave-des-Bordeaux-scaled.png",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "<strong>A WORD FROM THE WINE SHOP</strong>",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "The days are getting shorter, temperatures are gently dropping and cravings are changing. October marks the arrival of autumn at La Cave des Bordeaux.",
+          "modele": "m334e56af"
+        }
+      ],
+      "texte": "In the vineyards, the harvest is coming to an end and the first juices are beginning their transformation in the cellar. A new year is taking shape, with its share of promise for winegrowers.",
+      "texte_2": "For our part, it is time to rediscover more generous wines, whites with character and the bottles that will accompany the first big family meals.",
+      "texte_3": "<strong>So, red, white or bubbles this autumn?</strong>",
+      "modele": "mccdb855c"
+    },
+    {
+      "image": "/wp-content/uploads/BruceShippeeEyeEm-concord-da4c319f4a1744d6a43400f2218d3f06-e1791550962398.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "titre": "<strong>DID YOU KNOW?</strong>",
+      "sous_titre": "Why is it called “Malbec”?",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "Behind this name lies a little story, and even several theories.",
+          "modele": "m334e56af"
+        }
+      ],
+      "liste_p_2": [
+        {
+          "texte": "The first says that the grape variety was popularised in the Bordeaux region by a winegrower named Malbeck, whose name gradually became that of the grape.",
+          "modele": "m334e56af"
+        },
+        {
+          "texte": "The second comes from Occitan: <strong>« mal » + « bec »</strong> (bad + beak), an allusion to the harshness or bitterness its berries could have.",
+          "modele": "m334e56af"
+        }
+      ],
+      "texte": "A true story or a happy coincidence? Hard to say. <strong>One thing is certain: Malbec has character, right down to its name.</strong>",
+      "image_2": "/wp-content/uploads/Firefly_Ultra-realistic-professional-studio-product-photograph-for-an-e-commerce-website-ad.-519833-1.png",
+      "image_2_alt": "Planète Bordeaux Pro",
+      "titre_2": "<strong>GIFT IDEAS OF THE MONTH</strong>",
+      "sous_titre_2": "How about discovering Bordeaux differently?",
+      "liste_p_3": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "This month, the shop offers you a <strong>box of 3 single-varietal wines</strong> to explore the personality of three emblematic Bordeaux grape varieties:",
+          "modele": "m334e56af"
+        }
+      ],
+      "liste_li": [
+        {
+          "element": "<strong>Malbec</strong>: fruity, indulgent and generous",
+          "modele": "mbfd5a2c4"
+        },
+        {
+          "element": "<strong>Cabernet Sauvignon</strong>: structured, intense and elegant",
+          "modele": "mbfd5a2c4"
+        },
+        {
+          "element": "<strong>Petit Verdot</strong>: powerful, spicy and deep",
+          "modele": "mbfd5a2c4"
+        }
+      ],
+      "liste_p_4": [
+        {
+          "texte": "Three grape varieties, three expressions, to better understand what makes Bordeaux wines so rich. To give as a gift, or to keep for yourself.",
+          "modele": "m334e56af"
+        },
+        {
+          "texte": "<strong>Price: 28.40 €</strong>",
+          "modele": "m334e56af"
+        }
+      ],
+      "modele": "m44ce8b48"
+    },
+    {
+      "image": "/wp-content/uploads/amphore.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "titre": "<strong>RAPHAËL’S FAVOURITE</strong>",
+      "sous_titre": "L’Amphore, Château Lajarre, Bordeaux Supérieur 2023",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "A cuvée from plots of cabernet franc planted on the south-west-facing slopes.",
+          "modele": "m334e56af"
+        },
+        {
+          "texte": "100% cabernet franc, vinified without sulphur and aged in a 9 hL terracotta amphora.",
+          "modele": "m334e56af"
+        }
+      ],
+      "texte": "Here the amphora brings a stimulating freshness: the fruit gains in brightness without losing any depth. A balanced, straight and elegant wine, to discover in our wine shop.",
+      "texte_2": "<strong>Price: 9.60 €</strong>",
+      "modele": "mbb66a144"
+    },
+    {
+      "texte": "<b>The Cave des BORDEAUX team</b>",
+      "texte_2": "1 route de Pasquina – 33750 Beychac et Caillau",
+      "texte_3": "Open all year round, Monday to Friday from 10am to 12.30pm and from 2pm to 6.30pm.<br/> <em>Closed on Saturdays, Sundays and public holidays.</em>",
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "mb7b34a42"
+    }
+  ],
+  "texte_3": "ALCOHOL ABUSE IS DANGEROUS FOR YOUR HEALTH. DRINK IN MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "follow us",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

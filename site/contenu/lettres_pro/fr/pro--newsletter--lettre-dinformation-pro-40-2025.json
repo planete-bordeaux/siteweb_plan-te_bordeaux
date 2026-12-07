@@ -1,0 +1,478 @@
+{
+  "titre": "Lettre d’information pro 40– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-40-2025",
+  "date": "2025-09-18",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 40– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-40-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°40-2025 du 3 octobre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "ENRICHISSEMENT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’arrêté préfectoral du 1er octobre 2025 autorise l’enrichissement par sucrage à sec :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "à hauteur de 1 % vol pour le cabernet Sauvignon en AOC Bordeaux rouge et Bordeaux Supérieur rouge",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "à hauteur de 0,5 % vol pour les blancs AOC Bordeaux Supérieur",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Arrêté préfectoral : <a href=\"https://www.prefectures-regions.gouv.fr/nouvelle-aquitaine/irecontenu/telechargement/131454/965474/file/recueil-r75-2025-208-recueil-des-actes-administratifs.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour rappel, l’arrêté préfectoral du 4 septembre 2025 autorise l’enrichissement par sucrage à sec :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "à hauteur de 1,5 % vol pour les rosés, blancs et clairet en AOC Bordeaux, IGP Atlantique et VSIG",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "à hauteur de 0,5 % vol pour les rouges en AOC Bordeaux et Bordeaux Supérieur, IGP Atlantique et VSIG",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Arrêté préfectoral pour les vins blancs et rosés AOC, IGP et VSIG : <a href=\"/pro/wp-content/uploads/Arrete-AOC-Bdx-IGP-Atlantique-1.5-Gironde-signe-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Arrêté préfectoral pour les vins rouges AOC, IGP et VSIG : <a href=\"/pro/wp-content/uploads/Arrete-socle-0.5-rouge-Gironde-signe-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "Retrouvez ci-dessous les conditions de production des AOC Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux et IG Fine Bordeaux pour la récolte 2025.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Conditions de production 2025 : <a href=\"/pro/wp-content/uploads/CONDITIONS-DE-PRODUCTION-RECOLTE-2025-v2-03.10.2025-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Votre contact :</strong><br/>\n<strong>Nathalie SAINT-MARC : 05 57 97 38 10</strong><br/>\n<a href=\"mailto:nathalie.saint-marc@planete-bordeaux.pro\"><strong>nathalie.saint-marc@planete-bordeaux.pro</strong></a>",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "md1d2437f"
+              }
+            ],
+            "modele": "mc7bf4404"
+          }
+        ],
+        "modele": "m39733568"
+      },
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "NOUVELLE PROCÉDURE DE DÉCLARATION DE RÉCOLTE DES DOUANES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La déclaration de récolte et production des récoltants se fera v<strong>ia le nouveau service en ligne VENDANGES</strong> à compter de la <strong>récolte 2025</strong>. L’ancien service en ligne RECOLTE n’est plus accessible.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ACCÉDER AU SERVICE EN LIGNE DES DOUANE : <a href=\"https://connexion.douane.gouv.fr/?url=aHR0cHM6Ly93d3cuZG91YW5lLmdvdXYuZnIvY29ubmV4aW9u\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2025-10-02-163046-300x249.png",
+            "image_alt": "",
+            "modele": "mafeb3320"
+          },
+          {
+            "modele": "m7a59b610"
+          },
+          {
+            "texte": "Le service en ligne VENDANGES permettra aux professionnels récoltants et récoltants-vinificateurs de :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "saisir leur déclaration (obligatoirement en ligne)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "la transmettre à la douane",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "consulter les déclarations déposées lors des cinq dernières campagnes.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "texte": "Ce service permet aussi aux caves coopératives et négociants-vinificateurs de saisir les déclarations de récolte des récoltants qui leur ont donné mandat.",
+        "modele": "m8bea8441"
+      },
+      {
+        "titre": "AIDES REGIONALES A LA FILIERE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La Région Nouvelle-Aquitaine publie un guide destiné aux acteurs de la filière (entreprises viticoles, caves coopératives, structures de négoce, mais aussi fournisseurs et sous-traitants), qui recense les différents dispositifs de soutien à la filière vitivinicole.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Intitulé « <strong>Résilience, rebond et riposte de la filière vitivinicole : les dispositifs de soutien de la Région Nouvelle-Aquitaine</strong> », ce guide est pensé pour une consultation en ligne : il regroupe de nombreux liens pratiques et fera l’objet de mises à jour régulières.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ACCÉDER AU GUIDE : <a href=\"https://www.calameo.com/read/0060092718c6a9d67525f?page=1\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Aide-CIVB-300x300.png",
+            "image_alt": "",
+            "modele": "m81129d77"
+          }
+        ],
+        "modele": "m283cafbb"
+      },
+      {
+        "titre": "N’ATTENDEZ PAS LA CESSATION DE PAIEMENT POUR RÉAGIR",
+        "liste_p": [
+          {
+            "texte": "<strong>Nouveaux créneaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont le nôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Prochains rendez-vous le <strong>vendredi 31 octobre</strong> : 3 créneaux (1 heure chacun) sont disponibles à<strong> 9h30, 10h30 et 11h30.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Inscription obligatoire. Ces entretiens sont confidentiels.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mba25d939"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RÉSULTAT DECANTER",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La journaliste Valeria TENISON est venue en août dernier pour déguster nos AOC Bordeaux rouge et Bordeaux Supérieur rouge.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Au total, ce sont <strong>124 références qui ont été dégustées</strong>, dont <strong>54 Bordeaux rouge (2022, 2023 et 2024) </strong>et <strong>70 Bordeaux Supérieur rouge (2022, 2023 et 2024)</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un article de 4 pages a été rédigé suite à cette dégustation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LIRE L’ARTICLE : <a href=\"/pro/wp-content/uploads/DEC315.adv05_bordeaux_and_bordeaux_superieur_FINAL.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2025-10-01-131319-300x282.png",
+            "image_alt": "",
+            "modele": "mf67558b2"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md32089d9"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "SYMPTÔMES À SIGNALER ?",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous avez repéré un ou plusieurs ceps douteux, contactez votre GDON qui viendra sur place faire un diagnostic.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un prélèvement sera effectué et le GDON prendra en charge l’analyse du laboratoire pour confirmer la présence de flavescence dorée ou de bois noir.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/reperage-des-pieds/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/SymptomesFD_SB-1-300x300.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1898336f"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1Atmosphereshots201.151305-1.png",
+            "image_alt": "",
+            "modele": "mb7a58d2b"
+          },
+          {
+            "modele": "m7a59b610"
+          },
+          {
+            "texte": "<strong>Votre contact : CIVB</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:emilie.larthomas@vins-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><b>emilie.larthomas@vins-bordeaux.fr</b></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>06 30 80 05 68</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "APPEL STOCK OUTIL CIVB",
+        "liste_p_2": [
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Le Stock Outil du CIVB sélectionne les vins de Bordeaux utilisés sur les actions de marketing, de presse et de communication, en France et en Europe pour représenter des cuvées classiques comme les plus audacieuses.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Le prochain appel d’offre concerne les liquoreux, et notamment nos appellations suivantes :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>BORDEAUX blanc moelleux 2024 et antérieurs</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>BORDEAUX supérieur blanc 2024 et antérieurs</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Inscription en ligne <strong>avant le 3 octobre.</strong> Les échantillons devront être <u>déposés au CIVB</u> avant le <strong>10 octobre.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<b>INSCRIPTIONS : </b><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.office.com/e/PkWYsDmJtx\" id=\"anchor-239362b3-f85e-c589-7f09-dcdd9f514340\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.office.com/pages/responsepage.aspx?id=GhGtSji2BkuM-V52px1sFMdSemC4RbFJl7X4rP7BfnFUQ0dIWUtXUjhVREE0UDdRT1ZWWk5aWVBQVC4u&amp;route=shorturl\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m14997102"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

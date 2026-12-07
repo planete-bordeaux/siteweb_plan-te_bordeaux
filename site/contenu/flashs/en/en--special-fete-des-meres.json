@@ -1,0 +1,293 @@
+{
+  "titre": "Flash Newsletter - Planète Bordeaux",
+  "url": "/en/special-fete-des-meres",
+  "date": "2026-05-18",
+  "seo": {
+    "title": "Flash Newsletter - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Open this newsletter in your browser</a>",
+  "lien": "/en",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "News flash from the Bordeaux and Bordeaux Supérieur AOCs",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Fete-des-meres_-31-05-26-e1779093783383.png",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "A WORD FROM THE WINE SHOP",
+      "modele": "m6702e2d7"
+    },
+    {
+      "titre": "May celebrates chilled wines",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "<strong>May </strong>transforms the vines: the rows turn green, the leaves unfurl and the shoots grow before your very eyes. An <strong>essential period</strong> for winegrowers, who are already tending the future vintage with precision.",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "And while nature reclaims its rights, the <strong>season of aperitifs in the sun</strong> begins too! Terraces, evenings with friends and glasses of well-chilled Bordeaux white or light rosé are back.☀️",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "At <strong>La Cave des Bordeaux</strong>, we have selected a few little gems to go with your spring moments.🍷",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "corps": [
+        {
+          "texte": "Come and see us, we will be delighted to advise you for your next apéros!",
+          "modele": "m97194024"
+        }
+      ],
+      "modele": "m44227b89"
+    },
+    {
+      "lien": "",
+      "image": "/wp-content/uploads/AdobeStock_356661084_web-e1779279729897.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "modele": "m55cc7c88"
+    },
+    {
+      "titre": "THIS MONTH’S OFFERS AND GIFT IDEAS",
+      "modele": "m6702e2d7"
+    },
+    {
+      "titre": "<span data-olk-copy-source=\"MessageBody\">Mother’s Day Gift Box – Douceur &amp; Bulles</span>",
+      "texte": "<strong>How about something other than flowers this year?</strong>",
+      "liste_div": [
+        {
+          "image": "/wp-content/uploads/coffret-scaled-e1779272000848.jpeg",
+          "image_alt": "",
+          "liste_div": [
+            {
+              "texte": "For Mother’s Day, we have designed a delicate gift box, to share or to give.",
+              "modele": "m975b6f9f"
+            },
+            {
+              "texte": "<b>What it contains:</b>",
+              "modele": "mad6189b1"
+            },
+            {
+              "element": "A bottle of fine, elegant <strong>Crémant de Bordeaux</strong>",
+              "element_2": "A jar of artisan honey produced by one of our winegrowers",
+              "element_3": "A lovely reusable wooden basket!",
+              "texte": "<strong>Price: 26.90 €</strong> <em>(customisable gift box: price varies according to the bottle of Crémant selected.)</em>",
+              "modele": "mbdb4c10a"
+            },
+            {
+              "texte": "Perfect for giving pleasure, saying thank you, or simply sharing a special moment over some lovely bubbles.",
+              "modele": "mae301d8c"
+            },
+            {
+              "texte": "<strong>A simple, refined and thoughtful gift! </strong>",
+              "modele": "mad6189b1"
+            }
+          ],
+          "modele": "ma26096c7"
+        },
+        {
+          "modele": "m2fa4e40a"
+        }
+      ],
+      "modele": "m124ded40"
+    },
+    {
+      "titre": "WINE MERCHANT RAPHAËL’S FAVOURITE",
+      "modele": "m6702e2d7"
+    },
+    {
+      "liste_div": [
+        {
+          "titre": "A contemporary, fresh and approachable white",
+          "liste_p": [
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<span data-olk-copy-source=\"MessageBody\">This dry white wine, fruity and vibrant, with great freshness, reveals all of Ludovic Roussillon’s expertise with a contemporary approach.</span>",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<strong>Château Haut-Montauran – Bordeaux blanc 2024</strong> is a vibrant and delicate wine, perfect for convivial moments.",
+              "modele": "ma258356e"
+            }
+          ],
+          "modele": "m6e64dad9"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "A blend of <strong>50% Sauvignon Blanc and 50% Sauvignon Gris</strong>, it reveals bright notes of <strong>citrus</strong> and <strong>white flowers</strong>, with excellent balance on the palate. It will pair beautifully with your seafood, grilled fish or aperitif moments.",
+              "modele": "ma258356e"
+            },
+            {
+              "texte": "<strong>Serve at between 8 and 10 °C</strong>.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m01276a3d"
+        },
+        {
+          "liste_div": [
+            {
+              "texte": "Tasting notes:",
+              "texte_2": "<strong>Eye</strong>:",
+              "modele": "m1707f319"
+            },
+            {
+              "element": "<strong>Nose</strong>: aromatic, fruity, aromas of white flowers, aromas of white fruit, fruit aromas.",
+              "modele": "me4908a49"
+            },
+            {
+              "element": "<strong>Palate</strong>: generous, silky, very supple, light body, good intensity, long finish, notes of white flowers, citrus notes, notes of white fruit.",
+              "modele": "mc42f5a7b"
+            },
+            {
+              "texte": "<strong>Price: 8€</strong>",
+              "modele": "mad6189b1"
+            }
+          ],
+          "modele": "m9ddd0c74"
+        }
+      ],
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "image": "/wp-content/uploads/GulhWZHGSHKND3y8bBZvGw_pb_x600.png",
+          "image_alt": "",
+          "modele": "m591de782"
+        }
+      ],
+      "modele": "m6723f08f"
+    },
+    {
+      "titre": "DID YOU KNOW?",
+      "modele": "m6702e2d7"
+    },
+    {
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "image": "/wp-content/uploads/Capture-decran-2026-05-20-141838.png",
+          "image_alt": "",
+          "modele": "mb0f5e197"
+        }
+      ],
+      "titre": "Discovering Sauvignon Gris",
+      "liste_p_2": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "This cuvée is made up of 50% <b>sauvignon gris, </b>but did you know that sauvignon gris is a <strong>mutation</strong> of <strong>sauvignon blanc</strong>?",
+          "modele": "ma258356e"
+        }
+      ],
+      "liste_div": [
+        {
+          "texte": "This means that:",
+          "modele": "mad6189b1"
+        },
+        {
+          "liste_li": [
+            {
+              "element": "It originally comes from the same grape variety,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "But has evolved naturally (change in skin colour),",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "Its grapes are <b>pinkish / greyish</b> instead of green!",
+              "modele": "mbfd5a2c4"
+            }
+          ],
+          "modele": "mfbb0cd45"
+        }
+      ],
+      "modele": "m2f2085b6"
+    },
+    {
+      "texte": "<b>The Cave des BORDEAUX team</b>",
+      "liste_p": [
+        {
+          "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Monday to Friday",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "10h – 12h30 / 14h – 18h30",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "ma3ee11fe"
+    }
+  ],
+  "texte_3": "ALCOHOL ABUSE IS DANGEROUS FOR YOUR HEALTH. DRINK IN MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "follow us",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "page": "Agenda",
+  "url": "/agenda",
+  "seo": {
+    "title": "Agenda"
+  },
+  "pg_hero": {
+    "titre": "Agenda",
+    "texte": "<span lang=\"fr\">Les rendez-vous du vignoble à ne pas manquer sont ici! Portes ouvertes à la propriété, dégustations, concert dans les vignobles, expositions, salons … Venez découvrir notre AOC et rencontrer leurs acteurs tout au long de l’année.</span>"
+  },
+  "arch": {
+    "bouton": "Rechercher et filtrer",
+    "texte": "Filtrer par mois",
+    "bouton_2": "Tous",
+    "buttons": [
+      {
+        "bouton": "décembre 2025",
+        "modele": "m15caabb7"
+      },
+      {
+        "bouton": "juillet 2025",
+        "modele": "m5649f783"
+      },
+      {
+        "bouton": "décembre 2024",
+        "modele": "m05f66986"
+      },
+      {
+        "bouton": "juillet 2024",
+        "modele": "m1b44d0c5"
+      },
+      {
+        "bouton": "décembre 2023",
+        "modele": "m5284186b"
+      },
+      {
+        "bouton": "juillet 2023",
+        "modele": "m86464344"
+      },
+      {
+        "bouton": "décembre 2022",
+        "modele": "mcafef54e"
+      },
+      {
+        "bouton": "octobre 2022",
+        "modele": "m0e24a3c9"
+      },
+      {
+        "bouton": "août 2020",
+        "modele": "m00c7d520"
+      },
+      {
+        "bouton": "juin 2020",
+        "modele": "mb52a2f8d"
+      }
+    ],
+    "ag54_cs": [
+      {
+        "lien": "/actualites/le-marche-de-noel-des-bordeaux-2025",
+        "image": "/wp-content/uploads/Flyer-Le-Marche-de-Noel-des-Bordeaux-2025_Recto-800x390.png",
+        "image_alt": "Le Marché de Noël des Bordeaux 2025",
+        "texte": "<b>13</b>déc.",
+        "texte_2": "Événement",
+        "meta": "Samedi 13 et dimanche 14 décembre 2025",
+        "sous_titre": "Le Marché de Noël des Bordeaux 2025",
+        "texte_3": "Samedi 13 et dimanche 14 décembre*, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux…",
+        "modele": "m27e7655a"
+      },
+      {
+        "lien": "/actualites/la-guinguette-des-bordeaux-2025",
+        "image": "/wp-content/uploads/Bandeau-net-800x390.png",
+        "image_alt": "La guinguette des Bordeaux 2025",
+        "texte": "<b>5</b>juil.",
+        "texte_2": "Événement",
+        "meta": "5 et 6 juillet 2025",
+        "sous_titre": "La guinguette des Bordeaux 2025",
+        "texte_3": "Week-end guinguette à Planète Bordeaux (Beychac) le 5 et 6 juillet 2025 ! Samedi 5 et dimanche 6 juillet, rendez-vous à Planète Bordeaux, la maison…",
+        "modele": "mcfa99b13"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2024",
+        "image": "/wp-content/uploads/Slider-mobile-2-e1732282149238-798x390.png",
+        "image_alt": "Le Marché de Noël des Bordeaux 2024",
+        "texte": "<b>14</b>déc.",
+        "texte_2": "Événement",
+        "meta": "Samedi 14 et dimanche 15 décembre 2024",
+        "sous_titre": "Le Marché de Noël des Bordeaux 2024",
+        "texte_3": "Samedi 14 et dimanche 15 décembre*, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux et Bordeaux Supérieur, pour préparer vos…",
+        "modele": "m4d6b92b4"
+      },
+      {
+        "lien": "/actualites/la-tournee-des-bordeaux-de-lete-2024",
+        "image": "/wp-content/uploads/Tournee-des-BDX-1-e1721894919210-800x390.png",
+        "image_alt": "La tournée des Bordeaux de l’été 2024",
+        "texte": "<b>31</b>juil.",
+        "texte_2": "Événement",
+        "meta": "31 juillet 2024",
+        "sous_titre": "La tournée des Bordeaux de l’été 2024",
+        "texte_3": "Cette année encore, les vins en AOC Bordeaux s’installent sur la côte Atlantique pour rencontrer aussi bien les néophytes, les amateurs ou les…",
+        "modele": "m7788f2e3"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2023",
+        "image": "/wp-content/uploads/accroche-1-800x390.png",
+        "image_alt": "Le village de Noël des Bordeaux 2023",
+        "texte": "<b>16</b>déc.",
+        "texte_2": "Événement",
+        "meta": "Samedi 16 et dimanche 17 décembre 2023",
+        "sous_titre": "Le village de Noël des Bordeaux 2023",
+        "texte_3": "Samedi 16 et dimanche 17 décembre, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux et Bordeaux Supérieur, pour préparer vos fêtes…",
+        "modele": "ma596f3b4"
+      },
+      {
+        "lien": "/actualites/la-guinguette-des-bordeaux-2023",
+        "image": "/wp-content/uploads/Bandeau-net-800x390.png",
+        "image_alt": "La guinguette des Bordeaux 2023",
+        "texte": "<b>8</b>juil.",
+        "texte_2": "Événement",
+        "meta": "8 et 9 juillet 2023",
+        "sous_titre": "La guinguette des Bordeaux 2023",
+        "texte_3": "Week-end guinguette à Planète Bordeaux (Beychac) le 8 et 9 juillet 2023 ! Samedi 8 et dimanche 9 juillet, rendez-vous à Planète Bordeaux, la maison…",
+        "modele": "md3306ce0"
+      },
+      {
+        "lien": "/actualites/le-weekend-gourmand-2022",
+        "image": "/wp-content/uploads/Ouvre-ses-portes-We-decembre-_-V2-800x390.png",
+        "image_alt": "Le Weekend Gourmand 2022",
+        "texte": "<b>17</b>déc.",
+        "texte_2": "Événement",
+        "meta": "Samedi 17 et dimanche 18 décembre 2022",
+        "sous_titre": "Le Weekend Gourmand 2022",
+        "texte_3": "Notre Week-End Gourmand aura lieu les samedi 17 et dimanche 18 décembre 2022",
+        "modele": "mda46ee14"
+      },
+      {
+        "lien": "/actualites/salon-du-bien-etre-2022",
+        "image": "/wp-content/uploads/Salon-BienEtre2022-800x390.jpg",
+        "image_alt": "Salon du Bien-Être 2022",
+        "texte": "<b>15</b>oct.",
+        "texte_2": "Événement",
+        "meta": "15 et 16 octobre 2022",
+        "sous_titre": "Salon du Bien-Être 2022",
+        "texte_3": "Le salon du Bien-Être a lieu les 15 et 16 octobre 2022.",
+        "modele": "m903ab58e"
+      },
+      {
+        "lien": "/actualites/bilan-tournee-estivale-2020",
+        "image": "/wp-content/uploads/Bilan-tournée-ete-2020-1-bis.png",
+        "image_alt": "Bilan de notre tournée estivale 2020",
+        "texte": "<b>4</b>août",
+        "texte_2": "Événement",
+        "meta": "4 au 16 août 2020",
+        "sous_titre": "Bilan de notre tournée estivale 2020",
+        "texte_3": "Du 4 au 16 août, nos équipes ont parcouru la Côte Atlantique pour aller à votre rencontre. Retour sur ces deux belles semaines de partage et de…",
+        "modele": "mb44ec82e"
+      },
+      {
+        "lien": "/actualites/oscars-bordeaux-ete-2020",
+        "image": "/wp-content/uploads/Oscars-été-2020-1.png",
+        "image_alt": "Oscars des Bordeaux de l’Été 2020",
+        "texte": "<b>30</b>juin",
+        "texte_2": "Événement",
+        "meta": "Mardi 30 juin 2020",
+        "sous_titre": "Oscars des Bordeaux de l’Été 2020",
+        "texte_3": "Les résultats de nos Oscars ont été dévoilés ce mardi 30 juin : découvrez vite la sélection 2020 des 24 Oscars en Bordeaux blanc, Bordeaux rosé…",
+        "modele": "m9694656a"
+      }
+    ],
+    "texte_2": "Aucun événement ne correspond à votre recherche.",
+    "texte_3": "Les photos des événements passés s’affichent en noir et blanc."
+  }
+}

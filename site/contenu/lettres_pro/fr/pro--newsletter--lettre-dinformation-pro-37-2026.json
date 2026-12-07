@@ -1,0 +1,489 @@
+{
+  "titre": "N°37 – 10 septembre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-37-2026",
+  "date": "2026-09-09",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°37 – 10 septembre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-37-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°37 - 2026 du 10 septembre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/photopompierscrdite.162531-300x300.png",
+            "image_alt": "",
+            "modele": "m4fbe32fc"
+          }
+        ],
+        "titre": "RAPPEL – MERCI AUX POMPIERS : APPEL AUX DONS",
+        "liste_p_2": [
+          {
+            "modele": "m3033f193"
+          },
+          {
+            "texte": "Suite aux incendies de l’été, un appel aux dons de bouteilles de vin a été lancé par le CIVB <strong>pour remercier pompiers, agriculteurs et bénévoles</strong> <b>pour leur courage et leur ténacité face aux incendies qui ont frappé notre territoire</b>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Peu de bouteilles ont à ce jour été récoltées. Si vous souhaitez participer à cet<strong> élan de solidarité, v</strong><strong>ous pouvez déposer vos bouteilles durant le mois de septembre, dans </strong><strong>différents points de collecte du territoire</strong><strong>.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de remplir le formulaire ci-dessous afin d’organiser cette collecte.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>ACCÉDER AU FORMULAIRE</b><b> </b><b>: <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://civb.cmail20.com/t/d-l-wmdrg-ihjjkdtrkk-t/\" rel=\"noopener\" target=\"_blank\" title=\"https://civb.cmail20.com/t/d-l-wmdrg-ihjjkdtrkk-t/\">CLIQUEZ ICI</a></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La date limite initialement prévue va être repoussée à octobre.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le dépôt des bouteilles se fait à Planète Bordeaux.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m952b4ca1"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – CONDITIONS DE PRODUCTION",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Retrouvez ci-dessous les conditions de production des <strong>AOC</strong> <strong>Bordeaux</strong>, <strong>Bordeaux Supérieur</strong>, <strong>Crémant de Bordeaux</strong> et <strong>IG Fine Bordeaux</strong> pour la récolte 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONDITIONS DE PRODUCTION 2026 : <a href=\"/pro/wp-content/uploads/Conditions-production-2026-3.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Vignes-2-300x200.png",
+        "image_alt": "",
+        "modele": "m81f3c96b"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "MATCH RUGBY UBB",
+        "liste_p": [
+          {
+            "texte": "Des places sont disponibles pour assister au match.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 producteurs (avec 1 accompagnateur/trice chacun) seront autorisés à aller sur place faire",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "la promotion de leurs vins lors de réceptifs d’avant-match.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "sous_titre": "MATCH UBB – STADE FRAN<strong><span class=\"gs_tkn\">Ç</span></strong>AIS",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Dimanche 20 septembre, 21h05</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma62faaa8"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des places en catégorie 6 sont disponibles pour partager ce moment avec vos familles, fournisseurs et salariés.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Conditions :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité (70 en tout) ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2 places maximum par opérateur.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS</strong> : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdej5n82Q1pIr98zQNEyMmJEne60OHLNcDYZ7IvpMRWIEyfaw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<em>Ouverture des demandes le vendredi 11 septembre à 16h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Clôture des demandes le mardi 15 septembre à 9h.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce <strong>formulaire est une demande</strong> et <strong>non une confirmation de réservation.</strong> Merci d’<strong>attendre le mail de confirmation</strong> qui vous sera envoyé avant le match.",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AUX RÉCEPTIFS",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons 2 opérateurs pour présenter leurs vins lors des <strong>réceptifs d’avant match</strong><strong> le dimanche 20 septembre</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous recherchons pour chaque match <strong>42 bouteilles de rouge, 18 de blanc et 18 de rosé, en AOP Bordeaux ou Bordeaux Supérieur.</strong> Celles-ci seront réparties entre les 2 opérateurs sélectionnés.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Chacun pourra venir avec un accompagnateur/trice et bénéficiera de 2 places en catégorie 6 pour assister à la rencontre.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PARTICIPATION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScW6-rV2hXVV26CH9vsXsUrzDqOsAYTulkaQChrazezIM0FWg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil </strong>(entre 2,95 € et 4,20 € HT, selon le profil).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc3965ee0"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "VERRES À PIED LOGOTYPÉS – DISPONIBLES À LA VENTE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous proposons à la vente des verres à pied logotypés à prix professionnel :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Pour le vin tranquille</strong> : verres logotypés <em>« Bordeaux – Bordeaux Supérieur »</em>, modèle Allegra de chez Pasabahçe, 35 cl.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Pour le Crémant</strong> : flûtes logotypées <em>« Crémant de Bordeaux »</em>, modèle Opale de chez Lehmann, 17 cl.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Tarif</strong> : 15 € HT / boîte de 6 verres (soit 2,50 € HT le verre).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span>Disponibles à la vente au Service Capsules de Planète Bordeaux. </span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Ouvert du </strong><strong>lundi au jeudi</strong><span> de </span><strong>8h30 à 12h et de 14h à 16h30</strong><span> et le</span><strong> vendredi</strong><span> de </span><strong>8h30 à 12h</strong><span>.</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "image": "/pro/wp-content/uploads/verres-pro-1-235x300.png",
+            "image_alt": "",
+            "modele": "mf75d1e8f"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:sylvie.dutrain@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">sylvie.dutrain@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 98 17</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mbec1df18"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "https://www.superiore.de/out/superiore/img/content/footer/weinwisser-2x.png",
+            "image_alt": "Wein, Prosecco & Grappa aus Italien | Superiore.de",
+            "modele": "meb5b4059"
+          }
+        ],
+        "titre": "LES CRÉMANTS DE BORDEAUX MIS <span data-olk-copy-source=\"MessageBody\">À L’HONNEUR DANS <em>WEINWISSER</em></span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans son numéro d’août 2026, le magazine allemand <a href=\"http://www.weinwisser.org/\" rel=\"noopener\" target=\"_blank\"><em>WeinWisser</em></a> consacre un article à la croissance des Crémants français, avec un focus sur Bordeaux. Certaines cuvées y obtiennent des notes allant de 16,5 à 17,5/20, saluant leur qualité, leur minéralité et leur potentiel de garde.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ARTICLE COMPLET (VF) : <a href=\"/pro/wp-content/uploads/Traduction-article-WeinWisser-aout-2026-Cremants-de-Bordeaux.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>ARTICLE COMPLET (VO) : <a href=\"/pro/wp-content/uploads/WW_Weinwisser_08_2026_Seiten_4-6.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "intertitre": "<strong>NB</strong> : le magazine Weinwisser autorise le partage des résultats et des notes de dégustation sur les réseaux sociaux, mais <strong>ne permet pas la mise en ligne du PDF complet de l’article sur les sites Internet des producteurs</strong>.",
+        "modele": "mb4fad1d3"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">SYMPTÔMES À SIGNALER ?</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des équipes de 4 à 6 personnes prospectent, depuis le 8 août, les parcelles infectées de l’an dernier à la recherche des symptômes de flavescence dorée.",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "<strong>Carte des communes prévues en prospection : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/uploads/Prospection-GDON-Prospection-prevue-site-internet_compressed.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/Prospection-GDON-Prospection-prevue-site-internet_compressed.pdf\">CLIQUEZ ICI</a></strong>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour vous aider à <b>identifier les symptômes dans vos vignes</b>, équipez-vous de l’éventail des symptômes :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Téléchargez pour les cépages noirs : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-ROUGE-WEB.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-ROUGE-WEB.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Téléchargez pour les cépages blancs : <a data-auth=\"NotApplicable\" data-linkindex=\"2\" href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-blanc-WEB.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-blanc-WEB.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous avez repéré des ceps suspects, contactez votre GDON qui prendra en charge l’analyse au laboratoire pour confirmer la présence de flavescence dorée ou de bois noir.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/GDON-5-300x300.jpg",
+            "image_alt": "",
+            "modele": "me4c37ee9"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m66b72563"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

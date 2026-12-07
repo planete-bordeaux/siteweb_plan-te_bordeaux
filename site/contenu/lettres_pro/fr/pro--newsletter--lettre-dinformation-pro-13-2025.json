@@ -1,0 +1,478 @@
+{
+  "titre": "Lettre d’information pro 13– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-13-2025",
+  "date": "2025-03-24",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 13– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-13-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°13-2025 du 27 mars",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "ARRACHAGE SANITAIRE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">L’enveloppe de la 2<sup>e</sup> vague de l’arrachage sanitaire est consommée.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La fermeture de la plateforme est prévue le 31 mars prochain.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour les dossiers envoyés avant la fermeture de la plateforme, vous recevrez un retour dans les semaines à venir.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : DDTM</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a class=\"fr-link\" data-fr-js-link-actionee=\"true\" href=\"mailto:ddtm-navpro@gironde.gouv.fr\" id=\"5ed1e911bf455d7d96b34ea39dacc0c0\" rel=\"noopener\" target=\"_blank\" title=\"Visiter le site mailto:ddtm-navpro@gironde.gouv.fr - nouvelle fenêtre\">ddtm-navpro@gironde.gouv.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 47 30 51 29</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "Les 3 bonnes nouvelles du BAROMÈTRE",
+            "modele": "m81c82d6b"
+          },
+          {
+            "titre": "SOWINE / DYNATA 2025 :",
+            "modele": "me07d31c1"
+          }
+        ],
+        "liste_li": [
+          {
+            "texte": "Le vin conserve sa place de boisson alcoolisée préférée des Français et double la bière chez les 18- 25 ans",
+            "modele": "maff8fcc4"
+          },
+          {
+            "texte": "Bordeaux reste le vignoble préféré des français (45%)",
+            "modele": "maff8fcc4"
+          },
+          {
+            "texte": "Bordeaux est la 1ère destination oenotouristique (37% des Français l’ont visitée)",
+            "modele": "maff8fcc4"
+          }
+        ],
+        "liste_div": [
+          {
+            "modele": "m74ae62d1"
+          },
+          {
+            "texte": "Retrouvez bien d’autres chiffres sur leur site.",
+            "modele": "mc25769ec"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://www.sowine.com/barometre/barometre-2025/boissons-alcoolisees-preferees/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m03e37f48"
+      },
+      {
+        "titre": "RAPPEL – LES DIFFICULTÉS FINANCIÈRES DANS VOS ENTREPRISES S’ACCUMULENT ?",
+        "liste_p": [
+          {
+            "texte": "<strong>N’attendez pas la cessation de paiement pour réagir.</strong>",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Plusieurs ODG, dont la nôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "<strong>Des permanences se tiendront au Syndicat des Bordeaux :</strong>",
+        "x_msonormals": [
+          {
+            "element": "<strong>Le </strong><b>jeudi 3 avril, </b>les créneaux disponibles sont : 10h30  – 11h30<b></b>",
+            "modele": "mf838ab25"
+          },
+          {
+            "element": "<b>Le vendredi 18 avril, </b>les créneaux disponibles sont : 16h",
+            "modele": "mf838ab25"
+          },
+          {
+            "element": "<b><span data-olk-copy-source=\"MessageBody\">Le jeudi 15 mai, </span></b>les créneaux disponibles :  9h30 – 10h30 – 11h30",
+            "modele": "mf838ab25"
+          },
+          {
+            "element": "<b>Le vendredi 6 juin, </b>les créneaux disponibles sont : 15h – 16h",
+            "modele": "mf838ab25"
+          }
+        ],
+        "texte_2": "<b>Prise de rendez-vous obligatoire </b>par email  <strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk559242\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong> ou par téléphone au <strong>05 57 97 19 20.</strong>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ces consultations sont confidentielles, gratuites et durent une heure.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk240638\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me688216e"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – FERMETURE POUR INVENTAIRE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Prenez vos précautions ! Votre service Capsules sera fermé pour inventaire le <b>lundi 31 mars</b>. Merci de votre compréhension.",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/ferme-300x300.png",
+        "image_alt": "",
+        "modele": "m23c44d42"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">LES VIGNERONS DES VINS BLANCS DE BORDEAUX EN TOURNÉE SUR LES MARCHÉS DE GIRONDE ! </span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Cette année encore, les vignerons des vins blancs de Bordeaux partent en tournée à la rencontre des visiteurs. </span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ils  présenteront en dégustation leurs vins blancs <b>(secs, doux, liquoreux et crémants)</b> pour un moment <b>d’échange et de partage</b> !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSekpFvPxkmnz5gi44ICAKLxREvMGaLocmmvq_oykEleUvYMUQ/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>Fin des inscriptions : le 7 avril</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/content-1-300x97.png",
+            "image_alt": "",
+            "modele": "mcf5394a6"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Catherine VIVEZ</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:info@bordeauxblanc.fr\" rel=\"noopener\" target=\"_blank\"><strong> info@bordeauxblanc.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>06 69 11 90 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m238e85af"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">DÉGUSTATION DECANTER</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Le Syndicat des Bordeaux </strong>est une nouvelle fois partenaire du média Decanter, avec 2 publireportages de 4 pages sur l’année 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La première dégustation aura lieu courant avril, pour les AOC :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux blanc 2024 ou 2023 si non dégusté précédemment</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux rosé 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux clairet</strong> <strong>2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Crémant de Bordeaux</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : </strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://docs.google.com/forms/d/e/1FAIpQLScJE8yD5Y4pQvepdfvumG8ITcwnnAZTAlBKm7nPkSKmzaDGhg/viewform?usp=header\" title=\"https://docs.google.com/forms/d/e/1FAIpQLScJE8yD5Y4pQvepdfvumG8ITcwnnAZTAlBKm7nPkSKmzaDGhg/viewform?usp=header\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "m2232366a"
+          },
+          {
+            "texte": "120 places disponibles. 1 référence / opérateur",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 bouteilles / référence.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Réception au Syndicat des Bordeaux <strong>jusqu’au vendredi 11 avril 18h.</strong></span>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image003-1-225x300.jpg",
+            "image_alt": "",
+            "modele": "m5ee365ab"
+          }
+        ],
+        "modele": "m78f86352"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "<b data-olk-copy-source=\"MessageBody\">RAPPEL – COURRIERS D’ARRACHAGE</b>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un courrier a été envoyé aux exploitants ayant des ceps marqués à la peinture rouge pour un <b>arrachage avant le 1er avril 2025.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il est essentiel d’arracher les ceps malades avant l’éclosion des cicadelles, possible à partir d’avril, pour <b>éviter la propagation</b> de la flavescence dorée.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En effet, les <b>cicadelles naissent saines</b> mais elles absorbent la bactérie en se nourrissant sur une vigne contaminée et la transmettent ensuite à d’autres vignes.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Capture-decran-2025-01-21-104343-e1737452682170-282x300.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m62509c1d"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "WEBINAIRE WinePilot",
+        "liste_p": [
+          {
+            "texte": "<strong>Une plateforme pour piloter sa transition environnementale</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La plateforme numérique innovante WinePilot, dédiée à la filière viticole, permet aux entreprises de <strong>mesurer et de piloter leur empreinte environnementale</strong>. A Bordeaux, elle permet également la collecte des indicateurs pour les entreprises adhérentes au SME et/ou à la démarche Cultivons Demain.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un webinaire est proposé le jeudi 3 avril à 16h.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>L’outil Wine Pilot sera ouvert à tous, via Bordeaux Connect, dès le 4 avril</strong>. ",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION au webinaire : <a href=\"https://events.teams.microsoft.com/event/98ea2cc3-6815-4ede-b1d5-e485caa87fcb@4aad111a-b638-4b06-8cf9-5e76a71d6c14\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour voir le replay du webinaire de la <span>mesure de l’empreinte carbone dans les entreprises : <strong><a href=\"https://bordeauxconnect.fr/auth/connexion?destination=/mesurer-lempreinte-carbone-de-mon-entreprise%3Futm_medium%3Demail%26utm_campaign%3Dflash_12_250319%26utm_content%3Dflash_12_250319%2520CID_2d2d968681e95fae96bdec602359d68a%26utm_source%3Dflash%26utm_term%3DReplay%2520du%2520prcdent%2520webinaire\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong></span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Winepilot-300x125.png",
+        "image_alt": "",
+        "modele": "mb487e384"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

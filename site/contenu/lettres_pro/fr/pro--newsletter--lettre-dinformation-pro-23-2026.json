@@ -1,0 +1,562 @@
+{
+  "titre": "N°23 – 04 juin 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-23-2026",
+  "date": "2026-06-01",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°23 – 04 juin 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-23-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°23 - 2026 du 4 juin 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RENCONTRES JURIDIQUES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des créneaux de<strong> permanence avec des professionnels – avocats, experts-comptables, administrateurs judiciaires –</strong> sont disponibles pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation. Ces rendez-vous sont à titre informatif et ne vous engagent dans aucune démarche juridique.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le <strong>vendredi 19 juin </strong>à : <strong>14h30, 15h30 et 16h30.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Inscription obligatoire. Ces entretiens sont confidentiels. Durée : 1h.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – FONCIÈRE D’AVENIR EN GIRONDE",
+        "liste_p": [
+          {
+            "texte": "<strong>Appel à Manifestation d’Intérêt (AMI)</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Face à la mutation profonde de nos territoires girondins et à la crise sans précédent que nous traversons, un dispositif expérimental a été mis en place : la <strong>Foncière d’Avenir en Gironde.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’objectif de cette initiative est de <strong>permettre le désendettement des exploitants</strong>, propriétaires ou non, en rachetant les terres disponibles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce <strong>dispositif cible</strong> en priorité les<strong> terres arrachées</strong>, <strong>en cours d’arrachage</strong> ou les <strong>friches viticoles</strong>. Il est important de noter qu’il s’agit d’une <strong>proposition de vente et non d’une aide</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Par conséquent, <strong>tout exploitant est éligible</strong>, y compris ceux faisant l’objet d’une procédure collective ou d’une liquidation.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span>Les dossiers doivent être déposés avant le 7 juin 2026 à 23h59</span> :<a href=\"https://demarche.numerique.gouv.fr/commencer/ami-fonciere-davenir-en-gironde\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il sera possible de revenir sur votre inscription à tout moment pour sortir des parcelles, mais aucun second tour n’est prévu pour inscrire de nouvelles parcelles.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>IMPORTANT</strong> : La réponse à l’AMI ne vaut pas demande d’aide ni accord pour bénéficier du dispositif.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Pour toute question ou besoin d’assistance dans le remplissage du formulaire, vous pouvez contacter la <b>SAFER Nouvelle-Aquitaine</b> :</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Votre contact :</b><b> </b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:fonciere@saferna.fr\" rel=\"noopener\" target=\"_blank\"><b>fonciere@saferna.fr</b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>05 56 69 29 71</b> ",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>(du lundi au vendredi, de 8h30 à 12h30 et de 14h à 18h)</em>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7667dac0"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RAPPEL – CONTR</span>Ô<span data-olk-copy-source=\"MessageBody\">LE DES PARCELLES</span>",
+        "x_msonormals": [
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Le Conseil d’Administration du Syndicat des Bordeaux a demandé aux techniciens de cibler les audits sur les vignes qui semblent ne pas respecter les règles des cahiers des charges.</span>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "En cas de non-respect des conditions de production, il est possible de déposer auprès de nos services une renonciation à produire de l’AOC.",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Déclaration de renonciation à produire : <a href=\"/pro/wp-content/uploads/DECLARATION-RENONCIATION-A-PRODUIRE-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : s</strong><strong>ervice technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:technique@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>technique@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md09125c4"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – WINE ENTHUSIAST",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert aux vins présents ou non sur le marché américain. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour ceux n’ayant pas pu s’inscrire à la précédente dégustation d’avril, votre Syndicat des Bordeaux continue jusqu’à mi-juin son partenariat avec le média Wine Enthusiast. Ouvert à toutes les couleurs des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "texte": "65 $ par référence.",
+            "modele": "mc4ae5491"
+          },
+          {
+            "element": "Réduit à 52 $ avec un code. Le précédent n’est plus valable, mais le nouveau arrive bientôt.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong>  : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span>IMPORTANT</span></strong> : l<b>e Syndicat se chargera de faire parvenir les bouteilles à Roger Voss.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez participer, inscrivez-vous en ligne et livrez 2 bouteilles de la référence, au Syndicat des Bordeaux, <span>avant le mardi 12 juin 18h30</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "____",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat, soit 25 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur. Facture à adresser au Syndicat des Bordeaux avec justificatif d’inscription (QR code) sur la plateforme.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><b>cecile.fremont@planete-bordeaux.fr</b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m5c0032f7"
+      },
+      {
+        "titre": "DÉGUSTATION DECANTER",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Le Syndicat des Bordeaux </strong>est une nouvelle fois partenaire du média Decanter, avec 2 publireportages de 4 pages sur l’année 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La dégustation aura lieu les 16 et 17 juillet, avec la dégustatrice Valeria Tenison, pour les AOP :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux rouge 2023, 2024, 2025</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux Supérieur rouge 2023, 2024, 2025</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLScpJmXc2Osqwl4dIpESgVrJOhxlrF7xUPj-2LQNPmD37Cr3jg/viewform?usp=dialog\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "m2232366a"
+          },
+          {
+            "texte": "120 places disponibles. 1 référence / opérateur",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 bouteilles / référence.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Réception au Syndicat des Bordeaux<strong> jusqu’au vendredi 3 juillet 18h.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/decanter-logo-e1772636049844-300x116.jpg",
+            "image_alt": "",
+            "modele": "m5d4f59cc"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc5f93978"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">PREMIERS TRAITEMENTS</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Visualisez le nombre de traitements contre la cicadelle de la flavescence dorée par commune et par section cadastrale :</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Sur la carte interactive : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/carte-traitements/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/carte-traitements/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Consultez les dates des premiers traitements et leur nombre par commune et par section :</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En téléchargeant la liste de toutes les communes : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.gdon-bordeaux.fr/uploads/Dates-nb_traitements_2026_par-commune-et-section_compresse.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/Dates-nb_traitements_2026_par-commune-et-section_compresse.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/larve-300x300.jpg",
+            "image_alt": "",
+            "modele": "m6e7413d4"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md32089d9"
+      },
+      {
+        "sous_titre": "ÉVÉNEMENT INDÉPENDANT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_div": [
+          {
+            "titre": "<span data-olk-copy-source=\"MessageBody\">30 ANS DE L’ORDRE ! </span>",
+            "modele": "ma442d787"
+          },
+          {
+            "liste_p": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Vous aimez votre travail, vous aimez votre appellation.",
+                "modele": "m53fa09ca"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Vous savez que nous produisons du bon vin et vous souhaitez faire partager, faire connaître, rester le grand nom du vin.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Vous avez beaucoup d’idées. Vous êtes dynamique, créatif, collectif, alors venez rejoindre la confrérie  des Bordeaux  et Bordeaux supérieur.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Nous avons à cœur de faire connaître notre appellation dans la France entière et dans le monde.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Nous fêtons nos 30 ans en organisant un grand banquet le 20 juin au Syndicat !",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>INSCRIPTION : <a href=\"https://www.billetweb.fr/banquet-anniversaire-30-ans-de-lordre-des-vins-de-bordeaux-et-bordeaux-superieur\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>  </strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "mfb0961d6"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/affiche-banquet-213x300.png",
+            "image_alt": "",
+            "modele": "m4f5116f6"
+          },
+          {
+            "texte": "C’est en nous unissant que nous arriverons à vaincre la crise !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Contact : Confrérie des Bordeaux </strong>",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "<strong><a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"http://confr%C3%A9riedesbordeaux@gmail.com/\" rel=\"noopener\" target=\"_blank\" title=\"http://confrériedesbordeaux@gmail.com\">confrériedesbordeaux@gmail.com</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "mc5ca2655"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

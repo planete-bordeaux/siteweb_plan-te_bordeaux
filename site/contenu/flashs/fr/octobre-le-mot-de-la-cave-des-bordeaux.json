@@ -1,0 +1,157 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/octobre-le-mot-de-la-cave-des-bordeaux",
+  "date": "2026-09-24",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/20261028_Fermeture-exceptionnelle-La-Cave-des-Bordeaux-scaled.png",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "<strong>LE MOT DE LA CAVE</strong>",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "Les journées raccourcissent, les températures baissent doucement et les envies changent. Octobre marque l’arrivée de l’automne à la Cave des Bordeaux.",
+          "modele": "m334e56af"
+        }
+      ],
+      "texte": "Dans les vignes, les vendanges s’achèvent et les premiers jus entament leur transformation en cave. Une nouvelle année se dessine, avec son lot de promesses pour les vignerons.",
+      "texte_2": "De notre côté, c’est le moment de retrouver des vins plus généreux, des blancs de caractère et les bouteilles qui accompagneront les premières grandes tablées.",
+      "texte_3": "<strong>Alors, plutôt rouge, blanc ou bulles cet automne ?</strong>",
+      "modele": "mccdb855c"
+    },
+    {
+      "image": "/wp-content/uploads/BruceShippeeEyeEm-concord-da4c319f4a1744d6a43400f2218d3f06-e1791550962398.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "titre": "<strong>LE SAVIEZ-VOUS ?</strong>",
+      "sous_titre": "Pourquoi dit-on « Malbec » ?",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "Derrière ce nom se cache une petite histoire, et même plusieurs théories.",
+          "modele": "m334e56af"
+        }
+      ],
+      "liste_p_2": [
+        {
+          "texte": "La première raconte que le cépage aurait été popularisé dans le Bordelais par un vigneron nommé Malbeck, dont le nom serait peu à peu devenu celui du raisin.",
+          "modele": "m334e56af"
+        },
+        {
+          "texte": "La seconde vient de l’occitan : <strong>« mal » + « bec »</strong>, une allusion à la rudesse ou à l’amertume que pouvaient présenter ses baies.",
+          "modele": "m334e56af"
+        }
+      ],
+      "texte": "Histoire vraie ou joli hasard ? Difficile de trancher. <strong>Une chose est sûre : le Malbec a du caractère, jusque dans son nom.</strong>",
+      "image_2": "/wp-content/uploads/Firefly_Ultra-realistic-professional-studio-product-photograph-for-an-e-commerce-website-ad.-519833-1.png",
+      "image_2_alt": "Planète Bordeaux Pro",
+      "titre_2": "<strong>IDÉES CADEAUX DU MOIS</strong>",
+      "sous_titre_2": "Et si vous découvriez Bordeaux autrement ?",
+      "liste_p_3": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "Ce mois-ci, la cave vous propose un <strong>coffret de 3 vins monocépages</strong> pour explorer la personnalité de trois cépages emblématiques du Bordelais :",
+          "modele": "m334e56af"
+        }
+      ],
+      "liste_li": [
+        {
+          "element": "<strong>Malbec</strong> : fruité, gourmand et généreux",
+          "modele": "mbfd5a2c4"
+        },
+        {
+          "element": "<strong>Cabernet Sauvignon</strong> : structuré, intense et élégant",
+          "modele": "mbfd5a2c4"
+        },
+        {
+          "element": "<strong>Petit Verdot</strong> : puissant, épicé et profond",
+          "modele": "mbfd5a2c4"
+        }
+      ],
+      "liste_p_4": [
+        {
+          "texte": "Trois cépages, trois expressions, pour mieux comprendre ce qui fait la richesse des vins de Bordeaux. À offrir, ou à garder pour soi.",
+          "modele": "m334e56af"
+        },
+        {
+          "texte": "<strong>Prix : 28,40 €</strong>",
+          "modele": "m334e56af"
+        }
+      ],
+      "modele": "m44ce8b48"
+    },
+    {
+      "image": "/wp-content/uploads/amphore.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "titre": "<strong>LE COUP DE COEUR DE RAPHAËL</strong>",
+      "sous_titre": "L’Amphore, Château Lajarre, Bordeaux Supérieur 2023",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "Une cuvée née de parcelles de cabernet franc plantées sur les coteaux, exposées sud-ouest.",
+          "modele": "m334e56af"
+        },
+        {
+          "texte": "100 % cabernet franc, vinifié sans soufre et élevé en amphore de terre cuite de 9 hL.",
+          "modele": "m334e56af"
+        }
+      ],
+      "texte": "L’amphore apporte ici une fraîcheur stimulante : le fruit gagne en éclat sans rien perdre en profondeur. Un vin équilibré, droit et élégant, à découvrir en cave.",
+      "texte_2": "<strong>Prix : 9,60 €</strong>",
+      "modele": "mbb66a144"
+    },
+    {
+      "texte": "<b>L’équipe de la Cave des BORDEAUX</b>",
+      "texte_2": "1 route de Pasquina – 33750 Beychac et Caillau",
+      "texte_3": "Ouverte toute l’année, du lundi au vendredi de 10h à 12h30 et de 14h00 à 18h30.<br/>\n<em>Fermeture les samedis et dimanches et jours fériés.</em>",
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "mb7b34a42"
+    }
+  ],
+  "texte_3": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

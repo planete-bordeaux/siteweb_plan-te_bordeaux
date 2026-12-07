@@ -1,0 +1,26 @@
+{
+  "titre": "Bordeaux CLARET",
+  "url": "/accueil/bordeaux-claret",
+  "date": "2026-02-07",
+  "seo": {
+    "title": "Bordeaux CLARET"
+  },
+  "lnav": {
+    "bouton": "Dans cette rubrique",
+    "lien": "Bordeaux CLARET",
+    "lien_adresse": "/accueil/bordeaux-claret",
+    "element": "<a class=\"active\" href=\"/accueil/bordeaux-claret\">Bordeaux CLARET</a>"
+  },
+  "lp_main": {
+    "corps": [
+      {
+        "texte": "Bordeaux Claret est un vin rouge qui va vous surprendre. C’est un rouge fruité, léger et plein de gourmandise. Pas de tanins forts, pas de bois marqué, juste du fruit et une belle fraicheur !<br/>\nServis frais, il se savoure à tout moment, notamment à l’apéritif. Parfait compagnon d’un afterwork improvisé, d’une partie de cartes, d’un jeu de société entre amis, d’une soirée en terrasse ou d’un dîner spontané. Bordeaux CLARET s’invite naturellement dans tous les moments de convivialité. Avec le claret, pas de règles il peut se boire seul, en cocktail ou même avec des glaçons !",
+        "modele": "m0765cea0"
+      },
+      {
+        "texte": "Héritier d’un style né au XIIᵉ siècle et remis au goût du jour en 2025, Bordeaux Claret réconcilie histoire et modernité.",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "titre": "Le Marché de Noël des Bordeaux 2025",
+  "url": "/actualites/le-marche-de-noel-des-bordeaux-2025",
+  "date": "2026-11-10",
+  "seo": {
+    "title": "Le Marché de Noël des Bordeaux 2025"
+  },
+  "art": {
+    "titre": "Le Marché de Noël des Bordeaux 2025",
+    "corps": [
+      {
+        "texte": "<strong>Samedi 13 et dimanche 14 décembre*, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, pour préparer vos fêtes de Noël dans une ambiance chaleureuse et festive.</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<span>AU PROGRAMME</span> : un marché de Noël avec plus de 30 producteurs et artisans locaux, des dégustations avec les vignerons, des ateliers œnologiques, des shows culinaires, des spectacles d’artistes, des concerts pour tous. Une belle occasion de partager la bonne humeur de nos AOC !",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour les enfants : maquillages, jeux en bois, loisirs créatifs et atelier gourmand de confection de biscuits de Noël en famille !",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>Coté VIN</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "Des <strong>dégustations proposées par les vignerons</strong>, tout au long de la journée",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Des <strong>ateliers œnologiques</strong> – <strong>accords mets et vins</strong> avec <strong>Emmanuel Latorre</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Des <strong>shows culinaires</strong> avec le chef Olivier",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Des <b>conseils personnalisés </b>avec les cavistes expérimentés Philippe et Raphaël",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m33234dc8"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>Côté FOOD</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "Des <strong>food trucks</strong> et des <strong>producteurs locaux</strong> vous proposeront des <strong>assiettes gourmandes salées ou sucrées</strong> et de<strong> savoureux</strong> <strong>plats chauds</strong>, avec le célèbre <strong>vin chaud de Noël</strong> !",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "De grandes tablées vous accueilleront pour le déjeuner, le dîner ou pour de simples apéritifs, en toute convivialité en intérieur ou/et en extérieur.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "mc4bc86be"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>Côté AMBIANCE</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "En plus de ces nombreuses animations pendant ces 2 jours, un <strong>apéritif de Noël Blind test</strong> se déroulera le samedi 13 décembre à partir de 18h avec notre <strong>DJ</strong> <strong>local</strong> qui ambiancera le moment. Dimanche à 15h, ne manquez pas <strong>Le Grand Spectacle de Cirque – La Surprise de Noël</strong> !",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>DÉCOUVREZ LE PROGRAMME</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "image": "/wp-content/uploads/Flyer-Le-Marche-de-Noel-des-Bordeaux-2025_Verso-2.png",
+        "image_alt": "",
+        "modele": "mca635a40"
+      }
+    ],
+    "texte": "Actualités",
+    "lks": [
+      {
+        "lien": "Toutes les actualités",
+        "lien_adresse": "/actualites",
+        "modele": "m8d4713bc"
+      },
+      {
+        "lien": "Vous êtes…",
+        "lien_adresse": "/vous-etes",
+        "modele": "ma736279e"
+      }
+    ]
+  }
+}

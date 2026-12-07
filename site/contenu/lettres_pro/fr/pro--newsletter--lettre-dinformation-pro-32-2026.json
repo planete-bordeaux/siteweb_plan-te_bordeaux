@@ -1,0 +1,451 @@
+{
+  "titre": "N°32 – 6 août 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-32-2026",
+  "date": "2026-08-03",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°32 – 6 août 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-32-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°32 - 2026 du 6 août 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "INFORMATION – FERMETURE DU SYNDICAT ET DE LA CAVE DES BORDEAUX À 17h30",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Nous vous informons qu’à partir du 10 août et jusqu’au 21 août 2026 le Syndicat et La Cave des Bordeaux fermeront exceptionnellement à 17h30 tous les jours.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le Service Capsules sera ouvert tout le mois d’août aux horaires habituels : du lundi au jeudi de 8h30 à 12h et de 14h à 16h30, ainsi que le vendredi de 8h30 à 12h.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Fermeture-17h30-aout-4-300x214.png",
+            "image_alt": "",
+            "modele": "m398eaeef"
+          }
+        ],
+        "modele": "mfce26855"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "RENDEMENTS – RECOLTE 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Voici les rendements demandés par le Syndicat pour la récolte 2026 (identiques à 2025).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ils doivent encore être validés par le comité national de l’INAO en novembre (comme chaque année).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Capture-decran-2026-08-03-094509-283x300.png",
+        "image_alt": "",
+        "image_2": "/pro/wp-content/uploads/Capture-decran-2026-08-03-094538-280x300.png",
+        "image_2_alt": "",
+        "modele": "m040073f7"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "RAPPEL – JOURNALISTE : APPEL À ÉCHANTILLON BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Pierre Vila Palleja</strong>, sommelier influent, propriétaire du restaurant le Petit Sommelier à Paris et membre du comité de sélection du journal la Revue des Vins de France, souhaite déguster des <strong>Bordeaux claret</strong>. Il aimerait goûter une grande variété : sec, avec sucres résiduels, avec édulcoration, léger ou plus intense etc.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "Cette dégustation a pour but qu’il se fasse un avis sur les Bordeaux claret et que potentiellement :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Il référence 1 vin pour son restaurant",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Il devienne ambassadeur et présente ses coups de cœurs à ses pairs dans le cadre de 2 évènements.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfV6nXWhgpKdum7n4YrHvhwlU0a-h_ACQJIECwkbrBSp7wSww/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Livraison de 2 bouteilles, au Syndicat des Bordeaux, avant le vendredi 28 août 18h.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<span>Conditions de participation</span> :",
+        "liste_li_2": [
+          {
+            "element": "Millésime 2025",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ayant passé le contrôle produit",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Uniquement des vins conditionnés",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Shootingn°2-CIVB-EmmaTournier-29-257x300.jpg",
+            "image_alt": "",
+            "modele": "m14c527c6"
+          }
+        ],
+        "modele": "m06b99c4c"
+      },
+      {
+        "titre": "RAPPEL – CONVENTION ECOLE DU VIN CIVB : APPEL À PARTICIPATION BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’Ecole du Vin du CIVB organise sa e-convention 2026 auprès de ses formateurs en fin d’année. L’année dernière, elle a regroupé plus de 100 formateurs issus d’une vingtaine de pays. <strong>Une dégustation de Bordeaux claret est envisagée avec une explication du profil et du cahier des charges.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Shootingn°2-CIVB-EmmaTournier-109-200x300.jpg",
+        "image_alt": "",
+        "texte": "Nous cherchons un opérateur motivé pour expliquer et faire déguster son vin en visioconférence. Il doit répondre aux besoins suivants :",
+        "liste_li": [
+          {
+            "element": "Être disponible le 1<sup>er</sup> décembre de 10h à 12h et de 16h à 18h à la Cité du vin (2 sessions liées au décalage horaire),",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Parler aisément anglais afin de présenter et répondre aux questions des formateurs,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Livrer 14 bouteilles gratuitement (lieu à confirmer). Des échantillons (tube Vinovae) seront envoyés aux participants en amont de la visioconférence,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bordeaux claret millésime 2025, ayant passé le contrôle produit.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdsNYQuzPs4nsZdDsNb8oFxe_CbGpOSM-MC9NrUymvf009eYw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me344a744"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m66bcebcf"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "<span data-olk-copy-source=\"MessageBody\">EN ROUTE VERS LES SALONS PROFESSIONNELS 2027</span>",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "texte": "Votre Syndicat des Bordeaux sera présent avec un stand en 2027 sur :",
+        "liste_li": [
+          {
+            "element": "<strong>Wine Paris, du 15 au 17 février</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>ProWein Düsseldorf, du 7 au 9 mars</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "Nous reviendrons vers vous à l’automne pour plus de précisions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "En parallèle, <strong>nous envisageons la participation à un salon international asiatique : ProWine Tokyo (13-15 avril) ou Vinexpo Hong Kong (8-10 juin).</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous pensions organiser un stand collectif avec la présence de producteurs (AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux) déjà présents sur le marché asiatique ou en capacité de l’être.",
+            "modele": "m0765cea0"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une partie du stand serait prise en charge par le Syndicat, mais une participation financière serait demandée aux opérateurs participants (frais de transport à leur charge + une partie du stand et de l’hébergement).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Afin d’estimer la pertinence de notre présence sur un tel salon, nous aimerions savoir si c’est une opération susceptible de vous intéresser.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS ET INTENTION DE PRÉSENCE :</strong> <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/V4xhPSEL95HZvexn7\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/V4xhPSEL95HZvexn7\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><b>cecile.fremont@planete-bordeaux.fr</b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mad71510d"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Releve_Piege-4-300x300.jpg",
+            "image_alt": "",
+            "modele": "ma180be89"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">DÉCLENCHEMENT DU TRAITEMENT ADULTICIDE (+1)</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les résultats de la <b>deuxième semaine de relevés de pièges</b> sont disponibles. Pour savoir si vous êtes concerné par le traitement adulticide contre la cicadelle de la flavescence dorée :",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "<strong>Consultez la carte par section cadastrale : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/carte-traitements/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/carte-traitements/\">CLIQUEZ ICI</a></strong>",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les relevés auront lieu jusqu’au 7 août, les <b>prochains et derniers résultats</b> seront disponibles <b>vendredi 7 août</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En agriculture biologique : cette information ne vous concerne pas car vous avez appliqué tous les traitements contre les larves.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m5d217bde"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "Faites appel à nos formateurs sur les marchés pour former vos clients !",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "Sur les principales destinations à l’export, <strong>les formations aux Vins de Bordeaux de vos importateurs et distributeurs peuvent être prises en charge</strong>, dans le quota de budget disponible.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Nos formateurs accrédités en Europe, comme aux USA, Canada, Japon, Asie du Sud Est</strong> connaissent les derniers messages et chiffres sur les Vins de Bordeaux, et sont vos meilleurs ambassadeurs auprès de vos contacts grâce à leur maîtrise des spécificités marché.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "Découvrez le processus et des exemples de mise en place dans le document joint.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/Aide-Formation-Export-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/EDV-1-300x158.jpg",
+            "image_alt": "",
+            "modele": "m09c17fff"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire Bacchiana </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:claire.bacchiana@vins-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>claire.bacchiana@vins-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>07 77 98 67 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4eec4eaf"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

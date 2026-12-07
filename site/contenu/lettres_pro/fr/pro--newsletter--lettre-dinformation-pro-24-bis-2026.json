@@ -1,0 +1,179 @@
+{
+  "titre": "Lettre d'information Planète Bordeaux Pro",
+  "url": "/pro/newsletter/lettre-dinformation-pro-24-bis-2026",
+  "date": "2026-06-12",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d'information Planète Bordeaux Pro",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-24-bis-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "Info spéciale - 12 juin 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">DISTILLATION DE CRISE</span>",
+        "liste_p": [
+          {
+            "texte": "<strong>Réouverture des engagements du 16 juin (12h) jusqu’au 30 juin (12h)</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Face à la crise de commercialisation à laquelle est confrontée la filière vitivinicole française, une 1ere période de dépôt d’engagements de distillation de crise avait été ouverte du 20 avril au 12 mai 2026. Une enveloppe résiduelle de <b>17,7 M€</b> sur les 40 M€ initiaux restant disponible, une <b>2e période</b> est ouverte pour l’utiliser <strong>du 16 juin (12h) jusqu’au 30 juin (12h)</strong> pour les  vins rouges et rosés.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">(</span><span data-olk-copy-source=\"MessageBody\">Publication au boma du 11 juin de la </span><strong><a href=\"https://info.agriculture.gouv.fr/boagri/document_administratif-28fe8c03-f19f-4fd1-b4fd-0a2b37d1f381\" rel=\"noopener\" target=\"_blank\">Décision</a></strong> FranceAgriMer n° INTV-GPASV-2026-46) ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS :<a href=\"/pro/wp-content/uploads/DISTILLATION-DE-CRISE-2026-2.pdf\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>DISPOSITIF : <a href=\"/pro/wp-content/uploads/Decision-INTV-GPASV-2026-46-Distillation-de-crise-deuxieme-periode.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3351eff9"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">AIDE A l’ARRACHAGE DEFINITIF DE VIGNES</span>",
+        "liste_p": [
+          {
+            "texte": "<strong>Mise en œuvre du dispositif</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La validation de l’Union Européenne est enfin arrivée ! Pour rappel, un dispositif d’aide à l’arrachage à hauteur de 4000 €/ha a été mis en place pour la réduction du potentiel viticole pour la campagne 2026/2027, afin de répondre à la crise conjoncturelle et structurelle de la filière viticole.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les bénéficiaires éligibles sont les entreprises viticoles identifiées au CVI (numéro EVV), disposant d’un SIRET actif, <b>ayant déposé une déclaration d’intention éligible dans le cadre de l’AMI qui avait été ouvert du 6 février au 6 mars </b>et <b>ayant déclaré au moins une récolte non nulle sur 2023/2024, 2024/2025 ou 2025/2026</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">FranceAgriMer va notifier prochainement par courriel à chaque demandeur la surface maximum aidée, suite à quoi il y aura possibilité : </span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "de commencer les travaux",
+        "texte": "ou",
+        "element_2": "<span data-olk-copy-source=\"MessageBody\">de renoncer à l’aide en annulant le dossier (sans sanction)</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous décidez de réaliser les travaux d’arrachage :",
+            "modele": "m0765cea0"
+          }
+        ],
+        "element_3": "Le guichet de demande de paiement en ligne ouvrira en principe début juillet.",
+        "element_4": "Les travaux d’arrachage devront être déclarés sur le site de la Douanes et des Droits Indirects (DGDDI) avec  le <strong>code <span>« arrachage aidé 2026-2027 »</span></strong> <strong>au plus tard le 1er février 2027.</strong>",
+        "element_5": "Attention, un dispositif de sanction pour sous-réalisation a été mise mis en place (obligation de réalisation de 80% en cas d’<span class=\"markza7867yr4\" data-markjs=\"true\" data-ogab=\"\" data-ogac=\"\" data-ogsb=\"\" data-ogsc=\"\">arrachage</span> partiel, 100% en cas d’<span class=\"markza7867yr4\" data-markjs=\"true\" data-ogab=\"\" data-ogac=\"\" data-ogsb=\"\" data-ogsc=\"\">arrachage</span> total).",
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "(Publication au boma du 11 juin de la <a data-auth=\"NotApplicable\" data-linkindex=\"2\" href=\"https://info.agriculture.gouv.fr/boagri/document_administratif-d1ae84ab-ebae-48c2-be32-9deaab6ea980\" rel=\"noopener\" target=\"_blank\" title=\"https://info.agriculture.gouv.fr/boagri/document_administratif-d1ae84ab-ebae-48c2-be32-9deaab6ea980\">Décision</a> FranceAgriMer n° INTV-GPASV-2026-47 )",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS  : <a href=\"/pro/wp-content/uploads/Aide-arrachage-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>DISPOSITIF : <a href=\"/pro/wp-content/uploads/Decision-INTV-GPASV-2026-47-Arrachage.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mba20eae4"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/special-fete-des-peres",
+  "date": "2026-05-18",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Fete-des-peres_-21-06-26-scaled.png",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "LE MOT DE LA CAVE",
+      "modele": "m6702e2d7"
+    },
+    {
+      "liste_div": [
+        {
+          "titre": "Juin au vignoble : fraîcheur, terroir et convivialité",
+          "liste_p": [
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<span data-olk-copy-source=\"MessageBody\">Juin est une période clé pour la vigne : la floraison bat son plein et les futures grappes commencent à se former. Chaque geste des vignerons — ébourgeonnage, attache des rameaux, travail des sols — prépare déjà la qualité du prochain millésime.</span>",
+              "modele": "ma258356e"
+            }
+          ],
+          "modele": "m95846092"
+        },
+        {
+          "modele": "m2fa4e40a"
+        },
+        {
+          "texte": "À <strong>La Cave des Bordeaux</strong>, nous vous proposons quelques beaux vins à boire bien frais pour accompagner vos moments conviviaux de début d’été.🍷",
+          "modele": "mad6189b1"
+        }
+      ],
+      "modele": "mf2e533eb"
+    },
+    {
+      "lien": "",
+      "image": "/wp-content/uploads/Service_Verre_Plage_CIVB_MAnglada-scaled-e1779784561549.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "modele": "m55cc7c88"
+    },
+    {
+      "titre": "LES OFFRES & IDÉES CADEAUX DU MOIS",
+      "modele": "m6702e2d7"
+    },
+    {
+      "titre": "<span data-olk-copy-source=\"MessageBody\">Le cadeau qui change des cravates et des chaussettes</span>",
+      "liste_p": [
+        {
+          "texte": "<strong>Pour votre papa, osez l’unique spiritueux 100% Made in Bordeaux !</strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/fine-e1780914418622.jpeg",
+      "image_alt": "",
+      "liste_p_2": [
+        {
+          "texte": "Pour la fête des pères, nous vous proposons un coffret qui saura lui faire plaisir !",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "liste_div": [
+        {
+          "texte": "<b><span data-olk-copy-source=\"MessageBody\">Ce qu’il contient :</span></b>",
+          "modele": "mad6189b1"
+        },
+        {
+          "liste_li": [
+            {
+              "element": "Une bouteille de Fine de Bordeaux,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "Un délicieux pâté de canard, typique de nos terroirs,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "Le tout présenté dans un joli panier prêt à offrir !",
+              "modele": "mbfd5a2c4"
+            }
+          ],
+          "modele": "m8ab41cb2"
+        }
+      ],
+      "liste_p_3": [
+        {
+          "texte": "<strong>Prix : 55,50€</strong> <em>(coffret personnalisable).</em>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "texte": "Idéal pour surprendre votre père, partager un moment convivial ou simplement lui dire “merci” avec goût et générosité !",
+      "modele": "m057431de"
+    },
+    {
+      "titre": "LE SAVIEZ-VOUS ?",
+      "modele": "m6702e2d7"
+    },
+    {
+      "liste_div": [
+        {
+          "titre": "À la découverte de la Fine de Bordeaux",
+          "liste_p": [
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<span data-olk-copy-source=\"MessageBody\">Unique en son genre, la Fine de Bordeaux est <b>le seul spiritueux avec Indication Géographique à Bordeaux</b>. Distillée à partir de raisins bordelais et vieillie en fûts de bois, elle se décline selon l’âge : <b>VS, VSOP, XO ou Hors d’Âge</b>.</span>",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "mf5db1841"
+        },
+        {
+          "texte": "Un digestif raffiné à déguster pur ou sur glace, un vrai trésor du vignoble bordelais.",
+          "modele": "mad6189b1"
+        }
+      ],
+      "modele": "md7c70428"
+    },
+    {
+      "titre": "LE COUP DE CŒUR DU CAVISTE",
+      "modele": "m6702e2d7"
+    },
+    {
+      "titre": "<span data-olk-copy-source=\"MessageBody\">La Fine du Château Haut Grelot</span>",
+      "liste_p": [
+        {
+          "texte": "A l’occasion de la fête des pères, Philippe vous a sélectionné la Fine de Bordeaux du Château Haut Grelot.",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "liste_div": [
+        {
+          "liste_p": [
+            {
+              "texte": "<b data-olk-copy-source=\"MessageBody\">Nez : </b>très fruité, abricot, mirabelle, légèrement minéral.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m149723ab"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Bouche : </b>délicate et fraiche, salinité en fin de bouche.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m149723ab"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Assemblage : </b>Colombard et Ugni Blanc.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m149723ab"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Vinification : </b>double distillation de vin avec un alambic traditionnel charentais.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<b>Accords : </b>s’offre volontiers à la dégustation estivale en cocktail ou sur glace. Pour les puristes, un bal d’arômes s’offre à vous dans un verre tulipe.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m63d19e42"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Élevage : </b>méthode Solera de 4 millésimes 2014, 2015, 2016 et 2017, avec de l’eau de vie d’âge minimum 7 ans.",
+              "modele": "ma258356e"
+            },
+            {
+              "texte": "<em>* La méthode solera est un système d’élevage et d’assemblage de vins qui consiste à mélanger des vins de différents millésime de manière progressive et continue.</em>",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m01276a3d"
+        }
+      ],
+      "image": "/wp-content/uploads/66b57e3a-26dd-459a-a1dd-da671fd559ee.png",
+      "image_alt": "",
+      "modele": "m758bf175"
+    },
+    {
+      "texte": "<b>L’équipe de la Cave des BORDEAUX</b>",
+      "liste_p": [
+        {
+          "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Du lundi au vendredi",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "10h – 12h30 / 14h – 18h30",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "m8f07b143"
+    }
+  ],
+  "texte_3": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

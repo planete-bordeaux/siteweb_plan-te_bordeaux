@@ -1,0 +1,760 @@
+{
+  "titre": "Lettre d’information pro 21– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-21-2025",
+  "date": "2025-05-12",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 21– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-21-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°21-2025 du 22 mai",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "BORDEAUX CLARET FAIT SON GRAND RETOUR",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis plusieurs mois, le Syndicat travaille sur le profil du Claret, mention déjà présente dans notre cahier des charges Bordeaux mais non définie, en rouge souple, peu tannique, fruité, gourmand, à boire frais. Un projet ambitieux pour séduire la jeune génération et freiner la déconsommation de nos rouges !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "De nombreuses demandes nous sont faites sur ce projet. C’est pourquoi nous anticipons d’ores et déjà des dates de présentation qui suivront l’AG de l’ODG du 6/06 (qui doit finaliser les derniers ajustements du cahier des charges) et le comité national de l’INAO le 12/06.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ces réunions d’informations, avec dégustations, seront l’occasion de vous présenter le profil du vin attendu, le cahier des charges validé, les clés marketing pour réussir son packaging et sa communication (étude Kedge).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Dates et lieux :</strong>",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Mercredi 18 juin, 16h,</strong> à l’Ecole du Vin au CIVB à Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Mardi 24 juin, 16h,</strong> au Syndicat à Beychac",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Mardi 1er juillet, 16h,</strong> à la salle polyvalente à Gauriaguet",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Jeudi 3 juillet, 16h,</strong> à la salle polyvalente à Pujols",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Mardi 8 juillet, 16h,</strong> à la salle des fêtes à Saint-Brice",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Limité à 30 personnes/date. Uniquement sur inscription. Ouvert aux viticulteurs, négociants, techniciens & œnologues… Durée estimée : 1h30",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>INSCRIPTION OBLIGATOIRE :</b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "En ligne : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://docs.google.com/forms/d/e/1FAIpQLSe9Ui7L6-a4BLxBYx61mYnxpsAWo-D7zQ_O5RBYGqn67jTyGA/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ IC</a>I</strong>",
+        "texte": "<strong>ou</strong>",
+        "element_2": "Par téléphone au numéro ci-dessous :",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc103cd85"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Votre Service Capsules sera fermé le <strong>vendredi 30 mai</strong>, prenez vos précautions !</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Fermeture-e1723041035713-300x117.png",
+        "image_alt": "",
+        "modele": "mf7488d1a"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "<strong> </strong><strong>Votre contact : Valentine Bourdoit</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "MATCH UBB / VANNES",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour le match UBB / VANNES, samedi 7 juin 2025 au Stade Chaban Delmas, des places sont disponibles en catégorie 6 pour vous, vos familles, vos fournisseurs ou vos salariés.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSc-FOE11UWDJGA7GuhA4iXux87wGJF12J2VtYKAI7JOHUKsVA/closedform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ouverture des inscriptions le lundi 26 mai à 10h.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Limité à 4 places par structure. </strong>Réservées aux adhérents du Syndicat !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La confirmation – ou non – vous sera envoyée par mail une semaine avant le match, avec les billets (pensez à regarder vos spams).",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m71018902"
+      },
+      {
+        "titre": "BILAN PRIMROSE 2025",
+        "texte": "Une semaine bordelaise pour les AOC Bordeaux et Bordeaux Supérieur partenaires du célèbre événement « <strong>BNP Paribas PRIMROSE Bordeaux</strong> ».",
+        "texte_2": "Une consommation locale auprès du grand public avec la mise en avant des AOC Bordeaux blanc, rosé, clairet et Crémant de Bordeaux !",
+        "x_msolistparagraphs": [
+          {
+            "element": "<strong>7 jours</strong> de promotion",
+            "modele": "mb43b1547"
+          },
+          {
+            "element": "<strong>60 vignerons</strong> présents",
+            "modele": "mb43b1547"
+          },
+          {
+            "element": "<strong>30 000 dégustations</strong>",
+            "modele": "mb43b1547"
+          },
+          {
+            "element": "<strong>2 500 bouteilles</strong> mises en avant",
+            "modele": "mb43b1547"
+          },
+          {
+            "element": "<strong>10 événements</strong> aux couleurs de Bordeaux",
+            "modele": "mb43b1547"
+          }
+        ],
+        "x_msonormals": [
+          {
+            "texte": "Nous remercions la forte mobilisation des adhérents pour cette édition 2025 !",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Nous vous donnons rendez-vous en 2026 pour la prochaine édition 😊",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Plan-de-travail-1-37-e1747731186597-300x200.png",
+            "image_alt": "",
+            "modele": "m52533557"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mce5c7df1"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/CNC-300x202.png",
+            "image_alt": "",
+            "modele": "mc71752eb"
+          }
+        ],
+        "titre": "CONCOURS NATIONAL DES CRÉMANTS",
+        "liste_p": [
+          {
+            "texte": "<strong>Les résultats sont en ligne !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vendredi dernier a eu lieu la 34<sup>e</sup> édition du <strong>Concours National des Crémants</strong>.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>CONSULTEZ LES RÉSULTATS : <a href=\"https://cremants.com/concours/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Les Crémants de Bordeaux ont obtenu 9 médailles : 5 d’or, 3 d’argent et 1 de bronze.",
+                "texte_2": "Bravo à tous les lauréats de cette édition 2025 !",
+                "modele": "mb9750e76"
+              }
+            ],
+            "modele": "m32cac0e2"
+          }
+        ],
+        "modele": "md95ae8dc"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "RÉSULTATS LAIWC 2025",
+        "liste_p": [
+          {
+            "texte": "<strong>De nombreuses médailles pour nos AOC !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le concours Los Angeles International Wine Competition a eu lieu du 1<sup>er</sup> au 3 avril 2025 à Los Angeles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONSULTEZ LES RÉSULTATS : <a href=\"/pro/wp-content/uploads/Wine-Result-Book-By-Country.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-LAIWC-1-300x90.png",
+            "modele": "m9c9f0676"
+          }
+        ],
+        "modele": "mc0137669"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">WINE ENTHUSIAST</span>",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert à tous</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le média Wine Enthusiast est partenaire depuis de nombreuses années des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Veuillez trouver ci-dessous les démarches, <b>que vous soyez déjà présent sur le marché ou que vous souhaitiez y accéder</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ouvert à toutes les AOC du Syndicat des Bordeaux.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m57380c96"
+      },
+      {
+        "titre": "VINS DEJA PRESENTS",
+        "liste_p": [
+          {
+            "texte": "<strong>Importateur obligatoire</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION EN LIGNE sur la Wine Enthusiast Ratings Platform (WERP) : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "65$ par référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Réduit à 52$ avec le code : <strong>Bordeaux101 </strong>(valable jusqu’à fin juillet).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour toutes les références inscrites avant le 28 mai, une dégustation sera réalisée dans les locaux du Syndicat des Bordeaux en juin 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Vous pouvez livrer</strong> <strong>2 bouteilles de la référence inscrite au Syndicat des Bordeaux avant le 30 mai.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour les autres, la livraison doit s’effectuer en direct auprès de Roger Voss.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat, soit 25 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur. Refacturation à adresser au Syndicat des Bordeaux avec justificatif d’inscription sur la plateforme.",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "VINS NON PRESENTS",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Il est désormais possible de faire déguster des références pas encore présentes sur le marché US mais avec intention d’y être. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Millésime 2022 UNIQUEMENT.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION EN LIGNE sur la Wine Enthusiast Ratings Platform (WERP) : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "65$ par référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 2 références / structure.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Vous pouvez livrer</strong> <strong>2 bouteilles de la référence inscrite au Syndicat des Bordeaux avant le 10 juin. Nous les remettrons à M. Voss lors de sa venue.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour les autres, la livraison doit s’effectuer en direct auprès de Roger Voss.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat, soit 30 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur. Refacturation à adresser au Syndicat des Bordeaux avec justificatif d’inscription sur la plateforme.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb4c722ea"
+      },
+      {
+        "liste_p": [
+          {
+            "strongs": [
+              {
+                "texte": "<span data-olk-copy-source=\"MessageBody\" lang=\"EN-GB\">Contact pour la Wine Enthusiast Ratings Platform (WERP) : </span>",
+                "modele": "m72e68548"
+              },
+              {
+                "texte": "<span lang=\"EN-GB\">Kathy Buckley</span>",
+                "modele": "m72e68548"
+              }
+            ],
+            "modele": "mbabf25a0"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:buckleykmj@yahoo.com\" title=\"mailto:buckleykmj@yahoo.com\">buckleykmj@yahoo.com</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Adresse Roger VOSS pour envoi de bouteilles : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "4 Route de Mondebat, 32160 Beaumarchés, France",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>Votre contact au Syndicat : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"1\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>05 57 97 90 48 / 07 50 54 04 1</strong>",
+        "modele": "m2bc57789"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "PREMIERS TRAITEMENTS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Visualisez le nombre de traitements contre la cicadelle de la flavescence dorée par commune :</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "• Sur la carte interactive :<strong> <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/carte-traitement/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/carte-traitement/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Consultez les dates des premiers traitements et leur nombre par commune :</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "• En sélectionnant votre ou vos commune(s) : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.gdon-bordeaux.fr/toutes-vos-communes/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/toutes-vos-communes/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "• En téléchargeant la liste de toutes les communes : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"2\" href=\"https://www.gdon-bordeaux.fr/uploads/Liste-alphabetique-du-nombre-de-traitement-par-commune-2025-avec-date-larvicide.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/Liste-alphabetique-du-nombre-de-traitement-par-commune-2025-avec-date-larvicide.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/GDON-300x300.jpg",
+            "image_alt": "",
+            "modele": "mf6e2101b"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m97db524a"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "PROFIL PRODUIT – VINS BLANCS SECS DE BORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Participez à la présentation des résultats de l’étude Profil produit – vins blancs secs de Bordeaux, le <strong>mercredi 9 juillet 2025, de 14 h 30 à 17 h 30</strong>, à Planète Bordeaux.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">La présentation sera suivie d’une dégustation des vins du panel.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PROGRAMME ET INSCRIPTION : <a href=\"https://fr.surveymonkey.com/r/profil_blanc\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/download-288x300.png",
+            "image_alt": "",
+            "modele": "m7bf3a1e2"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong> </strong><strong>Votre contact : Laurent CHARLIER </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:laurent.charlier@vins-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>laurent.charlier@vins-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>0<span data-olk-copy-source=\"MessageBody\">6 78 96 56 44</span></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m614fbc49"
+      },
+      {
+        "sous_titre": "INFORMATION INDÉPENDANTE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/MFR_de_Vayres-e1737381381369-284x300.jpg",
+            "image_alt": "",
+            "modele": "m239a8738"
+          },
+          {
+            "texte": "<strong>Votre contact : Amel JARRY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:a.jarry@mfr-vayres.fr\" rel=\"noopener\" target=\"_blank\">a.jarry@mfr-vayres.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 74 85 30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">FORMATION CERTIPHYTO – Renouvellement</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ouverture de <b>2 sessions de formation CERTIPHYTO – renouvellement :</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Mardi 27 mai 2025 : renouvellement catégorie Décideurs non soumis à agrément",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Mardi 3 juin 2025 : renouvellement catégorie Opérateurs",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO :<a href=\"https://mfr-vayres.fr/les-formations/certiphyto/\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7990c0e6"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

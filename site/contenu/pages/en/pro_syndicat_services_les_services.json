@@ -1,0 +1,232 @@
+{
+  "page": "The services",
+  "url": "/pro/en/syndicat/services/les-services",
+  "seo": {
+    "title": "Contact details for your Syndicate’s departments | Planète Bordeaux",
+    "description": "Looking to contact one of the syndicate’s departments? Find the contact details and opening hours of each department here.",
+    "og_title": "Contact details for your Syndicate’s departments | Planète Bordeaux",
+    "og_description": "Looking to contact one of the syndicate’s departments? Find the contact details and opening hours of each department here.",
+    "og_image": "https://www.planete-bordeaux.fr/pro/wp-content/uploads/services-planete-bordeaux.png"
+  },
+  "pp_hero": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "titre": "The <span class=\"edo rv\">services</span>",
+    "texte": "Planète Bordeaux is organised into different departments in order to carry out our various roles and missions.",
+    "image": "/_da/img/n_v107.webp",
+    "image_alt": "A freshly cut bunch in a hand, in the golden light of harvest time",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "In this section",
+    "liste_li": [
+      {
+        "lien": "Presentation",
+        "lien_adresse": "/pro/syndicat/presentation",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/en/syndicat/presentation/historique\">History</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/en/syndicat/presentation/roles-missions\">Roles &amp; Missions</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/en/contact\">Contact</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "mab2ab887"
+      },
+      {
+        "lien": "Services",
+        "lien_adresse": "/pro/syndicat/services",
+        "liste_li": [
+          {
+            "element": "<a class=\"active\" href=\"/pro/en/syndicat/services/les-services\">The services</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/en/syndicat/services/organigramme\">Organisation chart</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Sector delegates",
+        "lien_adresse": "/pro/en/syndicat/delegues-cantonaux",
+        "element": "<a href=\"/pro/en/syndicat/delegues-cantonaux\">Who are they?</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Key figures",
+        "lien_adresse": "/pro/en/syndicat/chiffres-cles",
+        "element": "<a href=\"/pro/en/syndicat/chiffres-cles\">All about Bordeaux Bordeaux Supérieur</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Contact us",
+    "texte_2": "SYNDICAT DES BORDEAUX (reception and services for professionals)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tel.: <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Email: <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a></span>",
+        "modele": "mb35acd76"
+      },
+      {
+        "element": "<span>Monday to Friday from 9:00 to 12:30 and from 14:00 to 17:30.</span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contacts",
+    "lien_adresse": "/pro/en/contact",
+    "corps": [
+      {
+        "blocks": [
+          {
+            "titre": "Member Relations",
+            "texte": "This department manages the identification and accreditation of operators producing our AOCs.",
+            "liste_p": [
+              {
+                "texte": "This department keeps members informed of news from the vineyards and answers their questions. It also organises meetings such as the canton meetings, a special moment when the Syndicate’s elected representatives go out to meet winegrowers to talk, review the past year and prepare for the year ahead.",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Technical meetings between winegrowers on current topics are offered throughout the year. Training courses, delivered by a training organisation, are available to employees and farm operators.",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Free legal appointments are offered to all members for any question concerning trademark law and protection, wine law, labelling rules, issues relating to the Evin law…",
+                "modele": "ma258356e"
+              }
+            ],
+            "texte_2": "<strong>opening hours</strong> —",
+            "texte_3": "9:00–12:30 and 14:00–17:30 Monday to Friday",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tel: 05 57 97 19 28<br/> Email: <a href=\"mailto:adherent@planete-bordeaux.fr\">adherent@planete-bordeaux.fr</a>",
+            "modele": "m2e1fa1cd"
+          },
+          {
+            "titre": "Promotion",
+            "texte": "This department promotes our AOCs in France and abroad (tastings, events…), manages press relations, information and promotional tools, wine tourism and co-funding with the CIVB.",
+            "texte_2": "<strong>opening hours</strong> —",
+            "texte_3": "9am–12.30pm and 2pm–5.30pm, Monday to Friday",
+            "texte_4": "<strong>contacts</strong> —",
+            "liste_p": [
+              {
+                "texte": "Claire GASQUY: Promotion and wine tourism officer",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Tel.: 05 57 97 19 22 / Email: <a href=\"mailto:claire.gasquy@planete-bordeaux.fr\">claire.gasquy@planete-bordeaux.fr</a>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Cécile FRÉMONT: Promotion and communication officer",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Tel.: 05 57 97 19 48 / Email: <a href=\"mailto:cecile.fremont@planete-bordeaux.fr\">cecile.fremont@planete-bordeaux.fr</a>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m49940d2a"
+          },
+          {
+            "titre": "Technical",
+            "liste_p": [
+              {
+                "texte": "Technicians check production conditions at approved operators in Bordeaux and Bordeaux Supérieur, and also those of client ODGs, to ensure compliance with the specifications and inspection plans.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "madec26d8"
+              }
+            ],
+            "texte": "<strong>opening hours</strong> —",
+            "texte_2": "8:30–12:30 and 14:00–17:30 Monday to Friday",
+            "texte_3": "<strong>contacts</strong> —",
+            "texte_4": "Tel: 05 57 97 38 10<br/> Email: <a href=\"mailto:technique@planete-bordeaux.fr\">technique@planete-bordeaux.fr</a>",
+            "modele": "m9be598d9"
+          },
+          {
+            "titre": "Capsules",
+            "texte": "This department sells capsules, BIBs and tax tokens and offers support with bottle dressing (personalisation).",
+            "texte_2": "<strong>opening hours</strong> —",
+            "texte_3": "8:30–12:00 and 14:00–16:30 Monday to Thursday<br/> 8:30–12:00 on Friday",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tel: 05 57 97 19 33<br/> Email: <a href=\"mailto:capsules@planete-bordeaux.fr\">capsules@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          },
+          {
+            "titre": "Communication",
+            "texte": "This Department safeguards the image of Planète Bordeaux and passes on information to members, other players in the wine sector and the general public.",
+            "texte_2": "<strong>opening hours</strong> —",
+            "texte_3": "9:00–12:30 and 14:00–17:30 Monday to Friday",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tel: 05 57 97 19 27<br/> Email: <a href=\"mailto:com@planete-bordeaux.fr\">com@planete-bordeaux.fr</a>",
+            "modele": "mf91aedd9"
+          },
+          {
+            "titre": "Confrérie",
+            "texte": "This section defends and promotes our AOCs and passes on their traditions and strong values.",
+            "texte_2": "<strong>opening hours</strong> —",
+            "texte_3": "9:00–12:30 and 14:00–17:00 Monday to Friday",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tel: 05 57 97 19 20<br/> Email: <a href=\"mailto:confrerie@planete-bordeaux.fr\">confrerie@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          },
+          {
+            "titre": "Management",
+            "texte": "This department manages the Syndicate’s governing bodies and the permanent staff at Planète Bordeaux, and handles relations with the wine sector.",
+            "texte_2": "<strong>opening hours</strong> —",
+            "texte_3": "8:30–12:30 and 14:00–17:30 Monday to Friday",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tel: 05 57 97 19 23<br/> Email: <a href=\"mailto:contact@planete-bordeaux.fr\">contact@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          },
+          {
+            "titre": "Accounting",
+            "texte": "This department handles the accounts of four organisations (Syndicate, EURL, GDON, Confrérie).",
+            "texte_2": "<strong>opening hours</strong> —",
+            "texte_3": "8:30–12:30 and 13:30–17:00 Monday to Friday",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tel: 05 57 97 19 34<br/> Email: <a href=\"mailto:compta@planete-bordeaux.fr\">compta@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          }
+        ],
+        "modele": "m74cbaf27"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Your information",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Contact us",
+            "bouton_adresse": "/pro/en/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "All our Infos in one click!",
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

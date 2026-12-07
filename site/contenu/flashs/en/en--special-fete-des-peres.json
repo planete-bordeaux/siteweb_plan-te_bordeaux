@@ -1,0 +1,287 @@
+{
+  "titre": "Flash Newsletter - Planète Bordeaux",
+  "url": "/en/special-fete-des-peres",
+  "date": "2026-05-18",
+  "seo": {
+    "title": "Flash Newsletter - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Open this newsletter in your browser</a>",
+  "lien": "/en",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "News flash from the Bordeaux and Bordeaux Supérieur AOCs",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Fete-des-peres_-21-06-26-scaled.png",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "A WORD FROM THE WINE SHOP",
+      "modele": "m6702e2d7"
+    },
+    {
+      "liste_div": [
+        {
+          "titre": "June in the vineyard: freshness, terroir and conviviality",
+          "liste_p": [
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<span data-olk-copy-source=\"MessageBody\">June is a key period for the vine: flowering is in full swing and the future bunches are starting to form. Every task carried out by the winegrowers — disbudding, tying up shoots, working the soil — is already preparing the quality of the next vintage.</span>",
+              "modele": "ma258356e"
+            }
+          ],
+          "modele": "m95846092"
+        },
+        {
+          "modele": "m2fa4e40a"
+        },
+        {
+          "texte": "At <strong>La Cave des Bordeaux</strong>, we offer a few lovely wines to drink well chilled for your convivial early-summer moments.🍷",
+          "modele": "mad6189b1"
+        }
+      ],
+      "modele": "mf2e533eb"
+    },
+    {
+      "lien": "",
+      "image": "/wp-content/uploads/Service_Verre_Plage_CIVB_MAnglada-scaled-e1779784561549.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "modele": "m55cc7c88"
+    },
+    {
+      "titre": "THIS MONTH’S OFFERS & GIFT IDEAS",
+      "modele": "m6702e2d7"
+    },
+    {
+      "titre": "<span data-olk-copy-source=\"MessageBody\">The gift that makes a change from ties and socks</span>",
+      "liste_p": [
+        {
+          "texte": "<strong>For your dad, dare to choose the one and only 100% Made in Bordeaux spirit!</strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/fine-e1780914418622.jpeg",
+      "image_alt": "",
+      "liste_p_2": [
+        {
+          "texte": "For Father’s Day, we offer you a gift box he is sure to love!",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "liste_div": [
+        {
+          "texte": "<b><span data-olk-copy-source=\"MessageBody\">What it contains:</span></b>",
+          "modele": "mad6189b1"
+        },
+        {
+          "liste_li": [
+            {
+              "element": "A bottle of Fine de Bordeaux,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "A delicious duck pâté, typical of our terroirs,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "All presented in a pretty basket, ready to give!",
+              "modele": "mbfd5a2c4"
+            }
+          ],
+          "modele": "m8ab41cb2"
+        }
+      ],
+      "liste_p_3": [
+        {
+          "texte": "<strong>Price: 55.50 €</strong> <em>(customisable gift box).</em>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "texte": "Ideal for surprising your father, sharing a friendly moment or simply saying “thank you” with taste and generosity!",
+      "modele": "m057431de"
+    },
+    {
+      "titre": "DID YOU KNOW?",
+      "modele": "m6702e2d7"
+    },
+    {
+      "liste_div": [
+        {
+          "titre": "Discovering Fine de Bordeaux",
+          "liste_p": [
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<span data-olk-copy-source=\"MessageBody\">One of a kind, Fine de Bordeaux is <b>the only spirit with a Geographical Indication in Bordeaux</b>. Distilled from Bordeaux grapes and aged in wooden casks, it comes in different ages: <b>VS, VSOP, XO or Hors d’Âge</b>.</span>",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "mf5db1841"
+        },
+        {
+          "texte": "A refined digestif to enjoy neat or on ice, a true treasure of the Bordeaux vineyards.",
+          "modele": "mad6189b1"
+        }
+      ],
+      "modele": "md7c70428"
+    },
+    {
+      "titre": "THE WINE MERCHANT’S FAVOURITE",
+      "modele": "m6702e2d7"
+    },
+    {
+      "titre": "<span data-olk-copy-source=\"MessageBody\">La Fine du Château Haut Grelot</span>",
+      "liste_p": [
+        {
+          "texte": "For Father’s Day, Philippe has selected the Fine de Bordeaux from Château Haut Grelot for you.",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "liste_div": [
+        {
+          "liste_p": [
+            {
+              "texte": "<b data-olk-copy-source=\"MessageBody\">Nose: </b>very fruity, apricot, mirabelle plum, slightly mineral.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m149723ab"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Palate: </b>delicate and fresh, with salinity on the finish.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m149723ab"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Blend: </b>Colombard and Ugni Blanc.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m149723ab"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Winemaking: </b>double distillation of wine in a traditional Charentais still.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            },
+            {
+              "texte": "<b>Pairings: </b>readily lends itself to summer tasting as a cocktail or over ice. For purists, a dance of aromas awaits you in a tulip glass.",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m63d19e42"
+        },
+        {
+          "liste_p": [
+            {
+              "texte": "<b>Ageing: </b>Solera method across 4 vintages, 2014, 2015, 2016 and 2017, with eau-de-vie aged for at least 7 years.",
+              "modele": "ma258356e"
+            },
+            {
+              "texte": "<em>* The solera method is a system for ageing and blending wines which consists of mixing wines from different vintages gradually and continuously.</em>",
+              "modele": "ma258356e"
+            },
+            {
+              "modele": "m47ef534c"
+            }
+          ],
+          "modele": "m01276a3d"
+        }
+      ],
+      "image": "/wp-content/uploads/66b57e3a-26dd-459a-a1dd-da671fd559ee.png",
+      "image_alt": "",
+      "modele": "m758bf175"
+    },
+    {
+      "texte": "<b>The Cave des BORDEAUX team</b>",
+      "liste_p": [
+        {
+          "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Monday to Friday",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "10h – 12h30 / 14h – 18h30",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "m8f07b143"
+    }
+  ],
+  "texte_3": "ALCOHOL ABUSE IS DANGEROUS FOR YOUR HEALTH. DRINK IN MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "follow us",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

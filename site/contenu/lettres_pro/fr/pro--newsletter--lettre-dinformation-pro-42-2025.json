@@ -1,0 +1,562 @@
+{
+  "titre": "Lettre d’information pro 42– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-42-2025",
+  "date": "2025-10-07",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 42– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-42-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°42-2025 du 17 octobre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "EDITO DU PRESIDENT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "texte": "Cher(es) collègues,",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "50 jours après mon élection, un bureau est enfin élu par le Conseil d’Administration de ce matin. C’est très difficile de faire évoluer un système qui n’a pas encore envie d’évoluer.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Soyez assurés que mon envie de faire bouger les lignes est intact et je serai là pour créer une autre vision de nos vins. J’écouterai attentivement chacun d’entre vous et nous échangerons sur des stratégies nouvelles et viables pour notre avenir.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous allons construire des projets différents et ambitieux, ensemble, avec vous, pour vous. Je vais mettre toute mon énergie pour faire bouger les choses et essayer de sauver le plus possible d’entreprises.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Prenez soin de vous,",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Michel Eric Jacquin, votre Président",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Michel-Eric-JACQUIN.png",
+            "image_alt": "",
+            "modele": "mf1d11bfa"
+          }
+        ],
+        "modele": "mab457bcc"
+      },
+      {
+        "titre": "ELECTION DES MEMBRES DU BUREAU DU SYNDICAT",
+        "x_msonormals": [
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Le Conseil d’Administration de ce matin a validé le Bureau suivant à l’unanimité.</span>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "<b>Vice-Présidents :</b>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "texte": "LATORSE Jacques",
+        "x_msonormals_2": [
+          {
+            "texte": "LURO Julien",
+            "modele": "m7fdcddd9"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "<b>Trésorier</b> : ETIENNE Eric (et QUALIBORDEAUX)",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<b>Trésorière adjointe</b> : JOUGLET SUEUR Agnès (et promotion)",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "<b>Secrétaire Général</b> : BARO Denis",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<b>Secrétaire Général adjoint</b> : METZINGER Olivier",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "<b>Membres et missions :</b>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "CAILLEUX Olivier : service capsules",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "CHAUSSIE Denis : relais avec les élus politiques",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "DUCOURT Jérémy : nouveaux cépages, climatologie",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "FURLAN Dominique : Crémant",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "GABARD Stéphane : porte-parole national",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "GUILHON Olivier : les solidarités",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "HERAUD Stéphane : porte-parole national",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "LAFOI Loïc : valorisation et segmentation de la gamme",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "LETOURNEAU-VANDAELE Sandrine : œnotourisme",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "MEDEVILLE Marc : promotion",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "RIZZETTO Serge : technique et segmentation de la gamme",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "SCHUSTER de BALLWIL Armand : INAO, QUALIBORDEAUX, technique",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "VINCENT Fabien : les friches",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "modele": "m0632d09c"
+      },
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PUBLICATION DU CAHIER DES CHARGES BORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le nouveau cahier des charges Bordeaux qui a été homologué il y a 3 semaines, vient d’être publié au BOMA hier.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une synthèse vous sera faite prochainement.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "CAHIER DES CHARGES : <a href=\"/pro/wp-content/uploads/CDC-Bordeaux-homologue-arrete-19-septembre-2025-boma-16-octobre-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Corinne VECCHIATO</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:corinne.vecchiato@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>corinne.vecchiato@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m415ace28"
+      },
+      {
+        "titre": "PERMANENCES JURIDIQUES",
+        "liste_p": [
+          {
+            "texte": "<strong>Nouvelle date</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont le nôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires – </strong>pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Prochains rendez-vous le <strong>vendredi 7 novembre</strong> : 1 créneaux (1 heure chacun) sont disponibles à<strong> 15h30.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Inscription obligatoire. Ces entretiens sont confidentiels.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/rdv-juridique-300x200.jpg",
+            "image_alt": "",
+            "modele": "m404f4caf"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9d177353"
+      },
+      {
+        "titre": "RAPPEL – NOUVELLE PROCÉDURE DE DÉCLARATION DE RÉCOLTE DES DOUANES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La déclaration de récolte et production des récoltants se fera v<strong>ia le nouveau service en ligne VENDANGES</strong> à compter de la <strong>récolte 2025</strong>. L’ancien service en ligne RECOLTE n’est plus accessible.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ACCÉDER AU SERVICE EN LIGNE DES DOUANES : <a href=\"https://connexion.douane.gouv.fr/?url=aHR0cHM6Ly93d3cuZG91YW5lLmdvdXYuZnIvY29ubmV4aW9u\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2025-10-02-163046-300x249.png",
+            "image_alt": "",
+            "modele": "mafeb3320"
+          },
+          {
+            "modele": "m7a59b610"
+          },
+          {
+            "texte": "Le service en ligne VENDANGES permettra aux professionnels récoltants et récoltants-vinificateurs de :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "saisir leur déclaration (obligatoirement en ligne)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "la transmettre à la douane",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "consulter les déclarations déposées lors des cinq dernières campagnes.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "texte": "Ce service permet aussi aux caves coopératives et négociants-vinificateurs de saisir les déclarations de récolte des récoltants qui leur ont donné mandat.",
+        "modele": "m8bea8441"
+      },
+      {
+        "titre": "WEBINAIRE CIRCULATION DES BOISSONS ALCOOLIQUES VIA GAMMA2",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Pôle Action Economique de la direction régionale des douanes de Bordeaux vous informe de la tenue d’un webinaire relatif à la circulation des boissons alcooliques via GAMMA2.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Premier retour après le déploiement de GAMMA2 : circulation des boissons alcooliques, rappels des règles d’utilisation de GAMMA2, et point d’actualité sur la circulation en droit acquitté (nouveau Document Simplifié d’Accompagnement – DSA).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous pourrez poser vos questions durant la séance via le Chat.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Pour vous inscrire : <a href=\"https://attendee.gotowebinar.com/register/8112379759331797087\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous n’êtes pas disponible à cette date ?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pas d’inquiétude : <a href=\"https://attendee.gotowebinar.com/register/8112379759331797087\" rel=\"noopener\" target=\"_blank\">inscrivez-vous</a> et vous recevrez un lien vers le replay à la suite de la tenue de ce webinaire.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/gamma2-300x169.jpeg",
+            "image_alt": "",
+            "modele": "m08c9fa43"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "PROMO FRANCE / EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "EN ROUTE POUR LES SALONS PROFESSIONNELS 2026 !",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Syndicat des Bordeaux sera présent en 2026 sur :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Wine Paris, du 9 au 11 février</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Prowein Düsseldorf, du 15 au 17 mars</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Sur ces 2 salons, le Syndicat aura un stand collectif (via l’AANA) pour représenter nos AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux et l’IG Fine Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les 2 stands seront identiques, construits comme les années précédentes, avec :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Un <strong>espace de free tasting</strong> pour faire découvrir la richesse de produits et de couleurs de nos appellations.",
+            "modele": "me97f6ff4"
+          },
+          {
+            "element": "Des <strong>espaces de rendez-vous</strong> mis à disposition des opérateurs n’ayant pas de stand. Créneaux d’1h. 50 €/créneau.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les inscriptions ouvriront mi-décembre pour le salon Wine Paris. <strong>A noter que les vins du free tasting seront les mêmes sur les 2 salons.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les inscriptions pour les espaces de rendez-vous sur Prowein Dusseldorf ouvriront fin janvier.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Stand-Vinexpo-2024-300x225.jpg",
+            "image_alt": "",
+            "modele": "m73eb753f"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfc629f4b"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AG-340-002-300x240.jpg",
+            "image_alt": "",
+            "modele": "ma2404a1c"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "ESCA & EUTYPIOSE",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Observations à l’échelle du territoire</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le GDON des Bordeaux a contribué à une application de visualisation des observations et incidences des maladies du bois de la vigne dans plusieurs bassins viticoles français entre 2003 et 2024. Les données sont issues de l’<strong>Observatoire national des maladies du bois de la vigne</strong> puis d’observatoires régionaux, comme celui en Nouvelle-Aquitaine financé par la DRAAF, auquel le GDON participe depuis 2019.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Visualisez les observations</strong> (par maladie, région, cépage, année…) : <strong><a href=\"https://app-maladies-bois-vigne.sk8.inrae.fr/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mbfb5d1df"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

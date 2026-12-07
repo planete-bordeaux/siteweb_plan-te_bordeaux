@@ -1,0 +1,251 @@
+{
+  "page": "Organigramme",
+  "url": "/pro/syndicat/services/organigramme",
+  "seo": {
+    "title": "Organigramme de votre syndicat | Planète Bordeaux",
+    "description": "Parcourez l'organigramme complet du syndicat, avec les membres du Conseil d'administration, les salariés, les élus …",
+    "og_title": "Organigramme de votre syndicat | Planète Bordeaux",
+    "og_description": "Parcourez l'organigramme complet du syndicat, avec les membres du Conseil d'administration, les salariés, les élus …"
+  },
+  "pp_hero": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "Votre syndicat",
+    "lien_2_adresse": "/pro/syndicat",
+    "titre": "Organigramme",
+    "texte": "Le Syndicat des Bordeaux se compose d’une équipe de viticultrices et de viticulteurs élus par l’ensemble du Conseil d’administration. C’est aussi une équipe de permanents qui travaillent à l’année dans les différents Services : Adhérents, Technique, Promotion,…",
+    "image": "/_da/img/c_salle_01_voile.webp",
+    "image_alt": "",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "liste_li": [
+      {
+        "lien": "Présentation",
+        "lien_adresse": "/pro/syndicat/presentation",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/contact\">Contact</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Services",
+        "lien_adresse": "/pro/syndicat/services",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/syndicat/services/les-services\">Les services</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a class=\"active\" href=\"/pro/syndicat/services/organigramme\">Organigramme</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Délégués de secteur",
+        "lien_adresse": "/pro/syndicat/delegues-cantonaux",
+        "element": "<a href=\"/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Chiffres-clés",
+        "lien_adresse": "/pro/syndicat/chiffres-cles",
+        "element": "<a href=\"/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Nous contacter",
+    "texte_2": "SYNDICAT DES BORDEAUX (accueil et services aux professionnels)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tél. : <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Email : <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a></span>",
+        "modele": "mb35acd76"
+      },
+      {
+        "element": "<span>Du lundi au vendredi de 9h00 à 12h30 et de 14h00 à 17h30.</span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contacts",
+    "lien_adresse": "/pro/contact",
+    "corps": [
+      {
+        "titre": "Les membres du bureau",
+        "modele": "mf3679ac1"
+      },
+      {
+        "members": [
+          {
+            "image": "/pro/wp-content/uploads/Stephane-gabard_NB.jpg",
+            "image_alt": "Stéphane GABARD",
+            "texte": "<strong>Stéphane GABARD</strong>",
+            "texte_2": "Président",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Agnes-JOUGLET-SUEUR-web.jpg",
+            "image_alt": "Agnès JOUGLET-SUEUR",
+            "texte": "<strong>Agnès JOUGLET-SUEUR</strong>",
+            "texte_2": "Vice-président / Présidente Territoire",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/jeremy-ducourt-planete-bordeaux-1.jpg",
+            "image_alt": "Jérémy DUCOURT",
+            "texte": "<strong>Jérémy DUCOURT</strong>",
+            "texte_2": "Vice-président",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/stephane-heraud-planete-bordeaux-1.jpg",
+            "image_alt": "Stéphane HERAUD",
+            "texte": "<strong>Stéphane HERAUD</strong>",
+            "texte_2": "Vice-président",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Fabien-Vincent-400x400px.jpg",
+            "image_alt": "Fabien VINCENT",
+            "texte": "<strong>Fabien VINCENT</strong>",
+            "texte_2": "Vice-président",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/pascal-nerbesson-3.png",
+            "image_alt": "Pascal NERBESSON",
+            "texte": "<strong>Pascal NERBESSON</strong>",
+            "texte_2": "Secrétaire Général",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Olivier-Metzinger.png",
+            "image_alt": "Olivier METZINGER",
+            "texte": "<strong>Olivier METZINGER</strong>",
+            "texte_2": "Secrétaire Général adjoint",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Olivier-cailleux-1.png",
+            "image_alt": "Olivier CAILLEUX",
+            "texte": "<strong>Olivier CAILLEUX</strong>",
+            "texte_2": "Trésorier",
+            "modele": "m38a8c33d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Antoine-Carteyron-1.jpeg",
+            "image_alt": "Antoine CARTEYRON",
+            "texte": "<strong>Antoine CARTEYRON</strong>",
+            "texte_2": "Trésorier adjoint",
+            "modele": "m38a8c33d"
+          }
+        ],
+        "modele": "mc4b6b6fc"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "titre": "Autres membres du Bureau",
+        "liste_p": [
+          {
+            "texte": "Denis BARO",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Florian FOSSAT",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Dominique FURLAN",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Edouard le GRIX de la SALLE",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Laurence IMPERIALE",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Marc MEDEVILLE",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Vincent PAILHET",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Agnès PERSON",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Armand SCHUSTER de BALLWIL",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Céline WLOSTOWICER",
+            "modele": "ma258356e"
+          }
+        ],
+        "blanks": [
+          {
+            "modele": "m62581a01"
+          },
+          {
+            "modele": "m62581a01"
+          }
+        ],
+        "titre_2": "Personnel du Syndicat des Bordeaux",
+        "lien": "Téléchargez la liste du personnel du Syndicat des Bordeaux",
+        "lien_adresse": "/pro/wp-content/uploads/Organigramme-2025.pdf",
+        "modele": "mc09dc57f"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

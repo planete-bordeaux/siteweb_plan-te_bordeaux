@@ -1,0 +1,360 @@
+#!/usr/bin/env node
+// Construit le site Planète Bordeaux à partir de la DA 54 et des contenus modifiables dans le CMS Triaina.
+//   node site/construire.mjs                 → site/sortie.nosync/
+//   SORTIE=/chemin node site/construire.mjs  → ailleurs
+// Node 18+, sans dépendance : tourne tel quel sur Railway à chaque enregistrement dans le CMS.
+//
+// 1. Chaque page de maquettes/da54 est transformée comme production/build_production.py (préfixe /da54 retiré,
+//    adresses de l'ancien site réécrites, éléments de maquette retirés).
+// 2. Les pages modifiables (site/contenu/**.json) sont rendues depuis leur gabarit (site/gabarits/**.html,
+//    écrits par site/outils/extraire.py) : ⟦s:…⟧ texte, ⟦h:…⟧ texte riche, ⟦a:…⟧ attribut, ⟦p:…⟧ chemin du
+//    champ (repères data-triaina du CMS), ⟦L:liste|modèle|séparateur⟧ liste d'éléments (site/gabarits/_modeles.json),
+//    ⟦V:.⟧ et ⟦W:.⟧ position libre et style réglable de l'élément.
+// 3. Sur toutes les pages, le menu et le pied de page sont refaits depuis site/contenu/commun/{fr,en}.json.
+// 4. Médias du CMS (site/medias → /medias), robots.txt, sitemap.xml.
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+
+const SITE = path.dirname(fileURLToPath(import.meta.url));
+const PROJ = path.dirname(SITE);
+const SRC = path.join(PROJ, 'maquettes', 'da54');
+const OUT = path.resolve(process.env.SORTIE || path.join(SITE, 'sortie.nosync'));
+const ORIGIN = 'https://www.planete-bordeaux.fr';
+const TEXTE = ['.html', '.css', '.js', '.json', '.xml', '.txt', '.webmanifest', '.svg'];
+const EXCLUS = new Set(['moderation-agenda', 'suivi-de-mes-propositions', 'en/moderation-agenda', 'en/suivi-de-mes-propositions']);
+const ICLOUD = / \d+(\.\w+)?$/;   // doublons iCloud « index 2.html », « dossier 2 »
+
+// ------------------------------------------------------------------ transformation (build_production.py)
+const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+const HUB = /<a class="pb-hub"[^>]*>[\s\S]*?<\/a>/g;
+const NOTE = /<p class="mq-note">[\s\S]*?<\/p>/g;
+const LIEN_EXCLU = /<a [^>]*href="\/(?:en\/)?(?:moderation-agenda|suivi-de-mes-propositions)"[^>]*>[\s\S]*?<\/a>/g;
+const PRO_ABS = /https?:\/\/pro\.planete-bordeaux\.fr(?=[/"'\s<?#]|$)/g;
+const WWW_ABS = /https?:\/\/(?:www\.)?planete-bordeaux\.fr(?=[/"'\s<?#]|$)/g;
+const TAG = /<(?:a|img|source|iframe|form|video|audio|embed|object|track|area)\b[^>]*>/gi;
+const ATTR = new RegExp(`((?:href|src|srcset|data-src|data-srcset|poster|action|data-href)=["'])${esc(ORIGIN)}(?=/)`, 'g');
+const CSSURL = new RegExp(`(url\\(["']?)${esc(ORIGIN)}(?=/)`, 'g');
+
+function transforme(s, rel) {
+  s = s.replaceAll('__ORIGIN__/da54', ORIGIN).replaceAll('__ORIGIN__', ORIGIN);
+  s = s.replaceAll('data-base="/da54"', 'data-base=""').replaceAll("'/da54'", "''");
+  s = s.replaceAll('/da54/', '/');
+  s = s.replace(/(["'])\/da54(?=["'?#])/g, '$1/');
+  s = s.replaceAll('pro.planete-bordeaux.frjet-', 'www.planete-bordeaux.fr/projet-');
+  s = s.replace(PRO_ABS, ORIGIN + '/pro');
+  s = s.replace(WWW_ABS, ORIGIN);
+  if (rel.endsWith('.html')) {
+    s = s.replace(HUB, '').replace(NOTE, '').replace(LIEN_EXCLU, '');
+    s = s.replace(TAG, (t) => t.replace(ATTR, '$1'));
+    s = s.replace(CSSURL, '$1');
+  } else if (rel.endsWith('.css')) {
+    s = s.replace(CSSURL, '$1');
+  }
+  return s;
+}
+
+// Position libre et style réglable (contrat du CMS, docs/EDITION-VISUELLE.md) : ajouté à la feuille de la DA.
+const CSS_TRIAINA = `
+/* CMS Triaina : taille réglable (zoom) et position libre (ordinateur seulement), voir site/LISEZMOI.md.
+   Décalage non hérité : un élément dans un bloc décalé ne se décale pas deux fois. */
+@property --triaina-x{syntax:'<length>';inherits:false;initial-value:0px}
+@property --triaina-y{syntax:'<length>';inherits:false;initial-value:0px}
+[data-triaina-taille]{zoom:calc(var(--triaina-taille,100) / 100)}
+[data-triaina-largeur]{width:calc(var(--triaina-largeur) * 1px);max-width:none;box-sizing:border-box}
+[data-triaina-hauteur]{min-height:calc(var(--triaina-hauteur) * 1px)}
+@media (min-width:992px){[data-triaina-offset][style*="--triaina-"]{translate:calc(var(--triaina-x,0px) * 100 / var(--triaina-taille,100)) calc(var(--triaina-y,0px) * 100 / var(--triaina-taille,100))}}
+`;
+
+// Contrôle d'âge : passé d'office dans l'aperçu du CMS (pages servies sous /apercu/<jeton>/), jamais sur le site.
+const AGE = "if(sessionStorage.getItem('pb40-age')==='ok')";
+const AGE_APERCU = "if(sessionStorage.getItem('pb40-age')==='ok'||/^\\/apercu\\//.test(location.pathname))";
+
+// ------------------------------------------------------------------ rendu des gabarits
+const lireJSON = (f, d = null) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
+const MODELES = lireJSON(path.join(SITE, 'gabarits', '_modeles.json'), {});
+const COMMUNS = lireJSON(path.join(SITE, 'gabarits', '_communs.json'), {});   // blocs partagés : ⟦I:clé⟧
+const e = (v) => String(v ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+const ea = (v) => e(v).replace(/"/g, '&quot;');
+const vide = (v) => v === undefined || v === null || v === '' || (Array.isArray(v) && !v.length);
+const lit = (o, p) => (p === '.' || p === '' ? o : p.split('.').reduce((a, k) => (a == null ? undefined : a[k]), o));
+const abs = (base, p) => (p === '.' ? base : base ? base + '.' + p : p);
+const TOKEN = /⟦([shapLVW]):([^⟧|]*)(?:\|([^⟧|]*))?(?:\|([^⟧]*))?⟧/g;
+
+// champs de premier niveau d'un modèle (pour choisir le modèle d'un élément ajouté sans « modele »)
+const CHAMPS_MODELE = {};
+function champsModele(id) {
+  if (!CHAMPS_MODELE[id]) {
+    const s = new Set();
+    for (const m of (MODELES[id] || '').matchAll(TOKEN)) if ('shaL'.includes(m[1]) && m[2] !== '.') s.add(m[2].split('.')[0]);
+    CHAMPS_MODELE[id] = s;
+  }
+  return CHAMPS_MODELE[id];
+}
+
+// modèles déjà vus pour chaque liste (« groupe|chemin.*.liste »), relevés dans tous les contenus
+const VUS = new Map();
+function releve(groupe, o, p = '') {
+  if (Array.isArray(o)) {
+    const cle = groupe + '|' + p.replace(/\.\d+(?=\.|$)/g, '.*');
+    for (const it of o) if (it && typeof it === 'object' && it.modele && MODELES[it.modele]) {
+      if (!VUS.has(cle)) VUS.set(cle, new Set());
+      VUS.get(cle).add(it.modele);
+    }
+    o.forEach((it, i) => releve(groupe, it, p ? p + '.' + i : String(i)));
+  } else if (o && typeof o === 'object') {
+    for (const [k, v] of Object.entries(o)) releve(groupe, v, p ? p + '.' + k : k);
+  }
+}
+
+function modeleDe(item, defaut, groupe, chemin) {
+  if (item && item.modele && MODELES[item.modele]) return item.modele;
+  // élément ajouté dans le CMS : le modèle de cette liste qui couvre le mieux les champs remplis
+  const remplis = Object.keys(item || {}).filter((k) => k !== 'modele' && !vide(item[k]));
+  if (!remplis.length) return defaut;
+  const cands = new Set([defaut, ...(VUS.get(groupe + '|' + chemin.replace(/\.\d+(?=\.|$)/g, '.*')) || [])]);
+  let best = defaut, score = -Infinity;
+  for (const id of cands) {
+    if (!MODELES[id]) continue;
+    const ch = champsModele(id);
+    const s = remplis.filter((k) => ch.has(k)).length - 0.01 * [...ch].filter((k) => !remplis.includes(k)).length;
+    if (s > score + 1e-9) { best = id; score = s; }
+  }
+  return best;
+}
+
+function variables(item) {
+  const v = [];
+  const d = item && item.decalage;
+  if (d && (Number(d.x) || Number(d.y))) v.push(`--triaina-x:${Number(d.x) || 0}px`, `--triaina-y:${Number(d.y) || 0}px`);
+  const a = item && item.apparence;
+  if (a && typeof a === 'object') for (const [k, x] of Object.entries(a)) if (!vide(x) && /^[a-z][a-z0-9_-]*$/i.test(k)) v.push(`--triaina-${k}:${ea(x)}`);
+  return v;
+}
+
+function rend(tpl, scope, base, groupe) {
+  // attributs data-triaina-<réglage> du style réglable
+  tpl = tpl.replace(/ data-triaina-vars="⟦W:([^⟧]*)⟧"/g, (_, p) => {
+    const a = lit(scope, p)?.apparence;
+    if (!a || typeof a !== 'object') return '';
+    return Object.entries(a).filter(([k, x]) => !vide(x) && /^[a-z][a-z0-9_-]*$/i.test(k)).map(([k, x]) => ` data-triaina-${k}="${ea(x)}"`).join('');
+  });
+  tpl = tpl.replace(TOKEN, (_, t, p, x, sep) => {
+    switch (t) {
+      case 's': return e(lit(scope, p));
+      case 'a': return ea(lit(scope, p));
+      case 'h': return String(lit(scope, p) ?? '');
+      case 'p': return abs(base, p);
+      case 'V': { const v = variables(lit(scope, p)); return v.length ? ';' + v.join(';') : ''; }
+      case 'L': {
+        const items = lit(scope, p);
+        if (!Array.isArray(items)) return '';
+        const chemin = abs(base, p);
+        // séparateurs d'origine, position par position (le plus fréquent pour les éléments ajoutés)
+        const seps = (sep || '').split('¦');
+        const freq = {};
+        for (const s of seps) freq[s] = (freq[s] || 0) + 1;
+        const courant = Object.keys(freq).sort((m, n) => freq[n] - freq[m])[0] || '';
+        return items.map((it, i) => (i ? seps[i - 1] ?? courant : '') + rend(MODELES[modeleDe(it, x, groupe, chemin)] || '', it || {}, chemin + '.' + i, groupe)).join('');
+      }
+      default: return '';
+    }
+  });
+  return tpl;
+}
+
+const nettoie = (h) => h.replace(/ style=";/g, ' style="').replace(/ style=""/g, '')
+  // photo remplacée dans le CMS : les variantes (srcset, sizes) de l'ancienne photo ne valent plus
+  .replace(/<img\b[^>]*\sdata-triaina-src0="[^"]*"[^>]*>/g, (t) => {
+    const src0 = t.match(/\sdata-triaina-src0="([^"]*)"/)[1];
+    const src = (t.match(/\ssrc="([^"]*)"/) || [])[1];
+    t = t.replace(/\sdata-triaina-src0="[^"]*"/, '');
+    return src === src0 ? t : t.replace(/\s(?:srcset|sizes)="[^"]*"/g, '');
+  })
+  // encadré latéral d'un article resté vide (nouvel article) : pas de boîte vide
+  .replace(/<aside class="prat art-side"[^>]*>[\s\S]*?<\/aside>/g, (a) => (/<(?:img|a)\b/.test(a) || a.replace(/<[^>]*>/g, '').trim() ? a : ''));
+
+// ------------------------------------------------------------------ menu et pied de page
+const SOUS_MENU = { fr: 'Sous-menu ', en: 'Submenu ' };
+const COMMUN = { fr: lireJSON(path.join(SITE, 'contenu', 'commun', 'fr.json')), en: lireJSON(path.join(SITE, 'contenu', 'commun', 'en.json')) };
+const couleur = (c) => `var(--${/^[a-z0-9-]+$/i.test(c || '') ? c : 'sup'})`;
+const cible = (h) => (/^https?:/.test(h || '') ? ' target="_blank" rel="noopener"' : '');
+const telHref = (t) => { const d = String(t || '').replace(/[^\d+]/g, ''); return d.startsWith('0') ? '+33' + d.slice(1) : d; };
+
+function chrome(h, cur, lang) {
+  const c = COMMUN[lang];
+  if (!c) return h;
+  const on = (x) => x === cur;
+  const menu = Array.isArray(c.menu) ? c.menu : [];
+  const fn = (s, re, f) => s.replace(re, f);
+  // menu ordinateur
+  h = fn(h, /(<nav\b[^>]*\bclass="nav"[^>]*>)(\s*)([\s\S]*?)(\s*)(<\/nav>)/, (_, o, s1, __, s2, f) => o + s1 + menu.map((it) => {
+    const kids = Array.isArray(it.sous_menu) ? it.sous_menu : [];
+    const ac = on(it.lien) ? ' aria-current="page"' : '';
+    if (!kids.length) return `<a href="${ea(it.lien)}"${ac}>${e(it.texte)}</a>`;
+    const sub = kids.map((k) => `<a href="${ea(k.lien)}"${k.apercu ? ` data-pv="${ea(k.apercu)}"` : ''}${on(k.lien) ? ' aria-current="page"' : ''} style="--c:${couleur(it.couleur)}"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg>${e(k.texte)}</a>`).join('');
+    const pv = (kids.find((k) => k.apercu) || {}).apercu || '';
+    return `<div class="vous dd${kids.some((k) => on(k.lien)) ? ' on' : ''}"><a href="${ea(it.lien)}"${ac}>${e(it.texte)}</a><button class="vb" type="button" aria-expanded="false" aria-label="${ea(SOUS_MENU[lang] + (it.texte || ''))}"><svg class="ico"><use href="#i-down"/></svg></button><div class="vpanel pv"><div class="pv53-l">${sub}</div><div class="pv53" aria-hidden="true"><img src="${ea(pv)}" alt="" loading="lazy"><span></span></div></div></div>`;
+  }).join('') + s2 + f);
+  // menu mobile
+  h = fn(h, /(<nav\b[^>]*aria-label="(?:Navigation mobile|Mobile navigation)"[^>]*>)([\s\S]*?)(<\/nav>)/, (_, o, __, f) => o + menu.map((it) => {
+    const kids = Array.isArray(it.sous_menu) ? it.sous_menu : [];
+    if (!kids.length) return `<a href="${ea(it.lien)}">${e(it.texte)}<svg class="ico"><use href="#i-arrow"/></svg></a>`;
+    const m2 = kids.filter((k) => !(k.lien === it.lien && [it.texte, 'Toutes les actualités', 'All the news'].includes(k.texte)))
+      .map((k) => `<a href="${ea(k.lien)}">${e(k.texte)}</a>`).join('');
+    return `<a class="has-sub" href="${ea(it.lien)}">${e(it.texte)}<svg class="ico"><use href="#i-arrow"/></svg></a><div class="m2">${m2}</div>`;
+  }).join('') + f);
+  // pied de page
+  const p = c.pied || {};
+  h = fn(h, /<footer class="ft54"[^>]*>[\s\S]*?<\/footer>/, (ft) => {
+    ft = fn(ft, /(<a\b[^>]*class="ft54-brand"[^>]*>[\s\S]*?<span><b>)[\s\S]*?(<\/b><small>)[\s\S]*?(<\/small>)/, (_, a, b, d) => a + e(p.nom) + b + e(p.lieu) + d);
+    ft = fn(ft, /(<address>)[\s\S]*?(<\/address>)/, (_, a, b) => a + (p.adresse || '') + b);
+    ft = fn(ft, /<p class="tel">[\s\S]*?<\/p>/, () => `<p class="tel"><span>${p.accueil ? `<b>${e(p.accueil)}</b> · ` : ''}<a href="tel:${ea(telHref(p.telephone))}">${e(p.telephone)}</a></span>${p.email ? `<span><a href="mailto:${ea(p.email)}">${e(p.email)}</a></span>` : ''}</p>`);
+    ft = fn(ft, /<p class="soc54">[\s\S]*?<\/p>/, () => `<p class="soc54">${(p.reseaux || []).map((r) => `<a href="${ea(r.lien)}" target="_blank" rel="noopener">${e(r.texte)}</a>`).join('')}</p>`);
+    ft = fn(ft, /(<div class="ft54-cols ft54-m">)[\s\S]*?(<\/div>)(?=\s*<\/div>\s*<p class="evin")/, (_, a, b) => a + menu.map((m) =>
+      `<div><h3><a href="${ea(m.lien)}">${e(m.texte)}</a></h3><ul>${(m.sous_menu || []).map((k) => `<li><a href="${ea(k.lien)}"${cible(k.lien)}>${e(k.texte)}</a></li>`).join('')}</ul></div>`).join('') + b);
+    ft = fn(ft, /(<p class="evin">)[\s\S]*?(<\/p>)/, (_, a, b) => a + e(p.mention) + b);
+    ft = fn(ft, /(<div class="wrap ft54-legal"><span>)[\s\S]*?(<\/span>)/, (_, a, b) => a + e(p.copyright) + b);
+    ft = fn(ft, /(<div class="wrap ft54-legal">[\s\S]*?<nav\b[^>]*>)[\s\S]*?(<\/nav>)/, (_, a, b) => a + (p.liens_legaux || []).map((l) => `<a href="${ea(l.lien)}">${e(l.texte)}</a>`).join('') + b);
+    ft = fn(ft, /(<p class="ft54-bt"><a\b[^>]*>\s*<svg[\s\S]*?<\/svg>)[^<]*(<\/a>)/, (_, a, b) => a + e(p.espace_adherent) + b);
+    return ft;
+  });
+  return h;
+}
+
+// ------------------------------------------------------------------ pages modifiables
+function pagesModifiables() {
+  const pages = new Map();   // dossier de la page (rel) → { doc, gabarit, groupe }
+  const ajoute = (fichier, groupe, gabDefaut, urlDefaut) => {
+    const doc = lireJSON(fichier);
+    if (!doc || typeof doc !== 'object') { console.warn('  contenu illisible :', path.relative(PROJ, fichier)); return; }
+    let url = typeof doc.url === 'string' && doc.url.trim() ? doc.url.trim() : urlDefaut;
+    if (!url) return;
+    const rel = url.split(/[?#]/)[0].replace(/^\/+|\/+$/g, '');
+    if (rel.split('/').some((s) => s === '..' || s === '.') || rel.includes('\\')) { console.warn('  adresse refusée :', url); return; }
+    let gab = fichier.replace(path.join(SITE, 'contenu'), path.join(SITE, 'gabarits')).replace(/\.json$/, '.html');
+    let nouveau = false;
+    if (!fs.existsSync(gab)) { if (!gabDefaut || !fs.existsSync(gabDefaut)) return; gab = gabDefaut; nouveau = true; }
+    releve(groupe, doc);
+    pages.set(rel, { doc, gab, groupe, nouveau, url: '/' + rel });
+  };
+  const dir = (d) => (fs.existsSync(d) ? fs.readdirSync(d).filter((f) => f.endsWith('.json') && !ICLOUD.test(f.replace(/\.json$/, ''))) : []);
+  for (const lang of ['fr', 'en']) {
+    const d = path.join(SITE, 'contenu', 'pages', lang);
+    for (const f of dir(d)) ajoute(path.join(d, f), 'pages/' + lang + '/' + f);
+  }
+  for (const coll of ['articles', 'flashs', 'lettres_pro', 'pages_recentes']) for (const lang of ['fr', 'en']) {
+    const d = path.join(SITE, 'contenu', coll, lang);
+    const defaut = path.join(SITE, 'gabarits', coll, lang, '_modele.html');
+    for (const f of dir(d)) {
+      const slug = f.replace(/\.json$/, '');
+      ajoute(path.join(d, f), coll, defaut, (lang === 'en' ? '/en' : '') + '/actualites/' + slug.replace(/--/g, '-'));
+    }
+  }
+  return pages;
+}
+
+function rendPage(pg) {
+  // titre d'onglet laissé vide (nouvel article) : le titre du contenu
+  const doc = vide(pg.doc.seo?.title) && !vide(pg.doc.titre) ? { ...pg.doc, seo: { ...(pg.doc.seo || {}), title: pg.doc.titre } } : pg.doc;
+  let h = rend(fs.readFileSync(pg.gab, 'utf8').replace(/⟦I:(\w+)⟧/g, (_, k) => COMMUNS[k] ?? ''), doc, '', pg.groupe);
+  if (pg.nouveau) {
+    // gabarit d'un autre article : adresse canonique de celui-ci, sans versions dans d'autres langues
+    h = h.replace(/<link href="[^"]*" rel="canonical"\/>/, `<link href="${ea(ORIGIN + pg.url)}" rel="canonical"/>`)
+      .replace(/<link href="[^"]*" hreflang="[^"]*" rel="alternate"\/>\n?/g, '')
+      .replace(/(<meta content=")[^"]*(" property="og:url"\/>)/, `$1${ea(ORIGIN + pg.url)}$2`);
+  }
+  return nettoie(h);
+}
+
+// ------------------------------------------------------------------ construction
+function copie(a, b) {
+  try { fs.linkSync(a, b); } catch { fs.copyFileSync(a, b); }
+}
+
+function main() {
+  const t0 = Date.now();
+  if (!fs.existsSync(SRC)) { console.error('Introuvable : ' + SRC); process.exit(1); }
+  fs.rmSync(OUT, { recursive: true, force: true });
+  const modifiables = pagesModifiables();
+  const faites = new Set();
+  const pages = [];
+  let rendues = 0;
+
+  const ecritPage = (rel, h) => {
+    const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
+    h = chrome(h, rel ? '/' + rel : '/', lang);
+    h = h.replace(AGE, AGE_APERCU);
+    const f = path.join(OUT, rel, 'index.html');
+    fs.mkdirSync(path.dirname(f), { recursive: true });
+    fs.writeFileSync(f, h);
+    pages.push(rel);
+  };
+
+  const parcours = (d, reld) => {
+    for (const ent of fs.readdirSync(d, { withFileTypes: true })) {
+      if (ICLOUD.test(ent.name) || ent.name === '.DS_Store') continue;
+      const rel = reld ? reld + '/' + ent.name : ent.name;
+      const a = path.join(d, ent.name);
+      if (ent.isDirectory()) {
+        if (EXCLUS.has(rel)) continue;
+        parcours(a, rel);
+        continue;
+      }
+      if (rel === '_redirects.json' || rel.endsWith('/_redirects.json')) {
+        const b = path.join(OUT, rel);
+        fs.mkdirSync(path.dirname(b), { recursive: true });
+        fs.writeFileSync(b, transforme(fs.readFileSync(a, 'utf8'), rel).replaceAll('"' + ORIGIN + '/', '"/'));
+        continue;
+      }
+      if (ent.name === 'index.html') {
+        if (modifiables.has(reld)) {
+          ecritPage(reld, rendPage(modifiables.get(reld)));
+          faites.add(reld); rendues++;
+        } else {
+          ecritPage(reld, transforme(fs.readFileSync(a, 'utf8'), rel));
+        }
+        continue;
+      }
+      const b = path.join(OUT, rel);
+      fs.mkdirSync(path.dirname(b), { recursive: true });
+      if (TEXTE.includes(path.extname(ent.name))) {
+        let s = transforme(fs.readFileSync(a, 'utf8'), rel);
+        if (rel === '_da/da40.css') s += CSS_TRIAINA;
+        fs.writeFileSync(b, s);
+      } else {
+        copie(a, b);
+      }
+    }
+  };
+  parcours(SRC, '');
+
+  // pages créées dans le CMS (nouveaux articles) : pas de maquette d'origine
+  for (const [rel, pg] of modifiables) {
+    if (faites.has(rel)) continue;
+    ecritPage(rel, rendPage(pg));
+    rendues++;
+  }
+
+  // médias déposés depuis le CMS
+  const med = path.join(SITE, 'medias');
+  if (fs.existsSync(med)) fs.cpSync(med, path.join(OUT, 'medias'), { recursive: true, filter: (s) => !ICLOUD.test(path.basename(s)) && path.basename(s) !== '.DS_Store' });
+
+  // robots.txt et sitemap.xml
+  fs.writeFileSync(path.join(OUT, 'robots.txt'),
+    'User-agent: *\nDisallow: /proposer-un-evenement\nDisallow: /en/proposer-un-evenement\n\nSitemap: ' + ORIGIN + '/sitemap.xml\n');
+  const urls = [];
+  for (const p of pages.sort()) {
+    if (p === '404' || p === 'en/404' || /^(page-test|test|brouillon|proposer-un-evenement|en\/proposer-un-evenement)/.test(p)) continue;
+    const fd = fs.openSync(path.join(OUT, p, 'index.html'), 'r');
+    const buf = Buffer.alloc(4000);
+    const n = fs.readSync(fd, buf, 0, 4000, 0); fs.closeSync(fd);
+    if (/<meta\b(?=[^>]*name="robots")(?=[^>]*content="[^"]*noindex)[^>]*>/.test(buf.toString('utf8', 0, n))) continue;
+    urls.push('<url><loc>' + e(ORIGIN + '/' + p) + '</loc></url>');
+  }
+  fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.join('\n') + '\n</urlset>\n');
+  console.log(`${pages.length} pages (${rendues} depuis le CMS), ${urls.length} dans le sitemap -> ${OUT} (${((Date.now() - t0) / 1000).toFixed(1)} s)`);
+}
+
+main();

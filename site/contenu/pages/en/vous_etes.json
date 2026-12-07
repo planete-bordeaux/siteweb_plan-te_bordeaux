@@ -1,0 +1,173 @@
+{
+  "page": "You are… welcome",
+  "url": "/en/vous-etes",
+  "seo": {
+    "title": "Who are you? – Planète Bordeaux",
+    "description": "Private individual, producer or professional: what Planète Bordeaux offers you."
+  },
+  "art_h": {
+    "lien": "Home",
+    "lien_adresse": "/en",
+    "texte": "Who are you?",
+    "titre": "You are… <span class=\"edo rv\">welcome</span>",
+    "texte_2": "Planète Bordeaux is the home of the Bordeaux and Bordeaux Supérieur winegrowers. Their wine shop at producer prices, six rooms for hire, their Syndicate and the capsule service: everything is under one roof, in Beychac-et-Caillau."
+  },
+  "v53_q": {
+    "liste_a": [
+      {
+        "lien": "<span><b>Private individual</b><span>The wine shop, events, the calendar</span></span>",
+        "lien_adresse": "#particulier",
+        "modele": "mbf6ba15e"
+      },
+      {
+        "lien": "<span><b>Professional</b><span>Seminars, meetings, receptions</span></span>",
+        "lien_adresse": "#professionnel",
+        "modele": "m6ba9e6cd"
+      },
+      {
+        "lien": "<span><b>Producer</b><span>Members’ area, capsules, consignment sales</span></span>",
+        "lien_adresse": "#producteur",
+        "modele": "m39f7ea12"
+      }
+    ]
+  },
+  "v53": {
+    "v53_ps": [
+      {
+        "image": "/_da/img/c_cave_08_cave.webp",
+        "image_alt": "The Cave’s tasting cellar, with its white barrels",
+        "titre": "Private individual",
+        "texte": "Taste and buy at the wine shop, celebrate an event, follow the events calendar.",
+        "liste_li": [
+          {
+            "lien": "<span>Getting to the Cave<small>Free tasting, producer prices</small></span>",
+            "lien_adresse": "/en/la-cave-des-bordeaux",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Workshops and tastings<small>8 € per person, free for purchases of 150 € or more</small></span>",
+            "lien_adresse": "/en/actualites",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Hire a room for a family celebration<small>Up to 250 people</small></span>",
+            "lien_adresse": "/en/location-de-salles",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>The Maison’s events<small>Workshops, markets, open days</small></span>",
+            "lien_adresse": "/en",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Food and wine pairing</span>",
+            "lien_adresse": "/en/accords-mets-vins",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Our lives as winegrowers</span>",
+            "lien_adresse": "/en/vies-vignerons",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>The words of wine</span>",
+            "lien_adresse": "/en/lexique-mots-vin",
+            "modele": "mddcdd80d"
+          }
+        ],
+        "modele": "m33bc8ff9"
+      },
+      {
+        "image": "/_da/img/c_salle_03_salle.webp",
+        "image_alt": "The Merlot room, vast and bright, opening onto the vines through large bay windows",
+        "titre": "Professional",
+        "texte": "Seminars, meetings and receptions for up to 250 people.",
+        "liste_li": [
+          {
+            "lien": "<span>Organise a seminar</span>",
+            "lien_adresse": "/en/location-de-salles",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Request a room hire quote</span>",
+            "lien_adresse": "/en/location-de-salles#devis",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Access and parking</span>",
+            "lien_adresse": "/en#venir",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>The appellations and their colours<small>Bordeaux, Bordeaux Supérieur, Crémant</small></span>",
+            "lien_adresse": "/en/who-are-we/our-appellations",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Contact the promotion department<small>Press, wine tourism, trade fairs</small></span>",
+            "lien_adresse": "/en/contact",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>News</span>",
+            "lien_adresse": "/en/actualites",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Our partners</span>",
+            "lien_adresse": "/en/who-are-we/partners",
+            "modele": "mddcdd80d"
+          }
+        ],
+        "modele": "ma4703f1d"
+      },
+      {
+        "image": "/_da/img/c_vignoble_recolte_main_12_favoreat.webp",
+        "image_alt": "Two hands placing bunches of black grapes in a harvest crate",
+        "titre": "Producer",
+        "texte": "Members’ area, specifications, capsules, consignment at the Cave.",
+        "liste_li": [
+          {
+            "lien": "<span>Members’ area</span>",
+            "lien_adresse": "/pro/en",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>The Syndicate’s services<small>Accreditations, legal, training</small></span>",
+            "lien_adresse": "/pro/en/syndicat/services/les-services",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Sector delegates</span>",
+            "lien_adresse": "/pro/en/syndicat/delegues-cantonaux",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Order your capsules<small>All AOPs, excise number required</small></span>",
+            "lien_adresse": "/pro/services/service-capsules",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Putting your wine in the Cave<small>Consignment sales, 36 bottles minimum</small></span>",
+            "lien_adresse": "/en/la-cave-des-bordeaux",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>L’Info des Bordeaux 2026</span>",
+            "lien_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Regulations and forms</span>",
+            "lien_adresse": "/pro/en/services/reglement-et-formulaires/reglement-et-formulaires",
+            "modele": "mddcdd80d"
+          }
+        ],
+        "modele": "meacc18af"
+      }
+    ],
+    "texte": "<b>Can’t find what you need?</b> <span>Reception will guide you from Monday to Friday.</span>",
+    "bouton": "05 57 97 19 20",
+    "bouton_adresse": "tel:+33557971920"
+  }
+}

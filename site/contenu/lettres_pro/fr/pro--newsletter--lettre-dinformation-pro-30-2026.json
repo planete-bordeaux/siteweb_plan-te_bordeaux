@@ -1,0 +1,472 @@
+{
+  "titre": "N°30 – 23 juillet 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-30-2026",
+  "date": "2026-07-20",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°30 – 23 juillet 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-30-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°30 - 2026 du 23 juillet 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "ELECTION DU PRESIDENT ET DES MEMBRES DU BUREAU DU SYNDICAT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Conseil d’Administration du mardi 21 juillet a validé le Président et son bureau suivant, à la majorité.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><u>PRESIDENT</u> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Stéphane GABARD",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><u>VICE-PRESIDENTS</u> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Agnès JOUGLET-SUEUR               Vice-Présidente / Présidente Territoire",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Jérémy DUCOURT                           Vice-Président",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Stéphane HERAUD                          Vice-Président",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Fabien VINCENT                               Vice-Président",
+            "modele": "ma258356e"
+          },
+          {
+            "strongs": [
+              {
+                "modele": "m633c3664"
+              },
+              {
+                "modele": "m633c3664"
+              }
+            ],
+            "modele": "m8addcde2"
+          },
+          {
+            "texte": "<strong>Secrétaire Général                     Secrétaire Général adjoint</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pascal NERBESSON                        Olivier METZINGER",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Trésorier                                           Trésorier adjoint</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Olivier CAILLEUX                              Antoine CARTEYRON",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "<strong><u>MEMBRES DU BUREAU</u> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Denis BARO",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Florian FOSSAT",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Dominique FURLAN",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Edouard le GRIX de la SALLE",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Laurence IMPERIALE",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Marc MEDEVILLE",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Vincent PAILHET",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Agnès PERSON",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Armand SCHUSTER de BALLWIL",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Céline WLOSTOWICER",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7731acbd"
+      },
+      {
+        "sous_titre": "ÉDITO DU PRÉSIDENT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "texte": "<strong>Chers collègues,</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Notre vignoble traverse l’une des périodes les plus difficiles de son histoire. Les crises se succèdent, les marchés évoluent, la consommation recule, les aléas climatiques s’intensifient et les équilibres économiques de nombreuses exploitations sont aujourd’hui menacés. Pour certaines malheureusement, la question même de la poursuite de l’activité ne se pose plus.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Face à cette réalité, chacun d’entre nous mesure l’ampleur des défis à relever. Plus que jamais, nous devons rester unis et regarder l’avenir avec lucidité, mais aussi avec détermination.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pourtant, je reste convaincu que nos appellations disposent de formidables atouts. Elles reposent sur un terroir reconnu, un savoir-faire unique, une formidable capacité d’adaptation et surtout, sur des femmes et des hommes profondément attachés à leur métier. C’est cette force collective qui doit nous permettre de retrouver une dynamique positive.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Conseil d’Administration m’a renouvelé sa confiance pour présider notre Syndicat des AOC Bordeaux et Bordeaux Supérieur. Je mesure pleinement la responsabilité qui m’incombe et l’engagement qu’elle exige.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Mon implication au service de notre appellation n’a jamais été conditionné par l’exercice d’un mandat ; elle est avant tout une conviction profonde et un devoir envers notre collectif. Parce que je suis, avant tout, viticulteur comme vous, je connais les difficultés auxquelles nous sommes confrontés et je mesure les attentes que vous placez dans notre syndicat. C’est avec cet état d’esprit que j’aborde cette nouvelle mission.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le cap que je souhaite partager avec vous est simple : <strong>redonner de la valeur</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Redonner de la valeur à nos vins, afin que chaque viticulteur puisse être rémunéré à la hauteur de son travail. Cela implique de poursuivre avec détermination les actions engagées pour mieux prendre en compte la réalité économique de nos exploitations.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Redonner de la valeur à notre appellation, en renforçant son identité, sa lisibilité et son attractivité. Nos Bordeaux et Bordeaux Supérieur doivent continuer à s’adapter, à innover et à répondre aux attentes des consommateurs, sans jamais renier ce qui fait leur identité.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Redonner enfin de la valeur à notre Syndicat. Je souhaite un Syndicat ouvert, présent et influent, qui porte la voix de ses adhérents dans toutes les instances où se construit l’avenir de notre filière. Le dialogue, les partenariats et le travail collectif seront de nouveau au cœur de notre action.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "J’ai toujours pensé que les meilleures orientations se construisent ensemble. C’est pourquoi les priorités de ce mandat seront définies collectivement avec le Conseil d’Administration, dans un esprit d’écoute, de responsabilité et de pragmatisme.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La période est difficile, mais elle ne doit pas entamer notre détermination. Bien au contraire. Je mettrai toute mon énergie, mon expérience et ma disponibilité au service de notre collectif, avec une ambition claire : agir, avec l’ensemble des administrateurs et l’équipe du Syndicat, pour défendre nos intérêts et préparer l’avenir de nos appellations.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Ensemble, redonnons de la valeur à nos appellations, à nos vins et, surtout, à notre métier de viticulteur.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Croyons en Bordeaux.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Stephane-GABARD-2-300x146.png",
+            "image_alt": "",
+            "modele": "mdd907c7a"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Président,",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Stéphane GABARD",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9240744e"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">D</span>É<span data-olk-copy-source=\"MessageBody\">CLENCHEMENT DU TRAITEMENT ADULTICIDE</span> <span data-olk-copy-source=\"MessageBody\">(+1)</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Les résultats des premiers relevés de pièges seront disponibles ce vendredi 24 juillet.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour savoir si vous êtes concerné ou non par le traitement adulticide contre la cicadelle de la flavescence dorée, consultez la carte par section cadastrale : <strong><a href=\"https://www.gdon-bordeaux.fr/carte-traitements/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Les relevés auront lieu jusqu’au 7 août, les prochains résultats seront disponibles les vendredis 31 juillet et 7 août.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Releve_Piege-3-300x300.jpg",
+            "image_alt": "",
+            "modele": "m59d9de87"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb4bae9a6"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">PARTICIPEZ À L’OPÉRATION À LA CONQUÊTE DU CHR</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Développez le référencement des vins de Bordeaux en CHR via les grossistes et agents commerciaux.</span></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cette nouvelle opération vise à augmenter la part de carte des vins de Bordeaux dans ce secteur et développer le référencement au verre.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Contactez votre grossiste / agent commercial </strong>pour lui présenter l’opération :",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "3 caisses d’une nouvelle référence achetées + 1 offerte + 1 kit PLV.",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le CIVB vous accompagne en prenant à sa charge les caisses offertes (dans la limite de 60€ par opérateur) ainsi que la PLV (eq. 45€).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La<strong> plateforme d’inscription</strong> est accessible via <strong>Bordeauxconnect.</strong>",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://bordeauxconnect.fr/auth/connexion?destination=/plan-conquete-du-chr%3Futm_medium%3Demail%26utm_campaign%3Dflash_29_260716%26utm_content%3Dflash_29_260716%2520CID_70a554f36762c0723da9099846bf7523%26utm_source%3Dflash%26utm_term%3DEn%2520savoir%2520plus\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfcbbd6cd"
+      },
+      {
+        "titre": "FORMATIONS TRADE FINANCÉES PAR L’ÉCOLE DU VIN",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-path-to-node=\"0,0\">L’École du Vin de Bordeaux propose un dispositif d’accompagnement pour les vignerons et négociants bordelais qui souhaitent développer ou consolider leurs ventes à l’export</span><span data-path-to-node=\"0,2\">.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-path-to-node=\"1,0\">Le principe est simple : l’École du Vin <b data-index-in-node=\"40\" data-path-to-node=\"1,0\">prend en charge financièrement la formation des équipes de vente de vos clients étrangers</b> (qu’il s’agisse d’importateurs, de distributeurs, de cavistes, de commerciaux ou de professionnels de la restauration / CHR)</span><span data-path-to-node=\"1,2\">.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/Aide-Formation-Export.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/EDV-1-300x158.jpg",
+            "image_alt": "",
+            "modele": "m09c17fff"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire Bacchiana </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:claire.bacchiana@vins-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>claire.bacchiana@vins-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>07 77 98 67 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6f4928d6"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

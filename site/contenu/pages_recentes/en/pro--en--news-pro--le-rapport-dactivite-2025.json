@@ -1,0 +1,77 @@
+{
+  "titre": "The 2025 activity report",
+  "url": "/pro/en/news-pro/le-rapport-dactivite-2025",
+  "date": "2025",
+  "seo": {
+    "title": "The 2025 activity report | Planète Bordeaux",
+    "description": "Your Syndicate’s General Meeting was held on Friday 13 March 2026. Approved were the closing of the accounts for the 2024/2025 financial year and",
+    "og_title": "The 2025 activity report | Planète Bordeaux",
+    "og_description": "Your Syndicate’s General Meeting was held on Friday 13 March 2026. Approved were the closing of the accounts for the 2024/2025 financial year and"
+  },
+  "art": {
+    "lien": "Home",
+    "lien_adresse": "/pro/en",
+    "lien_2": "News",
+    "lien_2_adresse": "/pro/en/news-pro",
+    "titre": "The 2025 activity <span class=\"edo rv\">report</span>",
+    "corps": [
+      {
+        "texte": "Your Syndicate’s General Meeting was held on Friday 13 March 2026.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Your 164 delegates approved <strong><span>the closing of the accounts for the 2024/2025 financial year and amendments to the statutes</span></strong>. The meeting was also an opportunity to review <strong><span>the harvest and grubbing-up figures</span></strong>, and to present your Syndicate’s <strong><span>2025 activity report</span></strong>.",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>DISCOVER THE REPORT: <a href=\"/pro/wp-content/uploads/rapport-final-V2.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+        "modele": "ma258356e"
+      }
+    ],
+    "texte": "Members’ area",
+    "lks": [
+      {
+        "lien": "All the news",
+        "lien_adresse": "/pro/en/news-pro",
+        "modele": "m8d4713bc"
+      },
+      {
+        "lien": "L’Info des Bordeaux",
+        "lien_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+        "modele": "ma736279e"
+      },
+      {
+        "lien": "Contacts",
+        "lien_adresse": "/pro/en/contact",
+        "modele": "ma736279e"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Your information",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Contact us",
+            "bouton_adresse": "/pro/en/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "All our Infos in one click!",
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

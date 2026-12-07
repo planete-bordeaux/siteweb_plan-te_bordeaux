@@ -1,0 +1,135 @@
+{
+  "page": "Articles",
+  "url": "/en/actualites",
+  "seo": {
+    "title": "News"
+  },
+  "pg_hero": {
+    "titre": "Articles",
+    "texte": "All the news articles from the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux appellations: results of our Sélection des Bordeaux, Cave des Bordeaux offers and highlights from the heart of the vineyards…"
+  },
+  "arch": {
+    "bouton": "Search and filter",
+    "liste_div": [
+      {
+        "modele": "mc6143ddc"
+      },
+      {
+        "modele": "m5e4abc0a"
+      }
+    ],
+    "items": [
+      {
+        "lien": "/en/actualites/planete-bordeaux-opening-hours",
+        "image": "/wp-content/uploads/Horaires-Planète-1-GB.jpg",
+        "image_alt": "Planète Bordeaux – Opening hours",
+        "sous_titre": "<a href=\"/en/actualites/planete-bordeaux-opening-hours\">Planète Bordeaux – Opening hours</a>",
+        "texte": "To visit us, tour our site or buy some bottles in the Cellar of 1 001 Châteaux, here are our opening hours !",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/planete-bordeaux-opening-hours",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/talents-bordeaux-2017",
+        "image": "/wp-content/uploads/Talents-2017-1-GB.png",
+        "image_alt": "Our 2017 “Talents des Bordeaux”",
+        "sous_titre": "<a href=\"/en/actualites/talents-bordeaux-2017\">Our 2017 “Talents des Bordeaux”</a>",
+        "texte": "For the 21st year in a row, 6 Bordeaux Supérieur rouge wines produced by our winegrowers will be awarded thanks to their remarkable quality!",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/talents-bordeaux-2017",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/wine-food-pairing",
+        "image": "/wp-content/uploads/Accords-mets-et-vins-1-automne-GB.png",
+        "image_alt": "Wine and food pairing",
+        "sous_titre": "<a href=\"/en/actualites/wine-food-pairing\">Wine and food pairing</a>",
+        "texte": "A dedicated webpage for all the gourmets ! One new recipe per month including a wine and food pairing.",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/wine-food-pairing",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/oscars-bordeaux-de-lete-2017-2",
+        "image": "/wp-content/uploads/Finale-Oscars-été-2017-1-GB.png",
+        "image_alt": "Oscars des Bordeaux de l’Eté 2017",
+        "sous_titre": "<a href=\"/en/actualites/oscars-bordeaux-de-lete-2017-2\">Oscars des Bordeaux de l’Eté 2017</a>",
+        "texte": "24 Oscars of Bordeaux Blanc, Bordeaux Rosé, Bordeaux Clairet and Crémant de Bordeaux awarded by a jury of women only, on march 8th in Bordeaux.",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/oscars-bordeaux-de-lete-2017-2",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/the-winessentials-of-2017-events-wine",
+        "image": "/wp-content/uploads/Calendrier-événements-1-800x390.png",
+        "image_alt": "The winessentials of 2017: events «wine»",
+        "sous_titre": "<a href=\"/en/actualites/the-winessentials-of-2017-events-wine\">The winessentials of 2017: events «wine»</a>",
+        "texte": "If Planet Bordeaux relies on social networks, the Bordeaux vineyard is no exception. Here’s what you will not want to miss throughout this year, in Bordeaux but not that!",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/the-winessentials-of-2017-events-wine",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/the-winessentials-of-2017-get-out-there",
+        "image": "/wp-content/uploads/Calendrier-sorties-1-800x390.png",
+        "image_alt": "The winessentials of 2017: get out there",
+        "sous_titre": "<a href=\"/en/actualites/the-winessentials-of-2017-get-out-there\">The winessentials of 2017: get out there</a>",
+        "texte": "From January to December, enjoy the many activities offered by the vineyard! Lack of ideas? We dug for you …",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/the-winessentials-of-2017-get-out-there",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/home-tasting-an-oenologue-in-your-very-home",
+        "image": "/wp-content/uploads/Flyer-Home-Tasting-1-800x390.png",
+        "image_alt": "HOME TASTING, an œnologue in your very home",
+        "sous_titre": "<a href=\"/en/actualites/home-tasting-an-oenologue-in-your-very-home\">HOME TASTING, an œnologue in your very home</a>",
+        "texte": "Since October 2016, we propose you a new formula of tasting themed … at home!",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/home-tasting-an-oenologue-in-your-very-home",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/talents-of-bordeaux-2016",
+        "image": "/wp-content/uploads/Bloc-Talents-2016-762x390.png",
+        "image_alt": "Talents of Bordeaux 2016",
+        "sous_titre": "<a href=\"/en/actualites/talents-of-bordeaux-2016\">Talents of Bordeaux 2016</a>",
+        "texte": "Discover quickly the 6 winners in Bordeaux Supérieur Rouge, vintage 2014!",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/talents-of-bordeaux-2016",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/a-funny-belgian-drive-in-the-bordeaux-countryside",
+        "image": "/wp-content/uploads/Roadfrit.jpg",
+        "image_alt": "A funny belgian drive in the Bordeaux countryside",
+        "sous_titre": "<a href=\"/en/actualites/a-funny-belgian-drive-in-the-bordeaux-countryside\">A funny belgian drive in the Bordeaux countryside</a>",
+        "texte": "A series of brand-new, offbeat videos, full of humour, spontaneity and freshness, by Marc Roisin and Eric Boschman!",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/a-funny-belgian-drive-in-the-bordeaux-countryside",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/welcome-onto-planet-nordeaux",
+        "image": "/wp-content/uploads/Campagne-verre-995x683-800x390.jpg",
+        "image_alt": "Welcome onto Planet Nordeaux",
+        "sous_titre": "<a href=\"/en/actualites/welcome-onto-planet-nordeaux\">Welcome onto Planet Nordeaux</a>",
+        "texte": "AOC Bordeaux and Bordeaux Supérieur get a facelift and present you their new advertising campaign!  In mind of family of the CIVB, this campaign aims to be resolutely modern and fashionable! Innovative and more current, it joins in a dynamics of valuation of the AOC. 7 AOC, for one unique campaign They are not less […]",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/welcome-onto-planet-nordeaux",
+        "modele": "m05f78d55"
+      },
+      {
+        "lien": "/en/actualites/the-awards-of-the-oscars-of-bordeaux-rouge-2016-vintage-2014",
+        "image": "/wp-content/uploads/vignette-bordeaux-palmares-bordeaux-rouge-oscars2016-687x390.jpg",
+        "image_alt": "The awards of the Oscars of Bordeaux Rouge 2016 – vintage 2014",
+        "sous_titre": "<a href=\"/en/actualites/the-awards-of-the-oscars-of-bordeaux-rouge-2016-vintage-2014\">The awards of the Oscars of Bordeaux Rouge 2016 – vintage 2014</a>",
+        "texte": "The final of the “Oscars Bordeaux Rouge” tasting took place on Tuesday 24 May at Restaurant Les Tontons in Bordeaux.",
+        "lien_2": "read more",
+        "lien_2_adresse": "/en/actualites/the-awards-of-the-oscars-of-bordeaux-rouge-2016-vintage-2014",
+        "modele": "m05f78d55"
+      }
+    ],
+    "texte": "Mock-up: this filter queries the live website, it will be connected on the final site."
+  }
+}

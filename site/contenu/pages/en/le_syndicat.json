@@ -1,0 +1,85 @@
+{
+  "page": "The Syndicate",
+  "url": "/en/le-syndicat",
+  "seo": {
+    "title": "The Syndicate – Planète Bordeaux",
+    "description": "The pages of the Syndicat des Bordeaux et Bordeaux Supérieur: overview, services, delegates, key figures, history, appellations, partners."
+  },
+  "art_h": {
+    "lien": "Home",
+    "lien_adresse": "/en",
+    "texte": "The Syndicate",
+    "titre": "The <span class=\"edo rv\">Syndicate</span>",
+    "texte_2": "Serving the producers of Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux: defending the appellations, supporting every member, bringing the four colours to life.",
+    "bouton": "Members’ area",
+    "bouton_adresse": "/pro/en",
+    "bouton_2": "Contacts",
+    "bouton_2_adresse": "/pro/en/contact"
+  },
+  "sec": {
+    "ls53_cs": [
+      {
+        "lien": "/pro/syndicat/presentation",
+        "image": "/_da/img/c_inst_planete_bordeaux.webp",
+        "image_alt": "",
+        "texte": "<small>The Syndicate</small><span class=\"h\">Presentation</span>",
+        "modele": "m62bc37e5"
+      },
+      {
+        "lien": "/pro/en/syndicat/presentation/roles-missions",
+        "image": "/_da/img/c_inst_batimentplanetebordeaux.webp",
+        "image_alt": "",
+        "texte": "<small>The Syndicate</small><span class=\"h\">Roles and missions</span>",
+        "modele": "m62bc37e5"
+      },
+      {
+        "lien": "/pro/en/syndicat/services/organigramme",
+        "image": "/_da/img/c_confrerie_22_gaye.webp",
+        "image_alt": "",
+        "credit": "© Christophe Gaye",
+        "texte": "<small>Elected members</small><span class=\"h\">Elected board</span>",
+        "modele": "m2b60b963"
+      },
+      {
+        "lien": "/pro/en/info-speciale-le-mot-du-president",
+        "image": "/_da/img/c_inst_president_3.webp",
+        "image_alt": "",
+        "texte": "<small>Elected members</small><span class=\"h\">A word from the President</span>",
+        "modele": "m9c5b4b21"
+      },
+      {
+        "lien": "/en/who-are-we/our-appellations",
+        "image": "/_da/img/c_vignoble_recolte_main_12_favoreat.webp",
+        "image_alt": "",
+        "credit": "© Favoreat design · CIVB",
+        "texte": "<small>Appellations</small><span class=\"h\">Our appellations</span>",
+        "modele": "macbc12f5"
+      },
+      {
+        "lien": "/en/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur",
+        "image": "/_da/img/c_confrerie_1170_gaye.webp",
+        "image_alt": "",
+        "credit": "© Christophe Gaye",
+        "texte": "<small>The Confrérie</small><span class=\"h\">L’Ordre des Vignerons</span>",
+        "modele": "mfa5b9de6"
+      }
+    ],
+    "btns": [
+      {
+        "bouton": "The colours",
+        "bouton_adresse": "/en#couleurs",
+        "modele": "m55c8a956"
+      },
+      {
+        "bouton": "Member area",
+        "bouton_adresse": "/pro/en",
+        "modele": "m55c8a956"
+      },
+      {
+        "bouton": "Contact us",
+        "bouton_adresse": "/en/contact",
+        "modele": "m55c8a956"
+      }
+    ]
+  }
+}

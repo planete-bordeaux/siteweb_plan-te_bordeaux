@@ -1,0 +1,848 @@
+{
+  "titre": "Lettre d’information pro 7 – 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-7-2025",
+  "date": "2025-02-04",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 7 – 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-7-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°7-2025 du 13 février",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "ASSEMBLÉE GÉNÉRALE DE VOTRE SYNDICAT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’Assemblée Générale de votre Syndicat s’est tenue vendredi 7 février 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ont été validées <strong>la clôture des comptes de l’exercice 2023/2024 et des modifications de statuts</strong> par vos 162 délégués. Cette assemblée a également permis de faire un point sur <strong>les chiffres de récolte et d’arrachage</strong>, de présenter le <strong>rapport d’activité 2024</strong> de votre Syndicat et de partager les demandes que l’on porte sur la réforme de la loi Egalim et sur le projet « Organisation de Producteurs ».",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>RAPPORT D’ACTIVITE 2024</strong> : <strong><a href=\"/pro/wp-content/uploads/Rapport-dActivite-2024_VERSION-FINALE_LR.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfce26855"
+      },
+      {
+        "titre": "DÉCLARATIONS DE RÉCOLTES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les douanes viennent de publier les <strong>chiffres de déclarations de récolte 2024</strong> pour la Gironde.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "C’est une récolte particulièrement basse pour l’ensemble des vins de Bordeaux et pour nos AOC.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CHIFFRES RECOLTES 2024</strong> : <a href=\"/pro/wp-content/uploads/DR-2024-stats-Douane-au-10-fevrier-2024.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfce26855"
+      },
+      {
+        "titre": "ELECTION DES DÉLÉGUÉS DE SECTEUR",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Suite aux élections de secteur de cet hiver, le Syndicat des AOC Bordeaux et Bordeaux Supérieur compte maintenant 162 délégués répartis sur 25 secteurs.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LISTE DES DELEGUES</strong> : <a href=\"/pro/wp-content/uploads/Liste-des-delegues-2025.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI </strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8819bef6"
+      },
+      {
+        "titre": "RAPPEL – PERMANENCES EN CAS DE DIFFICULTES FINANCIERES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont la vôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "texte": "Une permanence se tiendra le <b>lundi 24 février</b> au Syndicat des Bordeaux, sur les créneaux horaires suivants : 14 h, 15 h et 16 h.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces consultations sont confidentielles, gratuites et durent une heure. Elles<span data-olk-copy-source=\"MessageBody\"> sont destinées aux viticulteurs en difficultés.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Réservation obligatoire par mail ou téléphone.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Valentine BOURDOIT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk976725\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m415ace28"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/preselection-300x200.jpg",
+            "image_alt": "",
+            "modele": "m3fb68cca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<strong>JURY PRESELECTION des BORDEAUX</strong> ",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons le plaisir de vous inviter en tant que <strong>dégustateur professionnel</strong> pour l’étape de présélection de la « Sélection des Bordeaux 2025».",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cette présélection se déroulera le <strong>vendredi 14 mars</strong> de <strong>10h à 12h30 </strong>à <strong>Planète Bordeaux,</strong> en salle de dégustation.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Une session de vins frais</strong> sera proposée (Bordeaux blanc – Bordeaux rosé – Bordeaux Clairet – Crémant de Bordeaux) suivie d’<strong>une session de vins rouges </strong>(Bordeaux rouge – Bordeaux Supérieur rouge).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/UEZGg8Rf9R7odA4w8\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Avant le 20 février",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m703fb875"
+      },
+      {
+        "titre": "RAPPEL – SELECTION DES BORDEAUX 2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La <strong>Sélection des Bordeaux 2025</strong> arrive à grands pas !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Au programme, <strong>60 lauréats</strong> qui seront mis en avant toute l’année sur nos <strong>événements de promotion, auprès de la presse et à la Cave des Bordeaux :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Outils de communication pour les opérateurs : présentation, communiqué de presse, affiche, macaron…",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Portage presse en France & intégration dans les dégustations journalistes",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déclinaisons sur nos salons auprès des professionnels",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Relais sur toutes nos opérations grand public",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Mise en avant auprès des clients de la Cave des Bordeaux et bien plus encore…. !",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Toutes les appellations sont au rendez-vous : Bordeaux blanc, Bordeaux rosé, Bordeaux clairet, Bordeaux rouge, Bordeaux supérieur rouge et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’objectif est de conquérir et séduire le grand public et les professionnels en montrant l’offre des Bordeaux avec un discours qui parle en fonction des profils vins et des instants de consommation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous comptons sur vos inscriptions afin de faire rayonner les AOC au travers de cette nouvelle sélection des Bordeaux 2025 !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/Conditions-de-participation-Selection-des-Bordeaux-V2-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DESCRIPTIF DES CATEGORIES : <a href=\"/pro/wp-content/uploads/Description-categories-Selection-des-Bordeaux-2025-V2.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Macaron-INCONTOURNABLE-2024-150x150.png",
+        "image_alt": "",
+        "image_2": "/pro/wp-content/uploads/Macaron-INCROYABLE-2024-150x150.png",
+        "image_2_alt": "",
+        "image_3": "/pro/wp-content/uploads/Macaron-INFORMEL-2024-150x150.png",
+        "image_3_alt": "",
+        "image_4": "/pro/wp-content/uploads/Macaron-INSOLITE-2024-150x150.png",
+        "image_4_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1e8fa084"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">CITÉ DU VIN : LUMIÈRE SUR LE BORDEAUX CLAIRET</span>",
+        "texte": "<strong>Ouverture au millésime 2023 et 2024</strong>",
+        "liste_p": [
+          {
+            "texte": "La Cité du Vin est un lieu culturel unique au monde, situé à Bordeaux, et consacré au vin. A partir du <strong>26 mars et jusqu’au 3 novembre 2025</strong>, après une première édition réussie, le parcours sensoriel de dégustation <strong>Via Sensoria revient à la Cité du Vin à Bordeaux</strong> (4 saisons – 4 types de vin).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous produisez du <strong>Bordeaux clairet, avec un profil évoquant les arômes de fruits rouges, avec une bouche souple et gouleyante ?</strong> Inscrivez-vous pour être mis en valeur !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS et INSCRIPTION : <a href=\"/pro/wp-content/uploads/Info-des-Bordeaux-VIA-SENSORIA-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Le Bordeaux Clairet sera mis à l’honneur sur l’une des 4 saisons du parcours « Via Sensoria » auprès des 30 000 visiteurs attendus cette année. Chaque vin sera présenté par un animateur-sommelier dans le cadre du parcours.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image001-2-300x186.jpg",
+            "image_alt": "",
+            "modele": "m4c5480f3"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9dec7fe0"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉPOT</strong> : UNIQUEMENT les <strong>jeudi 20 </strong>et <strong>vendredi 21 février 2025</strong>, de 10h à 12h et de 14h à 17h, à l’accueil de Planète Bordeaux (1 route de Pasquina, 33750 Beychac et Caillau).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+            "image_alt": "",
+            "modele": "m90a31b60"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>MERVEILLEAU.FRANCOIS@OUTLOOK.FR</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<strong>RAPPEL – GUIDE HACHETTE DES VINS</strong>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La commission Guide Hachette réalise le 2<sup>e</sup> appel à échantillons pour les vins suivants :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux rouge 2023</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux Supérieur rouge 2023</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "Un 3<sup>e</sup> et dernier appel à échantillon sera effectué les 20 et 21 mars 2025, pour les Bordeaux blanc, rosé, clairet et Crémants de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONDITIONS DE PARTICIPATION : <a href=\"/pro/wp-content/uploads/Conditions-de-participations-Guide-Hachette-des-Vins-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Joindre <u>pour chaque vin</u> une <strong>fiche de présentation</strong> intégralement remplie, accompagnée de son <u>étiquette et sa contre-étiquette agrafées</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> : <a href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00EUFMGUVBXCEtQVlBdS1VXV1BLWlBUUUsBUFYAUQFRCQQIUQUYU1ANVgQBAApLB1VVBUtXBFwBS10HBVEaDVRTVFNVVFICDgkHSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m96d6dcd8"
+      },
+      {
+        "titre": "FORMATION DANS LES ECOLES",
+        "liste_p": [
+          {
+            "texte": "<strong>Animation de dégustation</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "Le groupe des <strong>vins blancs de Bordeaux</strong> propose d’aller à la rencontre d’étudiants et de futurs professionnels prescripteurs de vin pour leur faire découvrir les AOC.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "Il recherche des opérateurs volontaires pour réaliser ces <strong>formations dans les établissements</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeSpatqBP-6V6LLMqLzEvuIVfAj3ab8-aUNHaHfKaj1TdHkQA/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/content-1-300x97.png",
+            "image_alt": "",
+            "modele": "m93778e86"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<u>Le principe</u> :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Présentation de 2 heures incluant une dégustation de vins,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Présentation collective des AOC, pas de présentation individuelle de propriété,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Le support de présentation sera fourni,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Généralement environ 50 personnes, soit 3 à 7 références (prévoir 3-4 bouteilles par référence),",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins sont offerts,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Le matériel de dégustation sera sur place.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Groupe Blanc</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"13\" data-olk-copy-source=\"MessageBody\" href=\"mailto:info@bordeauxblanc.fr\" title=\"mailto:info@bordeauxblanc.fr\">info@bordeauxblanc.fr</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4b811c35"
+      },
+      {
+        "titre": "RAPPEL – RENCONTRES PROFESSIONNELLES",
+        "liste_p": [
+          {
+            "texte": "<strong>USA, Canada et Japon – Blancs de Bordeaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le groupe des vins blancs de Bordeaux organisera durant l’année 2025 plusieurs voyages pour les professionnels des marchés export.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element": "<strong>Rencontre USA</strong> : 2 voyages sont programmés, en mai et en juin. ",
+        "liste_p_2": [
+          {
+            "texte": "<strong>     PLUS D’INFOS et INSCRIPTION : <a href=\"/pro/wp-content/uploads/Bulletin-dinscription-Rencontres-Pro-USA-GoBlanc-2-2.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_2": "<strong>Rencontre Canada</strong> : 1 voyage est programmé en octobre.",
+        "texte": "<strong>     PLUS D’INFOS et INSCRIPTION : <a href=\"/pro/wp-content/uploads/Bulletin-dinscription-Rencontres-Pro-Canada-GoBlanc-2-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a> </strong>",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_3": "<strong>Rencontre Japon</strong> : 1 voyage est programmé en septembre.",
+        "liste_p_4": [
+          {
+            "texte": "<strong>     PLUS D’INFOS et INSCRIPTION : <a href=\"/pro/wp-content/uploads/Bulletin-dinscription-Rencontres-Pro-Japon-GoBlanc-2-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/content-1-300x97.png",
+            "image_alt": "",
+            "modele": "m93778e86"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Groupe Blanc</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a data-linkindex=\"13\" data-olk-copy-source=\"MessageBody\" href=\"mailto:info@bordeauxblanc.fr\" title=\"mailto:info@bordeauxblanc.fr\">info@bordeauxblanc.fr</a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "mdd35459c"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/MarquageRouge5x4-300x240.jpg",
+            "image_alt": "",
+            "modele": "m2ad1ef56"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<strong>COURRIERS D’ARRACHAGE</strong>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un courrier a été envoyé aux exploitants ayant des <strong>ceps marqués à la peinture rouge pour un arrachage avant le 1<sup>er</sup> avril 2025</strong>. Si vous n’avez pas reçu le courrier, contactez-nous !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il est indispensable d’arracher les ceps malades avant l’éclosion des cicadelles, possible à partir d’avril, pour éviter la propagation de la flavescence dorée.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En effet, les cicadelles naissent saines mais elles absorbent la bactérie en se nourrissant sur une vigne contaminée et la transmettent ensuite à d’autres vignes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m09d1d2d0"
+      },
+      {
+        "sous_titre": "EVENEMENTS INDEPENDANTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "CITE DU VIN",
+        "liste_p": [
+          {
+            "texte": "<strong>Programmation culturelle de janvier à juin 2025</strong>",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une cinquantaine de rendez-vous vous attendent en 2025 à la Cité du Vin !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Venez découvrir les ateliers de dégustation, les afterwork tous les jeudis soir, des conférences gratuites, des entretiens exceptionnels avec des personnalités du monde du vin, 2 cinés ou encore 2 évènements dédiés à l’Afrique du Sud…",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/Livret-SaisonCulturelle-2025-WEB.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/62057356_2322067237854848_3133565597510533120_n-300x300.webp",
+            "image_alt": "",
+            "modele": "m769e9863"
+          },
+          {
+            "texte": "<strong>Votre contact : Florence MAFFRAND</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:f.maffrand@fondationccv.org\" rel=\"noopener\" target=\"_blank\">f.maffrand@fondationccv.org</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>06 30 45 93 21 / 05 47 50 06 19</b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m25a6d117"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Bettanedesseauve.png",
+            "image_alt": "",
+            "modele": "m582abb72"
+          }
+        ],
+        "titre": "BETTANE+DESSEAUVE",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Concours prix Plaisir 2025</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le concours prix plaisir 2025 aura lieu <strong>du 21 au 22 mars.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://prixplaisir.bettanedesseauve.com/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS : <a href=\"https://extranet.bettanedesseauve.com/index.php?option=com_extra_prod&amp;view=login&amp;return=aW5kZXgucGhwP29wdGlvbj1jb21fZXh0cmFfcHJvZCZ2aWV3PWluc2NyaXB0aW9uX2VwcF9wcm9wcmlv\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8941b72c"
+      },
+      {
+        "titre": "DECANTER WORLD WINE AWARDS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les inscriptions pour la nouvelle édition du concours Decanter World Wine Award sont ouvertes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS et INSCRIPTIONS : <a href=\"https://enter.decanter.com/a/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Coût de participation au concours : 209 €/référence",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous souhaitez bénéficier de l’envoi groupé proposé par le média, à 72 €/référence et une livraison avant le 28 février 2025 : <strong><a href=\"https://enter.decanter.com/a/page/entry-information/deadlines-and-prices\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/DWWA-280x300.jpg",
+            "image_alt": "",
+            "modele": "md161a5c4"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Pantea SARMADI</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:Pantea.Sarmadi@decanter.com\" rel=\"noopener\" target=\"_blank\">Pantea.Sarmadi@decanter.com</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m38e46d22"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

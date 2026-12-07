@@ -1,0 +1,342 @@
+{
+  "page": "Bienvenue chez les Bordeaux",
+  "url": "/",
+  "seo": {
+    "title": ""
+  },
+  "hero": {
+    "titre": "Bienvenue chez les <span class=\"edo rv\">Bordeaux</span>",
+    "tiles": [
+      {
+        "image": "/_da/img/c_cave_08_cave.webp",
+        "image_alt": "Le caveau de la Cave des Bordeaux, ses barriques blanches",
+        "texte": "La Cave des Bordeaux",
+        "texte_2": "Plus de 500 vins au prix du domaine",
+        "lien": "/la-cave-des-bordeaux",
+        "modele": "mc97299be"
+      },
+      {
+        "image": "/_da/img/d_piote_035.webp",
+        "image_alt": "Des vendangeurs rient autour des caisses de raisin noir, dans les rangs de vigne",
+        "credit": "Photo Emma Tournier",
+        "texte": "Le Syndicat",
+        "texte_2": "4 100 producteurs adhérents",
+        "lien": "/le-syndicat",
+        "modele": "meb94fad5"
+      },
+      {
+        "image": "/_da/img/c_salle_03_salle.webp",
+        "image_alt": "Une salle lumineuse ouverte sur les vignes",
+        "texte": "Location de salles",
+        "texte_2": "Six espaces, jusqu’à 250 personnes",
+        "lien": "/location-de-salles",
+        "modele": "m5e7d7798"
+      },
+      {
+        "image": "/_da/img/c_confrerie_1170_gaye.webp",
+        "image_alt": "Une membre de l’Ordre des Vignerons, en robe et béret de la Confrérie, sourit",
+        "credit": "© Christophe Gaye",
+        "texte": "L’Ordre des Vignerons",
+        "texte_2": "la Confrérie, depuis 1996",
+        "lien": "/la-confrerie",
+        "modele": "m1f8e0166"
+      },
+      {
+        "image": "/_da/img/c_cave_05_cave.webp",
+        "image_alt": "Des bouteilles couchées dans les casiers, coiffées de leurs capsules",
+        "texte": "Service capsules",
+        "texte_2": "Capsules, CRD et BIB",
+        "lien": "/pro#capsules",
+        "modele": "mfb18b2a8"
+      }
+    ],
+    "credits": "Photos Favoreat design · CIVB, Emma Tournier, Christophe Gaye",
+    "chapo": "Planète Bordeaux, c’est la maison des producteurs de vin en AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux. Vous y trouverez leur Cave au prix producteur ouverte au public, 6 salles à louer pour vos événements privés ou professionnels, leur Syndicat professionnel : tout est sous le même toit, à Beychac-et-Caillau.",
+    "bouton": "Nous contacter",
+    "bouton_adresse": "/contact",
+    "mention": "RN 89, sortie 5, Beychac-et-Caillau · à 20 minutes de Bordeaux"
+  },
+  "agenda": {
+    "titre": "À la une cette <span class=\"edo rv\">semaine</span>",
+    "lien": "/actualites/le-marche-de-noel-des-bordeaux-2025",
+    "image": "/wp-content/uploads/Flyer-Le-Marche-de-Noel-des-Bordeaux-2025_Recto-800x390.png",
+    "image_alt": "Le Marché de Noël des Bordeaux 2025",
+    "texte": "<b>13</b>déc.",
+    "texte_2": "Événement",
+    "meta": "Samedi 13 et dimanche 14 décembre 2025",
+    "sous_titre": "Le Marché de Noël des Bordeaux 2025",
+    "texte_3": "Samedi 13 et dimanche 14 décembre*, rendez-vous à Planète Bordeaux, la maison des vins des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, pour…",
+    "texte_4": "Voir la fiche",
+    "sous_titre_2": "À l’agenda <a href=\"/agenda\">Tout l’agenda</a>",
+    "liste_a": [
+      {
+        "lien": "/actualites/la-guinguette-des-bordeaux-2025",
+        "texte": "<b>5</b><span>juil.</span>",
+        "texte_2": "<span class=\"cg54 ev\">Événement</span>",
+        "texte_3": "La guinguette des Bordeaux 2025",
+        "texte_4": "5 et 6 juillet 2025",
+        "modele": "m107b1395"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2024",
+        "texte": "<b>14</b><span>déc.</span>",
+        "texte_2": "<span class=\"cg54 ev\">Événement</span>",
+        "texte_3": "Le Marché de Noël des Bordeaux 2024",
+        "texte_4": "Samedi 14 et dimanche 15 décembre 2024",
+        "modele": "m76dfa5d0"
+      },
+      {
+        "lien": "/actualites/la-tournee-des-bordeaux-de-lete-2024",
+        "texte": "<b>31</b><span>juil.</span>",
+        "texte_2": "<span class=\"cg54 ev\">Événement</span>",
+        "texte_3": "La tournée des Bordeaux de l’été 2024",
+        "texte_4": "31 juillet 2024",
+        "modele": "mdcaeebfa"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2023",
+        "texte": "<b>16</b><span>déc.</span>",
+        "texte_2": "<span class=\"cg54 ev\">Événement</span>",
+        "texte_3": "Le village de Noël des Bordeaux 2023",
+        "texte_4": "Samedi 16 et dimanche 17 décembre 2023",
+        "modele": "md6e1e674"
+      }
+    ]
+  },
+  "cave": {
+    "texte": "La",
+    "texte_2": "Cave",
+    "texte_3": "des Bordeaux",
+    "meta": "Rouge · Blanc · Rosé · Crémant",
+    "image": "/_da/img/c_cave_02_cave.webp",
+    "image_alt": "Une allée de la Cave des Bordeaux, bordée de casiers de bouteilles",
+    "titre": "<span class=\"sr\">La Cave des Bordeaux : </span>Le prix du producteur, la dégustation en plus.",
+    "chapo": "Plus de 500 vins produits en AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, vendus au prix du domaine. <b>Dégustation offerte avant achat</b> pour rentrer avec les bons conseils.",
+    "liste_li": [
+      {
+        "element": "<span><span class=\"st\" data-st=\"cave\"><span class=\"lab\">—</span><span class=\"txt\"></span></span><br/>Du lundi au vendredi, 10 h–12 h 30 et 14 h–18 h 30</span>",
+        "modele": "mc6962ab8"
+      },
+      {
+        "element": "<span><b>Dégustation découverte gratuite</b> : 3 vins, jusqu’à 5 personnes</span>",
+        "modele": "mf2762ce5"
+      },
+      {
+        "element": "<span><b>Atelier à 8 € par personne</b>, offert dès 150 € d’achat</span>",
+        "modele": "m763d7752"
+      },
+      {
+        "element": "<span><b>Événements privés</b> sur rendez-vous · 05 57 97 19 20</span>",
+        "modele": "mf100c917"
+      }
+    ],
+    "bouton": "En savoir plus",
+    "bouton_adresse": "/la-cave-des-bordeaux"
+  },
+  "lettre": {
+    "titre": "Le mot de la Cave",
+    "texte": "La lettre de la Cave des Bordeaux : les arrivages, les coffrets et les ateliers.",
+    "bouton": "Je m’inscris",
+    "texte_2": "Maquette : rien n’est envoyé."
+  },
+  "couleurs": {
+    "titre": "Toutes les <span class=\"edo\">COULEURS</span> sont dans notre nature",
+    "texte": "Trois appellations, une indication géographique, quatre couleurs et onze vins. Voici où se range chacun d’eux.",
+    "liste_span": [
+      {
+        "texte": "<b>3</b>AOP",
+        "modele": "m91413e9c"
+      },
+      {
+        "texte": "<b>1</b>IG",
+        "modele": "m91413e9c"
+      },
+      {
+        "texte": "<b>4</b>couleurs",
+        "modele": "m91413e9c"
+      },
+      {
+        "texte": "<b>11</b>produits",
+        "modele": "m91413e9c"
+      }
+    ],
+    "lien": "/syndicat/nos-appellations",
+    "sous_titre": "Les rouges",
+    "liste_li": [
+      {
+        "element": "<span><b>Bordeaux</b> rouge</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<span><b>Bordeaux Supérieur</b> rouge</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<span><b>Bordeaux</b> claret</span>",
+        "modele": "mbfd5a2c4"
+      }
+    ],
+    "lien_2": "/syndicat/nos-appellations",
+    "sous_titre_2": "Les rosés",
+    "liste_li_2": [
+      {
+        "element": "<span><b>Bordeaux</b> rosé</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<span><b>Bordeaux</b> clairet</span>",
+        "modele": "mbfd5a2c4"
+      }
+    ],
+    "lien_3": "/syndicat/nos-appellations",
+    "sous_titre_3": "Les blancs",
+    "liste_li_3": [
+      {
+        "element": "<span><b>Bordeaux</b> blanc sec</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<span><b>Bordeaux</b> blanc doux</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<span><b>Bordeaux Supérieur</b> blanc</span>",
+        "modele": "mbfd5a2c4"
+      }
+    ],
+    "lien_4": "/syndicat/nos-appellations",
+    "sous_titre_4": "Les crémants",
+    "liste_li_4": [
+      {
+        "element": "<span><b>Crémant de Bordeaux</b> blanc</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<span><b>Crémant de Bordeaux</b> rosé</span>",
+        "modele": "mbfd5a2c4"
+      }
+    ],
+    "texte_2": "<b>Et la Fine Bordeaux</b>, l’eau-de-vie de l’IG, distillée à partir des vins de l’appellation. Elle aussi est à la Cave."
+  },
+  "actualites": {
+    "titre": "Les <span class=\"edo rv\">actualités</span><br/>de Planète Bordeaux",
+    "texte": "Les derniers articles de la maison : la Cave, les événements et la vie du vignoble.",
+    "buttons": [
+      {
+        "modele": "ma4c890fc"
+      },
+      {
+        "modele": "m0cca5ddb"
+      }
+    ],
+    "faces": [
+      {
+        "lien": "/actualites/bordeaux-claret",
+        "image": "/wp-content/uploads/Accueil-slide-Bordeaux-CLARET-800x390.png",
+        "image_alt": "Bordeaux CLARET",
+        "etiquette": "Actualité",
+        "sous_titre": "Bordeaux CLARET",
+        "texte": "Le nouvel apéro set   Bordeaux Claret est un vin rouge qui va vous surprendre. C’est un…",
+        "modele": "mb1f70d5e"
+      },
+      {
+        "lien": "/actualites/le-marche-de-noel-des-bordeaux-2025",
+        "image": "/wp-content/uploads/Flyer-Le-Marche-de-Noel-des-Bordeaux-2025_Recto-800x390.png",
+        "image_alt": "Le Marché de Noël des Bordeaux 2025",
+        "etiquette": "Événement",
+        "sous_titre": "Le Marché de Noël des Bordeaux 2025",
+        "texte": "Samedi 13 et dimanche 14 décembre 2025",
+        "modele": "mfe41569e"
+      },
+      {
+        "lien": "/actualites/la-guinguette-des-bordeaux-2025",
+        "image": "/wp-content/uploads/Bandeau-net-800x390.png",
+        "image_alt": "La guinguette des Bordeaux 2025",
+        "etiquette": "Événement",
+        "sous_titre": "La guinguette des Bordeaux 2025",
+        "texte": "5 et 6 juillet 2025",
+        "modele": "mfe41569e"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2024",
+        "image": "/wp-content/uploads/Slider-mobile-2-e1732282149238-798x390.png",
+        "image_alt": "Le Marché de Noël des Bordeaux 2024",
+        "etiquette": "Événement",
+        "sous_titre": "Le Marché de Noël des Bordeaux 2024",
+        "texte": "Samedi 14 et dimanche 15 décembre 2024",
+        "modele": "mfe41569e"
+      },
+      {
+        "lien": "/actualites/la-tournee-des-bordeaux-de-lete-2024",
+        "image": "/wp-content/uploads/Tournee-des-BDX-1-e1721894919210-800x390.png",
+        "image_alt": "La tournée des Bordeaux de l’été 2024",
+        "etiquette": "Événement",
+        "sous_titre": "La tournée des Bordeaux de l’été 2024",
+        "texte": "31 juillet 2024",
+        "modele": "mfe41569e"
+      },
+      {
+        "lien": "/actualites/le-village-de-noel-des-bordeaux-2023",
+        "image": "/wp-content/uploads/accroche-1-800x390.png",
+        "image_alt": "Le village de Noël des Bordeaux 2023",
+        "etiquette": "Événement",
+        "sous_titre": "Le village de Noël des Bordeaux 2023",
+        "texte": "Samedi 16 et dimanche 17 décembre 2023",
+        "modele": "mfe41569e"
+      },
+      {
+        "lien": "/actualites/tournee-des-bordeaux-de-lete",
+        "image": "/wp-content/uploads/Bandeau-V1-800x390.png",
+        "image_alt": "La tournée des Bordeaux de l’été 2023",
+        "etiquette": "Actualité",
+        "sous_titre": "La tournée des Bordeaux de l’été 2023",
+        "texte": "Cette année encore, les vins en AOC Bordeaux s’installent sur la côte Atlantique pour…",
+        "modele": "mb1f70d5e"
+      },
+      {
+        "lien": "/actualites/selection-in-2023",
+        "image": "/wp-content/uploads/Selection-In-2023-copie-800x390.jpg",
+        "image_alt": "Sélection « In » 2023",
+        "etiquette": "Actualité",
+        "sous_titre": "Sélection « In » 2023",
+        "texte": "Une centaine d’experts ont dégusté plus de 500 vins pour élire ces 36 vins lauréats.",
+        "modele": "mb1f70d5e"
+      },
+      {
+        "lien": "/actualites/la-guinguette-des-bordeaux-2023",
+        "image": "/wp-content/uploads/Bandeau-net-800x390.png",
+        "image_alt": "La guinguette des Bordeaux 2023",
+        "etiquette": "Événement",
+        "sous_titre": "La guinguette des Bordeaux 2023",
+        "texte": "8 et 9 juillet 2023",
+        "modele": "mfe41569e"
+      },
+      {
+        "lien": "/actualites/le-weekend-gourmand-2022",
+        "image": "/wp-content/uploads/Ouvre-ses-portes-We-decembre-_-V2-800x390.png",
+        "image_alt": "Le Weekend Gourmand 2022",
+        "etiquette": "Événement",
+        "sous_titre": "Le Weekend Gourmand 2022",
+        "texte": "Samedi 17 et dimanche 18 décembre 2022",
+        "modele": "mfe41569e"
+      }
+    ],
+    "lien": "Toutes les actualités",
+    "lien_adresse": "/actualites"
+  },
+  "venir": {
+    "titre": "Nous trouver",
+    "texte": "Entre Bordeaux et Libourne, au bord de la RN 89. Grand parking gratuit.",
+    "legende": "<span><i></i>RN 89, de Bordeaux à Libourne</span>",
+    "texte_2": "<small>RN 89</small>Sortie 5",
+    "adresse": "<b>Planète Bordeaux</b><br/>1, route de Pasquina · 33750 Beychac-et-Caillau",
+    "element": "accueil@planete-bordeaux.pro",
+    "bouton": "Itinéraire",
+    "bouton_adresse": "https://goo.gl/maps/J8ZyMx7Dx7A2",
+    "bouton_2": "05 57 97 19 20",
+    "bouton_2_adresse": "tel:+33557971920",
+    "image": "/_da/img/c_salle_01_voile.webp",
+    "image_alt": "La voile « Bienvenue sur la Planète Bordeaux » à l’entrée du bâtiment",
+    "legende_2": "L’entrée, sous la voile"
+  }
+}

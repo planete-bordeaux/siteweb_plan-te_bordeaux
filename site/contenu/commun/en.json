@@ -1,0 +1,141 @@
+{
+  "url": "/en",
+  "menu": [
+    {
+      "texte": "The Syndicate",
+      "lien": "/en/le-syndicat",
+      "couleur": "sup",
+      "sous_menu": [
+        {
+          "texte": "Presentation",
+          "lien": "/pro/syndicat/presentation",
+          "apercu": "/_da/img/c_inst_planete_bordeaux.webp"
+        },
+        {
+          "texte": "Roles and missions",
+          "lien": "/pro/en/syndicat/presentation/roles-missions",
+          "apercu": "/_da/img/c_inst_batimentplanetebordeaux.webp"
+        },
+        {
+          "texte": "Elected board",
+          "lien": "/pro/en/syndicat/services/organigramme",
+          "apercu": "/_da/img/c_confrerie_22_gaye.webp"
+        },
+        {
+          "texte": "A word from the President",
+          "lien": "/pro/en/info-speciale-le-mot-du-president",
+          "apercu": "/_da/img/c_inst_president_3.webp"
+        },
+        {
+          "texte": "Our appellations",
+          "lien": "/en/who-are-we/our-appellations",
+          "apercu": "/_da/img/c_vignoble_06_raisin.webp"
+        },
+        {
+          "texte": "The colours",
+          "lien": "/en#couleurs"
+        },
+        {
+          "texte": "The Brotherhood",
+          "lien": "/la-confrerie",
+          "apercu": "/_da/img/c_confrerie_1170_gaye.webp"
+        }
+      ]
+    },
+    {
+      "texte": "The Wine Shop",
+      "lien": "/en/la-cave-des-bordeaux",
+      "couleur": "rouge",
+      "sous_menu": [
+        {
+          "texte": "Presentation",
+          "lien": "/en/la-cave-des-bordeaux",
+          "apercu": "/_da/img/c_cave_08_cave.webp"
+        },
+        {
+          "texte": "Tastings and offers",
+          "lien": "/en/la-cave-des-bordeaux#cave",
+          "apercu": "/_da/img/c_cave_08_cave.webp"
+        },
+        {
+          "texte": "The Wine Shop letter",
+          "lien": "/en/octobre-le-mot-de-la-cave-des-bordeaux",
+          "apercu": "/_da/img/c_cave_06_cave.webp"
+        }
+      ]
+    },
+    {
+      "texte": "Venue hire",
+      "lien": "/en/location-de-salles",
+      "couleur": "rose",
+      "sous_menu": [
+        {
+          "texte": "The six spaces",
+          "lien": "/en/location-de-salles#espaces",
+          "apercu": "/_da/img/c_salle_03_salle.webp"
+        },
+        {
+          "texte": "Enquiries",
+          "lien": "/en/location-de-salles#devis",
+          "apercu": "/_da/img/c_salle_03_salle.webp"
+        }
+      ]
+    },
+    {
+      "texte": "Diary",
+      "lien": "/en/agenda",
+      "couleur": "claret",
+      "sous_menu": [
+        {
+          "texte": "Diary",
+          "lien": "/en/agenda",
+          "apercu": "/_da/img/c_salle_02_salle.webp"
+        },
+        {
+          "texte": "Articles",
+          "lien": "/en/actualites",
+          "apercu": "/_da/img/n_v073.webp"
+        }
+      ]
+    }
+  ],
+  "pied": {
+    "nom": "Planète Bordeaux",
+    "lieu": "Beychac-et-Caillau",
+    "adresse": "Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux<br/>1, route de Pasquina · 33750 Beychac-et-Caillau<br/>RN 89, exit 5",
+    "accueil": "Reception",
+    "telephone": "05 57 97 19 20",
+    "email": "accueil@planete-bordeaux.pro",
+    "reseaux": [
+      {
+        "texte": "Instagram",
+        "lien": "https://www.instagram.com/planeteBordeaux/"
+      },
+      {
+        "texte": "Facebook",
+        "lien": "https://www.facebook.com/planetebordeaux/?fref=ts"
+      }
+    ],
+    "mention": "Alcohol abuse is dangerous for your health. Drink in moderation.",
+    "copyright": "© 2026 Planète Bordeaux",
+    "liens_legaux": [
+      {
+        "texte": "Legal notice",
+        "lien": "/en/legal-notice"
+      },
+      {
+        "texte": "Site map",
+        "lien": "/en/plan-site"
+      },
+      {
+        "texte": "Cookies",
+        "lien": "/en/cookies"
+      },
+      {
+        "texte": "Privacy policy",
+        "lien": "/en/politique-de-confidentialite"
+      }
+    ],
+    "espace_adherent": "Member area"
+  }
+}

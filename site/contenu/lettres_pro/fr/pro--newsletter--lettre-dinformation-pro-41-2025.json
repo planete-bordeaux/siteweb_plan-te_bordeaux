@@ -1,0 +1,335 @@
+{
+  "titre": "Lettre d’information pro 41– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-41-2025",
+  "date": "2025-10-06",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 41– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-41-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°41-2025 du 9 octobre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "RAPPEL – N’ATTENDEZ PAS LA CESSATION DE PAIEMENT POUR RÉAGIR",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont le nôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Prochains rendez-vous le <strong>vendredi 31 octobre</strong> : 2 créneaux (1 heure chacun) sont encore disponibles à<strong> 9h30 et 11h30.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Inscription obligatoire. Ces entretiens sont confidentiels.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1af0f861"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "#BIENVENUECHEZLESBORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nos 2 comptes Instagram et Facebook relaient depuis 2 ans tous les contenus œnotouristiques de nos AOC pour promouvoir notre hospitalité, notre convivialité, notre diversité de vins, dans l’esprit de la campagne JOIN THE CREW !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour cela, <strong>taguez @PlaneteBordeaux lors de vos communications sur vos réseaux et nous nous occupons de les rediffuser !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Et pour tous ceux qui n’ont pas de réseaux sociaux, envoyez-nous vos supports de communication (images, photos, flyers, vidéos…) de vos évènements.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/RS-ld-2.jpg",
+            "image_alt": "",
+            "modele": "m2ed17a8b"
+          }
+        ],
+        "modele": "m9ed5acbd"
+      },
+      {
+        "sous_titre": "LA CAVE DES BORDEAUX",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BILAN TROISIÈME TRIMESTRE 2025",
+        "image": "/pro/wp-content/uploads/CAVE-IDB-3e-trimestre-1-1024x597.png",
+        "image_alt": "",
+        "modele": "m99b843fe"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RECENSEMENT DE PIEDS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des parcelles avec plus de 50 pieds de flavescence dorée ont été recensées sur ces communes : Blaye, Casseuil, Coutures, Les Esseintes, Fossès-et-Baleyssac, Gironde-sur-Dropt, Langoiran, Loupiac, Neuffons, Rions, St-Aubin-de-Branne, Ste-Croix-du-Mont, St-Jean-de-Blaignac, St-Martial, Ste-Terre, La Sauve, Verdelais.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Soyez vigilants et contactez le GDON si vous repérez des ceps douteux. Un prélèvement sera effectué et le GDON prendra en charge l’analyse du laboratoire pour confirmer la présence de flavescence dorée ou de bois noir.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a href=\"https://www.gdon-bordeaux.fr/maladies/symptomes/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/DSC_0322-GDON-150x150.jpg",
+            "image_alt": "",
+            "modele": "m549ffa7c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m808550f0"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Sud-Ouest-1-300x300.png",
+        "image_alt": "",
+        "titre": "APPEL À ÉCHANTILLONS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans la rubrique « Vin » paraissant tous les samedis dans le <strong>supplément Sud Ouest Week-End</strong>, ainsi qu’à d’autres moments de l’année, le journal sélectionne et recommande des bouteilles à de nombreux lecteurs. Cette rubrique est ouverte à tous (vignerons, coopératives, négociants…) et à tous les types de vins (rouge, blanc sec, liquoreux, rosé…).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour y participer, envoyez vos échantillons à César COMPADRE :<br/>\nJournal Sud Ouest – 23 quai de Queyries – 33 100 Bordeaux / Tel : 07 89 54 49 02<br/>\nEn joignant :<br/>\n– Fiche produit<br/>\n– Plaquette de la propriété si elle existe<br/>\n– Coordonnées<br/>\n– Prix départ propriété (ou prix constaté)",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "modele": "mc13b24e4"
+      },
+      {
+        "sous_titre": "INFORMATIONS INDÉPENDANTES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "LE GRAND DIRECT DES AOC",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Une première historique pour la viticulture française</strong> : la CNAOC, la confédération nationale qui représente les AOC et les eaux vies, <strong>répond aux questions des 58 000 vigneronnes et vignerons de France lors d’un Grand Direct en visioconférence</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "L’objectif : construire ensemble la viticulture de demain et vous donner la parole !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span>Ce 25 novembre</span>, vous pourrez poser vos questions. On parlera de nos AOC, des vins et spiritueux, du marché, des solutions à la crise économique, de la transition environnementale, de la surcharge administrative…",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "C’est vous qui faîtes le programme en vous inscrivant ! Posez vos questions lors de votre inscription ou en direct par écrit à vos représentants syndicaux nationaux et vos responsables politiques.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Seulement 1 000 places en visio !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeX6fr-saYJGbuTptl1ZtQYveUm78ncavIlYnEozwkDr61JaA/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m415ace28"
+      },
+      {
+        "titre": "MATINALES EXPORT DE L’AANA",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’AANA (Agence de l’Alimentation de Nouvelle-Aquitaine) organise une tournée régionale pour présenter aux professionnels de l’agroalimentaire, du vin et des spiritueux, les différentes solutions d’accompagnement collectif… mais aussi pour en discuter et vous écouter !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Vers quels marchés-cibles s’orienter ? Quels sont les dispositifs d’aide existants ? Comment l’AANA peut vous accompagner au-delà d’une présence en salon, de la France à l’international ?</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une rencontre est prévue le<strong> jeudi 6 novembre</strong> dans les locaux du Syndicat des Bordeaux, à Beychac et Caillau.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://r.email.produits-locaux-nouvelle-aquitaine.fr/mk/cl/f/sh/7nVU1aA2nfuMRxNpcf5OVfnZRRNlaqn/wW2EckCaShKK\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Les-matinales-export-de-lAANA-1-466x466-1-300x300.png",
+        "image_alt": "",
+        "modele": "m7bb0ca7c"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

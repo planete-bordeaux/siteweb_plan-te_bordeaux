@@ -1,0 +1,131 @@
+{
+  "page": "Lettre d'information Planète Bordeaux Pro",
+  "url": "/pro/info-speciale-le-mot-du-president",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d'information Planète Bordeaux Pro",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/info-speciale-le-mot-du-president\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-haut.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-centre-gauche.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-centre-right.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "texte_2": "Info spéciale",
+    "tables": [
+      {
+        "sous_titre": "Chère Collègue, Cher Collègue,",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Décidément, il y a des périodes de la vie où assouvir sa passion, faire son métier ou tout simplement gagner sa vie est difficile, voire impossible.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis plusieurs années, nous, viticulteurs sommes très impactés par les conditions climatiques et économiques.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Et une fois de plus, nous avons été durement touchés par le gel. Ces deux dernières nuits, les températures sont descendues jusqu’à -5°C par endroit, endommageant fortement nos vignes les plus poussées. Le gel a frappé les bas-fonds, mais aussi les plateaux souvent moins exposés.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Il est encore trop tôt pour établir un bilan des dégâts dus à ce coup de froid qui survient au moment où la vigne est la plus fragile.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Suite aux informations transmises par les Délégués du Syndicat, nous constatons que l’impact est très hétérogène, en fonction des secteurs, du stade végétatif de la vigne, des cépages et des expositions, mais parait plus marqué dans le sud du département (Graves / Sauternes).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Il faudra cependant attendre la fin des risques de gelée et suivre l’évolution de nos parcelles pour dresser un bilan précis de l’étendue des dégâts.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En attendant, nous allons avoir besoin d’union, de solidarité et de résilience pour surmonter cette période particulièrement difficile.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les élus et les permanents du Syndicat restent mobilisés pour répondre à vos questions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Stéphane GABARD<br/>\nPrésident,",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m758bc2e4"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2021\">\n                  L'INFOS<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/news-pro/les-rendez-vous-juridiques\">\n                  LES RDV<br/>\nJURIDIQUES                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\">\n                  RÈGLEMENTS<br/>\nET FORMULAIRES                  </a>",
+        "modele": "m3c589e2e"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://fr.pinterest.com/planetebordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+            "image_alt": "pinterest",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m2a4d20a8"
+      }
+    ]
+  }
+}

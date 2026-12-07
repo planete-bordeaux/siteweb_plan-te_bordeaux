@@ -1,0 +1,247 @@
+{
+  "page": "La Cave des Bordeaux: The producer’s price, with tasting thrown in.",
+  "url": "/en/la-cave-des-bordeaux",
+  "seo": {
+    "title": "La Cave des Bordeaux – Planète Bordeaux",
+    "description": "More than 500 wines from Bordeaux and Bordeaux Supérieur winegrowers, at estate prices, with tasting included."
+  },
+  "cave": {
+    "lien": "Home",
+    "lien_adresse": "/en",
+    "texte": "La Cave des Bordeaux",
+    "texte_2": "La",
+    "texte_3": "Cave",
+    "texte_4": "des Bordeaux",
+    "meta": "Red · White · Rosé · Crémant",
+    "image": "/_da/img/c_cave_02_cave.webp",
+    "image_alt": "An aisle in the Cave des Bordeaux, lined with bottle racks",
+    "titre": "<span class=\"sr\">La Cave des Bordeaux: </span>The producer’s price, with tasting thrown in.",
+    "chapo": "More than 500 wines from Bordeaux and Bordeaux Supérieur winegrowers, sold at estate prices. Taste before you buy, free of charge, and leave with good advice.",
+    "liste_li": [
+      {
+        "element": "<span><span class=\"st\" data-st=\"cave\"><span class=\"lab\">—</span><span class=\"txt\"></span></span><br/>Monday to Friday, 10:00–12:30 and 14:00–18:30</span>",
+        "modele": "mc6962ab8"
+      },
+      {
+        "element": "<span><b>Free discovery tasting</b> : 3 wines, up to 5 people</span>",
+        "modele": "mf2762ce5"
+      },
+      {
+        "element": "<span><b>Workshop at 8 € per person</b>, free for purchases of 150 € or more</span>",
+        "modele": "m763d7752"
+      },
+      {
+        "element": "<span><b>Private events</b> by appointment · 05 57 97 19 20</span>",
+        "modele": "mf100c917"
+      }
+    ],
+    "bouton": "Plan my visit",
+    "bouton_adresse": "#venir",
+    "bouton_2": "Putting your wine in the Cave",
+    "bouton_2_adresse": "/pro/en#cave",
+    "lien_2": "<span>Browse the Cave by wine colour</span>",
+    "lien_2_adresse": "#couleurs",
+    "titre_2": "Choose <br/>your <span class=\"edo rv\">colour</span>",
+    "texte_5": "Four colours, eleven Bordeaux and Bordeaux Supérieur wines. Touch a bottle to browse the Cave.",
+    "btls": [
+      {
+        "bouton": "<span>Reds</span>",
+        "modele": "mb4adb66b"
+      },
+      {
+        "bouton": "<span>Rosés</span>",
+        "modele": "m49151749"
+      },
+      {
+        "bouton": "<span>Whites</span>",
+        "modele": "m81cbab6e"
+      },
+      {
+        "bouton": "<span>Crémants</span>",
+        "modele": "m71ba197d"
+      }
+    ],
+    "wpanels": [
+      {
+        "image": "/_da/img/c_vin_053_packshot.webp",
+        "image_alt": "A bottle of red Bordeaux standing on the gravel, in the middle of the vineyard",
+        "sous_titre": "The reds",
+        "texte": "The heart of the Cave: supple, fruity Bordeaux for every day, more structured Bordeaux Supérieur for laying down, and the brand-new Claret, to be drunk chilled.",
+        "blocs": [
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Rouge",
+            "legende": "<b>Fruity, supple</b>",
+            "modele": "m0754afdc"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "supérieur",
+            "texte_3": "Rouge",
+            "legende": "<b>Structured, for laying down</b>",
+            "modele": "m8d5d9462"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Claret",
+            "legende": "<b>Light, to drink chilled</b>",
+            "modele": "mac808d15"
+          }
+        ],
+        "modele": "m72410ab6"
+      },
+      {
+        "image": "/_da/img/c_vin_057_packshot.webp",
+        "image_alt": "Three bottles of Bordeaux, rosé, Crémant and clairet, under a clear sky",
+        "sous_titre": "The rosés",
+        "texte": "From pale, lively rosé to clairet, more deeply coloured and indulgent: the Bordeaux speciality that is too often forgotten, perfect with summer food.",
+        "blocs": [
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Ros<span class=\"acc\">e</span>",
+            "legende": "<b>Pale, lively</b>",
+            "modele": "m76dbb12b"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Clairet",
+            "legende": "<b>Colourful, indulgent</b>",
+            "modele": "m7d4228a0"
+          }
+        ],
+        "modele": "m57e150aa"
+      },
+      {
+        "image": "/_da/img/c_vignoble_02_raisin.webp",
+        "image_alt": "Bunch of golden white grapes in the autumn light",
+        "sous_titre": "The whites",
+        "texte": "Sauvignon, Sémillon, Muscadelle: taut dry whites for aperitifs and seafood, sweet whites for cheese and dessert, and the rarer white Bordeaux Supérieur.",
+        "blocs": [
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Blanc",
+            "legende": "<b>Dry, taut</b>",
+            "modele": "md0a290a0"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Blanc doux",
+            "legende": "<b>Sweet, floral</b>",
+            "modele": "m04f6144e"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "supérieur",
+            "texte_3": "Blanc",
+            "legende": "<b>Ample, rare</b>",
+            "modele": "m2974c9db"
+          }
+        ],
+        "modele": "mcca44047"
+      },
+      {
+        "image": "/_da/img/c_vin_03_cremant.webp",
+        "image_alt": "A hand holding a bottle of Crémant de Bordeaux in the vines",
+        "credit": "Photo Emma Tournier",
+        "sous_titre": "The crémants",
+        "texte": "Traditional method, fine bubbles: Crémant de Bordeaux, white or rosé, to open a meal or accompany a fruit dessert.",
+        "blocs": [
+          {
+            "mention": "Crémant de",
+            "texte": "Bordeaux",
+            "texte_2": "Blanc",
+            "legende": "<b>Fine bubbles</b>",
+            "modele": "m2e23e772"
+          },
+          {
+            "mention": "Crémant de",
+            "texte": "Bordeaux",
+            "texte_2": "Ros<span class=\"acc\">e</span>",
+            "legende": "<b>Red fruits</b>",
+            "modele": "mb48d4355"
+          }
+        ],
+        "modele": "m314abd0d"
+      }
+    ],
+    "lks": [
+      {
+        "lien": "Food and wine pairing",
+        "lien_adresse": "/en/accords-mets-vins",
+        "modele": "me108982e"
+      },
+      {
+        "lien": "Grape varieties",
+        "lien_adresse": "/en/cepages",
+        "modele": "ma736279e"
+      },
+      {
+        "lien": "Vintages",
+        "lien_adresse": "/en/millesimes",
+        "modele": "ma736279e"
+      }
+    ],
+    "texte_6": "Fine Bordeaux, the eau-de-vie of the IG, is also at the wine shop."
+  },
+  "sec": {
+    "titre": "Choosing the right <span class=\"edo rv\">wine</span>",
+    "texte": "The site’s guides to prepare your visit: grape varieties, vintages and the winegrowers’ recipes.",
+    "rcs": [
+      {
+        "lien": "/en/accords-mets-vins",
+        "image": "/_da/img/c_vin_shootingn2_civb_emmatournier_89.webp",
+        "image_alt": "",
+        "texte": "Recipes",
+        "sous_titre": "Food and wine pairing",
+        "texte_2": "One recipe, one Bordeaux wine to go with it.",
+        "modele": "m5d070e88"
+      },
+      {
+        "lien": "/en/cepages",
+        "image": "/_da/img/c_vignoble_06_raisin.webp",
+        "image_alt": "",
+        "texte": "Vineyard",
+        "sous_titre": "Grape varieties",
+        "texte_2": "Merlot, cabernets, sauvignon, sémillon…",
+        "modele": "m593e7f61"
+      },
+      {
+        "lien": "/en/millesimes",
+        "image": "/_da/img/c_vin_019_vin.webp",
+        "image_alt": "",
+        "texte": "Vintages",
+        "sous_titre": "Vintages",
+        "texte_2": "The trends, year by year.",
+        "modele": "m7b17bfaa"
+      }
+    ]
+  },
+  "venir": {
+    "image": "/_da/img/c_inst_planete_bordeaux.webp",
+    "image_alt": "The Planète Bordeaux building in the sunshine, with its large sail and roses in the foreground",
+    "titre": "Exit <span class=\"edo\">5</span>",
+    "adresse": "Planète Bordeaux<br/>1 route de Pasquina<br/>33750 Beychac-et-Caillau",
+    "liste_li": [
+      {
+        "element": "RN 89, exit 5, towards Beychac",
+        "modele": "md5d12135"
+      },
+      {
+        "element": "20 minutes from Bordeaux, 15 from Libourne",
+        "modele": "mc6962ab8"
+      },
+      {
+        "element": "Large free car park, coach access",
+        "modele": "m0612471d"
+      }
+    ],
+    "bouton": "Directions",
+    "bouton_adresse": "https://goo.gl/maps/J8ZyMx7Dx7A2",
+    "bouton_2": "05 57 97 19 20",
+    "bouton_2_adresse": "tel:+33557971920",
+    "titre_2": "The Planète Bordeaux newsletter",
+    "bouton_3": "Register",
+    "texte": "I agree to receive the Planète Bordeaux newsletter.",
+    "texte_2": "Mock-up: nothing is sent."
+  }
+}

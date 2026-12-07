@@ -1,0 +1,695 @@
+{
+  "page": "Nos appellations",
+  "url": "/syndicat/nos-appellations",
+  "seo": {
+    "title": "Nos appellations"
+  },
+  "pg_hero": {
+    "titre": "Nos <span class=\"edo rv\">appellations</span>"
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "liste_li": [
+      {
+        "element": "<a href=\"/category/syndicat/presentation\">Présentation</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "lien": "Nos partenaires",
+        "lien_adresse": "/syndicat/partenaires",
+        "element": "<a href=\"/syndicat/partenaires\">Nos partenaires</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Nos appellations",
+        "lien_adresse": "/syndicat/nos-appellations",
+        "element": "<a class=\"active\" href=\"/syndicat/nos-appellations\">NOS APPELLATIONS</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Nous contacter",
+    "texte_2": "Horaires des bureaux administratifs du Syndicat des Bordeaux (accueil, location de salles et services aux professionnels)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tél. : <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Toute l’année, du lundi au vendredi de 9h à 12h30 et de 14h00 à 17h30<br/><em>Fermeture les samedis et dimanches et jours fériés.</em></span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contact",
+    "lien_adresse": "/contact",
+    "corps": [
+      {
+        "image": "/wp-content/uploads/carte.png",
+        "image_alt": "",
+        "modele": "m5da90b0a"
+      },
+      {
+        "modele": "md69b0b41"
+      },
+      {
+        "titre": "<span>3 appellations, 1 IG</span>",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "<span><strong>AOP Bordeaux :</strong></span>",
+        "modele": "ma258356e"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "<span><strong>Rouge</strong></span> : 53% de la production, 28 235 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span><strong>Claret</strong></span> : production en cours à partir du millésime 2025",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span><strong><span>Clairet</span> </strong></span>: 0.7% de la production, 364 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span><strong>Rosé</strong></span> : 7% de la production, 3 779 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span><strong>Blanc sec et doux</strong></span> : 10% de la production, 5 551 hectares",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m2924c9f3"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<span><strong>AOP Bordeaux Supérieur rouge</strong></span> :",
+        "modele": "ma258356e"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "<span><strong>Rouge</strong></span> : 25% de la production, 13 582 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span><strong>Blanc et liquoreux</strong></span> : 0.1% de la production, 21 hectares",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "mc4bc86be"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<span><strong>AOP Crémant de Bordeaux</strong></span> :",
+        "modele": "ma258356e"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "<span><strong>Blanc </strong></span>: 0.1% de la production, 15 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span><strong>Rosé </strong></span>: 0.05% de la production, 6 hectares",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "mc4bc86be"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<span><strong>IG Fine Bordeaux</strong></span> : 16 hectolitres ",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong><em>Chiffres de la récolte 2023</em></strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "titre": "<span>Production</span>",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "<span><strong>2,56 millions</strong></span> de bouteilles",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><strong>49 000 </strong></span>hectares",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><b>49% </b></span>du vignoble girondin",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><strong>55%</strong> </span>destiné à la vente en France",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><strong>45%</strong> </span>destinés à l’export",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong><em>Chiffres de la récolte 2023</em></strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "titre": "<span>Les principaux cépages du bordelais</span>",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "<span><strong><a href=\"/cepages/merlot\">Merlot</a>, </strong></span>pour la rondeur",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><strong><a href=\"/cepages/cabernet-sauvignon\">Cabernet Sauvignon</a>,</strong> </span>pour la charpente",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><strong><a href=\"/cepages/cabernet-franc\">Cabernet Franc</a>,</strong> </span>pour la finesse",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><strong><a href=\"/cepages/sauvignon-blanc-gris\">Sauvignon</a>, </strong></span>pour l’arôme",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><a href=\"/cepages/semillon\"><strong>Sémillon</strong></a>,</span> pour la structure et le gras",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<span><strong><a href=\"/cepages/muscadelle\">Muscadelle</a>, </strong></span>pour le bouquet",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "modele": "mac79803f"
+      },
+      {
+        "image": "/wp-content/uploads/Affiche-Rouges_FINALE_Dec-2025.jpg",
+        "image_alt": "Nos 2 vins ROUGES traditionnels",
+        "sous_titre": "Nos 2 vins ROUGES traditionnels",
+        "texte": "<em>Bordeaux rouge</em>",
+        "liste_p": [
+          {
+            "texte": "<strong>Mille nuances</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Bénéficiant d’un vaste territoire sur lequel s’exprime une grande diversité de sols, de climats et de cépages, les Bordeaux Rouge offrent une palette aux nuances infinies et conjuguent leurs vertus de mille façons.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Mais aussi différents soient-ils, ils ont en commun de toujours mettre en valeur l’expression du fruit. Et si le bonheur était dans cette variété exceptionnelle, dans le plaisir d’une découverte sans cesse renouvelée ?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le Bordeaux Rouge, c’est la convivialité d’un « vin plaisir ». Une simplicité qui se moque de tout protocole. Il peut s’inviter à l’improviste dans un dîner entre copains, au cours d’un déjeuner sur le pouce ou lors d’un grand festin. Sans prétention, il séduit par son abord facile, son prix y est pour beaucoup, et livre sans détour une structure équilibrée et une belle rondeur en bouche.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les Bordeaux de Marque</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Quand on pense « Bordeaux », on pense d’abord châteaux. Mais Bordeaux s’exprime aussi au travers de ses marques. C’est à dire des vins d’assemblage, élaborés dans les chais des négociants ou des caves coopératives. C’est la signature d’une maison. Derrière son étiquette se cache du vin constant, variation faite du millésime.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte_2": "<strong>Accords mets et vins :</strong>",
+        "liste_li": [
+          {
+            "element": "Les viandes rouges grillées ou poêlées comme l’entrecôte aux sarments",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les salaisons et plateaux de charcuterie",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les pâtes «  al dente »",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les tartes aux fruits rouges",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Potentiel de garde</strong> : 3-5 ans",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service </strong>: 17-18°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "texte_3": "<a href=\"/accords-mets-vins?ft=&amp;ft2=&amp;ft3=24\"><strong>Découvrez nos idées d’accords mets et vin</strong></a>",
+        "texte_4": "<em>Bordeaux Supérieur rouge</em>",
+        "liste_p_2": [
+          {
+            "texte": "Des vignes anciennes souvent, un élevage étendu à neuf mois minimum, un séjour en fûts pour beaucoup… Mériter l’appellation Bordeaux Supérieur, c’est s’astreindre à des conditions d’élaboration particulièrement strictes afin de donner une expression optimale du terroir. Mais c’est aussi offrir au vigneron l’occasion de donner le meilleur de lui-même.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Et dans tout Bordeaux Supérieur, il y a la marque de son auteur, le reflet indéfinissable d’un savoir-faire propre, un style personnel qui confère à chaque bouteille, à chaque millésime un cachet particulier.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Le temps est avec eux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Consommés jeunes, les Bordeaux Supérieur sont déjà éloquents. Avec un peu de patience, ils présentent une richesse aromatique intense, révélant des fruits bien mûrs, des notes boisées et épicées. Car les Bordeaux Supérieur ne vieillissent pas, ils se bonifient pour de grandes occasions. Ces vins de découverte sont des vins que l’on aime partager. Nul besoin de prétexte pour cela, ni de dresser la table des grands jours.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte_5": "<strong>Accords mets et vins :</strong>",
+        "liste_li_2": [
+          {
+            "element": "Les gibiers, les volailles et les magrets de canard",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Le gigot d’agneau",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les plats mijotés",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une poêlée de cèpes ou autres champignons",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les desserts au chocolat",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds_2": [
+          {
+            "texte": "<strong>Potentiel de garde</strong> : 5-8 ans",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service</strong> : 17-18°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "texte_6": "<a href=\"/accords-mets-vins\"><strong>Découvrez nos idées d’accords mets et vin</strong></a>",
+        "modele": "m187ad388"
+      },
+      {
+        "image": "/wp-content/uploads/Affiche-A4-CLARET.png",
+        "image_alt": "La nouvelle vague de vin rouge à Bordeaux - Bordeaux CLARET",
+        "sous_titre": "La nouvelle vague de vin rouge à Bordeaux - Bordeaux CLARET",
+        "liste_p": [
+          {
+            "texte": "<strong>Le nouvel apéro set</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Bordeaux Claret est un vin rouge qui va vous surprendre. C’est un rouge fruité, léger et plein de gourmandise. Pas de tanins forts, pas de bois marqué, juste du fruit et une belle fraicheur !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Servis frais, il se savoure à tout moment, notamment à l’apéritif. Parfait compagnon d’un afterwork improvisé, d’une partie de cartes, d’un jeu de société entre amis, d’une soirée en terrasse ou d’un dîner spontané. Bordeaux CLARET s’invite naturellement dans tous les moments de convivialité. Avec le claret, pas de règles il peut se boire seul, en cocktail ou même avec des glaçons !",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "Héritier d’un style né au XIIᵉ siècle et remis au goût du jour en 2025, Bordeaux Claret réconcilie histoire et modernité.",
+            "modele": "ma258356e"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Potentiel de garde</strong> : Il est à boire jeune idéalement dans les 2 années qui suivent sa production",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service </strong>: 10-12°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "m64a8c581"
+      },
+      {
+        "image": "/wp-content/uploads/Affiche-Blancs_FINALE_Dec-2025.jpg",
+        "image_alt": "Nos 3 vins BLANCS",
+        "sous_titre": "Nos 3 vins BLANCS",
+        "liste_p": [
+          {
+            "texte": "<em>Bordeaux blanc sec</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les blancs gourmands</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les Bordeaux Blanc se caractérisent par un fruité délicat (abricot, agrumes, pêche), accompagné de notes florales (buis, genêt, fleur d’acacia) parfois associé à des arômes toastés, beurrés et grillés issus d’un élevage en barriques. Vifs et frais, ces vins que l’on déguste sans attendre, ont tout pour rappeler que Bordeaux n’est pas le domaine des seuls vins rouges !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Mariages en blanc</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "De l’apéritif au dessert, leur joyeuse fraîcheur (servez-les à 6° ou 7°) donne des envies de déjeuners sur l’herbe et de grandes tablées autour d’un plateau d’huîtres. Mais si les produits de la mer et le Bordeaux Blanc forment un « couple » modèle, ils méritent aussi des associations plus téméraires. Il faut oser leur finesse sur une volaille toute simple ou un fromage. Fiez-vous à vos sens et laissez agir le charme délicat de leurs arômes fruités et floraux.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Accords mets et vins :</strong>",
+        "liste_li": [
+          {
+            "element": "Tous les poissons",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les plateaux  de fruits de mer et crustacés",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les viandes blanches",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les fromages de chèvre",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les fruits exotiques ou fruits frais",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Et à l’apéritif",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Potentiel de garde</strong> : 2 ans pour les vins blancs élevés en cuves, 3 à 5 ans pour ceux élevés en fûts de chêne.",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service</strong> : 8-10°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "texte_2": "<a href=\"/accords-mets-vins?ft=&amp;ft2=&amp;ft3=23\"><strong>Découvrez nos idées d’accords mets et vin</strong></a>",
+        "liste_p_2": [
+          {
+            "texte": "<em>Bordeaux blanc doux et Bordeaux Supérieur blanc</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "S’il est issu des mêmes cépages, ce vin doux et sucré diffère en tout point du Bordeaux Blanc Sec. Fruit de raisins surmûris, il est parfait à l’apéritif, sur les viandes blanches, le foie gras, les fromages à pâte persillée et les desserts. Une douceur que l’on peut garder en cave de longues années.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte_3": "<strong>Accords mets et vins :</strong>",
+        "liste_li_2": [
+          {
+            "element": "À l’apéritif",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Le foie gras",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les viandes blanches",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les fromages à pâte persillée",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "En dessert",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds_2": [
+          {
+            "texte": "<strong>Potentiel de garde : </strong>2 à 3 ans",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service : </strong>9-12°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "texte_4": "<a href=\"/accords-mets-vins?ft=&amp;ft2=&amp;ft3=24\"><strong>Découvrez nos idées d’accords mets et vin</strong></a>",
+        "modele": "m539e279f"
+      },
+      {
+        "image": "/wp-content/uploads/Affiche-Rose_FINALE_Dec-2025.png",
+        "image_alt": "Nos 2 vins ROSES",
+        "sous_titre": "Nos 2 vins ROSES",
+        "texte": "Pour donner aux Bordeaux Rosé ou Clairet l’occasion de briller, on a inventé l’été. Ces vins légers, délicats et pleins de fraîcheur se savourent dans la fleur de leur jeunesse dès les premiers beaux jours. Faits pour ensoleiller les tables, ils apportent un délicieux parfum de liberté. Avec eux, pas de règle ou de figure imposée : on les déguste sans façon avec tout ce qui est simple et bon. Ces Bordeaux du plaisir immédiat, à la fois raffinés et décontractés, ont l’art de s’adapter à tous les moments de consommation.",
+        "liste_p": [
+          {
+            "texte": "<strong>Bordeaux Rosé</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "D’une séduisante robe rose clair, le Bordeaux Rosé est issu d’une macération plus courte (quelques heures) que le Clairet (quelques jours). Il développe des arômes de fleurs, de fruits du jardin, d’agrumes et d’épices. Il s’apprécie à 8° maximum, si bien qu’il est fortement conseillé d’en avoir toujours une bouteille au frais. On ne sait jamais…",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Bordeaux Clairet</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Héritier des premiers vins produits dans le bordelais, le Bordeaux Clairet a une couleur rose plus soutenue. Il se révèle plus vineux que les rosés et plus désaltérant que les rouges, surtout s’il est dégusté à bonne température (11°). Avec des arômes intenses de fruits rouges puisés dans les cépages traditionnels, il se distingue par un soupçon de tanins qui le rend plus structuré et vineux, plus charnu et corsé que le rosé.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong class=\"aoc-red\">Accords mets et vins :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Tous les pique-niques et toutes les grillades",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les salades composées et colorées",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les crustacés et plateaux de fruits de mer",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les plats exotiques",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les desserts à base de fruits rouges",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Et à l’apéritif avec des tapas et amuse-bouche",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Potentiel de garde</strong> : 1 à 2 ans",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service</strong> : 8-10°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "texte_2": "<a href=\"/accords-mets-vins?ft=&amp;ft2=&amp;ft3=24\"><strong>Découvrez nos idées d’accords mets et vin</strong></a>",
+        "modele": "m9102a3c2"
+      },
+      {
+        "image": "/wp-content/uploads/Affiche-Cremants_FINALE_Dec-2025.jpg",
+        "image_alt": "Nos 2 Crémants de Bordeaux",
+        "sous_titre": "Nos 2 Crémants de Bordeaux",
+        "liste_p": [
+          {
+            "texte": "<strong>Digne des plus grands</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "S’il existait déjà au XIX<sup>ème</sup> siècle, il faut attendre 1990 pour que le Crémant de Bordeaux soit élevé au rang d’AOC et trouve ainsi sa consécration parmi les grands vins de Bordeaux. Comme ses cousins d’Alsace, de Bourgogne ou de Champagne, il est élaboré selon « la méthode traditionnelle » mise au point par le célèbre moine bénédictin Dom Pérignon.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>L’effervescence façon Bordeaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Fines bulles, robe étincelante, mousse persistante, le Crémant de Bordeaux est de toutes les occasions festives. Servi dans un seau à glace ou un rafraîchisseur (à 5-6°C), il n’a pas son pareil pour lancer une soirée et créer l’effervescence. Bien entendu, il fait merveille à l’apéritif, mais son tempérament, sa vivacité et sa fraîcheur aromatique lui permettent d’accompagner tout un repas.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>2 couleurs : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Blanc et rosé.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Accords mets et vins :</strong>",
+        "liste_li": [
+          {
+            "element": "Les coquillages et les crustacés",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les viandes blanches",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les fromages",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les pâtisseries",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Et à l’apéritif",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Potentiel de garde</strong> : 2 à 3 ans",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service</strong> : 8-9°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "texte_2": "<a href=\"/accords-mets-vins\"><strong>Découvrez nos idées d’accords mets et vin</strong></a>",
+        "modele": "m4d977515"
+      },
+      {
+        "image": "/wp-content/uploads/fine-bordeaux.jpg",
+        "image_alt": "IG Fine Bordeaux",
+        "sous_titre": "IG Fine Bordeaux",
+        "texte": "<em>Le spiritueux du vignoble bordelais</em>",
+        "liste_p": [
+          {
+            "texte": "L’indication géographique <em>Fine Bordeaux</em> désigne des eaux-de-vie ayant été vieillies dans des contenants en bois de chêne. Cette eau-de-vie est obtenue à partir d’une double distillation de vins issus de cépages blancs.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "De couleur ambrée, la Fine Bordeaux se caractérise par un nez intense et subtil, des arômes fruités et floraux (miel) aux notes d’agrumes, de beurre frais et de vanille ainsi qu‘une touche discrète de boisé bien fondue. En bouche, son attaque est douce et suave, avec un milieu de bouche ample, exprimant une certaine puissance et de la générosité. La fin de bouche est persistante et souple, le fruité enrobe le palais.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Une production encore discrète</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si la production de « Fine Bordeaux » est conséquente dans les années 1970, elle diminue progressivement dans les années 1980 au profit des vins d’appellation d’origine contrôlée pour quasiment disparaître au tournant du XXI<sup>ème</sup> siècle. Depuis quelques années, un regain d’intérêt pour ce produit conduit des négociants à en solliciter la production et en assurer la promotion à travers des productions millésimées.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les mentions</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "« Vieille Fine »et « VSOP », pour des eaux-de-vie vieillies au moins 4 ans",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "« Napoléon » pour des eaux-de-vie vieillies au moins 6 ans",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "« XO » ou « Hors d’âge » pour des eaux-de-vie vieillies au moins 10 ans",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "L’année de récolte des raisins pour des eaux-de-vie vieillies au moins 10 ans",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Potentiel de garde</strong> : sans limite dans le temps",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Température de service</strong> : 18° en été, à température ambiante en hiver",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "mdb334f5c"
+      }
+    ]
+  },
+  "art_blk": {
+    "titre": "L’art de la dégustation",
+    "liste_p": [
+      {
+        "texte": "Pour apprécier à sa juste valeur un vin de Bordeaux, inutile de s’adonner à un cérémonial compliqué. Mais quelques conseils vous permettront d’augmenter le plaisir de la dégustation. D’autant qu’il suffit simplement de faire appel à vos sens.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>L’œil</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Une dégustation commence toujours par le régal des yeux. Inclinez votre verre au-dessus d‘une surface blanche pour observer par transparence la couleur et les reflets du vin.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>Le nez</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Ensuite, sentez une première fois les arômes les plus volatils en prenant soin de ne pas agiter votre verre. Sentez une deuxième fois, mais cette fois après avoir fait tourner votre vin dans le verre…Ce mouvement augmente l’aération du vin et libère de nouveaux arômes.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>La bouche</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Enfin, prenez une petite quantité de vin en bouche et faites circuler. Inspirez un filet d’air et gardez environ 10 secondes pour laisser s’exprimer le vin. Au début, appréciez la souplesse du vin, puis ressentez la fraîcheur et le volume, et en finale la structure du vin. La longueur en bouche, la persistance des arômes révèlent les qualités d’un vin après avoir avalé cette gorgée.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Dernier conseil, préférez un verre tulipe (évasé à la base et légèrement refermé au sommet) qui favorise l’aération du vin et la concentration des arômes.",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

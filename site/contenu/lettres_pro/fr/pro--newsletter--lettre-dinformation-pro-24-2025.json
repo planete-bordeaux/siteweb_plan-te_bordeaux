@@ -1,0 +1,399 @@
+{
+  "titre": "Lettre d’information pro 24– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-24-2025",
+  "date": "2025-06-04",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 24– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-24-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°24-2025 du 12 juin",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "ASSEMBLÉE GÉNÉRALE EXTRAORDINAIRE DU SYNDICAT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vendredi 6 juin, l’Assemblée Générale Extraordinaire de Syndicat a entériné <strong>les modifications du cahier des charges Bordeaux et Bordeaux Supérieur. </strong>La Commission d’Enquête INAO (étape 1) avait demandé des ajustements par rapport à notre demande initiale.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour rappel, nos demandes de modifications ont pour objectif de :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "simplifier nos cahiers des charges",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "s’adapter au réchauffement climatique",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "encadrer la mention Claret en tant que rouge léger",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ces modifications ont été également validées à l’échelon national de l’INAO (étape 2). S’ouvre maintenant la période d’opposition (étape 3). Si tout va bien, nous espérons une validation à l’automne. Nous diffuserons à ce moment les nouveaux cahiers des charges.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Corinne VECCHIATO</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:corinne.vecchiato@planete-bordeaux.pro\">corinne.vecchiato@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc5c8e64d"
+      },
+      {
+        "titre": "RAPPEL – RÉUNIONS D’INFORMATIONS BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis plusieurs mois, votre Syndicat travaille pour encadrer le <strong>profil du Claret </strong>(mention déjà présente dans notre cahier des charges Bordeaux mais non définie), <strong>en rouge souple, peu tannique, fruité, gourmand, à boire frais</strong>. <span data-olk-copy-source=\"MessageBody\">Le Claret renoue ainsi avec ses origines tout en s’adaptant aux palais contemporains afin de séduire la jeune génération et les amateurs de rouges légers.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des <strong>réunions d’information avec dégustation </strong>sont organisées afin de vous présenter le profil du vin attendu, le cahier des charges validé, les clés marketing pour réussir son packaging et sa communication (étude Kedge).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Gamme-V2-300x69.png",
+            "image_alt": "",
+            "modele": "m7804ce65"
+          },
+          {
+            "texte": "<strong><span>Dates &amp; lieux</span> :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Mercredi 18 juin, 16h,</strong> à l’Ecole du Vin au CIVB, à Bordeaux <strong>– QUASI COMPLET –</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Mardi 24 juin, 16h,</strong> au Syndicat, à Beychac <strong>– COMPLET –</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Mardi 1er juillet, 16h,</strong> à la salle polyvalente, à Gauriaguet",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Jeudi 3 juillet, 16h,</strong> à la salle polyvalente, à Pujols",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Mardi 8 juillet, 16h,</strong> à la salle des fêtes, à Saint-Brice",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Limité à 30 personnes/date. Uniquement sur inscription. Ouvert aux viticulteurs, négociants, techniciens & œnologues… Durée estimée : 1h30.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de vous inscrire uniquement sur 1 réunion.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription obligatoire :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "En ligne : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://docs.google.com/forms/d/e/1FAIpQLSe9Ui7L6-a4BLxBYx61mYnxpsAWo-D7zQ_O5RBYGqn67jTyGA/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "texte": "<strong>ou</strong>",
+        "element_2": "Par téléphone au numéro ci-dessous",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8d8bfa48"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">ENFIN UNE AMENDE POUR VIGNES EN FRICHE</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La proposition de loi visant à « instaurer un dispositif de sanction contraventionnelle pour prévenir le développement des vignes non cultivées qui représentent une menace sanitaire pour l’ensemble du vignoble français » a été adoptée par le Sénat, après avoir été validée en mars dernier par l’Assemblée Nationale.<br/>\nAinsi, les propriétaires de vignes abandonnées <strong>ne se conformant à</strong> <strong>une injonction d’arrachage </strong>(émise par les Directions régionales de l’Alimentation, de l’Agriculture et de la Forêt, DRAAF) devront s’acquitter d’une<strong> amende de 1 500 € </strong>(3 000 € en cas de récidive).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "C’est un combat de longue haleine qu’ont mené votre ODG et la FGVB pour faire aboutir cette amende. Elle ne règlera certes pas le problème des vignes en friche mais permettra de résoudre quelques cas. D’autres solutions sont à l’étude <strong>comme des solutions d’arrachage à coût 0 € (sur le modèle du boisement)</strong> .",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : contactez la DRAAF</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – LA GUINGUETTE DES BORDEAUX",
+        "x_msonospacings": [
+          {
+            "texte": "La 2ème édition de la GUINGUETTE des BORDEAUX se déroulera les <strong>samedi 5 et dimanche 6 juillet 2025.</strong>",
+            "modele": "mf4551873"
+          },
+          {
+            "texte": "Le temps d’un week-end, les AOC Bordeaux, Bordeaux Supérieur  et Crémant de Bordeaux vont faire régner l’esprit guinguette à Planète Bordeaux.",
+            "modele": "mf4551873"
+          }
+        ],
+        "texte": "<strong>Au programme </strong>: dégustations, ateliers accords mets et vins, animations familiales,  rencontres, tablées de producteurs, le tout en musique !",
+        "x_msonospacings_2": [
+          {
+            "texte": "Une fréquentation de plus de <strong>2 000 personnes</strong> est attendue pour l’évènement.",
+            "modele": "mf4551873"
+          },
+          {
+            "texte": "Nous recherchons des adhérents qui souhaitent animer la dégustation de leur vin sur une journée, le samedi 5 ou le dimanche 6 juillet.",
+            "modele": "mf4551873"
+          },
+          {
+            "modele": "m56c0a9c1"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdNanZbytyDqyV-QHJVGu1nZ4hkfvJWHOvR2A1kuDMmzJT6WQ/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "mf4551873"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/DSC02682-300x200.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mefbdc931"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/RS-2-194x300.jpg",
+        "image_alt": "",
+        "titre": "#BIENVENUECHEZLESBORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nos 2 comptes Instagram et Facebook relaient depuis 2 ans tous les contenus œnotouristiques de nos AOC pour promouvoir notre hospitalité, notre convivialité, notre diversité de vins, dans l’esprit de la campagne JOIN THE CREW !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour cela, <strong>taguez @PlaneteBordeaux lors de vos communications sur vos réseaux et nous nous occupons de les rediffuser !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Et pour tous ceux qui n’ont pas de réseaux sociaux, envoyez-nous les flyers de vos évènements. Nous en ferons le relais.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6739629c"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">DES TECHNICIENS DANS VOS VIGNES</span>",
+        "x_msonormals": [
+          {
+            "texte": "A partir du lundi 16 juin, des techniciens du GDON seront dans les vignes pour effectuer des <b>comptages larvaires</b>.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Sur plus de 215 parcelles, ils examineront le dessous des feuilles de vigne pour y dénombrer les cicadelles de la flavescence dorée.",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "texte": "Ce comptage a pour but de <b>vérifier l’efficacité des traitements larvicides</b>. S’il reste trop d’insectes, un traitement de rattrapage vous sera demandé par la DRAAF pour empêcher leur propagation aux alentours. Cela permettra d’éviter le traitement adulticide (+1) à un plus grand nombre d’exploitants.",
+        "texte_2": "<strong>Liste des communes concernées : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_comptages_larvaires_2025.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_comptages_larvaires_2025.pdf\">CLIQUEZ ICI</a></strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Comptage2-300x300.jpg",
+            "image_alt": "",
+            "modele": "m2346a943"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact au GDON</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">gdon@gdon-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mda91b2e0"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

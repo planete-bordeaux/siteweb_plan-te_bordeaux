@@ -1,0 +1,376 @@
+{
+  "titre": "Lettre d’information pro 19– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-19-2025",
+  "date": "2025-04-28",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 19– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-19-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°19-2025 du 8 mai",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "REPORT DATES ARRACHAGES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Arrachage sanitaire</strong> (6 000 €/ha) : la date butoir de fin des travaux d’arrachage est reportée au 31 mai 2025 (au lieu du 30 avril).",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Arrachage national dit « Ukraine »</strong> (4 000 €/ha)  :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Date limite de réalisation des travaux et des déclarations d’arrachage au CVI reportée au lundi 21 juillet 2025 (au lieu du 2 juin).",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Date limite de dépôt des demandes de paiement via le téléservice PAD reportée au mardi 22 juillet 2025 à 12h (au lieu du 3 juin).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "meda8ef12"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Fermeture-e1723041035713-300x117.png",
+        "image_alt": "",
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Prenez vos précautions, votre service Capsules sera fermé le vendredi 9 mai.</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb14c293d"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – BORDEAUX FÊTE LE VIN",
+        "liste_p": [
+          {
+            "texte": "<strong>Derniers créneaux disponibles</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "Il reste quelques <b>permanences pour lesquelles nous avons besoin de vous</b>, opérateurs de la filière !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pavillon des v<u>ins rosé, clairet et Crémant de Bordeaux rosé</u>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Il reste des créneaux le DIMANCHE : <a data-auth=\"NotApplicable\" data-linkindex=\"3\" data-ogsc=\"\" href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01eVFQFAQBQCEtUAVgKS1VZD1ZLWgNcUksDVFRTBgUDVQAGAVIYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\" title=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01eVFQFAQBQCEtUAVgKS1VZD1ZLWgNcUksDVFRTBgUDVQAGAVIYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<u>Pavillon vins blancs secs, doux et Crémant blancs</u> :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>Il reste une dizaine de créneaux le SAMEDI SOIR et le DIMANCHE SOIR</b> : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"4\" data-ogsc=\"\" href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00FVV0JBVYGDEtTBwNaS1UHBF5LWgddBEtWVVZQBwwDVFRSVlAYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\" title=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00FVV0JBVYGDEtTBwNaS1UHBF5LWgddBEtWVVZQBwwDVFRSVlAYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\">CLIQUEZ ICI</a><u></u></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Inscrivez-vous !",
+            "modele": "m156e4dd5"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Sans-titre-1-8-300x200.png",
+            "image_alt": "",
+            "modele": "mb32d0977"
+          },
+          {
+            "modele": "m98ea6bcf"
+          }
+        ],
+        "modele": "m7196fc2f"
+      },
+      {
+        "titre": "DERNIER RAPPEL – PASS DÉGUSTATION",
+        "liste_p": [
+          {
+            "texte": "<strong>Bordeaux Fête le Vin</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Il ne reste que quelques jours si vous souhaitez commander des pass de dégustation pour l’évènement Bordeaux Fête le Vin, à prix préférentiel :",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "<strong>16 € TTC au lieu de 23 € TTC.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>COMMANDE (avant le 13 mai) : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" data-ogsc=\"\" href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01RUgECVldSXEsEVgAAS1UAUgRLWgsEBUtcUwsLUwABAVYCUAkYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\" title=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01RUgECVldSXEsEVgAAS1UAUgRLWgsEBUtcUwsLUwABAVYCUAkYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/pass-BFV-e1746544371753-150x150.png",
+            "image_alt": "",
+            "modele": "mf751da9a"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le pass dégustation complet contient :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "1 verre, son porte-verre et 1 carte à scanner",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "9 dégustations, une dégustation par pavillon",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "1 dégustation « Coup de cœur »",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "1 atelier sur le pavillon de l’école du vin",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le paiement s’effectuera uniquement par chèque (ordre Syndicat des AOC Bordeaux), à remettre à l’accueil du Syndicat ou par courrier. Merci de bien noter BFV 2025 sur l’enveloppe.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine Bourdoit</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:accueil@planete-bordeaux.fr\"><strong>accueil@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m54d27bac"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "WINE ENTHUSIAST (US)",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Chaque année, votre Syndicat organise une dégustation avec le média Wine Enthusiast.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Comme annoncé dans le calendrier prévisionnel des actions de promotion, nous aimerions renouveler cela en 2025. Néanmoins, le fonctionnement du média a évolué cette année avec une inscription obligatoire en ligne sur la plateforme officielle du média et une tarification par référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Nous sommes en train de négocier avec le média un tarif préférentiel</strong>. Nous reviendrons vers vous dans les prochaines semaines.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-Wine-Enthusiast-1-e1655218777250.png",
+            "modele": "m8a12330e"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"0\" data-ogsc=\"\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\"><strong data-ogsc=\"\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m0e312396"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Cicadelle-300x300.jpg",
+            "image_alt": "",
+            "modele": "m0e4c74a5"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "LE SAVIEZ-VOUS ?",
+        "liste_p_2": [
+          {
+            "modele": "m3033f193"
+          },
+          {
+            "texte": "La cicadelle de la flavescence a <b>5 stades larvaires</b> avant d’être adulte. La durée de chaque stade larvaire varie de 10 à 15 jours.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Les deux premiers stades sont de couleurs blanches avant de devenir jaunes à partir du stade 3. Des taches marrons se forment au stade 4 et s’accentuent au 5.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Tous présentent <b>deux points noirs</b> sur l’arrière du corps qui les distinguent des autres cicadelles, comme la cicadelle verte.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Les larves, non ailées, ont une capacité de déplacement limitée de cep à cep. Elles <b>sautent </b>quand elles sont dérangées. On les trouve principalement sur la <b>face inférieure des feuilles</b>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf3e329ed"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

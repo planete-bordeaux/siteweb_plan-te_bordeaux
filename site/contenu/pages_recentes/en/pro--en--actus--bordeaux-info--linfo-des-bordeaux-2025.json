@@ -1,0 +1,306 @@
+{
+  "titre": "L’Info des Bordeaux 2025",
+  "url": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+  "date": "2025-01-17",
+  "seo": {
+    "title": "L’Info des Bordeaux 2025 - Planète Bordeaux",
+    "og_title": "L’Info des Bordeaux 2025 - Planète Bordeaux",
+    "og_description": "Receive all the latest news straight to your inbox and stay up to date. Never miss out on information again! Would you like to receive L’Info des Bordeaux? com@planete-bordeaux.pro"
+  },
+  "pp_hero": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "titre": "L’Info des Bordeaux 2025",
+    "image": "/_da/img/n_v107.webp",
+    "image_alt": "A freshly cut bunch in a hand, in the golden light of harvest time",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "In this section",
+    "lien": "L'Info des Bordeaux",
+    "lien_adresse": "/pro/actus/bordeaux-info",
+    "liste_li": [
+      {
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026\">L’Info des Bordeaux 2026</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "element": "<a class=\"active\" href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L'Info des Bordeaux 2024</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2023\">L'Info des Bordeaux 2023</a>",
+        "modele": "m73df869e"
+      }
+    ],
+    "corps": [
+      {
+        "texte": "Receive all the latest <strong>news </strong>straight to your inbox and stay up to date.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Never miss out on information again!",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Would you like to receive L’Info des Bordeaux? <a href=\"mailto:com@planete-bordeaux.pro\">com@planete-bordeaux.pro</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Pro newsletter 51– 2025",
+        "bouton": "see",
+        "bouton_adresse": "/pro/en/newsletter/lettre-dinformation-pro-51-2025",
+        "sous_titre_2": "Pro newsletter 50– 2025",
+        "bouton_2": "see",
+        "bouton_2_adresse": "/pro/en/newsletter/lettre-dinformation-pro-50-2025",
+        "sous_titre_3": "Pro newsletter 49– 2025",
+        "bouton_3": "see",
+        "bouton_3_adresse": "/pro/en/newsletter/lettre-dinformation-pro-49-2025",
+        "sous_titre_4": "Pro newsletter 48– 2025",
+        "bouton_4": "see",
+        "bouton_4_adresse": "/pro/en/newsletter/lettre-dinformation-pro-48-2025",
+        "sous_titre_5": "Pro newsletter 47– 2025",
+        "bouton_5": "see",
+        "bouton_5_adresse": "/pro/en/newsletter/lettre-dinformation-pro-47-2025",
+        "sous_titre_6": "Pro newsletter 46– 2025",
+        "bouton_6": "see",
+        "bouton_6_adresse": "/pro/en/newsletter/lettre-dinformation-pro-46-2025",
+        "sous_titre_7": "Pro newsletter 45– 2025",
+        "bouton_7": "see",
+        "bouton_7_adresse": "/pro/en/newsletter/lettre-dinformation-pro-45-2025",
+        "sous_titre_8": "Pro newsletter 44– 2025",
+        "bouton_8": "see",
+        "bouton_8_adresse": "/pro/en/newsletter/lettre-dinformation-pro-44-2025",
+        "sous_titre_9": "Pro newsletter 43– 2025",
+        "bouton_9": "see",
+        "bouton_9_adresse": "/pro/en/newsletter/lettre-dinformation-pro-43-2025",
+        "sous_titre_10": "Pro newsletter 42– 2025",
+        "bouton_10": "see",
+        "bouton_10_adresse": "/pro/en/newsletter/lettre-dinformation-pro-42-2025",
+        "sous_titre_11": "Pro newsletter 41– 2025",
+        "bouton_11": "see",
+        "bouton_11_adresse": "/pro/en/newsletter/lettre-dinformation-pro-41-2025",
+        "sous_titre_12": "Pro newsletter 40– 2025",
+        "bouton_12": "see",
+        "bouton_12_adresse": "/pro/en/newsletter/lettre-dinformation-pro-40-2025",
+        "sous_titre_13": "Exceptionally, no newsletter in week 39",
+        "sous_titre_14": "Pro newsletter 38– 2025",
+        "bouton_13": "see",
+        "bouton_13_adresse": "/pro/en/newsletter/lettre-dinformation-pro-38-2025",
+        "sous_titre_15": "Pro newsletter 37– 2025",
+        "bouton_14": "see",
+        "bouton_14_adresse": "/pro/en/newsletter/lettre-dinformation-pro-37-2025",
+        "sous_titre_16": "Pro newsletter 36– 2025",
+        "bouton_15": "see",
+        "bouton_15_adresse": "/pro/en/newsletter/lettre-dinformation-pro-36-2025",
+        "sous_titre_17": "Pro newsletter 35– 2025",
+        "bouton_16": "see",
+        "bouton_16_adresse": "/pro/en/newsletter/lettre-dinformation-pro-35-2025",
+        "sous_titre_18": "Pro newsletter 34– 2025",
+        "bouton_17": "see",
+        "bouton_17_adresse": "/pro/en/newsletter/lettre-dinformation-pro-34-2025",
+        "sous_titre_19": "Pro newsletter 32– 2025",
+        "bouton_18": "see",
+        "bouton_18_adresse": "/pro/en/newsletter/lettre-dinformation-pro-32-2025",
+        "sous_titre_20": "Pro newsletter 31– 2025",
+        "bouton_19": "see",
+        "bouton_19_adresse": "/pro/en/newsletter/lettre-dinformation-pro-31-2025",
+        "sous_titre_21": "Pro newsletter 30– 2025",
+        "bouton_20": "see",
+        "bouton_20_adresse": "/pro/en/newsletter/lettre-dinformation-pro-30-2025",
+        "sous_titre_22": "Pro newsletter 29– 2025",
+        "bouton_21": "see",
+        "bouton_21_adresse": "/pro/en/newsletter/lettre-dinformation-pro-29-2025",
+        "sous_titre_23": "Pro newsletter 28– 2025",
+        "bouton_22": "see",
+        "bouton_22_adresse": "/pro/en/newsletter/lettre-dinformation-pro-28-2025",
+        "sous_titre_24": "Pro newsletter 27– 2025",
+        "bouton_23": "see",
+        "bouton_23_adresse": "/pro/en/newsletter/lettre-dinformation-pro-27-2025",
+        "sous_titre_25": "Pro newsletter 26– 2025",
+        "bouton_24": "see",
+        "bouton_24_adresse": "/pro/en/newsletter/lettre-dinformation-pro-26-2025",
+        "sous_titre_26": "Pro newsletter 25– 2025",
+        "bouton_25": "see",
+        "bouton_25_adresse": "/pro/en/newsletter/lettre-dinformation-pro-25-2025",
+        "sous_titre_27": "Pro newsletter 24– 2025",
+        "bouton_26": "see",
+        "bouton_26_adresse": "/pro/en/newsletter/lettre-dinformation-pro-24-2025",
+        "sous_titre_28": "Pro newsletter 23– 2025",
+        "bouton_27": "see",
+        "bouton_27_adresse": "/pro/en/newsletter/lettre-dinformation-pro-23-2025",
+        "sous_titre_29": "Pro newsletter 22– 2025",
+        "bouton_28": "see",
+        "bouton_28_adresse": "/pro/en/newsletter/lettre-dinformation-pro-22-2025",
+        "sous_titre_30": "Pro newsletter 21– 2025",
+        "bouton_29": "see",
+        "bouton_29_adresse": "/pro/en/newsletter/lettre-dinformation-pro-21-2025",
+        "sous_titre_31": "Pro newsletter 20– 2025",
+        "bouton_30": "see",
+        "bouton_30_adresse": "/pro/en/newsletter/lettre-dinformation-pro-20-2025",
+        "sous_titre_32": "Pro newsletter 19– 2025",
+        "bouton_31": "see",
+        "bouton_31_adresse": "/pro/en/newsletter/lettre-dinformation-pro-19-2025",
+        "sous_titre_33": "Pro newsletter 18– 2025",
+        "bouton_32": "see",
+        "bouton_32_adresse": "/pro/en/newsletter/lettre-dinformation-pro-18-2025",
+        "sous_titre_34": "Pro newsletter 17– 2025",
+        "bouton_33": "see",
+        "bouton_33_adresse": "/pro/en/newsletter/lettre-dinformation-pro-17-2025",
+        "sous_titre_35": "Pro newsletter 16– 2025",
+        "bouton_34": "see",
+        "bouton_34_adresse": "/pro/en/newsletter/lettre-dinformation-pro-16-2025",
+        "sous_titre_36": "Pro newsletter 15– 2025",
+        "bouton_35": "see",
+        "bouton_35_adresse": "/pro/en/newsletter/lettre-dinformation-pro-15-2025",
+        "sous_titre_37": "Pro newsletter 14– 2025",
+        "bouton_36": "see",
+        "bouton_36_adresse": "/pro/en/newsletter/lettre-dinformation-pro-14-2025",
+        "sous_titre_38": "Pro newsletter 13– 2025",
+        "bouton_37": "see",
+        "bouton_37_adresse": "/pro/en/newsletter/lettre-dinformation-pro-13-2025",
+        "sous_titre_39": "Pro newsletter 12– 2025",
+        "bouton_38": "see",
+        "bouton_38_adresse": "/pro/en/newsletter/lettre-dinformation-pro-12-2025",
+        "sous_titre_40": "Pro newsletter 11– 2025",
+        "bouton_39": "see",
+        "bouton_39_adresse": "/pro/en/newsletter/lettre-dinformation-pro-11-2025",
+        "sous_titre_41": "Pro newsletter 10– 2025",
+        "bouton_40": "see",
+        "bouton_40_adresse": "/pro/en/newsletter/lettre-dinformation-pro-10-2025",
+        "sous_titre_42": "Pro newsletter 9 – 2025",
+        "bouton_41": "see",
+        "bouton_41_adresse": "/pro/en/newsletter/lettre-dinformation-pro-9-2025",
+        "sous_titre_43": "Pro newsletter 8 – 2025",
+        "bouton_42": "see",
+        "bouton_42_adresse": "/pro/en/newsletter/lettre-dinformation-pro-8-2025",
+        "sous_titre_44": "Pro newsletter 7 – 2025",
+        "bouton_43": "see",
+        "bouton_43_adresse": "/pro/en/newsletter/lettre-dinformation-pro-7-2025",
+        "sous_titre_45": "Pro newsletter 6 – 2025",
+        "bouton_44": "see",
+        "bouton_44_adresse": "/pro/en/newsletter/lettre-dinformation-pro-6-2025",
+        "sous_titre_46": "Pro newsletter 5 – 2025",
+        "bouton_45": "see",
+        "bouton_45_adresse": "/pro/en/newsletter/lettre-dinformation-pro-5-2025",
+        "sous_titre_47": "Pro newsletter 4 – 2025",
+        "bouton_46": "see",
+        "bouton_46_adresse": "/pro/en/newsletter/lettre-dinformation-pro-4-2025",
+        "sous_titre_48": "Pro newsletter 3 – 2025",
+        "bouton_47": "see",
+        "bouton_47_adresse": "/pro/en/newsletter/lettre-dinformation-pro-3-2025",
+        "sous_titre_49": "Pro newsletter 2 – 2025",
+        "bouton_48": "see",
+        "bouton_48_adresse": "/pro/en/newsletter/lettre-dinformation-pro-2-2025",
+        "sous_titre_50": "Pro newsletter 1 – 2025",
+        "bouton_49": "see",
+        "bouton_49_adresse": "/pro/en/newsletter/lettre-dinformation-pro-1-2025-2",
+        "modele": "m126c9748"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Your information",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Contact us",
+            "bouton_adresse": "/pro/en/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "All our Infos in one click!",
+        "element": "<a aria-current=\"page\" href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m84151d1e"
+      }
+    ]
+  }
+}

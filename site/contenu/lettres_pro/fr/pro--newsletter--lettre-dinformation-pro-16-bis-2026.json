@@ -1,0 +1,265 @@
+{
+  "titre": "Lettre d'information Planète Bordeaux Pro",
+  "url": "/pro/newsletter/lettre-dinformation-pro-16-bis-2026",
+  "date": "2026-04-17",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d'information Planète Bordeaux Pro",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-16-bis-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°16 bis - 2026 du 17 avril",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "DISTILLATION DE CRISE",
+        "liste_p": [
+          {
+            "texte": "<strong>Dépôt des engagements du 20 avril jusqu’au 12 mai (12h)</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Comme annoncé le 10 janvier 2026 par la ministre de l’Agriculture et de la Souveraineté alimentaire, le Gouvernement a mobilisé la réserve de crise européenne afin de financer une aide exceptionnelle à la distillation de crise.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La filière vitivinicole française connaît des difficultés importantes, en particulier pour certains vins rouges et rosés, avec des niveaux de stocks élevés et une dégradation des conditions de marché.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Afin de soutenir le marché, une mesure exceptionnelle est mise en œuvre, financée à hauteur de <strong>40 millions d’euros</strong>, visant à retirer du marché une partie des volumes excédentaires et à les orienter vers des usages industriels ou énergétiques.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le dispositif est financé par les fonds européens et encadré par une décision de FranceAgriMer qui vient d’être publiée.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LIRE LA DÉCISION DU DIRECTEUR GÉNÉRAL DE FRANCEAGRIMER : <a href=\"/pro/wp-content/uploads/INTV-GPASV-2026-018-Decision-Distillation-de-crise.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "__________",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>En résumé : </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "<strong><u>Contexte et objectif</u></strong>",
+        "liste_p_2": [
+          {
+            "texte": "Face aux difficultés persistantes du marché vitivinicole français — notamment la baisse significative des prix des vins rouges et rosés — l’État met en place une <strong>mesure exceptionnelle de distillation de crise</strong> pour retirer du marché les volumes excédentaires et rééquilibrer l’offre.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_2": "<strong><u>Budget et aides</u></strong>",
+        "liste_p_3": [
+          {
+            "texte": "<strong>Enveloppe totale :</strong> 40 millions d’euros (réserve agricole)",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Aide unitaire :</strong> 33 €/hl au total, dont <strong>30 €/hl</strong> reversés à l’opérateur (producteur, cave coopérative, négociant…) et <strong>3 €/hl</strong> pour le distillateur (collecte + distillation)",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_3": "<strong><u>Bénéficiaires éligibles</u></strong>",
+        "liste_p_4": [
+          {
+            "texte": "= <strong>opérateurs</strong> établis en France : producteurs vitivinicoles, caves coopératives, organisations de producteurs, négociants vinificateurs et négociants.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ils ne doivent pas être en difficulté financière au sens européen, et les volumes retenus sont plafonnés par la <strong>déclaration de stock au 31 juillet 2025</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_4": "<strong><u>Produits éligibles</u></strong>",
+        "liste_p_5": [
+          {
+            "texte": "Uniquement des <strong>vins rouges ou rosés</strong>, livrés en vrac, conformes aux normes UE, avec un titre alcoométrique minimal de <strong>11% vol.</strong> Les vins blancs sont exclus. Les alcools issus de la distillation sont réservés à des <strong>usages industriels ou énergétiques</strong> uniquement — aucune réintroduction alimentaire n’est possible.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_5": "<strong><u>Procédure en trois phases</u></strong>",
+        "liste_li": [
+          {
+            "element": "<strong>Dépôt des engagements</strong> par les opérateurs sur la plateforme dématérialisée (PAD), <strong>du 20 avril 2026 à 12h jusqu’au</strong> <strong>12 mai 2026 à 12h</strong> — volume minimum de 30 hl par engagement",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Validation</strong> par le distillateur choisi, jusqu’au <strong>27 mai 2026 à 12h</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Instruction et notification du contrat</strong> par FranceAgriMer dans un délai de 30 jours — si les engagements dépassent l’enveloppe, un coefficient stabilisateur est appliqué",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_6": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_6": "<strong><u>Calendrier clé</u></strong>",
+        "texte": "<em>Étape</em>",
+        "texte_2": "<em>Date limite</em>",
+        "texte_3": "Dépôt des engagements",
+        "texte_4": "12 mai 2026",
+        "texte_5": "Validation distillateurs",
+        "texte_6": "27 mai 2026",
+        "texte_7": "Livraison, distillation, expédition des alcools",
+        "texte_8": "30 septembre 2026",
+        "texte_9": "Dépôt des demandes de paiement",
+        "texte_10": "10 octobre 2026",
+        "texte_11": "Reversement de l’aide aux opérateurs",
+        "texte_12": "30 novembre 2026",
+        "texte_13": "Preuve de reversement à FranceAgriMer",
+        "texte_14": "2 décembre 2026",
+        "liste_p_7": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "element_7": "<strong><u>Contrôles et sanctions</u></strong>",
+        "liste_p_8": [
+          {
+            "texte": "FranceAgriMer effectue des <strong>contrôles administratifs systématiques</strong> et des <strong>contrôles sur place</strong>, portant sur la cohérence des volumes, la conformité analytique des vins et la traçabilité des alcools.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Des <strong>pénalités financières progressives</strong> s’appliquent en cas de retard ou de manquement (de 20% à 100% des sommes concernées).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En cas de <strong>fraude intentionnelle</strong>, une sanction de 100 % s’ajoute au remboursement intégral.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les pièces justificatives doivent être conservées <strong>10 ans</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"https://www.franceagrimer.fr/aides/aide-la-distillation-de-crise-2026\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m225b6e69"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

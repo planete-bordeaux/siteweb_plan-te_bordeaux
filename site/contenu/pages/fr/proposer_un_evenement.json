@@ -1,0 +1,767 @@
+{
+  "page": "Publier dans l’agenda",
+  "url": "/proposer-un-evenement",
+  "seo": {
+    "title": "Publier dans l’agenda – Planète Bordeaux",
+    "description": "Proposez votre événement ou votre offre œnotouristique dans l’agenda de Planète Bordeaux : sans compte, relu par l’équipe avant publication."
+  },
+  "ev54": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "texte": "Publier dans l’agenda",
+    "titre": "Publier dans l’agenda",
+    "chapo": "Page en accès libre, sans compte. Toutes les propositions sont relues par l’équipe Planète Bordeaux avant publication dans l’agenda.",
+    "sc54s": [
+      {
+        "cd54s": [
+          {
+            "texte": "Avant tout",
+            "titre": "Votre adresse e-mail",
+            "etiquette": "Adresse e-mail *",
+            "texte_2": "Celle que vous utiliserez pour toutes vos publications.",
+            "bouton": "Continuer",
+            "texte_3": "Pas de compte à créer. Si vous avez déjà publié, nous vous renvoyons votre lien d’accès privé.",
+            "modele": "mde61a591"
+          },
+          {
+            "texte": "Si l’adresse a déjà servi",
+            "texte_2": "✓ Lien envoyé",
+            "titre": "Vérifiez votre boîte mail",
+            "texte_3": "Vous avez déjà publié avec <b class=\"m54-v\"></b>. Nous venons de vous envoyer votre lien d’accès privé : ouvrez-le pour retrouver et modifier vos publications.",
+            "bouton": "Renvoyer le lien",
+            "bouton_2": "Ce n’est pas la bonne adresse ?",
+            "modele": "m8506ce4d"
+          }
+        ],
+        "sous_titre": "Et ensuite ?",
+        "li54s": [
+          {
+            "texte": "Vous avez déjà publié",
+            "texte_2": "Un lien privé part dans votre boîte mail. Il ouvre « Suivi de mes propositions » ; « Nouvelle publication » mène directement au formulaire.",
+            "modele": "m1fb79c48"
+          },
+          {
+            "texte": "C’est votre première fois",
+            "texte_2": "Vous passez aux conditions d’accès, puis au formulaire. À l’envoi, un e-mail vous demande de confirmer votre publication.",
+            "modele": "m1fb79c48"
+          }
+        ],
+        "modele": "m27fd3e36"
+      },
+      {
+        "texte": "Avant de commencer",
+        "titre": "Conditions d’accès",
+        "texte_2": "Les champs marqués * sont obligatoires.",
+        "fl54s": [
+          {
+            "legende": "Je publie *",
+            "labels": [
+              {
+                "texte": "<b>Un événement</b>Un rendez-vous à date précise ou sur plusieurs jours. Ex : Marché de Noël du 28 nov. au 3 déc.",
+                "modele": "mb3bbf2f8"
+              },
+              {
+                "texte": "<b>Une offre longue durée</b>Une prestation proposée annuelle, répétitive ou saisonnière. Ex : Visites et dégustations du domaine toute l’année.",
+                "modele": "ma4743030"
+              }
+            ],
+            "texte": "Le public vient à une date précise ? C’est un événement. Il choisit sa date dans une période ? C’est une offre.",
+            "modele": "ma3b9db0b"
+          },
+          {
+            "legende": "Je suis *",
+            "labels": [
+              {
+                "texte": "Vigneron",
+                "modele": "m0a798b51"
+              },
+              {
+                "texte": "Négoce",
+                "modele": "m113d05f7"
+              },
+              {
+                "texte": "Cave coopérative",
+                "modele": "ma2c0b9a6"
+              }
+            ],
+            "modele": "md049f1e4"
+          },
+          {
+            "legende": "AOP produites *",
+            "texte": "Au moins une",
+            "cb54s": [
+              {
+                "texte": "<b>Bordeaux</b>",
+                "modele": "m86011b45"
+              },
+              {
+                "texte": "<b>Bordeaux Supérieur</b>",
+                "modele": "m8d143527"
+              },
+              {
+                "texte": "<b>Crémant de Bordeaux</b>",
+                "modele": "m1c13f6d3"
+              }
+            ],
+            "modele": "m300e724d"
+          }
+        ],
+        "texte_3": "Vignerons uniquement",
+        "texte_4": "<b>Je m’engage à être à jour de mes cotisations 2026 auprès de Planète Bordeaux. *</b><small>Une déclaration inexacte entraîne le refus de l’événement.</small>",
+        "etiquette": "Numéro d’identification déclarant *",
+        "texte_5": "Sans ce numéro, impossible de continuer. Vérifié par l’équipe, jamais affiché au public.",
+        "texte_6": "Réponses mémorisées sur cet appareil pour 2026.",
+        "bouton": "Commencer →",
+        "texte_7": "Ce qui est demandé",
+        "entete": "Vigneron",
+        "entete_2": "Négoce",
+        "cellule": "AOP produites",
+        "cellule_2": "✓",
+        "cellule_3": "✓",
+        "cellule_4": "Engagement cotisation 2026",
+        "cellule_5": "✓",
+        "cellule_6": "–",
+        "cellule_7": "N° d’identification déclarant",
+        "cellule_8": "✓",
+        "cellule_9": "–",
+        "sous_titre": "Bon à savoir",
+        "liste_li": [
+          {
+            "element": "Accès libre : la page est visible de tous, rangée dans l’Espace adhérent.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Le négoce n’a pas de numéro cotisant : ses AOP suffisent.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Le bouton « Commencer » reste inactif tant qu’une condition manque.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ces réponses ne sont jamais publiées.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "mc41120df"
+      },
+      {
+        "texte": "Étape 1 sur 7",
+        "titre": "Organisateur",
+        "texte_2": "Ces informations remplissent l’encadré « propriété » de votre fiche.",
+        "two54s": [
+          {
+            "fl54s": [
+              {
+                "etiquette": "Nom de la propriété ou de la structure *",
+                "modele": "mef10bc6a"
+              },
+              {
+                "etiquette": "Commune *",
+                "modele": "m83ddee91"
+              }
+            ],
+            "modele": "mecbca311"
+          },
+          {
+            "fl54s": [
+              {
+                "etiquette": "Prénom et nom du contact *",
+                "modele": "m126bdd9e"
+              },
+              {
+                "etiquette": "Téléphone *",
+                "modele": "m93e0ea89"
+              }
+            ],
+            "modele": "m1b260847"
+          }
+        ],
+        "etiquette": "E-mail",
+        "texte_3": "Celui de votre accès. Pour en changer, revenez au début.",
+        "fl54s": [
+          {
+            "etiquette": "Site internet",
+            "modele": "m48d02254"
+          },
+          {
+            "etiquette": "Instagram",
+            "modele": "mbe006af5"
+          }
+        ],
+        "etiquette_2": "Facebook",
+        "bouton": "Enregistrer le brouillon",
+        "bouton_2": "Suivant : l’événement →",
+        "sous_titre": "Bon à savoir",
+        "liste_li": [
+          {
+            "element": "Le téléphone n’est publié que si vous le choisissez pour la réservation (étape 5).",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Vos réseaux apparaissent en liens sous le nom de la propriété.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "me9366419"
+      },
+      {
+        "texte": "Étape 2 sur 7",
+        "titre": "L’événement",
+        "texte_2": "Les champs marqués * sont obligatoires.",
+        "texte_3": "Date, heure et lieu *",
+        "texte_4": "Sert à l’archivage automatique",
+        "two54s": [
+          {
+            "fl54s": [
+              {
+                "etiquette": "Date de début *",
+                "modele": "m46c34d47"
+              },
+              {
+                "etiquette": "Date de fin *",
+                "modele": "m940fea11"
+              }
+            ],
+            "modele": "m9a788feb"
+          },
+          {
+            "fl54s": [
+              {
+                "etiquette": "Heure de début *",
+                "modele": "m4cfbafd9"
+              },
+              {
+                "etiquette": "Heure de fin *",
+                "modele": "m41717d88"
+              }
+            ],
+            "modele": "m1768e8a6"
+          }
+        ],
+        "cb54s": [
+          {
+            "texte": "Sur une seule journée",
+            "modele": "mae5b2212"
+          },
+          {
+            "texte": "Toute la journée",
+            "modele": "m470277c1"
+          }
+        ],
+        "legende": "Lieu *",
+        "labels": [
+          {
+            "texte": "À la propriété (adresse pré-remplie)",
+            "modele": "ma9fc61f5"
+          },
+          {
+            "texte": "Autre lieu",
+            "modele": "m0867a65b"
+          }
+        ],
+        "fl54s": [
+          {
+            "etiquette": "Nom du lieu *",
+            "modele": "m2a9bde75"
+          },
+          {
+            "etiquette": "Commune *",
+            "modele": "m03ec25cf"
+          }
+        ],
+        "etiquette": "Adresse *",
+        "texte_5": "Suggestions d’adresse pendant la saisie. Déplacez l’épingle si besoin.",
+        "texte_6": "Archivage automatique",
+        "texte_7": "L’événement quitte l’agenda le lendemain de la date de fin. Sa page reste en ligne pour le référencement et pourra être republiée l’an prochain avec de nouvelles dates.",
+        "etiquette_2": "Titre de l’événement *",
+        "texte_8": "<span data-cpt=\"titre\">0</span> / 70",
+        "texte_9": "Court et concret : qui, quoi. Pas de majuscules continues ni d’emoji.",
+        "fl54s_2": [
+          {
+            "legende": "Catégories *",
+            "texte": "<span id=\"catn\">0</span> / 3",
+            "labels": [
+              {
+                "texte": "Dégustation",
+                "modele": "md6d5bd66"
+              },
+              {
+                "texte": "Portes ouvertes",
+                "modele": "md51d6a94"
+              },
+              {
+                "texte": "Visite du domaine",
+                "modele": "me07eaa8a"
+              },
+              {
+                "texte": "Balade dans les vignes",
+                "modele": "m7df76f83"
+              },
+              {
+                "texte": "Atelier",
+                "modele": "m1930effb"
+              },
+              {
+                "texte": "Repas au domaine",
+                "modele": "ma41d73aa"
+              },
+              {
+                "texte": "Pique-nique",
+                "modele": "m80dfbc8a"
+              },
+              {
+                "texte": "Soirée",
+                "modele": "m28dea563"
+              },
+              {
+                "texte": "Concert",
+                "modele": "m35d42f7a"
+              },
+              {
+                "texte": "Spectacle et exposition",
+                "modele": "m5715d62e"
+              },
+              {
+                "texte": "Marché et salon",
+                "modele": "ma8d04a53"
+              },
+              {
+                "texte": "Vendanges",
+                "modele": "m91b71f8a"
+              }
+            ],
+            "texte_2": "3 maximum, la première que vous allez cocher est la catégorie principale : elle fixe l’étiquette et le visuel générique.",
+            "modele": "m41699832"
+          },
+          {
+            "legende": "Occasion",
+            "texte": "Facultatif",
+            "labels": [
+              {
+                "texte": "Aucune",
+                "modele": "mbf89bc7b"
+              },
+              {
+                "texte": "Saint-Martin (11 nov.)",
+                "modele": "mb804f6d2"
+              },
+              {
+                "texte": "Noël",
+                "modele": "mec4f8050"
+              },
+              {
+                "texte": "Saint-Sylvestre",
+                "modele": "m414db169"
+              }
+            ],
+            "texte_2": "Fêtes proches de la date choisie. Affichée en étiquette rose et dans le filtre « Que faire pour… ».",
+            "modele": "mf314b959"
+          }
+        ],
+        "fl54s_3": [
+          {
+            "etiquette": "Accroche *",
+            "texte": "<span data-cpt=\"accroche\">0</span> / 140",
+            "texte_2": "Une phrase affichée sous le titre, sur la carte de l’agenda.",
+            "modele": "m65ed67e8"
+          },
+          {
+            "etiquette": "Description *",
+            "texte": "<span data-cpt=\"desc\">0</span> / 500",
+            "texte_2": "Entre 150 et 500 caractères, espaces et sauts de ligne non comptés.",
+            "modele": "md0740860"
+          }
+        ],
+        "legende_2": "Langues parlées lors de l’événement",
+        "labels_2": [
+          {
+            "texte": "Français",
+            "modele": "mc5ddc763"
+          },
+          {
+            "texte": "Anglais",
+            "modele": "mbf976fad"
+          },
+          {
+            "texte": "Espagnol",
+            "modele": "mc581132f"
+          },
+          {
+            "texte": "Allemand",
+            "modele": "m2a57537d"
+          },
+          {
+            "texte": "Autre",
+            "modele": "mf9947f33"
+          }
+        ],
+        "bouton": "← Précédent",
+        "bouton_2": "Enregistrer le brouillon",
+        "bouton_3": "Suivant : dates →",
+        "texte_10": "Aperçu de votre carte",
+        "sous_titre": "Bon à savoir",
+        "liste_li": [
+          {
+            "element": "Validation sous 3 jours ouvrés, par e-mail.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Proposez votre événement au moins 10 jours avant.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Pas de photo ? Un visuel de la catégorie principale est appliqué.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m8483e292"
+      },
+      {
+        "texte": "Étape 3 sur 7",
+        "titre": "Dates",
+        "texte_2": "La date principale est saisie à l’étape 2. Ajoutez ici les autres dates, ou la période d’une offre.",
+        "bouton": "+ Ajouter une date",
+        "fl54s": [
+          {
+            "etiquette": "Période du",
+            "modele": "m5610541c"
+          },
+          {
+            "etiquette": "au",
+            "modele": "m0878c7fe"
+          }
+        ],
+        "legende": "Jours d’ouverture",
+        "labels": [
+          {
+            "texte": "Lun",
+            "modele": "m11d7a818"
+          },
+          {
+            "texte": "Mar",
+            "modele": "m8322e1ba"
+          },
+          {
+            "texte": "Mer",
+            "modele": "mb8dda8df"
+          },
+          {
+            "texte": "Jeu",
+            "modele": "m3c92b4ae"
+          },
+          {
+            "texte": "Ven",
+            "modele": "m68045b9b"
+          },
+          {
+            "texte": "Sam",
+            "modele": "md100f3b2"
+          },
+          {
+            "texte": "Dim",
+            "modele": "m5b714c3d"
+          }
+        ],
+        "bouton_2": "← Précédent",
+        "bouton_3": "Enregistrer le brouillon",
+        "bouton_4": "Suivant : lieu →",
+        "sous_titre": "Bon à savoir",
+        "liste_li": [
+          {
+            "element": "Chaque date apparaît dans l’agenda et dans l’encart « En pratique ».",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une offre longue durée reste en ligne toute sa période.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "mf1c997f9"
+      },
+      {
+        "texte": "Étape 4 sur 7",
+        "titre": "Lieu et accès",
+        "texte_2": "L’adresse est saisie à l’étape 2. Aidez le public à trouver le lieu.",
+        "legende": "Stationnement",
+        "labels": [
+          {
+            "texte": "Parking sur place",
+            "modele": "m87f0eab3"
+          },
+          {
+            "texte": "Dans la rue",
+            "modele": "mf90a4137"
+          },
+          {
+            "texte": "Pas de stationnement",
+            "modele": "m7fd44b5a"
+          }
+        ],
+        "fl54s": [
+          {
+            "etiquette": "Point de rendez-vous",
+            "modele": "mc64967ed"
+          },
+          {
+            "etiquette": "Indications pour trouver le lieu",
+            "modele": "m1e805f5c"
+          }
+        ],
+        "bouton": "← Précédent",
+        "bouton_2": "Enregistrer le brouillon",
+        "bouton_3": "Suivant : accueil →",
+        "sous_titre": "Bon à savoir",
+        "element": "Le bouton « Itinéraire » de la fiche utilise l’adresse de l’étape 2.",
+        "modele": "m337eb567"
+      },
+      {
+        "texte": "Étape 5 sur 7",
+        "titre": "Accueil et conditions d’entrée",
+        "texte_2": "Les champs marqués * sont obligatoires.",
+        "legende": "Tarif *",
+        "labels": [
+          {
+            "texte": "Gratuit",
+            "modele": "m5998372c"
+          },
+          {
+            "texte": "Payant",
+            "modele": "mb621e19c"
+          },
+          {
+            "texte": "Participation libre",
+            "modele": "m771cfdc3"
+          }
+        ],
+        "texte_3": "Si « Payant » : prix adulte, prix réduit et détail apparaissent.",
+        "fl54s": [
+          {
+            "etiquette": "Prix adulte",
+            "modele": "m1c9e277f"
+          },
+          {
+            "etiquette": "Prix réduit",
+            "modele": "mbb258e8b"
+          },
+          {
+            "etiquette": "Détail",
+            "modele": "m05e39891"
+          }
+        ],
+        "legende_2": "Réservation *",
+        "labels_2": [
+          {
+            "texte": "Sans réservation",
+            "modele": "m6e18b96d"
+          },
+          {
+            "texte": "Conseillée",
+            "modele": "m46dc39f2"
+          },
+          {
+            "texte": "Obligatoire",
+            "modele": "m8e70ad85"
+          }
+        ],
+        "texte_4": "Affiché car la réservation est <span id=\"rsk\"></span>",
+        "fl54s_2": [
+          {
+            "etiquette": "Par téléphone",
+            "modele": "mf3628897"
+          },
+          {
+            "etiquette": "Via un lien",
+            "modele": "m3c9aed8f"
+          },
+          {
+            "etiquette": "Par mail",
+            "modele": "mea10d92b"
+          }
+        ],
+        "fl54s_3": [
+          {
+            "etiquette": "Capacité d’accueil *",
+            "texte": "Nombre maximum de visiteurs en même temps.",
+            "modele": "mb0a7688c"
+          },
+          {
+            "etiquette": "Taille des groupes",
+            "modele": "m88b63ccb"
+          }
+        ],
+        "texte_5": "Afficher « Places limitées à <span id=\"cap54\">…</span> » sur la fiche publique",
+        "legende_3": "Public *",
+        "labels_3": [
+          {
+            "texte": "Tout public",
+            "modele": "ma1587458"
+          },
+          {
+            "texte": "Adultes (+18 exclusivement)",
+            "modele": "md86c3fd4"
+          }
+        ],
+        "fl54s_4": [
+          {
+            "legende": "Accessibilité PMR *",
+            "labels": [
+              {
+                "texte": "Accessible",
+                "modele": "m1726cea1"
+              },
+              {
+                "texte": "Partiellement accessible",
+                "modele": "meba05e86"
+              },
+              {
+                "texte": "Non accessible",
+                "modele": "md6254f54"
+              }
+            ],
+            "modele": "me8079e32"
+          },
+          {
+            "legende": "Animaux acceptés",
+            "labels": [
+              {
+                "texte": "Oui",
+                "modele": "m3f4ca75d"
+              },
+              {
+                "texte": "Non",
+                "modele": "m7b4dc347"
+              }
+            ],
+            "modele": "m2d503732"
+          }
+        ],
+        "etiquette": "Précision <span class=\"opt\">(facultatif)</span>",
+        "texte_6": "<span data-cpt=\"pmrD\">0</span> / 120",
+        "legende_4": "Moyens de paiement acceptés",
+        "labels_4": [
+          {
+            "texte": "CB",
+            "modele": "m73c02fa7"
+          },
+          {
+            "texte": "Espèces",
+            "modele": "m231f6767"
+          },
+          {
+            "texte": "Chèque",
+            "modele": "m0e7e0f2a"
+          },
+          {
+            "texte": "Chèques-vacances",
+            "modele": "m9eb15648"
+          }
+        ],
+        "bouton": "← Précédent",
+        "bouton_2": "Enregistrer le brouillon",
+        "bouton_3": "Suivant : services →",
+        "texte_7": "Aperçu « En pratique »",
+        "modele": "m397c6087"
+      },
+      {
+        "texte": "Étape 6 sur 7",
+        "titre": "Services sur place",
+        "texte_2": "Ce que le public trouvera sur place. Affiché sur la fiche, sous « En pratique ».",
+        "legende": "Services",
+        "labels": [
+          {
+            "texte": "Vente de vin à emporter",
+            "modele": "mdd00472c"
+          },
+          {
+            "texte": "Dégustation",
+            "modele": "m65299a2c"
+          },
+          {
+            "texte": "Restauration sur place",
+            "modele": "mc6e5230b"
+          },
+          {
+            "texte": "Visite du chai",
+            "modele": "mcef6aef2"
+          },
+          {
+            "texte": "Parking",
+            "modele": "ma1684326"
+          },
+          {
+            "texte": "Toilettes",
+            "modele": "m1ff4e61d"
+          },
+          {
+            "texte": "Espace enfants",
+            "modele": "me683d929"
+          }
+        ],
+        "etiquette": "Autre service",
+        "bouton": "← Précédent",
+        "bouton_2": "Enregistrer le brouillon",
+        "bouton_3": "Suivant : visuels →",
+        "sous_titre": "Bon à savoir",
+        "element": "Loi Évin : on présente le vin et la dégustation, jamais la consommation.",
+        "modele": "m6c648296"
+      },
+      {
+        "texte": "Étape 7 sur 7",
+        "titre": "Visuels et documents",
+        "texte_2": "Les champs marqués * sont obligatoires.",
+        "texte_3": "Photo principale",
+        "texte_4": "Recommandée",
+        "texte_5": "Format 4:3 imposé · déplacez ou agrandissez le cadre",
+        "texte_6": "+ Importer une photo",
+        "bouton": "Valider le cadrage",
+        "bouton_2": "Remplacer",
+        "bouton_3": "Supprimer",
+        "texte_7": "Le cadrage s’ouvre dès l’import et ne peut pas être ignoré : toutes les photos de l’agenda ont le même format. JPG, PNG ou WebP · 2 Mo max · 1600 × 1200 px minimum une fois recadrée.",
+        "etiquette": "Crédit photo",
+        "texte_8": "Affiché sur l’image.",
+        "texte_9": "Je détiens les droits de ces photos et autorise Planète Bordeaux à les utiliser pour promouvoir l’événement. *",
+        "texte_10": "Galerie",
+        "texte_11": "<span id=\"gal54n\">0</span> / 4",
+        "texte_12": "Chaque photo de la galerie passe aussi par le cadrage 4:3.",
+        "texte_13": "Pièces jointes (PDF)",
+        "texte_14": "<span id=\"pdf54n\">0</span> / 2",
+        "sous_titre": "Avant d’envoyer",
+        "texte_15": "Confirmation et lien de suivi envoyés à <b class=\"m54-v\"></b>.",
+        "cb54s": [
+          {
+            "texte": "Je certifie l’exactitude des informations. *",
+            "modele": "mb7d20919"
+          },
+          {
+            "texte": "J’ai lu et j’accepte la charte de publication de l’agenda. *",
+            "modele": "m3f7398d1"
+          },
+          {
+            "texte": "J’accepte le traitement de mes données pour la gestion de l’agenda. *",
+            "modele": "m39c020db"
+          }
+        ],
+        "bouton_4": "← Précédent",
+        "bouton_5": "Voir l’aperçu",
+        "bouton_6": "Envoyer pour validation",
+        "sous_titre_2": "Sans photo ?",
+        "texte_16": "Le visuel de la catégorie principale « <span class=\"cp54\"></span> » est appliqué, choisi parmi 2 visuels à la charte.",
+        "texte_17": "Visuel générique · <span class=\"cp54\"></span>",
+        "modele": "m8dad767e"
+      },
+      {
+        "bouton": "← Revenir au formulaire",
+        "texte": "Aperçu avant envoi · la fiche telle qu’elle sera publiée",
+        "modele": "m32d014f4"
+      },
+      {
+        "texte": "✓ Proposition envoyée",
+        "titre": "Merci, c’est envoyé !",
+        "texte_2": "Votre proposition « <b id=\"ok54t\"></b> » est entre les mains de l’équipe Planète Bordeaux. Validation sous 3 jours ouvrés : la réponse arrive à <b class=\"m54-v\"></b>.",
+        "bouton": "Nouvelle publication",
+        "modele": "mbff97323"
+      }
+    ]
+  }
+}

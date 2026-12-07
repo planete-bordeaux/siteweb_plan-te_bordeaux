@@ -1,0 +1,460 @@
+{
+  "titre": "N°36 – 3 septembre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-36-2026",
+  "date": "2026-09-02",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°36 – 3 septembre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-36-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°36 - 2026 du 3 septembre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DÉCLARATION DE STOCK, DAI ET DRM D’AOÛT",
+        "liste_p": [
+          {
+            "texte": "<strong>A réaliser avant le 10 septembre 2026</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous devez réaliser ces 3 déclarations dans l’ordre suivant :",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "<strong>La déclaration de stock </strong>: elle permet de déclarer le stock réel détenu au chai au 31 juillet (stock fin de campagne 2025-2026). Elle doit être déposée via le téléservice STOCK sur le site de la Douane.",
+        "element_2": "<strong>La déclaration récapitulative mensuelle (DRM) </strong>permet de déclarer les sorties du chai réalisées sur le mois d’août. Sur cette déclaration, vous devez enregistrer le stock initial qui correspond aux volumes de la déclaration de stock.",
+        "element_3": "Lorsque vous voudrez déposer votre DRM sur le site de la Douane, il vous sera proposé de déposer <strong>la déclaration annuelle d’inventaire (DAI)</strong>. Elle permet de déclarer les pertes et manquants de la campagne close au 31 juillet. Elle doit obligatoirement être déposée via le téléservice CIEL sur le site de la Douane.",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Après le dépôt de la DAI, vous devrez terminer le dépôt de la DRM d’août.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Service Technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2bc44ff5"
+      },
+      {
+        "titre": "ENRICHISSEMENT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>L’arrêté préfectoral du 3 septembre 2026</strong> autorise l’enrichissement des Bordeaux blanc moelleux, Bordeaux Supérieur blanc <strong>à hauteur de 1,5 % vol</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ARRÊTÉ PRÉFECTORAL : <a href=\"/pro/wp-content/uploads/2026-09-03-Arrete-chapta-blancs-moelleux-avec-compression.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/enrichissement.png",
+            "image_alt": "",
+            "modele": "me480486d"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m01bdcb71"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/Vignes-2-300x200.png",
+            "image_alt": "",
+            "modele": "mc53aae15"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "CONDITIONS DE PRODUCTION",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Retrouvez ci-dessous les conditions de production des <strong>AOC</strong> <strong>Bordeaux</strong>, <strong>Bordeaux Supérieur</strong>, <strong>Crémant de Bordeaux</strong> et <strong>IG Fine Bordeaux</strong> pour la récolte 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONDITIONS DE PRODUCTION 2026 : <a href=\"/pro/wp-content/uploads/Conditions-production-2026-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3713c919"
+      },
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "MERCI AUX POMPIERS : APPEL AUX DONS",
+        "liste_p": [
+          {
+            "modele": "m3033f193"
+          },
+          {
+            "texte": "Suite aux incendies de l’été, un appel aux dons de bouteilles de vin a été lancé par le CIVB <strong>pour remercier pompiers, agriculteurs et bénévoles</strong> <b>pour leur courage et leur ténacité face aux incendies qui ont frappé notre territoire</b>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Peu de bouteilles ont à ce jour été récoltées. Si vous souhaitez participer à ce<strong>t élan de solidarité, v</strong><strong>ous pouvez déposer vos bouteilles durant le mois de septembre, dans </strong><strong>différents points de collecte du territoire</strong><strong>.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de remplir le formulaire ci-dessous afin d’organiser cette collecte.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>ACCÉDER AU FORMULAIRE</b><b> </b><b>: <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://civb.cmail20.com/t/d-l-wmdrg-ihjjkdtrkk-t/\" rel=\"noopener\" target=\"_blank\" title=\"https://civb.cmail20.com/t/d-l-wmdrg-ihjjkdtrkk-t/\">CLIQUEZ ICI</a></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La date limite initialement prévue va être repoussée à octobre.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/photopompierscrdite.162531-300x300.png",
+            "image_alt": "",
+            "modele": "m4fbe32fc"
+          }
+        ],
+        "modele": "m989f477f"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "RAPPEL – DÉLÉGATION WINE SPECTATOR",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cadre d’un partenariat entre le CIVB et la revue américaine Wine Spectator, les Vins de Bordeaux seront le sponsor exclusif de l’un des déjeuners de la <strong><a href=\"https://www.nywineexperience.com/\" rel=\"noopener\" target=\"_blank\">New York Wine Experience 2026</a></strong>, qui se tiendra le <strong>vendredi 23 octobre 2026</strong>, à l’hôtel New York Marriott Marquis.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "800 personnes sont attendues à cet évènement (80 tables de 10 personnes) (« <em>serious wine lovers and connoisseurs »</em>).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une délégation de<strong> 6 représentants des territoires bordelais est attendue sur place pour présenter 6 cuvées</strong>, qui doivent impérativement avoir obtenu une note supérieure ou égale à 89 par les dégustateurs de Wine Spectator.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Vous avez une cuvée en AOP Bordeaux, Bordeaux Supérieur ou Crémant de Bordeaux <span>ayant obtenu 89 points ou plus par Wine Spectator ces 3 dernières années (preuve nécessaire à l’appui</span>) et vous êtes intéressé et disponible ? </strong>Contactez-nous !",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS SUR LES CRITÈRES : </strong><a href=\"/pro/wp-content/uploads/Delegation-Wine-Spectator-–-New-York-Wine-Experience-2026_V2.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/wine-spec-2-300x121.png",
+            "image_alt": "",
+            "modele": "md4e94376"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7dce5783"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Eventail-des-symptomes-300x251.png",
+            "image_alt": "",
+            "modele": "meac1627a"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">UN OUTIL POUR IDENTIFIER LES SYMPTÔMES</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">L’éventail des symptômes vous accompagne au cœur des vignes pour repérer les symptômes. Son <b>format ultra-pratique</b> tient dans la main et s’insère dans une sacoche. Il existe aussi en <b>version numérique</b> !</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<b>Double face :</b> l’une dédiée aux cépages noirs, l’autre aux cépages blancs.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<b>Illustrations :</b> des photos de symptômes foliaires sur chaque cépage bordelais, classées selon leur intensité. ",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<b>Méthode :</b> la règle des 3 symptômes, la technique pour vérifier un rameau douteux et les contacts des GDON de Gironde.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/actualites/outils-de-terrain-a-disposition/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/actualites/outils-de-terrain-a-disposition/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Téléchargez pour les cépages noirs : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-ROUGE-WEB.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-ROUGE-WEB.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Téléchargez pour les cépages blancs : <a data-auth=\"NotApplicable\" data-linkindex=\"2\" href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-blanc-WEB.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-blanc-WEB.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7d45428b"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "CONCOURS",
+        "liste_p": [
+          {
+            "texte": "<b>Prix des lecteurs de la RVF : inscrivez-vous !</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ouvert à tous les domaines viticoles, ce concours a pour but de vous mettre en avant auprès des consommateurs, sur l’ensemble des supports de la Revue du Vin de France (magazine, site internet, réseaux sociaux).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le <strong>jury est composé exclusivement de lecteurs de la RVF, expérimentés et diplômés en dégustation</strong> (WSET…), sous le regard attentif des présidents du jury Alexis Goujard, Karine Valentin et Jérôme Baudouin.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Inscription (payante) avant le 12 octobre.</strong>",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS :</strong> <a href=\"https://www.larvf.com/prix-des-lecteurs-de-la-rvf,4853977.asp\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/prixdeslecteursrvf1.154746-300x300.png",
+            "image_alt": "",
+            "modele": "m124f59df"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m2e3946d6"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

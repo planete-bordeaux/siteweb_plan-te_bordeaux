@@ -1,0 +1,230 @@
+{
+  "page": "Les services",
+  "url": "/pro/syndicat/services/les-services",
+  "seo": {
+    "title": "Coordonnées des services de votre syndicat | Planète Bordeaux",
+    "description": "Vous cherchez à contacter un service du syndicat ? Retrouvez ici les coordonnées et horaires d'ouvertures de chaque service.",
+    "og_title": "Coordonnées des services de votre syndicat | Planète Bordeaux",
+    "og_description": "Vous cherchez à contacter un service du syndicat ? Retrouvez ici les coordonnées et horaires d'ouvertures de chaque service.",
+    "og_image": "https://www.planete-bordeaux.fr/pro/wp-content/uploads/services-planete-bordeaux.png"
+  },
+  "pp_hero": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "Votre syndicat",
+    "lien_2_adresse": "/pro/syndicat",
+    "titre": "Les <span class=\"edo rv\">services</span>",
+    "texte": "Planète Bordeaux est organisée en différents services afin d’assurer la mise en œuvre de nos différents rôles et missions.",
+    "image": "/_da/img/c_salle_01_voile.webp",
+    "image_alt": "",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "liste_li": [
+      {
+        "lien": "Présentation",
+        "lien_adresse": "/pro/syndicat/presentation",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/contact\">Contact</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Services",
+        "lien_adresse": "/pro/syndicat/services",
+        "liste_li": [
+          {
+            "element": "<a class=\"active\" href=\"/pro/syndicat/services/les-services\">Les services</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/syndicat/services/organigramme\">Organigramme</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Délégués de secteur",
+        "lien_adresse": "/pro/syndicat/delegues-cantonaux",
+        "element": "<a href=\"/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Chiffres-clés",
+        "lien_adresse": "/pro/syndicat/chiffres-cles",
+        "element": "<a href=\"/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Nous contacter",
+    "texte_2": "SYNDICAT DES BORDEAUX (accueil et services aux professionnels)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tél. : <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Email : <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a></span>",
+        "modele": "mb35acd76"
+      },
+      {
+        "element": "<span>Du lundi au vendredi de 9h00 à 12h30 et de 14h00 à 17h30.</span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contacts",
+    "lien_adresse": "/pro/contact",
+    "corps": [
+      {
+        "blocks": [
+          {
+            "titre": "Relation Adhérents",
+            "texte": "Ce service gère les identifications et les habilitations des opérateurs produisant nos AOC.",
+            "liste_p": [
+              {
+                "texte": "Ce service informe les adhérents sur l’actualité du vignoble et répond à leurs questions. Il organise également des réunions comme les réunions de canton, moment privilégié où les élus du Syndicat vont à la rencontre des viticulteurs pour échanger, faire le bilan de l’année écoulée et préparer l’année à venir.",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Des rencontres techniques entre viticulteurs sur des thèmes actuels sont proposées tout au long de l’année. Des formations, dispensées par un organisme de formation, sont à la disposition des salariés ou des exploitants.",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Des rendez-vous juridiques gratuits sont proposés à l’ensemble des adhérents pour toute question concernant le droit et la protection de marque, le droit vitivinicole, les règles d’étiquetage, les problématiques liées à la loi Evin…",
+                "modele": "ma258356e"
+              }
+            ],
+            "texte_2": "<strong>horaires</strong> —",
+            "texte_3": "9h-12h30 et 14h-17h30 du lundi au vendredi",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tél : 05 57 97 19 28<br/>\nEmail : <a href=\"mailto:adherent@planete-bordeaux.fr\">adherent@planete-bordeaux.fr</a>",
+            "modele": "m79644e6b"
+          },
+          {
+            "titre": "Promotion",
+            "texte": "Ce service assure la promotion de nos AOC en France et à l’étranger (dégustations, événementiels…), gérer les relations avec la presse, les outils d’information et de promotion, l’œnotourisme ainsi que la gestion du cofinancement avec le CIVB.",
+            "texte_2": "<strong>horaires</strong> —",
+            "texte_3": "de 9h-12h30 et 14h-17h30 du lundi au vendredi",
+            "texte_4": "<strong>contacts</strong> —",
+            "liste_p": [
+              {
+                "texte": "Claire GASQUY : Chargée de promotion et d’œnotourisme",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Tél. : 05 57 97 19 22  /  Email : <a href=\"mailto:claire.gasquy@planete-bordeaux.fr\">claire.gasquy@planete-bordeaux.fr</a>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Cécile FRÉMONT : Chargée de promotion et de communication",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Tél. : 05 57 97 19 48  /  Email : <a href=\"mailto:cecile.fremont@planete-bordeaux.fr\">cecile.fremont@planete-bordeaux.fr</a>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m49940d2a"
+          },
+          {
+            "titre": "Technique",
+            "liste_p": [
+              {
+                "texte": "Des techniciens contrôlent les conditions de production chez les opérateurs habilités en Bordeaux et Bordeaux Supérieur mais aussi celles des ODG clients pour s’assurer du respect des Cahiers des charges et de plans d’inspection.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "madec26d8"
+              }
+            ],
+            "texte": "<strong>horaires</strong> —",
+            "texte_2": "8h30-12h30 et 14h-17h30 du lundi au vendredi",
+            "texte_3": "<strong>contacts</strong> —",
+            "texte_4": "Tél : 05 57 97 38 10<br/>\nEmail : <a href=\"mailto:technique@planete-bordeaux.fr\">technique@planete-bordeaux.fr</a>",
+            "modele": "m9be598d9"
+          },
+          {
+            "titre": "Capsules",
+            "texte": "Ce service vend des capsules, des BIB, des pions fiscaux et propose un accompagnement pour l’habillage des bouteilles (personnalisation).",
+            "texte_2": "<strong>horaires</strong> —",
+            "texte_3": "8h30-12h et 14h-16h30 du lundi au jeudi<br/>\n8h30-12h le vendredi",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tél : 05 57 97 19 33<br/>\nEmail : <a href=\"mailto:capsules@planete-bordeaux.fr\">capsules@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          },
+          {
+            "titre": "Communication",
+            "texte": "Ce Service est le garant de l’image de Planète Bordeaux et relaie les informations auprès des adhérents, d’autres acteurs de la filière mais aussi du grand public.",
+            "texte_2": "<strong>horaires</strong> —",
+            "texte_3": "9h-12h30 et 14h-17h30 du lundi au vendredi",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tél : 05 57 97 19 27<br/>\nEmail : <a href=\"mailto:com@planete-bordeaux.fr\">com@planete-bordeaux.fr</a>",
+            "modele": "mf91aedd9"
+          },
+          {
+            "titre": "Confrérie",
+            "texte": "Cette section assure la défense et la promotion nos AOC, ainsi que la transmission de leurs traditions et de leurs valeurs fortes.",
+            "texte_2": "<strong>horaires</strong> —",
+            "texte_3": "9h-12h30 et 14h-17h du lundi au vendredi",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tél : 05 57 97 19 20<br/>\nEmail : <a href=\"mailto:confrerie@planete-bordeaux.fr\">confrerie@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          },
+          {
+            "titre": "Direction",
+            "texte": "Ce service gère les instances du Syndicat et le personnel permanent à Planète Bordeaux, assure les relations avec la filière.",
+            "texte_2": "<strong>horaires</strong> —",
+            "texte_3": "8h30-12h30 et 14h-17h30 du lundi au vendredi",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tél : 05 57 97 19 23<br/>\nEmail : <a href=\"mailto:contact@planete-bordeaux.fr\">contact@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          },
+          {
+            "titre": "Comptabilité",
+            "texte": "Ce service assure la comptabilité de quatre structures (Syndicat, EURL, GDON, Confrérie).",
+            "texte_2": "<strong>horaires</strong> —",
+            "texte_3": "8h30-12h30 et 13h30-17h du lundi au vendredi",
+            "texte_4": "<strong>contacts</strong> —",
+            "texte_5": "Tél : 05 57 97 19 34<br/>\nEmail : <a href=\"mailto:compta@planete-bordeaux.fr\">compta@planete-bordeaux.fr</a>",
+            "modele": "md4930c15"
+          }
+        ],
+        "modele": "m3d2fa983"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

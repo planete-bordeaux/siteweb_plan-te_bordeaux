@@ -1,0 +1,521 @@
+{
+  "titre": "Pro newsletter 10– 2025",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-10-2025",
+  "date": "2025-03-03",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Pro newsletter 10– 2025",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-10-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 10-2025 of 6 March",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PRESIDENT’S EDITORIAL",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_div": [
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Dear colleagues,</span>",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "The Salon de l’Agriculture was once again an important moment of dialogue for our sector, first with the public but above all with the public authorities.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "The good attendance recorded this year shows how attached the public is to farmers and the products they craft with passion. As part of my mandate at the CNAOC, I met several ministers and members of parliament to make progress on our key issues: changes to the Egalim laws (planned for June), the creation of a decree on POs (Producer Organisations), the management of abandoned vineyards (bill on 6 March), safeguarding our plant protection solutions, the new wine CMO, land transfer; as well as to discuss the new taxation threats facing our sector.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "The current international upheavals are a source of great concern. The return of Donald Trump and his economic choices could have potentially disastrous consequences for our exports. The pressure exerted by Russia and China on the geopolitical balance makes the future of our markets even more uncertain. And this at a time when our cash flow is drained. Cash-flow aid announced during the Salon de l’Agriculture should be confirmed shortly. However, we should not expect any additional budget given the President’s statements yesterday. Priority is likely to be given to the military defence of Europe.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "In the short term, we are concentrating on the INAO Commission of Inquiry, which is coming in mid-March. We will have to convince it to validate our requests to simplify our specifications and the Claret project.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "Spring is fast approaching. Let us wish ourselves a calmer winegrowing season than in past years.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "Let’s stay united and mobilised.",
+            "texte_2": "Let’s believe in Bordeaux",
+            "modele": "m3783c50f"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "Your President",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Stéphane Gabard",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Stephane-GABARD-2-300x146.png",
+            "image_alt": "",
+            "modele": "m9a499559"
+          }
+        ],
+        "modele": "m582d511a"
+      },
+      {
+        "sous_titre": "MEMBERS",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "NATIONAL GRUBBING-UP: PAYMENT APPLICATION WINDOW OPENS",
+        "liste_div": [
+          {
+            "modele": "m74ae62d1"
+          },
+          {
+            "modele": "m74ae62d1"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "All applicants for the national grubbing-up aid (4,000 €/ha) who have received a FranceAgriMer grant notification and have finished grubbing up their vines can submit their payment applications. The application window has been open since Monday 3 March and runs until 3 June 2025 at 12 noon.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Please note that <strong>for applicants who have committed to grubbing up the whole</strong> planted area recorded in the CVI, payment of the aid is entirely conditional on grubbing up all the areas notified in the aid award decision. Partial grubbing up does not entitle you to any aid payment.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For <strong>applicants who have committed to partial grubbing-up</strong>, the area actually grubbed up must be at least 80% of the areas notified in the grant decision. The aid paid will then be calculated on the basis of the areas actually grubbed up. However, grubbing up less than 80% of the areas notified in the grant decision gives no entitlement to any payment.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a href=\"https://www.franceagrimer.fr/Accompagner/Dispositifs-par-filiere/Aides-de-crise/Aide-nationale-a-la-reduction-definitive-du-potentiel-viticole-suite-aux-consequences-de-l-agression-de-la-Russie-contre-l-Ukraine\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a> </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m88282293"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">REMINDER – ARE FINANCIAL DIFFICULTIES PILING UP IN YOUR BUSINESS? DON’T WAIT UNTIL YOU ARE INSOLVENT TO ACT</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Several ODGs, including ours, have set up <strong>advice sessions with professionals – lawyers, chartered accountants, court-appointed administrators –</strong> to guide you towards the amicable or court procedures best suited to your situation.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "An advice session will be held on the afternoon of<strong> 21 March 2025</strong> at the Syndicat des Bordeaux. 3 slots available: 2.30pm – 3.30pm – 4.30pm",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "These consultations are confidential, free and last one hour.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<b>Appointment required by email or phone</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>Your contact: Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk240638\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "<strong>REMINDER – BORDEAUX PRE-SELECTION PANEL</strong> ",
+        "liste_p": [
+          {
+            "texte": "<strong>10 places left! </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We are pleased to invite you as a <strong>professional taster</strong> to the preselection stage of the « Sélection des Bordeaux 2025».",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "This pre-selection will take place on <strong>Friday 14 March</strong> from <strong>10am to 12.30pm </strong>at <strong>Planète Bordeaux</strong> in the tasting room.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>A fresh wines session</strong> will be offered (Bordeaux white – Bordeaux rosé – Bordeaux Clairet – Crémant de Bordeaux) followed by <strong>a red wines session </strong>(Bordeaux red – Bordeaux Supérieur red).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://forms.gle/UEZGg8Rf9R7odA4w8\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Before Tuesday 11 March",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/preselection-300x200.jpg",
+            "image_alt": "",
+            "modele": "m568ac8bc"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "me11eccdc"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Selection-des-Bordeaux-2-min-300x185.jpg",
+            "image_alt": "",
+            "modele": "m14c3c954"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">SELECTION DES BORDEAUX </span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For this <b>fourth edition</b>, you <b>turned out in force</b> with more<b> than 400 entries</b> for this Sélection des Bordeaux 2025!",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Bordeaux’s revival is in full swing, with +20% participants in the informal category, which represents supple, fruity wines with surprising packaging for informal occasions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We would like to thank you for this strong turnout! <strong>See you in the first week of April for the results of the future Bordeaux ambassadors.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc083e177"
+      },
+      {
+        "titre": "REMINDER – 2025 PROVISIONAL CALENDAR",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The provisional calendar of your Syndicate’s promotional actions for 2025</strong>, aimed at both consumers and professionals, is available.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "This calendar is provisional. Some operations are not yet listed as they have not yet been planned with the partners. This calendar will therefore be updated several times as things progress.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>VIEW THE DOCUMENT: <a href=\"/pro/wp-content/uploads/Calendrier-actions-promotion-2025_V2_6-fevrier-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "You will also find the contact details of the team at your service.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Fichier-8-300x213.png",
+            "image_alt": "",
+            "modele": "m781acefb"
+          },
+          {
+            "texte": "<sup>Photo credit: Freepik</sup>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mdd0120a8"
+      },
+      {
+        "titre": "<strong>GUIDE HACHETTE DES VINS</strong>",
+        "texte": "The Guide Hachette committee is issuing a call for samples for the following wines:",
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux blanc 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux blanc 2023 if barrel-aged </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Crémant de Bordeaux</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONDITIONS OF ENTRY</strong><strong>: <a href=\"/pro/wp-content/uploads/Conditions-de-participations-Guide-Hachette-des-Vins-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Enclose <u>for each wine</u> a fully completed <strong>presentation sheet</strong>, with its <u>label and back label stapled to it</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION</strong>: <a href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00EUFMGUVBXCEtQVlBdS1VXV1BLWlBUUUsBUFYAUQFRCQQIUQUYU1ANVgQBAApLB1VVBUtXBFwBS10HBVEaDVRTVFNVVFICDgkHSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DROP-OFF</strong>: ONLY on <strong>Thursday 20 </strong>and <strong>Friday 21 March 2025</strong>, from 10am to 12pm and from 2pm to 5pm, at the Planète Bordeaux reception desk (1 route de Pasquina, 33750 Beychac et Caillau).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+            "image_alt": "",
+            "modele": "m90a31b60"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>MERVEILLEAU.FRANCOIS@OUTLOOK.FR</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2644571f"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">YOUR QUESTIONS ABOUT GRUBBING UP</span><span data-olk-copy-source=\"MessageBody\"> VINES</span>",
+        "x_msonormals": [
+          {
+            "texte": "<b>Can I replant straight after pulling up an infected vine?</b>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<b><br/> </b>Replanting can be done straight away, as the phytoplasma responsible for flavescence dorée only survives in the insect or in a living plant: it cannot be transmitted during pruning, nor through the soil or the roots.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Planting can therefore take place immediately.<b></b>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>FREQUENTLY ASKED QUESTIONS: <a href=\"https://www.gdon-bordeaux.fr/maladies/foire-aux-questions/\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/logo-Gdon-info2-300x170.jpg",
+            "image_alt": "",
+            "modele": "m6552f5ab"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m738a9f55"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

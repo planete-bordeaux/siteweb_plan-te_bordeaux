@@ -1,0 +1,357 @@
+{
+  "page": "Six spaces to welcome up to 250 people",
+  "url": "/en/location-de-salles",
+  "seo": {
+    "title": "Room hire – Planète Bordeaux",
+    "description": "Six spaces to welcome up to 250 people in the middle of the vines, in Beychac-et-Caillau: seminars, meetings, receptions."
+  },
+  "s_hero": {
+    "tiles": [
+      {
+        "image": "/_da/img/c_salle_02_salle.webp",
+        "image_alt": "The Merlot room, 217 m², light-coloured tiles and bay windows opening onto the vines",
+        "texte": "<span>Hire a room</span><span>at <span class=\"edo\">Planète Bordeaux</span></span>",
+        "modele": "md5d0a024"
+      },
+      {
+        "image": "/_da/img/c_salle_01_voile.webp",
+        "image_alt": "The entrance to Planète Bordeaux and its sail « Bienvenue sur la Planète Bordeaux »",
+        "modele": "mf7771351"
+      },
+      {
+        "image": "/_da/img/c_salle_salle_degustation.webp",
+        "image_alt": "The tasting room and its rows of stations",
+        "modele": "mbb9aa67c"
+      }
+    ]
+  },
+  "sa54_in": {
+    "lien": "Home",
+    "lien_adresse": "/en",
+    "texte": "Room hire",
+    "titre": "Six spaces to <span class=\"edo rv\">welcome</span> up to 250 people",
+    "chapo": "An assembly of 200 winegrowers, a seminar for 15, a company lunch on the terrace: choose your space and the team will answer your enquiry.",
+    "texte_2": "<span>Dès</span><b>300 €</b><span>/ journée</span>"
+  },
+  "equip": {
+    "titre": "Equipment, included or almost",
+    "texte": "Everything is on site. Tell us what you need in your enquiry.",
+    "eqs": [
+      {
+        "texte": "Video projector and screen",
+        "texte_2": "In every room, HDMI and USB-C",
+        "modele": "m0508039a"
+      },
+      {
+        "texte": "Flip charts",
+        "texte_2": "And mobile whiteboards",
+        "modele": "m1e5bdbc2"
+      },
+      {
+        "texte": "Catering kitchen",
+        "texte_2": "Adjoining the Merlot room",
+        "modele": "m1290d74b"
+      },
+      {
+        "texte": "Terrace",
+        "texte_2": "Facing the vines, on the Merlot side",
+        "modele": "m5d843f75"
+      }
+    ],
+    "texte_2": "<b>In every room</b><span>Sound system</span><span>Accès Wi-Fi</span><span>Video projector</span><span>Paperboards</span><span>Micro</span>"
+  },
+  "espaces": {
+    "sa54_cs": [
+      {
+        "texte": "Photo coming soon",
+        "sous_titre": "Espace Bordeaux",
+        "texte_2": "385 m² · modulable",
+        "texte_3": "The largest space at Planète Bordeaux: 385 m² in one piece, partitioned on request. For general meetings, winegrower fairs and large receptions.",
+        "resume": "Find out more <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacity by layout",
+        "entete": "Layout",
+        "entete_2": "People",
+        "entete_3": "Theatre",
+        "cellule": "250",
+        "entete_4": "Classroom",
+        "cellule_2": "120",
+        "entete_5": "Banquet",
+        "cellule_3": "200",
+        "entete_6": "Cocktail",
+        "cellule_4": "250",
+        "liste_li": [
+          {
+            "element": "Step-free access",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Terrace access",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Catering kitchen",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Terrace",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Request this room",
+        "lien_adresse": "#devis",
+        "modele": "mee4460fd"
+      },
+      {
+        "image": "/_da/img/c_salle_03_salle.webp",
+        "image_alt": "The Merlot room, its picture windows open onto the vines and its pale tiled floor",
+        "sous_titre": "Merlot",
+        "texte": "217 m² · modulable",
+        "texte_2": "Bright and open to the outside, with its catering kitchen and terrace. The room for company meals and receptions that spill outdoors.",
+        "resume": "Find out more <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacity by layout",
+        "entete": "Layout",
+        "entete_2": "People",
+        "entete_3": "Theatre",
+        "cellule": "100",
+        "entete_4": "Classroom",
+        "cellule_2": "50",
+        "entete_5": "Banquet",
+        "cellule_3": "80",
+        "entete_6": "Cocktail",
+        "cellule_4": "100",
+        "liste_li": [
+          {
+            "element": "Step-free access",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Terrace access",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Catering kitchen",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Terrace",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Can be combined with Sauvignon",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Request this room",
+        "lien_adresse": "#devis",
+        "modele": "md284ab83"
+      },
+      {
+        "texte": "Photo coming soon",
+        "sous_titre": "Sauvignon",
+        "texte_2": "92 m² · modulable",
+        "texte_3": "A human-sized room for a day of meetings or training, with daylight. Between the Cabernet and Merlot rooms.",
+        "resume": "Find out more <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacity by layout",
+        "entete": "Layout",
+        "entete_2": "People",
+        "entete_3": "Theatre",
+        "cellule": "80",
+        "entete_4": "Classroom",
+        "cellule_2": "40",
+        "entete_5": "Banquet",
+        "cellule_3": "60",
+        "entete_6": "Cocktail",
+        "cellule_4": "80",
+        "liste_li": [
+          {
+            "element": "Step-free access",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Can be combined with Cabernet and Merlot",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Request this room",
+        "lien_adresse": "#devis",
+        "modele": "m77d822d4"
+      },
+      {
+        "image": "/_da/img/c_salle_01_salle.webp",
+        "image_alt": "The Cabernet room set up with rows of chairs facing the screen",
+        "sous_titre": "Cabernet",
+        "texte": "76 m² · modulable",
+        "texte_2": "A human-sized room for a day of meetings or training, with daylight. Next to the Sauvignon room.",
+        "resume": "Find out more <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacity by layout",
+        "entete": "Layout",
+        "entete_2": "People",
+        "entete_3": "Theatre",
+        "cellule": "60",
+        "entete_4": "Classroom",
+        "cellule_2": "30",
+        "entete_5": "Banquet",
+        "cellule_3": "40",
+        "entete_6": "Cocktail",
+        "cellule_4": "60",
+        "liste_li": [
+          {
+            "element": "Step-free access",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Can be combined with Sauvignon",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Request this room",
+        "lien_adresse": "#devis",
+        "modele": "m974496b6"
+      },
+      {
+        "image": "/_da/img/c_salle_05_salle.webp",
+        "image_alt": "The Louis Marinier room and its large work tables",
+        "sous_titre": "Louis Marinier",
+        "texte": "76 m²",
+        "texte_2": "For large working meetings, seating 40 to 60.",
+        "resume": "Find out more <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacity by layout",
+        "entete": "Layout",
+        "entete_2": "People",
+        "entete_3": "Theatre",
+        "cellule": "60",
+        "entete_4": "Classroom",
+        "cellule_2": "30",
+        "entete_5": "U-shape",
+        "cellule_3": "40",
+        "entete_6": "Banquet",
+        "cellule_4": "40",
+        "entete_7": "Cocktail",
+        "cellule_5": "60",
+        "element": "Upstairs",
+        "lien": "Request this room",
+        "lien_adresse": "#devis",
+        "modele": "m783c7ff9"
+      },
+      {
+        "image": "/_da/img/c_salle_salle_degustation.webp",
+        "image_alt": "The tasting room and its rows of stations",
+        "sous_titre": "Tasting room",
+        "texte": "120 m²",
+        "texte_2": "Forty tasting stations, with sinks and neutral lighting, at the heart of Planète Bordeaux. For a guided workshop, a competition jury or a tasting course.",
+        "resume": "Find out more <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacity by layout",
+        "entete": "Layout",
+        "entete_2": "People",
+        "entete_3": "Tasting stations",
+        "cellule": "40",
+        "entete_4": "Cocktail",
+        "cellule_2": "50",
+        "liste_li": [
+          {
+            "element": "40 equipped stations",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Step-free access",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Request this room",
+        "lien_adresse": "#devis",
+        "modele": "md0d4a17b"
+      }
+    ]
+  },
+  "sa54_cave": {
+    "texte": "La Cave des Bordeaux can supply the wines for your events.",
+    "bouton": "More about the Cave",
+    "bouton_adresse": "/en/la-cave-des-bordeaux",
+    "bouton_2": "Contact the Cave",
+    "bouton_2_adresse": "mailto:accueil@planete-bordeaux.pro"
+  },
+  "devis": {
+    "titre": "Make an <span class=\"edo rv\">enquiry</span>",
+    "chapo": "Two minutes to tell us the essentials. The rooms team will call you back to fine-tune the details.",
+    "image": "/_da/img/c_salle_01_salle.webp",
+    "image_alt": "A Planète Bordeaux room ready for guests",
+    "texte": "A question first? <a href=\"tel:+33557971920\"><b>05 57 97 19 20</b></a> · <a href=\"mailto:accueil@planete-bordeaux.pro\"><b>accueil@planete-bordeaux.pro</b></a>",
+    "sous_titre": "Your event",
+    "fls": [
+      {
+        "etiquette": "Type of event",
+        "modele": "m3881a58d"
+      },
+      {
+        "etiquette": "Preferred date",
+        "modele": "md6167fc3"
+      }
+    ],
+    "legende": "You are",
+    "labels": [
+      {
+        "texte": "Private individual",
+        "modele": "m8a6855eb"
+      },
+      {
+        "texte": "A company",
+        "modele": "m2543e245"
+      },
+      {
+        "texte": "A wine professional",
+        "modele": "m99079e86"
+      }
+    ],
+    "fgs": [
+      {
+        "fls": [
+          {
+            "etiquette": "Number of people",
+            "modele": "m82d3d4ea"
+          },
+          {
+            "etiquette": "Preferred room <span class=\"opt\">(optional)</span>",
+            "modele": "m944aa33f"
+          }
+        ],
+        "modele": "mb70f7718"
+      },
+      {
+        "fls": [
+          {
+            "etiquette": "Full name",
+            "modele": "m89861d43"
+          },
+          {
+            "etiquette": "Company or association <span class=\"opt\">(optional)</span>",
+            "modele": "m80e8c887"
+          }
+        ],
+        "modele": "m20873603"
+      },
+      {
+        "fls": [
+          {
+            "etiquette": "Email",
+            "modele": "mec557532"
+          },
+          {
+            "etiquette": "Phone <span class=\"opt\">(optional)</span>",
+            "modele": "m9a00da1d"
+          }
+        ],
+        "modele": "mc408c5e1"
+      }
+    ],
+    "etiquette": "Your message <span class=\"opt\">(optional)</span>",
+    "texte_2": "I agree that Planète Bordeaux may use this information to reply to me. It is never passed on to third parties.",
+    "bouton": "Send my request",
+    "bouton_2": "Download the flyer",
+    "bouton_2_adresse": "#devis",
+    "sous_titre_2": "Thank you, it’s on its way.",
+    "texte_3": "The venue team will call you back to answer your enquiry. Here is what we noted:",
+    "bouton_3": "Make another request",
+    "bouton_4": "Back to home",
+    "bouton_4_adresse": "/en"
+  }
+}

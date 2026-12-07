@@ -1,0 +1,88 @@
+{
+  "page": "Contact",
+  "url": "/contact",
+  "seo": {
+    "title": "Contact"
+  },
+  "pg_hero": {
+    "titre": "Contact"
+  },
+  "ct": {
+    "titre": "<span class=\"edo\">Planète Bordeaux</span>",
+    "chapo": "À 20 minutes de Bordeaux, aux portes de l’Entre-Deux-Mers, partez à la découverte des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+    "cn54_cs": [
+      {
+        "sous_titre": "Horaires – La Cave des Bordeaux",
+        "texte": "Toute l’année, du lundi au vendredi de 10 h à 12 h 30 et de 14 h à 18 h 30.",
+        "texte_2": "Tél. <a href=\"tel:+33557973817\">05 57 97 38 17</a>",
+        "modele": "m13c05618"
+      },
+      {
+        "sous_titre": "Horaires – Location de salles",
+        "texte": "Toute l’année, du lundi au vendredi de 9 h à 12 h 30 et de 14 h à 17 h 30.",
+        "texte_2": "Tél. <a href=\"tel:+33557971920\">05 57 97 19 20</a>",
+        "modele": "m34c44379"
+      },
+      {
+        "sous_titre": "Horaires – Le Syndicat",
+        "texte": "Toute l’année, du lundi au vendredi de 9 h à 12 h 30 et de 14 h à 17 h 30.",
+        "texte_2": "Tél. <a href=\"tel:+33557971920\">05 57 97 19 20</a>",
+        "modele": "mbe35221e"
+      },
+      {
+        "sous_titre": "Horaires – Service capsules",
+        "texte": "Toute l’année, du lundi au jeudi de 8 h 30 à 12 h et de 14 h à 16 h 30, le vendredi de 8 h 30 à 12 h.",
+        "texte_2": "Tél. <a href=\"tel:+33557971933\">05 57 97 19 33</a>",
+        "modele": "m2d7a78dc"
+      }
+    ],
+    "texte": "<span><b>RN 89, sortie 5</b> · 1, route de Pasquina · 33750 Beychac-et-Caillau<br/>Accueil <a href=\"tel:+33557971920\">05 57 97 19 20</a> · <a href=\"mailto:accueil@planete-bordeaux.pro\">accueil@planete-bordeaux.pro</a></span>",
+    "image": "/wp-content/themes/planete-bordeaux/images/contact-email.png",
+    "image_alt": "Voir sur une carte",
+    "legende": "Formulaire Contact",
+    "frm_form_fields": [
+      {
+        "etiquette": "Nom\n        <span class=\"frm_required\">*</span>",
+        "modele": "m3a849fad"
+      },
+      {
+        "etiquette": "Prénom\n        <span class=\"frm_required\">*</span>",
+        "modele": "m0c3f7d5b"
+      }
+    ],
+    "frm_form_fields_2": [
+      {
+        "etiquette": "Raison sociale\n        <span class=\"frm_required\"></span>",
+        "modele": "m097d6140"
+      },
+      {
+        "etiquette": "Adresse\n        <span class=\"frm_required\"></span>",
+        "modele": "m20a8a01e"
+      }
+    ],
+    "frm_form_fields_3": [
+      {
+        "etiquette": "Code Postal\n        <span class=\"frm_required\">*</span>",
+        "modele": "ma46187c8"
+      },
+      {
+        "etiquette": "Ville\n        <span class=\"frm_required\">*</span>",
+        "modele": "m552e5361"
+      }
+    ],
+    "etiquette": "E-mail\n        <span class=\"frm_required\">*</span>",
+    "etiquette_2": "Vous êtes\n\t\t<span aria-hidden=\"true\" class=\"frm_required\"></span>",
+    "etiquette_3": "Votre message\n\t\t<span aria-hidden=\"true\" class=\"frm_required\">*</span>",
+    "frm_radios": [
+      {
+        "modele": "mfbb68fe2"
+      },
+      {
+        "modele": "me7da436d"
+      }
+    ],
+    "bouton": "Envoyer",
+    "etiquette_4": "Si vous êtes un humain, ne remplissez pas ce champ.",
+    "texte_2": "Les informations recueillies font l’objet d’un traitement informatique. Les destinataires des données sont des professionnels de l’industrie vinicole. Conformément à la loi « Informatique et Libertés » du 6 janvier 1978, vous disposez d’un droit d’accès et de rectification des informations vous concernant. Si vous souhaitez exercer ce droit et obtenir des informations à votre sujet, veuillez nous contacter."
+  }
+}

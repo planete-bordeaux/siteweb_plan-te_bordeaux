@@ -1,0 +1,173 @@
+{
+  "page": "Vous êtes… bienvenue",
+  "url": "/vous-etes",
+  "seo": {
+    "title": "Vous êtes… – Planète Bordeaux",
+    "description": "Particulier, producteur ou professionnel : ce que Planète Bordeaux vous propose."
+  },
+  "art_h": {
+    "lien": "Accueil",
+    "lien_adresse": "/",
+    "texte": "Vous êtes…",
+    "titre": "Vous êtes… <span class=\"edo rv\">bienvenue</span>",
+    "texte_2": "Planète Bordeaux, c’est la maison des vignerons de Bordeaux et Bordeaux Supérieur. Leur Cave au prix producteur, six salles à louer, leur Syndicat et le service capsules : tout est sous le même toit, à Beychac-et-Caillau."
+  },
+  "v53_q": {
+    "liste_a": [
+      {
+        "lien": "<span><b>Particulier</b><span>La Cave, les événements, l’agenda</span></span>",
+        "lien_adresse": "#particulier",
+        "modele": "mbf6ba15e"
+      },
+      {
+        "lien": "<span><b>Professionnel</b><span>Séminaires, réunions, réceptions</span></span>",
+        "lien_adresse": "#professionnel",
+        "modele": "m6ba9e6cd"
+      },
+      {
+        "lien": "<span><b>Producteur</b><span>Espace adhérent, capsules, dépôt-vente</span></span>",
+        "lien_adresse": "#producteur",
+        "modele": "m39f7ea12"
+      }
+    ]
+  },
+  "v53": {
+    "v53_ps": [
+      {
+        "image": "/_da/img/c_cave_08_cave.webp",
+        "image_alt": "Le caveau de dégustation de la Cave, avec ses barriques blanches",
+        "titre": "Particulier",
+        "texte": "Goûter et acheter à la Cave, fêter un événement, suivre l’agenda.",
+        "liste_li": [
+          {
+            "lien": "<span>Venir à la Cave<small>Dégustation gratuite, prix producteur</small></span>",
+            "lien_adresse": "/la-cave-des-bordeaux",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Ateliers et dégustations<small>8 € par personne, offerts dès 150 € d’achat</small></span>",
+            "lien_adresse": "/actualites",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Louer une salle pour une fête de famille<small>Jusqu’à 250 personnes</small></span>",
+            "lien_adresse": "/location-de-salles",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>L’agenda de la maison<small>Ateliers, marchés, portes ouvertes</small></span>",
+            "lien_adresse": "/agenda",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Accords mets et vins</span>",
+            "lien_adresse": "/accords-mets-vins",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Nos vies de vignerons</span>",
+            "lien_adresse": "/vies-vignerons",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Les mots du vin</span>",
+            "lien_adresse": "/lexique-mots-vin",
+            "modele": "mddcdd80d"
+          }
+        ],
+        "modele": "m33bc8ff9"
+      },
+      {
+        "image": "/_da/img/c_salle_03_salle.webp",
+        "image_alt": "La salle Merlot, vaste et lumineuse, ouverte sur les vignes par de grandes baies",
+        "titre": "Professionnel",
+        "texte": "Séminaires, réunions et réceptions jusqu’à 250 personnes.",
+        "liste_li": [
+          {
+            "lien": "<span>Organiser un séminaire</span>",
+            "lien_adresse": "/location-de-salles",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Demander un devis de salle</span>",
+            "lien_adresse": "/location-de-salles#devis",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Accès et parking</span>",
+            "lien_adresse": "/#venir",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Les appellations et leurs couleurs<small>Bordeaux, Bordeaux Supérieur, Crémant</small></span>",
+            "lien_adresse": "/syndicat/nos-appellations",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Contacter la promotion<small>Presse, œnotourisme, salons</small></span>",
+            "lien_adresse": "/contact",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Actualités</span>",
+            "lien_adresse": "/actualites",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Nos partenaires</span>",
+            "lien_adresse": "/syndicat/partenaires",
+            "modele": "mddcdd80d"
+          }
+        ],
+        "modele": "ma4703f1d"
+      },
+      {
+        "image": "/_da/img/c_vignoble_recolte_main_12_favoreat.webp",
+        "image_alt": "Deux mains déposent des grappes de raisin noir dans une caisse de vendange",
+        "titre": "Producteur",
+        "texte": "Espace adhérent, cahiers des charges, capsules, dépôt à la Cave.",
+        "liste_li": [
+          {
+            "lien": "<span>Espace adhérent</span>",
+            "lien_adresse": "/pro",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Services du Syndicat<small>Habilitations, juridique, formations</small></span>",
+            "lien_adresse": "/pro/syndicat/services/les-services",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Délégués de secteur</span>",
+            "lien_adresse": "/pro/syndicat/delegues-cantonaux",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Commander ses capsules<small>Toutes AOP, n° d’accises obligatoire</small></span>",
+            "lien_adresse": "/pro/services/service-capsules",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Mettre son vin à la Cave<small>Dépôt-vente, 36 bouteilles minimum</small></span>",
+            "lien_adresse": "/la-cave-des-bordeaux",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>L’Info des Bordeaux 2026</span>",
+            "lien_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+            "modele": "mddcdd80d"
+          },
+          {
+            "lien": "<span>Règlements et formulaires</span>",
+            "lien_adresse": "/pro/services/reglement-et-formulaires/reglement-et-formulaires",
+            "modele": "mddcdd80d"
+          }
+        ],
+        "modele": "meacc18af"
+      }
+    ],
+    "texte": "<b>Vous ne trouvez pas ?</b> <span>L’accueil vous oriente du lundi au vendredi.</span>",
+    "bouton": "05 57 97 19 20",
+    "bouton_adresse": "tel:+33557971920"
+  }
+}

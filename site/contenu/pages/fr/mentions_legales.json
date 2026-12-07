@@ -1,0 +1,170 @@
+{
+  "page": "Mentions légales",
+  "url": "/mentions-legales",
+  "seo": {
+    "title": "Mentions légales"
+  },
+  "pg_hero": {
+    "titre": "Mentions <span class=\"edo rv\">légales</span>"
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "lien": "Planète Bordeaux",
+    "lien_adresse": "/",
+    "element": "<a href=\"/contact\">Contact</a>",
+    "element_2": "<a aria-current=\"page\" href=\"/mentions-legales\">Mentions légales</a>",
+    "element_3": "<a href=\"/plan-site\">Plan du site</a>",
+    "element_4": "<a href=\"/cookies\">Cookies</a>",
+    "element_5": "<a href=\"/politique-de-confidentialite\">Politique de confidentialité</a>",
+    "corps": [
+      {
+        "titre": "Editeur",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Ce site Internet est édité par le Syndicat Viticole Régional des AOC Bordeaux et Bordeaux Supérieur, situé :",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "RN 89 – Sortie 5 <br/>\n33750 BEYCHAC ET CAILLAU<br/>\nTél. : 05 57 97 19 20",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Ce site a pour vocation de fournir au grand public des informations sur les appellations du Syndicat et les produits associés. Planète Bordeaux représente la structure oenotouristique du Syndicat des AOC Bordeaux et Bordeaux Supérieur.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Directeur de la publication",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Stéphane Gabard<br/>\nPrésident",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Conception et création",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Citron Pressé<br/>\n61 cours Pasteur<br/>\n33000 Bordeaux<br/>\n<a href=\"http://www.citronpresse.fr/\" rel=\"noopener\" target=\"_blank\" title=\"Agence AND\">www.citronpresse.fr</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Développement technique",
+        "modele": "mf3679ac1"
+      },
+      {
+        "lien": "Agence conseil en communication digitale Bordeaux",
+        "lien_adresse": "http://www.and-digital.fr/",
+        "modele": "m8d97be4d"
+      },
+      {
+        "liste_p": [
+          {
+            "texte": "33000 Bordeaux, France<br/>\n05 57 34  37 46",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "<a href=\"http://www.and-digital.fr/\" rel=\"noopener\" target=\"_blank\" title=\"Agence AND\">www.and-digital.fr</a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m562a1bd2"
+      },
+      {
+        "titre": "Hébergement",
+        "modele": "mf3679ac1"
+      },
+      {
+        "gmail_defaults": [
+          {
+            "texte": "Le site Planète Bordeaux est hébergé sur des serveurs OVH, par l’Agence Fleurie, dont le siège social est situé :",
+            "modele": "mced734a8"
+          },
+          {
+            "texte": "31 allée de la Lasse",
+            "modele": "mced734a8"
+          },
+          {
+            "texte": "17200 Royan",
+            "modele": "mced734a8"
+          },
+          {
+            "lien": "www.agence-fleurie.com",
+            "lien_adresse": "https://www.agence-fleurie.com",
+            "modele": "m01759935"
+          },
+          {
+            "texte": "Tel : 06 07 62 24 87",
+            "modele": "mced734a8"
+          }
+        ],
+        "modele": "m68c4ef62"
+      },
+      {
+        "titre": "Propriété intellectuelle",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Le contenu de ce site Web est la propriété du Syndicat Viticole régional des AOC Bordeaux et Bordeaux Supérieur.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Vous avez l’autorisation de consulter les données qu’il contient pour votre seule utilisation personnelle non commerciale, ce qui exclut toute exploitation commerciale à un niveau local, national ou international.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Notamment, aucun logo, texte, graphique ou image contenus dans le site ne pourrait être copié, reproduit, modifié, publié, émis, posté, transmis ou distribué par quelques moyens que ce soit sans l’autorisation préalable écrite de Planète Bordeaux.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Liens Hypertextes",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Les pages de ce site Web pourront présenter des liens avec d’autres sites ou faire des renvois à d’autres sites.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Planète Bordeaux ne se porte pas garant du contenu de ces autres sites et ne pourra être tenu responsable des dommages résultant de l’utilisation de contenu de ces sites.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Les liens vers d’autres sites ne sont fournis que pour la commodité de l’utilisateur de ce site Web.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Responsabilités",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Le Syndicat Viticole régional des AOC Bordeaux et Bordeaux Supérieur ne pourra être tenu responsable de tout dommage direct ou indirect issu d’une interruption, d’un dysfonctionnement quel qu’il soit, et ce pour quelque raison que ce soit, ou encore de tout dommage direct ou indirect qui résulterait, d’une façon quelconque, d’une connexion au site.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "La connexion de toute personne au site se fait sous son entière responsabilité.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Protection des données personnelles",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Ce site Web est en cours de déclaration auprès de la Commission Nationale Informatique et Libertés (CNIL). Conformément à l’article 27 de la Loi Informatique et Libertés du 6 janvier 1978, les informations indispensables au traitement et à l’exécution des demandes sont signalées par un astérisque. Les autres informations demandées, pour lesquelles la réponse est facultative, sont destinées à mieux connaître les utilisateurs et ainsi à améliorer les services qui leur sont proposés.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Conformément à l’article 27 de la Loi Informatique et Libertés du 6 janvier 1978, les utilisateurs disposent d’un droit d’accès, de rectification et de suppression des données les concernant.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour l’exercer, adressez-vous à :",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Syndicat Viticole régional des AOC Bordeaux et Bordeaux Supérieur.<br/>\nRN 89 – Sortie 5 <br/>\n33750 BEYCHAC ET CAILLAU<br/>\nTél. : 05 57 97 19 24<br/>\nMail : <a href=\"mailto:com@planete-bordeaux.fr\">com@planete-bordeaux.fr</a>",
+        "modele": "m0765cea0"
+      }
+    ]
+  }
+}

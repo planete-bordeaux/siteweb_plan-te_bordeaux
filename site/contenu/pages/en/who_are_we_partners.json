@@ -1,0 +1,176 @@
+{
+  "page": "Partners",
+  "url": "/en/who-are-we/partners",
+  "seo": {
+    "title": "Partners"
+  },
+  "pg_hero": {
+    "titre": "Partners"
+  },
+  "lp": {
+    "bouton": "In this section",
+    "liste_li": [
+      {
+        "lien": "Presentation",
+        "lien_adresse": "/en/category/who-are-we/presentation-en",
+        "element": "<a href=\"/en/contact\">Contact</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Partners",
+        "lien_adresse": "/en/who-are-we/partners",
+        "element": "<a class=\"active\" href=\"/en/who-are-we/partners\">Partners</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Our appellations",
+        "lien_adresse": "/en/who-are-we/our-appellations",
+        "element": "<a href=\"/en/who-are-we/our-appellations\">OUR APPELLATIONS</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Contact us",
+    "texte_2": "SYNDICAT DES BORDEAUX (reception)",
+    "element": "<span>Tel.: <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+    "lien": "Contact",
+    "lien_adresse": "/en/contact",
+    "corps": [
+      {
+        "texte": "They trust us, we use to work or organise events together, we talk about them… In a word, we are partners ! Take a look…",
+        "modele": "ma258356e"
+      },
+      {
+        "lien": "http://www.agence-fleurie.com/",
+        "image": "/wp-content/uploads/agence-fleurie-140-1.jpg",
+        "image_alt": "AGENCE FLEURIE",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "https://lagendaduvin.com",
+        "image": "/wp-content/uploads/agenda-du-vin-140.jpg",
+        "image_alt": "AGENDA DU VIN",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.aquitainetourisme.net/",
+        "image": "/wp-content/uploads/aquitaine-tourisme-140.jpg",
+        "image_alt": "AQUITAINE TOURISME",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://croisiere-bordeaux.com/",
+        "image": "/wp-content/uploads/bordeaux-river-cruise-1.jpg",
+        "image_alt": "Bordeaux River Cruise",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.bordeauxwinetrip.fr/",
+        "image": "/wp-content/uploads/Bdx-Wine-Trip-logo.jpg",
+        "image_alt": "Bordeaux Wine Trip",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.brasserie-bordelaise.fr/",
+        "image": "/wp-content/uploads/brasserie-bordelaise-140.jpg",
+        "image_alt": "BRASSERIE BORDELAISE",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://cabanes.laromaningue.fr/",
+        "image": "/wp-content/uploads/cabanes-de-la-romaningues-140.jpg",
+        "image_alt": "CABANES DE LA ROMANINGUE",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.citronpresse.fr/",
+        "image": "/wp-content/uploads/Logo-Citron-Pressé.jpg",
+        "image_alt": "Citron Pressé",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.bordeaux.com/fr?gclid=CL2j_6S1ic0CFW8o0wod4TkLlw",
+        "image": "/wp-content/uploads/civb-140.jpg",
+        "image_alt": "CIVB",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://ecoleduvindebordeaux.com",
+        "image": "/wp-content/uploads/Ecole-du-Vin-Bdx.png",
+        "image_alt": "Ecole du Vin de Bordeaux",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "https://geovina.com/",
+        "image": "/wp-content/uploads/Geovina.png",
+        "image_alt": "Geovina",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.gironde-tourisme.fr/",
+        "image": "/wp-content/uploads/gironde-tourisme-140.jpg",
+        "image_alt": "GIRONDE TOURISME",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.gites-de-france-gironde.com/",
+        "image": "/wp-content/uploads/logo-Giite-de-france.webp",
+        "image_alt": "Gîtes de France Gironde",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.lawinecomp.com/wos/wine_competition/",
+        "image": "/wp-content/uploads/Logo-LAIWC-2016.png",
+        "image_alt": "Los Angeles International Wine Competition",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.maisondesvinsdecadillac.com/",
+        "image": "/wp-content/uploads/maison-des-vins-140.jpg",
+        "image_alt": "MAISON DES VINS",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.mfr-vayres.fr/",
+        "image": "/wp-content/uploads/MFR-de-Vayres.jpg",
+        "image_alt": "MFR de Vayres",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.bordeaux-tourisme.com/",
+        "image": "/wp-content/uploads/Bordeaux-tourisme.png",
+        "image_alt": "BORDEAUX TOURIST OFFICE",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.entredeuxmers.com/",
+        "image": "/wp-content/uploads/edm-tourisme.png",
+        "image_alt": "ENTRE DEUX MERS TOURIST OFFICE",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.sakuraaward.com",
+        "image": "/wp-content/uploads/Logo-Sakura.jpg",
+        "image_alt": "Sakura",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.ubbrugby.com/",
+        "image": "/wp-content/uploads/Logo-UBB.jpg",
+        "image_alt": "UBB – Union Bordeaux-Bègles",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://www.vinetsociete.fr/",
+        "image": "/wp-content/uploads/vin-et-societe-140.jpg",
+        "image_alt": "VIN ET SOCIETE",
+        "modele": "m26ce661d"
+      },
+      {
+        "lien": "http://vinogusto.com/",
+        "image": "/wp-content/uploads/Vinogusto-3.png",
+        "image_alt": "Vinogusto",
+        "modele": "m26ce661d"
+      }
+    ]
+  }
+}

@@ -1,0 +1,201 @@
+{
+  "page": "Roles & Missions",
+  "url": "/pro/en/syndicat/presentation/roles-missions",
+  "seo": {
+    "title": "Roles & Missions of your union | Planète Bordeaux",
+    "description": "Get to know your Syndicate better by discovering its main roles & missions.",
+    "og_title": "Roles & Missions of your union | Planète Bordeaux",
+    "og_description": "Get to know your Syndicate better by discovering its main roles & missions.",
+    "og_image": "https://www.planete-bordeaux.fr/pro/wp-content/uploads/roles-missions-planete-bordeaux.png"
+  },
+  "pp_hero": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "titre": "Roles & <span class=\"edo rv\">Missions</span>",
+    "texte": "Planète Bordeaux is the headquarters of the Syndicat des AOC Bordeaux et Bordeaux Supérieur.<br/> The main roles and missions of the Syndicat des AOC Bordeaux et Bordeaux Supérieur are the management, protection and promotion of its AOCs, while offering services to its members.",
+    "image": "/_da/img/n_v107.webp",
+    "image_alt": "A freshly cut bunch in a hand, in the golden light of harvest time",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "In this section",
+    "liste_li": [
+      {
+        "lien": "Presentation",
+        "lien_adresse": "/pro/syndicat/presentation",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/en/syndicat/presentation/historique\">History</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a class=\"active\" href=\"/pro/en/syndicat/presentation/roles-missions\">Roles &amp; Missions</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/en/contact\">Contact</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "mab2ab887"
+      },
+      {
+        "lien": "Services",
+        "lien_adresse": "/pro/syndicat/services",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/en/syndicat/services/les-services\">The services</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/en/syndicat/services/organigramme\">Organisation chart</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Sector delegates",
+        "lien_adresse": "/pro/en/syndicat/delegues-cantonaux",
+        "element": "<a href=\"/pro/en/syndicat/delegues-cantonaux\">Who are they?</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Key figures",
+        "lien_adresse": "/pro/en/syndicat/chiffres-cles",
+        "element": "<a href=\"/pro/en/syndicat/chiffres-cles\">All about Bordeaux Bordeaux Supérieur</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Contact us",
+    "texte_2": "SYNDICAT DES BORDEAUX (reception and services for professionals)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tel.: <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Email: <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a></span>",
+        "modele": "mb35acd76"
+      },
+      {
+        "element": "<span>Monday to Friday from 9:00 to 12:30 and from 14:00 to 17:30.</span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contacts",
+    "lien_adresse": "/pro/en/contact",
+    "corps": [
+      {
+        "titre": "AOC MANAGEMENT AND DEFENCE MISSIONS",
+        "sous_titre": "Internal control",
+        "liste_p": [
+          {
+            "texte": "The aim is to check production conditions at the approved operators for our AOCs and those of client ODGs to ensure compliance with the Specifications and inspection plans.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "It has an educational dimension, as the technicians identify non-compliances on the estates and support winegrowers in bringing them into compliance.",
+            "modele": "ma258356e"
+          }
+        ],
+        "intertitre": "A team",
+        "texte": "5 people at Planète Bordeaux to carry out the audits and answer your questions.",
+        "sous_titre_2": "Management and protection of terroirs and production potential",
+        "texte_2": "The people in charge of these files are involved in:",
+        "liste_li": [
+          {
+            "element": "Initial requests for plot delimitation",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Requests for general and simplified revision of the area",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Protection of terroirs (SCOT, PLUI…)",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "intertitre_2": "A team",
+        "texte_3": "The technical committee, with one person at Planète Bordeaux in charge of the files and answering your questions (see contacts).",
+        "sous_titre_3": "Technical studies",
+        "liste_p_2": [
+          {
+            "texte": "The aim is to work on technical topics, together with specialists",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "This committee is partly run by the Young Winegrowers’ Committee (trials of new grape varieties, setting up the enrichment network, rosé, AOC Fine de Bordeaux, quality-enhancing mention…).",
+            "modele": "ma258356e"
+          }
+        ],
+        "intertitre_3": "A team",
+        "texte_4": "The Young Growers committee, as well as one person at Planète Bordeaux in charge of the files and answering your questions (see contacts).",
+        "modele": "m6c406636"
+      },
+      {
+        "titre": "AOC PROMOTION MISSION",
+        "liste_p": [
+          {
+            "texte": "The Planète Bordeaux Promotion department organises and runs <strong>promotional activities</strong> in France and abroad, in collaboration with the CIVB.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The <strong>tourist site</strong> and the <strong>Cave des 1001 Châteaux</strong>, open all year round, are complementary promotional tools of the Syndicate.",
+            "modele": "ma258356e"
+          }
+        ],
+        "intertitre": "A team",
+        "texte": "The promotion committee meets twice a year and is open to all, on registration. 8 people at Planète Bordeaux are in charge of promotion and communication operations and answer your questions.",
+        "modele": "m42e2d511"
+      },
+      {
+        "titre": "MISSION OF SERVICES TO ITS MEMBERS",
+        "sous_titre": "Planète Bordeaux offers services to its members.",
+        "liste_li": [
+          {
+            "element": "effective circulation of information to winegrowers on topical technical and regulatory issues…",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "organising technical meetings (18 à Vin, Breakfast meetings …)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "sale of a wide range of <strong>capsules</strong> as well as BIBs, <strong>guarantee stamps</strong> (anti-counterfeiting system) and <strong>WIT</strong> (Wine In Tube).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "intertitre": "A team",
+        "texte": "A committee of winegrowers that meets 2 to 3 times a year. 2 people at Planète Bordeaux in charge of coordination, of communication dedicated to members and of answering your questions.",
+        "modele": "mc6f4846f"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Your information",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Contact us",
+            "bouton_adresse": "/pro/en/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "All our Infos in one click!",
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

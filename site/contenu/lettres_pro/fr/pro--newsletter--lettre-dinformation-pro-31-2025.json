@@ -1,0 +1,223 @@
+{
+  "titre": "Lettre d’information pro 31– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-31-2025",
+  "date": "2025-07-24",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 31– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-31-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°31-2025 du 31 juillet",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DROIT DE DOUANES USA",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’Union européenne et les États-Unis ont conclu un nouvel accord commercial le dimanche 27 juillet 2025. Celui-ci introduit un droit de douane uniforme de <strong>15 % sur toutes les exportations européennes. Cependant</strong>, <strong>un régime de droits de douane nuls est prévu</strong> pour une liste restreinte de secteurs, incluant notamment <strong>certains produits agricoles.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A ce stade, <strong>la liste précise des produits agricoles bénéficiant de l’exemption n’a pas encore été publiée</strong>. Les discussions se poursuivent. EFOW (European Federation of Origin Wines, notre organisme de représentation Européen) reste pleinement mobilisé pour suivre de près l’évolution de la situation, en particulier en ce qui concerne les implications pour notre secteur vitivinicole.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8819bef6"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BILAN – LA GUINGUETTE DES BORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La Guinguette des Bordeaux s’est déroulée les 5 et 6 juillet dernier à Planète Bordeaux. Elle a accueilli <strong>près de 1 000 visiteurs</strong> qui ont pu (re)découvrir la richesse et la diversité des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, sous toutes leurs couleurs : rouge, blanc et rosé !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Au total, la Guinguette des Bordeaux 2025, c’est :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>plus de</strong> <strong>200 personnes sensibilisées aux accords mets et vins</strong> lors de <strong>8 ateliers œnologiques et culinaires </strong>;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>5 opérateurs</strong> présents pour partager leur expertise avec le public ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>plus de 3 000 dégustations</strong> réalisées ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>plus de 500 bouteilles achetées</strong> à la Cave des Bordeaux !",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Guinguette_Planete-Bordeaux-99-300x200.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6d287fd7"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "FLAVESCENCE DORÉE",
+        "liste_p": [
+          {
+            "texte": "<strong>Déclenchement du traitement adulticide (+1)</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les résultats de la première semaine de relevés de pièges sont disponibles. Pour savoir si vous êtes concerné par le traitement adulticide contre la cicadelle de la flavescence dorée :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Consultez la carte par section cadastrale : <a href=\"https://www.gdon-bordeaux.fr/carte-traitement/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ou sélectionnez vos communes : <a href=\"https://www.gdon-bordeaux.fr/toutes-vos-communes/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les relevés auront lieu jusqu’au 8 août, les prochains résultats seront disponibles les vendredis 1<sup>er</sup> et 8 août.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<em>En agriculture biologique : cette information ne vous concerne pas car vous avez appliqué tous les traitements contre les larves.</em>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Semaine-du-28-juillet-et-11-aout-Releve_Piege-300x300.jpg",
+            "image_alt": "",
+            "modele": "m06b05bf3"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mda4f2437"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

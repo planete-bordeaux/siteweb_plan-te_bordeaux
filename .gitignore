@@ -13,3 +13,7 @@ production/medias-echecs.tsv
 
 # Recopie statique de l ancien site (gros fichiers hors git)
 ancien-site/*.nosync/
+
+# Site construit pour le CMS (node site/construire.mjs) et rapport du contrôle d iso
+site/sortie.nosync/
+site/donnees/iso-rapport.json
