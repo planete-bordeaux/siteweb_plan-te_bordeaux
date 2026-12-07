@@ -23,7 +23,7 @@
 const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
 const { spawn } = require('child_process');
 const ROOT = path.resolve(process.env.SITE_DIR || path.join(__dirname, 'site.nosync'));
-const DATA = path.resolve(process.env.DATA_DIR || path.join(path.dirname(ROOT), 'donnees'));
+const DATA = path.resolve(process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(path.dirname(ROOT), 'donnees'));
 const PORT = +process.env.PORT || 8080;
 const CANON = process.env.CANON_HOST || 'www.planete-bordeaux.fr';
 const TOKEN = process.env.DEPOT_TOKEN || '';
@@ -270,6 +270,11 @@ http.createServer((req, res) => {
   essais.push(path.join(dir, 'index.html'));
   let f = essais.find(isFile);
   if (!f && PAGES && path.extname(rest)) f = secours(rest);
+  // Avant la bascule (adresse Railway) : médias de l'ancien site absents du volume → servis par l'ancien site en ligne.
+  if (!f && PAGES && ailleurs && /^\/(pro\/)?wp-content\//.test(rest)) {
+    const pro = rest.startsWith('/pro/');
+    return moved(res, 302, 'https://' + (pro ? 'pro.planete-bordeaux.fr' : 'www.planete-bordeaux.fr') + (pro ? rest.slice(4) : rest) + (q ? '?' + q : ''));
+  }
   if (f) return sendFile(req, res, f, 200, extra);
   const en = /^\/(pro\/)?en(\/|$)/.test(rest) && path.join(S.root, 'en', '404', 'index.html');
   const f404 = en && isFile(en) ? en : path.join(S.root, '404', 'index.html');

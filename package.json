@@ -1,9 +1,10 @@
 {
   "name": "planetebordeaux-maquettes",
   "private": true,
-  "description": "Maquettes et hub des directions artistiques Planète Bordeaux, avec avis et carnet de notes partagés",
+  "description": "Site Planète Bordeaux (DA 54) modifiable dans le CMS ; maquettes et hub des directions artistiques (npm run hub)",
   "scripts": {
-    "start": "node server.js"
+    "start": "node site/construire.mjs && PAGES_DIR=site/sortie.nosync node production/server.js",
+    "hub": "node server.js"
   },
   "engines": {
     "node": ">=18"
