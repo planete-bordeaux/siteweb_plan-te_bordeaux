@@ -9,7 +9,8 @@ hub_nouvelles.json (fiches des nouvelles DA, aperçus en data URI), images.json 
 import json, os, re, sys
 
 SP = os.path.dirname(os.path.abspath(__file__))
-PARTAGE = [40, 44, 46, 47, 48, 50]  # sélection finale soumise à l'entourage, sur le lien /avis/
+GARDEES = [40, 46, 53, 54]  # 7 déc. : seules les DA 40, 46, 53 et 54 restent sur la plateforme (33 à 52 : archives/da-33-52-retirees/)
+PARTAGE = GARDEES  # lien /avis/ (sélection de 40, 44, 46, 47, 48, 50 jusqu'au 7 déc.)
 RETENUES = []  # 20, 07, 16 et 15 (présentées le 23 sept.) archivées le 19 oct., à la demande de Lucas
 PDF = 'Triaina-Planete-Bordeaux-quatre-pistes.pdf'
 SERIES_NOUVELLES = {
@@ -56,6 +57,7 @@ def build(local, share=False):
         it.setdefault('serie', 'octobre')
         it.setdefault('status', 'nouvelle')
         it.setdefault('gabarits', True)
+    nouvelles = [it for it in nouvelles if int(it['n']) in GARDEES]
     if share:  # lien de partage : la sélection seule, dans l'ordre choisi, liens vers les maquettes du dossier parent
         par_n = {int(it['n']): it for it in nouvelles}
         nouvelles = [dict(par_n[n], serie='partage', status='', local='../' + par_n[n]['local'] + '?avis') for n in PARTAGE if n in par_n]
@@ -68,7 +70,7 @@ def build(local, share=False):
         return ', '.join('%02d' % n for n in ns) if len(ns) <= 4 else '%02d–%02d' % (ns[0], ns[-1])
 
     data = {
-        'updated': '26 octobre 2026',
+        'updated': '7 décembre 2026',
         'synthese': {'url': '', 'local': 'presentation/' + PDF},
         'series': [{'id': 'partage', 'label': 'La sélection finale', 'range': rng(PARTAGE), 'date': ''}] if share else ([
             {'id': 'retenues', 'label': 'Pistes présentées', 'range': rng(RETENUES), 'date': '23 sept.'},
@@ -131,10 +133,14 @@ def build(local, share=False):
         morceaux.append('%s fusions à mi-chemin entre vos deux regards' % NOMBRES.get(n_mic, str(n_mic)).lower())
     intro = ((', '.join(morceaux[:-1]) + ' et ' + morceaux[-1] if len(morceaux) > 1 else morceaux[0]) + '. ') if morceaux else ''
     intro = intro[:1].upper() + intro[1:]
+    if GARDEES:
+        intro = ('Les quatre pistes encore en lice. La 40 et la 46 sont devenues des sites complets, avec les pages du site actuel et l’espace adhérent. '
+                 'La 53 reprend les remarques d’Annabelle, et la 54 applique votre arborescence du 23&nbsp;novembre. '
+                 'La page <a href="nouvelles-pages/">Votre site, dans les DA</a> montre vos remarques page par page et l’arborescence. ')
     if share:
         intro = ('Nous préparons le nouveau site de Planète Bordeaux, la maison des vins de Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, à Beychac-et-Caillau. '
                  'Voici les %s pistes de design encore en lice, et votre avis compte&nbsp;: ouvrez chacune, donnez-lui une note de 1 à 5 étoiles, dites si vous l’aimez ou pas, et laissez-nous un mot. ' % NOMBRES.get(total, str(total)).lower())
-    if nouvelles:
+    if nouvelles and not GARDEES:
         intro += 'Chaque nouvelle piste montre trois pages&nbsp;: l’accueil, la location de salles avec sa demande de devis, et un article. '
     s = re.sub(r'<p class="intro">.*?</p>',
                '<p class="intro">' + intro +
@@ -209,7 +215,7 @@ def build(local, share=False):
     if share:
         og = (og.replace('<title>Directions artistiques Planète Bordeaux</title>', '<title>Votre avis · Planète Bordeaux</title>')
                 .replace('Les pistes de design du nouveau site de Planète Bordeaux. Donnez votre avis sur chacune et partagez vos idées dans le carnet de l’équipe.',
-                         'Six pistes de design pour le nouveau site de Planète Bordeaux : notez-les de 1 à 5 et dites-nous ce que vous en pensez.')
+                         NOMBRES.get(total, str(total)) + ' pistes de design pour le nouveau site de Planète Bordeaux : notez-les de 1 à 5 et dites-nous ce que vous en pensez.')
                 .replace('<meta property="og:title" content="%s pistes pour Planète Bordeaux">' % NOMBRES.get(total, str(total)),
                          '<meta property="og:title" content="Votre avis sur %s pistes pour Planète Bordeaux">' % NOMBRES.get(total, str(total)).lower())
                 .replace('Donnez votre avis sur chaque piste et partagez vos idées dans le carnet de l’équipe.', 'Notez chaque piste de 1 à 5, dites ce que vous aimez ou pas : deux minutes suffisent.')

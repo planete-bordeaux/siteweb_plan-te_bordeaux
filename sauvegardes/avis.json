@@ -1,1 +1,89 @@
-{"ok":true,"persistent":true,"people":["Raphaël","Cécile"],"team":["Lucas","Swann"],"retours":{"Raphaël":{"notes":{"40":{"v":"enleve","t":"","r":2},"44":{"v":"enleve","t":"","r":3},"46":{"v":"aime","t":"","r":5},"47":{"v":"aime","t":"","r":5},"48":{"v":"aime","t":"","r":4},"50":{"v":"enleve","t":"","r":2}},"general":"","at":"2026-10-27T13:58:27.137Z"}},"carnet":{"Raphaël":{"notes":[{"id":"mvqrai7ske2cu","t":"De manière générale, voici quelques remarques et suggestions concernant la création du nouveau site internet :\n\nLe choix des couleurs : je préfère les sites sobres, avec une utilisation modérée des couleurs et sans trop de grands aplats de couleurs.\n\nLa page de demande d’âge : elle devrait rester sobre et discrète, sans être trop imposante, contrairement à ce qui est proposé dans la version 40.\n\nLa distinction entre le grand public et les professionnels : il me semble important de bien différencier les deux publics et d’éviter de mélanger leurs contenus et leurs besoins, sauf si un espace professionnel dédié, accessible avec un identifiant, est prévu.\n\nLe contenu du blog de la cave : il me semble important de conserver ou de développer le blog, notamment à travers le « mot de la cave », qui pourrait contribuer au référencement du site, y compris auprès des outils d’intelligence artificielle.\n\nLes actualités du vignoble : j’aime beaucoup cette rubrique, que je trouve intéressante et pertinente. Elle apporte du contenu vivant au site et mérite d’être conservée.","da":"","by":"Raphaël","at":"2026-10-27T14:03:42.904Z"}],"at":"2026-10-27T14:03:42.996Z"},"Cécile":{"notes":[{"id":"mvtl3qw0ij7bj","t":"Test de plateforme. A vos avis","da":"46","by":"Cécile","at":"2026-10-29T13:33:48.384Z"}],"at":"2026-10-29T13:33:48.485Z"}},"demandes":[],"remarques":[],"supprimes":["mvpe95rfqi7ys","mvqii4jhefy4w","mvqiv5eba2ip9","mvqr8dromogep","mvtl1qjw7g4xb"],"vides":{"Test Triaina":"2026-10-27T10:06:09.419Z","Test Triaina Bis":"2026-10-27T10:08:15.716Z"}}
+{
+ "ok": true,
+ "persistent": true,
+ "people": [
+  "Raphaël",
+  "Cécile"
+ ],
+ "team": [
+  "Lucas",
+  "Swann"
+ ],
+ "retours": {
+  "Raphaël": {
+   "notes": {
+    "40": {
+     "v": "enleve",
+     "t": "",
+     "r": 2
+    },
+    "44": {
+     "v": "enleve",
+     "t": "",
+     "r": 3
+    },
+    "46": {
+     "v": "aime",
+     "t": "",
+     "r": 5
+    },
+    "47": {
+     "v": "aime",
+     "t": "",
+     "r": 5
+    },
+    "48": {
+     "v": "aime",
+     "t": "",
+     "r": 4
+    },
+    "50": {
+     "v": "enleve",
+     "t": "",
+     "r": 2
+    }
+   },
+   "general": "",
+   "at": "2026-10-27T13:58:27.137Z"
+  }
+ },
+ "carnet": {
+  "Raphaël": {
+   "notes": [
+    {
+     "id": "mvqrai7ske2cu",
+     "t": "De manière générale, voici quelques remarques et suggestions concernant la création du nouveau site internet :\n\nLe choix des couleurs : je préfère les sites sobres, avec une utilisation modérée des couleurs et sans trop de grands aplats de couleurs.\n\nLa page de demande d’âge : elle devrait rester sobre et discrète, sans être trop imposante, contrairement à ce qui est proposé dans la version 40.\n\nLa distinction entre le grand public et les professionnels : il me semble important de bien différencier les deux publics et d’éviter de mélanger leurs contenus et leurs besoins, sauf si un espace professionnel dédié, accessible avec un identifiant, est prévu.\n\nLe contenu du blog de la cave : il me semble important de conserver ou de développer le blog, notamment à travers le « mot de la cave », qui pourrait contribuer au référencement du site, y compris auprès des outils d’intelligence artificielle.\n\nLes actualités du vignoble : j’aime beaucoup cette rubrique, que je trouve intéressante et pertinente. Elle apporte du contenu vivant au site et mérite d’être conservée.",
+     "da": "",
+     "by": "Raphaël",
+     "at": "2026-10-27T14:03:42.904Z"
+    }
+   ],
+   "at": "2026-10-27T14:03:42.996Z"
+  },
+  "Cécile": {
+   "notes": [
+    {
+     "id": "mvtl3qw0ij7bj",
+     "t": "Test de plateforme. A vos avis",
+     "da": "46",
+     "by": "Cécile",
+     "at": "2026-10-29T13:33:48.384Z"
+    }
+   ],
+   "at": "2026-10-29T13:33:48.485Z"
+  }
+ },
+ "demandes": [],
+ "remarques": [],
+ "supprimes": [
+  "mvpe95rfqi7ys",
+  "mvqii4jhefy4w",
+  "mvqiv5eba2ip9",
+  "mvqr8dromogep",
+  "mvtl1qjw7g4xb"
+ ],
+ "vides": {
+  "Test Triaina": "2026-10-27T10:06:09.419Z",
+  "Test Triaina Bis": "2026-10-27T10:08:15.716Z"
+ }
+}

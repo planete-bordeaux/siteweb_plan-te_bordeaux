@@ -3,6 +3,7 @@
 Projet signé. Kick-off le 14 octobre 2026 : voir `kickoff/`.
 
 - `maquettes/` : les directions artistiques en HTML autonome, et le hub `index.html`.
+  - **Depuis le 7 décembre 2026, le hub ne garde que les DA 40, 46, 53 et 54** (`GARDEES` dans `sources/build_hub.py`), avec un lien vers `nouvelles-pages/` (remarques page par page et arborescence du 23 novembre). Le lien `/avis/` porte sur les mêmes quatre. Les maquettes 33 à 52 sont rangées dans `archives/da-33-52-retirees/`. Le détail ci-dessous retrace l'historique.
   - Les pistes présentées le 23 septembre (20 Pinceau, 07 Cartes postales, 16 Institution, 15 Assemblage) ont été retirées du hub le 19 octobre : voir `archives/pistes-presentees-septembre/`.
   - Nouvelles pistes du 16 octobre, nées des retours de Cécile (`kickoff/retours-cliente-2026-10-15.md`) : 27 À déguster, 28 Les pastilles, 29 La tablée, 30 Bons baisers, 31 De la vigne au verre, 32 Grand ouvert. Chacune a trois gabarits (`#accueil`, `#salles`, `#article`), la vérification d'âge et le message sanitaire. Recherche correspondante : `sources/recherche-design-v2.md`.
   - D'après les retours d'Annabelle du 16 octobre (`kickoff/retours-annabelle-2026-10-16.md`, brief `sources/brief-da-33-35.md`) : 33 Assemblage clair, 34 Pinceau 2, 35 Le Journal. Elles assemblent ce qu'elle a aimé dans les pistes précédentes, dans la charte.
