@@ -10,3 +10,6 @@ presentation/outils/recopie/traductions_en/lots/
 production/medias.nosync/
 production/site.nosync/
 production/medias-echecs.tsv
+
+# Recopie statique de l ancien site (gros fichiers hors git)
+ancien-site/*.nosync/
