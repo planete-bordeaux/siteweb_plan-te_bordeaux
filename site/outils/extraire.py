@@ -11,7 +11,7 @@
 # Pages modifiables (décision du 7 décembre 2026) : les pages de structure (accueil, rubriques, Syndicat, Cave,
 # salles, Confrérie, agenda, contact, espace adhérent, pages légales…) et toutes les pages publiées depuis le
 # 1er janvier 2025 (site/donnees/pages-typo.json, dates de l'ancien WordPress). Les autres restent figées.
-import os, re, sys, json, html, importlib.util, copy
+import os, re, sys, json, html, importlib.util, copy, subprocess
 from bs4 import BeautifulSoup, Tag, NavigableString
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -219,6 +219,7 @@ def main():
     ecrit(os.path.join(SITE, 'gabarits', '_communs.json'), json.dumps(COMMUNS, ensure_ascii=False, indent=0) + '\n')
     ecrit(os.path.join(SITE, 'donnees', 'pages-modifiables.json'), json.dumps(sorted(faits), ensure_ascii=False, indent=0) + '\n')
     config(entrees_fichiers, collections, schemas)
+    subprocess.run([sys.executable, os.path.join(os.path.dirname(__file__), 'boites.py')], check=True)  # position et style des textes
     n = len(entrees_fichiers) + sum(len(v['fr']) + len(v['en']) for v in collections.values())
     print('%d pages modifiables, %d modèles d’éléments' % (n, len(MODELES)))
 

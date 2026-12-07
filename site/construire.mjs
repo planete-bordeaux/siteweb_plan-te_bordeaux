@@ -15,6 +15,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { marqueBoites } from './boites.mjs';
 
 const SITE = path.dirname(fileURLToPath(import.meta.url));
 const PROJ = path.dirname(SITE);
@@ -79,7 +80,7 @@ const ea = (v) => e(v).replace(/"/g, '&quot;');
 const vide = (v) => v === undefined || v === null || v === '' || (Array.isArray(v) && !v.length);
 const lit = (o, p) => (p === '.' || p === '' ? o : p.split('.').reduce((a, k) => (a == null ? undefined : a[k]), o));
 const abs = (base, p) => (p === '.' ? base : base ? base + '.' + p : p);
-const TOKEN = /⟦([shapLVW]):([^⟧|]*)(?:\|([^⟧|]*))?(?:\|([^⟧]*))?⟧/g;
+const TOKEN = /⟦([shapLVWY]):([^⟧|]*)(?:\|([^⟧|]*))?(?:\|([^⟧]*))?⟧/g;
 
 // champs de premier niveau d'un modèle (pour choisir le modèle d'un élément ajouté sans « modele »)
 const CHAMPS_MODELE = {};
@@ -139,6 +140,13 @@ function rend(tpl, scope, base, groupe) {
     if (!a || typeof a !== 'object') return '';
     return Object.entries(a).filter(([k, x]) => !vide(x) && /^[a-z][a-z0-9_-]*$/i.test(k)).map(([k, x]) => ` data-triaina-${k}="${ea(x)}"`).join('');
   });
+  // boîtes réglables hors listes (site/boites.mjs) : position et style dans les champs voisins <champ>_decalage / _apparence
+  const boite = (p) => ({ decalage: lit(scope, p + '_decalage'), apparence: lit(scope, p + '_apparence') });
+  tpl = tpl.replace(/ data-triaina-vars="⟦Z:([^⟧]*)⟧"/g, (_, p) => {
+    const a = boite(p).apparence;
+    if (!a || typeof a !== 'object') return '';
+    return Object.entries(a).filter(([k, x]) => !vide(x) && /^[a-z][a-z0-9_-]*$/i.test(k)).map(([k, x]) => ` data-triaina-${k}="${ea(x)}"`).join('');
+  });
   tpl = tpl.replace(TOKEN, (_, t, p, x, sep) => {
     switch (t) {
       case 's': return e(lit(scope, p));
@@ -146,6 +154,7 @@ function rend(tpl, scope, base, groupe) {
       case 'h': return String(lit(scope, p) ?? '');
       case 'p': return abs(base, p);
       case 'V': { const v = variables(lit(scope, p)); return v.length ? ';' + v.join(';') : ''; }
+      case 'Y': { const v = variables(boite(p)); return v.length ? ';' + v.join(';') : ''; }
       case 'L': {
         const items = lit(scope, p);
         if (!Array.isArray(items)) return '';
@@ -257,7 +266,7 @@ function pagesModifiables() {
 function rendPage(pg) {
   // titre d'onglet laissé vide (nouvel article) : le titre du contenu
   const doc = vide(pg.doc.seo?.title) && !vide(pg.doc.titre) ? { ...pg.doc, seo: { ...(pg.doc.seo || {}), title: pg.doc.titre } } : pg.doc;
-  let h = rend(fs.readFileSync(pg.gab, 'utf8').replace(/⟦I:(\w+)⟧/g, (_, k) => COMMUNS[k] ?? ''), doc, '', pg.groupe);
+  let h = rend(marqueBoites(fs.readFileSync(pg.gab, 'utf8').replace(/⟦I:(\w+)⟧/g, (_, k) => COMMUNS[k] ?? '')), doc, '', pg.groupe);
   if (pg.nouveau) {
     // gabarit d'un autre article : adresse canonique de celui-ci, sans versions dans d'autres langues
     h = h.replace(/<link href="[^"]*" rel="canonical"\/>/, `<link href="${ea(ORIGIN + pg.url)}" rel="canonical"/>`)

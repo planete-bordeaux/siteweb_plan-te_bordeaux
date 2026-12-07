@@ -94,6 +94,19 @@ Sans `PAGES_DIR`, le serveur fonctionne exactement comme avant (recopie de l'anc
 Le CMS doit être relié au dépôt GitHub du site (GitHub App « Planète Bordeaux CMS ») ; l'aperçu du CMS lit
 `site.preview_url` de `triaina.config.yml` (adresse Railway du site).
 
+## Position et taille des textes, images et boutons
+
+Comme dans les autres sites du CMS Triaina (Beef Lodge, Loire Valley Lodges), chaque élément se place et se
+redimensionne dans l'aperçu du CMS (ordinateur) : glisser pour le déplacer, poignées pour la taille et la largeur,
+réglages « Style » de l'élément sélectionné (taille en %, largeur, hauteur minimale).
+
+- Éléments de liste (tuiles, cartes, agenda…) : champs `decalage` et `apparence` de l'élément.
+- Textes seuls (titres, paragraphes, citations), images et boutons : champs voisins `<champ>_decalage` et
+  `<champ>_apparence`, masqués du formulaire. La règle est dans `site/boites.mjs` (repères posés par
+  `construire.mjs`) ; `python3 site/outils/boites.py` ajoute les champs à `triaina.config.yml` (relançable).
+- Le menu et le pied de page n'ont pas de position libre (rendus à part, sur toutes les pages).
+- CSS commune dans `construire.mjs` (`--triaina-x/-y`, `zoom` pour la taille, `width` / `min-height`).
+
 ## Limites connues
 
 - Les listes dynamiques de la DA (actualités récentes de l'accueil, agenda) sont des listes modifiables à la main.
