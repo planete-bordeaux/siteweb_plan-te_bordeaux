@@ -361,7 +361,7 @@ def config(entrees, collections, schemas):
                         'view': {'columns': ['titre', 'date'], 'sort': 'date', 'order': 'desc'}, 'fields': champs,
                         **({'promote': MISE_EN_AVANT} if coll == 'articles' else {})})
     cfg = {'site': {'name': 'Planète Bordeaux', 'url': 'https://www.planete-bordeaux.fr',
-                    'preview_url': 'https://planetebordeaux-production.up.railway.app', 'locales': ['fr', 'en'], 'default_locale': 'fr'},
+                    'preview_url': 'https://sitewebplan-tebordeaux-production.up.railway.app', 'locales': ['fr', 'en'], 'default_locale': 'fr'},
            'media': {'dir': 'site/medias', 'public_path': '/medias', 'max_size_mb': 10},
            'content': contenu}
     entete = ('# Configuration du CMS Planète Bordeaux × Triaina (générée par site/outils/extraire.py, puis modifiable à la main).\n'

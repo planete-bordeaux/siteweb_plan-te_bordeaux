@@ -4,7 +4,7 @@
 site:
   name: Planète Bordeaux
   url: https://www.planete-bordeaux.fr
-  preview_url: https://planetebordeaux-production.up.railway.app
+  preview_url: https://sitewebplan-tebordeaux-production.up.railway.app
   locales:
   - fr
   - en
