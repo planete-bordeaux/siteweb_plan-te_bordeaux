@@ -1,0 +1,711 @@
+{
+  "titre": "Lettre d’information pro 50– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-50-2025",
+  "date": "2025-12-10",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 50– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-50-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°50-2025 du 11 décembre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DEPOT DE LA DECLARATION DE REVENDICATION",
+        "x_msonormals": [
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Nous vous rappelons que la date limite de dépôt de la déclaration de revendication pour les AOC Bordeaux, Bordeaux Supérieur et Crémant est fixée dans les cahiers des charges au <b>15 décembre</b>.</span>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Vous devez joindre à ce document la déclaration de récolte et le règlement des cotisations.",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "x_msonormals_2": [
+          {
+            "texte": "<strong>Votre contact : Nathalie SAINT MARC</strong>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<a href=\"mailto:nathalie.saint-marc@planete-bordeaux.pro\"><strong>nathalie.saint-marc@planete-bordeaux.pro</strong></a>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "modele": "m8ff6b66e"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Claret_AdobeStock_338496725-300x200.jpg",
+            "image_alt": "",
+            "modele": "mdbdb7cb4"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Ana GOMEZ BALSERA</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ana.gomez-balsera@planete-bordeaux.pro\">ana.gomez-balsera@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 79 16</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "DÉGUSTATION DE BORDEAUX CLARET",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous souhaitez <strong>déguster les 1<sup>ers</sup> échantillons de Bordeaux claret 2025</strong> afin de mieux comprendre le profil attendu ?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous donnons RDV le <strong>vendredi 9 janvier entre 9h et 12h, au Syndicat à Beychac et Caillau,</strong> pour déguster quelques cuvées représentatives du profil.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Dégustation libre. Ouvert uniquement aux professionnels de la filière. Afin de calibrer le bon nombre d’échantillons, nous vous demandons de vous inscrire.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/tnh3wrChvjoZrxCu6\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2bcf1b2f"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "GUIDE HACHETTE DES VINS, édition 2027",
+        "liste_p": [
+          {
+            "texte": "<strong>Dernier rappel pour les rouges 2023</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La commission Guide Hachette réalise le <strong>premier appel à échantillons</strong> pour les vins suivants :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux rouge 2023</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux Supérieur rouge 2023</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Une dégustation pour le millésime 2024 sera proposée en janvier.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Les vins ne doivent pas déjà avoir été décrits dans le Guide 2026.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins doivent être sur le marché à l’automne 2026.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ne présenter qu’un millésime par AOC",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins de marque sont limités à 3 vins toutes AOC confondues.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les négociants ne peuvent présenter que les domaines dont ils ont l’exclusivité.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déposer <strong>2 </strong><strong>échantillons par vin, capsulés en CRD, </strong>dont une bouteille nue, étiquette <strong><span>retenue par un élastique uniquement</span>.</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bien noter sur le carton : Guide Hachette des Vins + nom de l’appellation",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "Joindre <u>pour chaque vin</u> une <strong>fiche de présentation</strong> intégralement remplie, accompagnée de son <u>étiquette et sa contre-étiquette agrafées</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> : <a href=\"/pro/wp-content/uploads/Fiche-inscription-producteurs-2027.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉPOT</strong> : UNIQUEMENT les <strong>lundi 15 </strong>et <strong>mardi 16 décembre 2025</strong>, de 10h à 12h et de 14h à 17h, à l’accueil du Syndicat des Bordeaux (1 route de Pasquina, 33750 Beychac et Caillau).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CALENDRIER DES DÉPÔTS : <a href=\"/pro/wp-content/uploads/Calendrier-Guide-Hachette.png\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+            "image_alt": "",
+            "modele": "mfb6b97eb"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>merveilleau.francois@outlook.fr</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1381b131"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Flyer-Le-Village-de-Noel-2025_Recto-216x300.png",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RAPPEL – MARCHÉ DE NOËL DES BORDEAUX",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous rappelons que l’édition 2025 du « <strong>Marché de Noël des Bordeaux</strong> » aura lieu ce week-end, les 13 et 14 décembre 2025, à Planète Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Avec un programme riche, festif et aux couleurs de nos AOC !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous comptons sur vous pour <strong>diffuser sans modération</strong> l’information à votre entourage, famille, amis, voisins…  Nous vous attendons nombreux !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS et PROGRAMME : <a href=\"/actualites/le-marche-de-noel-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me4c7b49e"
+      },
+      {
+        "sous_titre": "PROMO - WINE PARIS 2026",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL",
+        "liste_p": [
+          {
+            "texte": "Le Syndicat des Bordeaux tiendra un stand de 48m² sur le salon Wine Paris, du <strong><span>9 au 11 février 2026</span></strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ce stand comportera :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "1) Un espace de <strong>free tasting</strong> ouvert aux AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, intégrant 140 références de vins (ainsi que l’IG Fine Bordeaux en présentation) ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2) Un espace spécifique pour le <strong>Bordeaux claret</strong> afin de faire découvrir ce nouveau profil, au travers d’une quinzaine de cuvées ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "3) Un espace pour des <strong>rendez-vous professionnels.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/wine-paris-300x164.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong> </strong><strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:cecile.fremont@planete-bordeaux.fr\">cecile.fremont@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m58949980"
+      },
+      {
+        "titre": "1. FREE TASTING",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le stand du Syndicat des Bordeaux proposera un free tasting de 140 références de vins, présentées en 4 catégories :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<span>Vins <strong>Incontournables </strong>(50 références)</span>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span>Vins <strong>Insolites </strong>(30 références)</span>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span>Vins <strong>Informels </strong>(30 références)</span>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<span>Vins <strong>Incroyables</strong> (30 références)</span>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span>DESCRIPTION DES CATÉGORIES : </span>",
+            "lien": "<strong><span>CLIQUEZ ICI</span></strong>",
+            "lien_adresse": "/pro/wp-content/uploads/Categories-Selection-des-Bordeaux.pdf",
+            "modele": "mda4f47df"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/IMG_3471_LD-e1764713924651-300x101.jpg",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce même free tasting sera présenté sur le salon Prowein Dusseldorf, du 15 au 17 mars 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/v5uQ7317NPuMB2c88\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Clôture des inscriptions le 14 décembre à minuit.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un email vous sera envoyé avant fin décembre pour vous informer de la sélection ou non de votre référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour les références retenues, un dépôt de 6 bouteilles sous CRD (3 pour Wine Paris et 3 pour Prowein Dusseldorf), au Syndicat des Bordeaux, sera demandé en dotation <strong>avant le mercredi 21 janvier 2026, 18h30.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "meb3fcec3"
+      },
+      {
+        "titre": "2. LANCEMENT OFFICIEL BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La présentation du nouveau Bordeaux claret est prévu pour Wine Paris, avec <strong>un espace de dégustation dédié</strong>. Nous recherchons une<strong> quinzaine de références de vins ambassadeurs.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les vins seront en dégustation libre et présentés lors de rendez-vous avec des journalistes. Ils seront particulièrement mis à l’honneur le lundi 9 février sur le stand du restaurant des vins de Bordeaux, via une masterclass et lors de la soirée.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Montage-bourguignonne-Claret-EDO_LD-e1764713749196-300x88.png",
+            "image_alt": "",
+            "modele": "m8798c4d4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/LaayqDxNubQr2K339\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En inscrivant votre Bordeaux claret dans cet espace de dégustation, vous vous engagez à :",
+            "modele": "m0765cea0"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Produire du Bordeaux claret selon le cahier des charges validé en 2025 ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déposer 2 échantillons conditionnés ou « prêts mise », c’est à dire filtrés et calés en SO<sub>2</sub> et CO<sub>2</sub> avant le <strong><u>mercredi 14 janvier</u> </strong>au Syndicat pour la pré-sélection ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Si vous êtes sélectionnés, livrer 12 bouteilles conditionnés ou « prêts mise » (dont 6 pour Wine Paris et 6 pour Prowein).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Etant donné que le contrôle produit sera difficile à organiser pour certains d’entre vous, un jury sélectionnera les références ambassadrices et s’assurera que le profil attendu soit respecté.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m81ef68ea"
+      },
+      {
+        "titre": "3. RENCONTRES PROFESSIONNELLES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Syndicat prévoit sur son stand des espaces de rendez-vous à votre disposition. Ils peuvent recevoir jusqu’à 4 personnes et sont composés d’une table et de chaises.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous n’avez pas de stand sur place, réservez vos créneaux pour recevoir vos clients, prospects… sur le stand du Syndicat.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/iQp4iK18cFsrxFB26\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Réservation par créneaux d’1h</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>Tarif : 50 € HT / rendez-vous réalisé.</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "image": "/pro/wp-content/uploads/IMG_3468_LD-300x225.jpg",
+            "image_alt": "",
+            "modele": "md2b081c4"
+          },
+          {
+            "modele": "m98ea6bcf"
+          }
+        ],
+        "modele": "mfba0259f"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – LAIWC 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une nouvelle édition du concours<strong> Los Angeles International Wine Competition</strong> aura lieu du <strong>25 au 27 mars 2026 </strong>à Los Angeles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Chaque opérateur en AOC Bordeaux, Bordeaux Supérieur ou Crémant de Bordeaux peut participer.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Coût de $ 90 / inscription.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"/pro/wp-content/uploads/2026-Bordeaux-Bordeaux-Superieur-Division-Categories-USE.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription en ligne jusqu’au 27 février 2026.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-LAIWC-1-300x90.png",
+            "modele": "mbabdf695"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong><u>Envoi groupé via le Syndicat</u> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous pouvez envoyer vos vins en direct ou bénéficier d’un envoi groupé via le Syndicat.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez bénéficier de l’envoi groupé via le Syndicat :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Frais d’envoi</strong> (qui seront refacturés) :<strong> estimés à 70 €/référence</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Livraison</strong> des vins impérative avant le<strong> vendredi 30 janvier 2026, 18h30, à Beychac. Bouteilles sous CRD obligatoirement.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> <strong>AU GROUPAGE :</strong> <a href=\"https://forms.gle/mZzTDwXQA3F6wmcEA\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong><strong>Philippe BRESLAU</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:philippe.breslau@planete-bordeaux.pro\"><strong>philippe.breslau@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "me097ac85"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "TRAITEMENT DES DONNEES EN COURS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les résultats de la campagne 2025 seront disponibles sur notre site internet d’ici quelques jours.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous avez des pieds marqués à la peinture bleue ou rose, vous recevrez un courrier en début d’année vous indiquant si les ceps sont à arracher et leur nombre par parcelle.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "N’hésitez pas à contacter le GDON si vous avez des questions.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>En savoir plus sur l’ARRACHAGE : <a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/gdon-arrachage-300x200.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me8d7f222"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

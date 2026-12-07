@@ -1,0 +1,247 @@
+{
+  "page": "La Cave des Bordeaux : Le prix du producteur, la dégustation en plus.",
+  "url": "/la-cave-des-bordeaux",
+  "seo": {
+    "title": "La Cave des Bordeaux – Planète Bordeaux",
+    "description": "Plus de 500 vins des vignerons de Bordeaux et Bordeaux Supérieur, au prix du domaine, avec la dégustation en plus."
+  },
+  "cave": {
+    "lien": "Accueil",
+    "lien_adresse": "/",
+    "texte": "La Cave des Bordeaux",
+    "texte_2": "La",
+    "texte_3": "Cave",
+    "texte_4": "des Bordeaux",
+    "meta": "Rouge · Blanc · Rosé · Crémant",
+    "image": "/_da/img/c_cave_02_cave.webp",
+    "image_alt": "Une allée de la Cave des Bordeaux, bordée de casiers de bouteilles",
+    "titre": "<span class=\"sr\">La Cave des Bordeaux : </span>Le prix du producteur, la dégustation en plus.",
+    "chapo": "Plus de 500 vins des vignerons de Bordeaux et Bordeaux Supérieur, vendus au prix du domaine. On goûte avant d’acheter, gratuitement, et on repart avec les bons conseils.",
+    "liste_li": [
+      {
+        "element": "<span><span class=\"st\" data-st=\"cave\"><span class=\"lab\">—</span><span class=\"txt\"></span></span><br/>Du lundi au vendredi, 10 h–12 h 30 et 14 h–18 h 30</span>",
+        "modele": "mc6962ab8"
+      },
+      {
+        "element": "<span><b>Dégustation découverte gratuite</b> : 3 vins, jusqu’à 5 personnes</span>",
+        "modele": "mf2762ce5"
+      },
+      {
+        "element": "<span><b>Atelier à 8 € par personne</b>, offert dès 150 € d’achat</span>",
+        "modele": "m763d7752"
+      },
+      {
+        "element": "<span><b>Événements privés</b> sur rendez-vous · 05 57 97 19 20</span>",
+        "modele": "mf100c917"
+      }
+    ],
+    "bouton": "Préparer ma visite",
+    "bouton_adresse": "#venir",
+    "bouton_2": "Mettre son vin à la Cave",
+    "bouton_2_adresse": "/pro#cave",
+    "lien_2": "<span>Parcourir la Cave par couleur de vin</span>",
+    "lien_2_adresse": "#couleurs",
+    "titre_2": "Choisissez <br/>votre <span class=\"edo rv\">couleur</span>",
+    "texte_5": "Quatre couleurs, onze vins de Bordeaux et Bordeaux Supérieur. Touchez une bouteille pour parcourir la Cave.",
+    "btls": [
+      {
+        "bouton": "<span>Rouges</span>",
+        "modele": "mb4adb66b"
+      },
+      {
+        "bouton": "<span>Rosés</span>",
+        "modele": "m49151749"
+      },
+      {
+        "bouton": "<span>Blancs</span>",
+        "modele": "m81cbab6e"
+      },
+      {
+        "bouton": "<span>Crémants</span>",
+        "modele": "m71ba197d"
+      }
+    ],
+    "wpanels": [
+      {
+        "image": "/_da/img/c_vin_053_packshot.webp",
+        "image_alt": "Une bouteille de Bordeaux rouge posée sur les graves, au milieu du vignoble",
+        "sous_titre": "Les rouges",
+        "texte": "Le cœur de la Cave : des Bordeaux souples et fruités pour tous les jours, des Bordeaux Supérieur plus structurés pour la garde, et le Claret, tout nouveau, à boire frais.",
+        "blocs": [
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Rouge",
+            "legende": "<b>Fruité, souple</b>",
+            "modele": "m0754afdc"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "supérieur",
+            "texte_3": "Rouge",
+            "legende": "<b>Structuré, de garde</b>",
+            "modele": "m8d5d9462"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Claret",
+            "legende": "<b>Léger, à boire frais</b>",
+            "modele": "mac808d15"
+          }
+        ],
+        "modele": "m72410ab6"
+      },
+      {
+        "image": "/_da/img/c_vin_057_packshot.webp",
+        "image_alt": "Trois bouteilles de Bordeaux, rosé, Crémant et clairet, sous un ciel clair",
+        "sous_titre": "Les rosés",
+        "texte": "Du rosé pâle et vif au clairet, plus coloré et gourmand : la spécialité de Bordeaux qu’on oublie trop souvent, parfaite avec une cuisine d’été.",
+        "blocs": [
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Ros<span class=\"acc\">e</span>",
+            "legende": "<b>Pâle, vif</b>",
+            "modele": "m76dbb12b"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Clairet",
+            "legende": "<b>Coloré, gourmand</b>",
+            "modele": "m7d4228a0"
+          }
+        ],
+        "modele": "m57e150aa"
+      },
+      {
+        "image": "/_da/img/c_vignoble_02_raisin.webp",
+        "image_alt": "Grappe de raisin blanc doré dans la lumière d’automne",
+        "sous_titre": "Les blancs",
+        "texte": "Sauvignon, sémillon, muscadelle : des blancs secs tendus pour l’apéritif et la mer, des blancs doux pour le fromage et le dessert, et le Bordeaux Supérieur blanc, plus rare.",
+        "blocs": [
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Blanc",
+            "legende": "<b>Sec, tendu</b>",
+            "modele": "md0a290a0"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "Blanc doux",
+            "legende": "<b>Moelleux, floral</b>",
+            "modele": "m04f6144e"
+          },
+          {
+            "texte": "Bordeaux",
+            "texte_2": "supérieur",
+            "texte_3": "Blanc",
+            "legende": "<b>Ample, rare</b>",
+            "modele": "m2974c9db"
+          }
+        ],
+        "modele": "mcca44047"
+      },
+      {
+        "image": "/_da/img/c_vin_03_cremant.webp",
+        "image_alt": "Une main tient une bouteille de Crémant de Bordeaux dans les vignes",
+        "credit": "Photo Emma Tournier",
+        "sous_titre": "Les crémants",
+        "texte": "Méthode traditionnelle, bulles fines : le Crémant de Bordeaux, blanc ou rosé, pour ouvrir un repas ou accompagner un dessert aux fruits.",
+        "blocs": [
+          {
+            "mention": "Crémant de",
+            "texte": "Bordeaux",
+            "texte_2": "Blanc",
+            "legende": "<b>Fines bulles</b>",
+            "modele": "m2e23e772"
+          },
+          {
+            "mention": "Crémant de",
+            "texte": "Bordeaux",
+            "texte_2": "Ros<span class=\"acc\">e</span>",
+            "legende": "<b>Fruits rouges</b>",
+            "modele": "mb48d4355"
+          }
+        ],
+        "modele": "m314abd0d"
+      }
+    ],
+    "lks": [
+      {
+        "lien": "Les accords mets et vins",
+        "lien_adresse": "/accords-mets-vins",
+        "modele": "me108982e"
+      },
+      {
+        "lien": "Les cépages",
+        "lien_adresse": "/cepages",
+        "modele": "ma736279e"
+      },
+      {
+        "lien": "Les millésimes",
+        "lien_adresse": "/millesimes",
+        "modele": "ma736279e"
+      }
+    ],
+    "texte_6": "La Fine Bordeaux, eau-de-vie de l’IG, est aussi à la Cave."
+  },
+  "sec": {
+    "titre": "Bien choisir son <span class=\"edo rv\">vin</span>",
+    "texte": "Les fiches du site pour préparer votre visite : les cépages, les millésimes et les recettes des vignerons.",
+    "rcs": [
+      {
+        "lien": "/accords-mets-vins",
+        "image": "/_da/img/c_vin_shootingn2_civb_emmatournier_89.webp",
+        "image_alt": "",
+        "texte": "Recettes",
+        "sous_titre": "Accords mets et vins",
+        "texte_2": "Une recette, un vin de Bordeaux pour l’accompagner.",
+        "modele": "m5d070e88"
+      },
+      {
+        "lien": "/cepages",
+        "image": "/_da/img/c_vignoble_06_raisin.webp",
+        "image_alt": "",
+        "texte": "Vignoble",
+        "sous_titre": "Les cépages",
+        "texte_2": "Merlot, cabernets, sauvignon, sémillon…",
+        "modele": "m593e7f61"
+      },
+      {
+        "lien": "/millesimes",
+        "image": "/_da/img/c_vin_019_vin.webp",
+        "image_alt": "",
+        "texte": "Millésimes",
+        "sous_titre": "Les millésimes",
+        "texte_2": "Les tendances année par année.",
+        "modele": "m7b17bfaa"
+      }
+    ]
+  },
+  "venir": {
+    "image": "/_da/img/c_inst_planete_bordeaux.webp",
+    "image_alt": "Le bâtiment de Planète Bordeaux sous le soleil, avec sa grande voile et des roses au premier plan",
+    "titre": "Sortie <span class=\"edo\">5</span>",
+    "adresse": "Planète Bordeaux<br/>1 route de Pasquina<br/>33750 Beychac-et-Caillau",
+    "liste_li": [
+      {
+        "element": "RN 89, sortie 5, direction Beychac",
+        "modele": "md5d12135"
+      },
+      {
+        "element": "À 20 minutes de Bordeaux, 15 de Libourne",
+        "modele": "mc6962ab8"
+      },
+      {
+        "element": "Grand parking gratuit, accès autocars",
+        "modele": "m0612471d"
+      }
+    ],
+    "bouton": "Itinéraire",
+    "bouton_adresse": "https://goo.gl/maps/J8ZyMx7Dx7A2",
+    "bouton_2": "05 57 97 19 20",
+    "bouton_2_adresse": "tel:+33557971920",
+    "titre_2": "La lettre de Planète Bordeaux",
+    "bouton_3": "S’inscrire",
+    "texte": "J’accepte de recevoir la lettre de Planète Bordeaux.",
+    "texte_2": "Maquette : rien n’est envoyé."
+  }
+}

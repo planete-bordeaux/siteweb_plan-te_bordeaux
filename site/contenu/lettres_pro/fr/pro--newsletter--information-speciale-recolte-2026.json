@@ -1,0 +1,140 @@
+{
+  "titre": "Lettre d'information Planète Bordeaux Pro",
+  "url": "/pro/newsletter/information-speciale-recolte-2026",
+  "date": "2026-08-11",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d'information Planète Bordeaux Pro",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/information-speciale-recolte-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "Info spéciale - 11 août 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "titre": "COMMUNICATION TECHNIQUE – RÉCOLTE 2026",
+        "liste_p": [
+          {
+            "texte": "<strong>Enrichissement des vins – Arrêté préfectoral du 7 août 2026</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’arrêté préfectoral relatif à <strong>l’augmentation du titre alcoométrique volumique naturel </strong>pour l’élaboration des vins tranquilles blancs, moelleux, rosés, clairets, ainsi que des <strong>Crémants de Bordeaux et Vins sans Indication Géographique</strong> issus de la <strong>récolte 2026</strong> est paru le<strong>7 août 2026</strong><strong><strong>.</strong></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span><strong>Principales dispositions</strong></span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_div": [
+          {
+            "texte": "Il autorise l’enrichissement par <strong>sucrage à sec</strong> à hauteur de :",
+            "liste_li": [
+              {
+                "element": "<strong>1,5 % vol</strong> pour les <strong>rosés et blancs de l’AOC Crémant de Bordeaux,</strong>",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<strong>0,5 % vol</strong> pour <strong>les rouges, rosés et blancs en AOC Bordeaux et Bordeaux Supérieur.</strong>",
+                "modele": "mbfd5a2c4"
+              }
+            ],
+            "modele": "m159a61fb"
+          },
+          {
+            "liste_div": [
+              {
+                "texte": "<span><strong>Cas particulier – Communes grêlées</strong></span>",
+                "texte_2": "À titre exceptionnel, pour les <strong>communes viticoles ayant subi des dégâts de grêle</strong>, l’enrichissement est <strong>porté à 1,5 % vol pour tous vins et tous cépages</strong>, conformément à l’<strong>Annexe 3</strong> de l’arrêté préfectoral.",
+                "modele": "m0d827627"
+              },
+              {
+                "modele": "m74ae62d1"
+              }
+            ],
+            "liste_p": [
+              {
+                "texte": "<span><strong>Référence officielle</strong></span>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Arrêté préfectoral du <strong>7 août 2026</strong>, signé par la <strong>Préfète de la région Nouvelle‑Aquitaine</strong>, consultable sur le lien suivant : <a href=\"/pro/wp-content/uploads/arrete-chaptalisation-07082026.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI </strong></a>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "mca029945"
+          },
+          {
+            "modele": "m74ae62d1"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "L’enrichissement reste <strong>strictement encadré</strong> par la réglementation européenne et nationale,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les opérations doivent être <strong>déclarées sur le site des douanes (rubrique oeno) et tracées (registre de manipulation ou chaptalisation)</strong> conformément aux pratiques œnologiques autorisées.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m8976b8f8"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

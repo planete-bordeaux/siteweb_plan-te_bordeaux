@@ -1,0 +1,141 @@
+{
+  "url": "/",
+  "menu": [
+    {
+      "texte": "Le Syndicat",
+      "lien": "/le-syndicat",
+      "couleur": "sup",
+      "sous_menu": [
+        {
+          "texte": "Présentation",
+          "lien": "/pro/syndicat/presentation",
+          "apercu": "/_da/img/c_inst_planete_bordeaux.webp"
+        },
+        {
+          "texte": "Rôles et missions",
+          "lien": "/pro/syndicat/presentation/roles-missions",
+          "apercu": "/_da/img/c_inst_batimentplanetebordeaux.webp"
+        },
+        {
+          "texte": "Organigramme des élus",
+          "lien": "/pro/syndicat/services/organigramme",
+          "apercu": "/_da/img/c_confrerie_22_gaye.webp"
+        },
+        {
+          "texte": "Le mot du président",
+          "lien": "/pro/info-speciale-le-mot-du-president",
+          "apercu": "/_da/img/c_inst_president_3.webp"
+        },
+        {
+          "texte": "Nos AOP",
+          "lien": "/syndicat/nos-appellations",
+          "apercu": "/_da/img/c_vignoble_06_raisin.webp"
+        },
+        {
+          "texte": "Les couleurs",
+          "lien": "/#couleurs"
+        },
+        {
+          "texte": "La Confrérie",
+          "lien": "/la-confrerie",
+          "apercu": "/_da/img/c_confrerie_1170_gaye.webp"
+        }
+      ]
+    },
+    {
+      "texte": "La Cave",
+      "lien": "/la-cave-des-bordeaux",
+      "couleur": "rouge",
+      "sous_menu": [
+        {
+          "texte": "Présentation",
+          "lien": "/la-cave-des-bordeaux",
+          "apercu": "/_da/img/c_cave_08_cave.webp"
+        },
+        {
+          "texte": "Dégustations et offres",
+          "lien": "/la-cave-des-bordeaux#cave",
+          "apercu": "/_da/img/c_cave_08_cave.webp"
+        },
+        {
+          "texte": "Le mot de la Cave",
+          "lien": "/octobre-le-mot-de-la-cave-des-bordeaux",
+          "apercu": "/_da/img/c_cave_06_cave.webp"
+        }
+      ]
+    },
+    {
+      "texte": "Les salles",
+      "lien": "/location-de-salles",
+      "couleur": "rose",
+      "sous_menu": [
+        {
+          "texte": "Les six espaces",
+          "lien": "/location-de-salles#espaces",
+          "apercu": "/_da/img/c_salle_03_salle.webp"
+        },
+        {
+          "texte": "Demande de renseignements",
+          "lien": "/location-de-salles#devis",
+          "apercu": "/_da/img/c_salle_03_salle.webp"
+        }
+      ]
+    },
+    {
+      "texte": "Agenda",
+      "lien": "/agenda",
+      "couleur": "claret",
+      "sous_menu": [
+        {
+          "texte": "Agenda",
+          "lien": "/agenda",
+          "apercu": "/_da/img/c_salle_02_salle.webp"
+        },
+        {
+          "texte": "Articles",
+          "lien": "/actualites",
+          "apercu": "/_da/img/n_v073.webp"
+        }
+      ]
+    }
+  ],
+  "pied": {
+    "nom": "Planète Bordeaux",
+    "lieu": "Beychac-et-Caillau",
+    "adresse": "Syndicat des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux<br/>1, route de Pasquina · 33750 Beychac-et-Caillau<br/>RN 89, sortie 5",
+    "accueil": "Accueil",
+    "telephone": "05 57 97 19 20",
+    "email": "accueil@planete-bordeaux.pro",
+    "reseaux": [
+      {
+        "texte": "Instagram",
+        "lien": "https://www.instagram.com/planeteBordeaux/"
+      },
+      {
+        "texte": "Facebook",
+        "lien": "https://www.facebook.com/planetebordeaux/?fref=ts"
+      }
+    ],
+    "mention": "L’abus d’alcool est dangereux pour la santé, à consommer avec modération.",
+    "copyright": "© 2026 Planète Bordeaux",
+    "liens_legaux": [
+      {
+        "texte": "Mentions légales",
+        "lien": "/mentions-legales"
+      },
+      {
+        "texte": "Plan du site",
+        "lien": "/plan-site"
+      },
+      {
+        "texte": "Cookies",
+        "lien": "/cookies"
+      },
+      {
+        "texte": "Politique de confidentialité",
+        "lien": "/politique-de-confidentialite"
+      }
+    ],
+    "espace_adherent": "Espace adhérent"
+  }
+}

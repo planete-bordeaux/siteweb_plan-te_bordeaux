@@ -1,0 +1,574 @@
+{
+  "titre": "Lettre d’information pro 20– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-20-2025",
+  "date": "2025-05-06",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 20– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-20-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°20-2025 du 15 mai",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "PRÊTS DE CONSOLIDATION",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis le 17 avril 2025, des prêts de consolidation de 5 à 12 ans, octroyés par les établissements bancaires volontaires, adossés à une nouvelle garantie de l’Etat dédiée à l’agriculture, sont pris en charge par l’Etat.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’aide consiste en la prise en charge du coût de la garantie publique, pour tout prêt garanti décaissé à compter du 20 février 2025 et avant le 31 décembre 2025 pour les exploitations agricoles justifiant d’un taux d’endettement global supérieur à 50% ou d’un rapport excédent brut d’exploitation (EBE) / chiffre d’affaires (CA) inférieur à 25%.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Deux précisions ont été apportées sur le dispositif des prêts de consolidation dans la FAQ de FranceAgrimer :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Point 36 : il est possible de prendre en compte les fonds propres réinjectés depuis la dernière comptabilité arrêtée et qui permettent d’améliorer la situation financière.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Point 38 : il est possible de prendre en compte les comptes courants d’associés dans le calcul des fonds propres, à condition de mettre en place une convention de blocage des comptes sur une durée minimale de 2 ans.<br/>\nSur ce dernier point il est conseillé aux demandeurs de  joindre  la convention de blocage des CCA dans « autres documents » dans le télé service PAD de FranceAgrimer (pour éviter aux services instructeurs d’avoir à les demander ensuite).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"https://www.franceagrimer.fr/Accompagner/Dispositifs-par-filiere/Aides-de-crise/Prets-de-consolidation-prise-en-charge-des-Commissions-de-Garanties-operees-par-Bpi-France\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "modele": "mb88345a9"
+      },
+      {
+        "titre": "DIFFICULTES FINANCIERES",
+        "liste_p": [
+          {
+            "texte": "<strong>N’attendez pas la cessation de paiement pour réagir</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont la nôtre, ont mis en place des permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires – pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Il reste 1 créneau disponible : vendredi 6 juin à 16h.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Avocat-300x199.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk240638\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma28aa55d"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "image": "/pro/wp-content/uploads/bassin2-240x300.jpg",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" data-ogsc=\"\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\"><strong data-ogsc=\"\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "titre": "JOURNÉE DE LA MER DU CAP FERRET",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les vins blancs sont à l’honneur pour la <span>Journée de la mer du Cap Ferret</span>, le <strong>dimanche 22 juin 2025</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Accords huître et vin blanc (sec) sont au programme ! Les ventes des dégustations (6 € le duo 6 huîtres + 1 verre de vin blanc) seront reversées à l’institut Bergonié.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A cette occasion, nous recherchons 3 ou 4 opérateurs bénévoles disponibles pour venir servir des vins, les leurs ainsi que d’autres références, de 12h à 15h, au Port de la vigne, au Cap Ferret.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "L’achat des vins, le transport des bouteilles et la fourniture du matériel seront gérés par le groupe blanc.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/dWu4ZX9iyxyQhe3j7\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3404897f"
+      },
+      {
+        "titre": "RAPPEL – BORDEAUX FÊTE LE VIN",
+        "liste_p": [
+          {
+            "texte": "<strong>Derniers créneaux disponibles</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "Il reste quelques <b>permanences pour lesquelles nous avons besoin de vous</b>, opérateurs de la filière !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<u>Pavillon vins blancs secs, doux et Crémant blancs</u> :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>Il reste 5 créneaux le SAMEDI SOIR et 10 le DIMANCHE SOIR</b> : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"4\" data-ogsc=\"\" href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00FVV0JBVYGDEtTBwNaS1UHBF5LWgddBEtWVVZQBwwDVFRSVlAYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\" title=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00FVV0JBVYGDEtTBwNaS1UHBF5LWgddBEtWVVZQBwwDVFRSVlAYBwddAwYFAlhLWFBUVUtXUlUHSwQCAwUaVFVUBQEEUAEFAF1VSlZXAQQAUARWS1ABVFRLUQAEAhpUAVIFHAQFVAoODlAGBVdfXw\">CLIQUEZ ICI</a><u></u></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Inscrivez-vous !",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "m98ea6bcf"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Sans-titre-1-8-300x200.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" data-ogsc=\"\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\"><strong data-ogsc=\"\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mb2882adb"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">WINE ENTHUSIAST</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le média Wine Enthusiast est partenaire depuis de nombreuses années des AOC Bordeaux – Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "L’inscription et la dégustation de références étant devenus payants en 2025, vous trouverez ci-dessous les détails pour cette année.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>1_Vins déjà présents sur le marché – </strong>IMPORTATEUR OBLIGATOIRE",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ouvert à toutes les AOC du Syndicat des Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION EN LIGNE sur la Wine Enthusiast Ratings Platform (WERP) : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "————-",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "65$ par référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Réduit à 52$ avec le code : <strong>Bordeaux101 </strong>(valable jusqu’à fin juillet).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "————-",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Contact : Kathy Buckley</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:buckleykmj@yahoo.com\" rel=\"noopener\" target=\"_blank\">buckleykmj@yahoo.com</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "————-",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour toutes les références inscrites avant le 28 mai, une dégustation sera réalisée dans les locaux du Syndicat des Bordeaux en juin 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Vous pouvez livrer</strong> <strong>2 bouteilles de la référence inscrite au Syndicat des Bordeaux avant le 30 mai.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour les autres, la livraison doit s’effectuer en direct auprès de Roger Voss.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "————-",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat, soit 25 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur. Refacturation à adresser au Syndicat des Bordeaux avec justificatif d’inscription sur la plateforme.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>2_Vins pas encore présents sur le marché US</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le média est en train de modifier son fonctionnement. Nous reviendrons vers vous prochainement pour vous présenter le protocole.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" data-ogsc=\"\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\"><strong data-ogsc=\"\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m6612bbdd"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "NEWSLETTER DE L’INFO DES BORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis plusieurs mois, vous êtes nombreux à avoir des <b>problèmes de réception de notre newsletter</b>. Veuillez-nous en excuser. Le problème est indépendant de notre volonté, identifié uniquement pour les adresses sur Orange et Wanadoo.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>Nous sommes à la recherche d’une nouvelle solution efficace</b>. Nous espérons mettre en place un nouveau système prochainement.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous rappelons que toutes les newsletters sont consultables en ligne sur le site internet de Planète Bordeaux : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" data-ogsc=\"\" href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\" title=\"https://www.planete-bordeaux.fr/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">CLIQUEZ ICI</a>.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de votre patience et votre compréhension.",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/IDB-300x259.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" data-ogsc=\"\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\"><strong data-ogsc=\"\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mee8ad66c"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/GDON-300x300.jpg",
+            "image_alt": "",
+            "modele": "m45f8062d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "NOMBRE ET DATES DES PREMIERS TRAITEMENTS",
+        "liste_p_2": [
+          {
+            "texte": "Le nombre et les premières dates de traitements obligatoires en 2025 contre la cicadelle de la flavescence dorée sont disponibles sur le site internet du GDON :",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "• En sélectionnant votre ou vos commune(s) :<strong> <a data-auth=\"NotApplicable\" data-linkindex=\"0\" data-ogsc=\"\" href=\"https://www.gdon-bordeaux.fr/toutes-vos-communes/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/toutes-vos-communes/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "• En téléchargeant la liste de toutes les communes :<strong> <a data-auth=\"NotApplicable\" data-linkindex=\"1\" data-ogsc=\"\" href=\"https://www.gdon-bordeaux.fr/uploads/Liste-alphabetique-du-nombre-de-traitement-par-commune-2025-avec-date-larvicide.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/Liste-alphabetique-du-nombre-de-traitement-par-commune-2025-avec-date-larvicide.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4faa641b"
+      },
+      {
+        "sous_titre": "INFORMATIONS INDÉPENDANTES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BORDEAUX WHITE TROPHY FALSTAFF",
+        "liste_p": [
+          {
+            "texte": "<strong>Dossier Spécial Blancs de Bordeaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le magazine Allemand Fastaff prépare une dégustation pour un dossier spécial sur les blancs de Bordeaux « <strong>Bordeaux White Trophy »</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO &amp; INSCRIPTION : <a href=\"/pro/wp-content/uploads/Bordeaux-White-Trophy_Description.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Clôture le 20 juin.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Falstaff-300x152.png",
+            "image_alt": "",
+            "modele": "mf0b982d5"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Romana Echensperger</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:wein@falstaff.com\" rel=\"noopener\" target=\"_blank\">wein@falstaff.com</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m34c38782"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/MSA-1-300x154.png",
+            "image_alt": "",
+            "modele": "m12aee282"
+          }
+        ],
+        "titre": "ÉLECTIONS DÉLÉGUÉS MSA",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Du 5 au 16 mai 2025, ont lieu les élections MSA qui sont l’occasion de porter ensemble la voix du monde agricole.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Il ne reste que qu’un jour pour voter et choisir vos délégués pour 5 ans.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>VOTE EN LIGNE : <a href=\"https://s3-eu-west-1.amazonaws.com/docs.smartp.com/localmarketing_622/A127FDE5-F142-B42C-1E5CF442C367F6C42829avrilPJVOTERPARINTERNET.pdf?CFID=728581&amp;CFTOKEN=9b47fa03b9dbace9-182EE61C-90F0-2553-86B7ABE47C236B5F\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m39e7548b"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

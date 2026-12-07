@@ -1,0 +1,748 @@
+{
+  "titre": "Pro newsletter 44– 2025",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-44-2025",
+  "date": "2025-10-22",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Pro newsletter 44– 2025",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-44-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 44-2025 of 30 October",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "MEMBERS",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – LEGAL DROP-IN SESSIONS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Several ODGs, including ours, have set up <strong>advice sessions with professionals – lawyers, chartered accountants, court-appointed administrators – </strong>to guide you towards the amicable or court procedures best suited to your situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Two slots are still available:",
+            "modele": "m6b7ce2ba"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Friday 31 October</strong>: <strong>10.30am</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Friday 7 November</strong>: <strong>3.30pm</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "One-hour slots. Registration required. These meetings are confidential.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/rdv-juridique-300x200.jpg",
+            "image_alt": "",
+            "modele": "m404f4caf"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mffb5f5ee"
+      },
+      {
+        "titre": "CLARET QUESTIONNAIRE",
+        "liste_p": [
+          {
+            "texte": "We need to know your <strong>plans for selling Bordeaux claret in 2025</strong> in order to adapt the 2026 promotional plan (countries and sales channels).<br/> <strong>If you produced claret in 2025</strong>, could you answer the questionnaire below (3 min)?",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>QUESTIONNAIRE: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScrV3yNXyhsm_NjUpbtUkRNyoXq9LBnYysR8gthRvAnWkxqXA/viewform\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Montage-bourguignonne-Claret-EDO_LD-88x300.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Your contact: Stéphanie SINOQUET</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:stephanie.sinoquet@planete-bordeaux.pro\">stephanie.sinoquet@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 25 / 06 80 56 56 78</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md4682653"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "UBB PARTNERSHIP",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "An adjustment to our partnership with Union Bordeaux Bègles has just been approved for the 2025 – 2026 season. <strong>We have seats for the matches, but fewer than before</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 operators will also be able to offer tastings of their wines at each match in the Halle aux Centenaires (before and after the match) to 500 people.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Registration is open for the<strong> next 3 matches (UBB / Pau, </strong><strong>UBB / Scarlets, UBB / Toulon).</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "titre": "PRE- AND POST-MATCH RECEPTIONS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We are looking for 2 operators to present their wines at the <strong>pre- and post-match receptions</strong>. Open only to AOC Bordeaux red, Bordeaux Supérieur red and Bordeaux white.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "1 operator in AOC Bordeaux or AOC Bordeaux Supérieur, red, who will have to supply <strong>42 bottles</strong>,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "1 operator in AOC Bordeaux or AOC Bordeaux Supérieur, white, who will have to supply <strong>24 bottles</strong>.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Each will receive 1 seat in the main stand to watch the match. No guests.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The wines will be purchased by the Syndicat des Bordeaux at the stock outil price. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>APPLICATION TO TAKE PART: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfprobFXPd5ESbs3lGyGLRHAa2Nr1rJx5kjbLe9pfpRTke_WQ/viewform\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Registration opens on Monday 3 November 2025 at 10am.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We will contact you to confirm your participation, where applicable.<br/> <strong> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> </strong><strong>Your contact: Valentine Bourdoit</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "TICKETS FOR THE MATCH",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "If you wish, seats are available in category 6 for you, your families, your suppliers or your employees. <em>2 seats maximum per operator.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>TICKET REQUEST</strong>: <a href=\"https://forms.gle/J6oHZq3HsGyk8Qzw8\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Registration opens on Monday 3 November 2025 at 10am.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<u>Please note, places are limited and reserved for operators producing AOC Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux </u>!",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Confirmation – or not – will be sent to you by email one week before the match, with the tickets (remember to check your spam folder).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong> </strong><strong>Your contact: Valentine Bourdoit</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma46b90a9"
+      },
+      {
+        "titre": "SALE OF LOGO-PRINTED STEMMED GLASSES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Following your many requests, we are considering selling stemmed glasses in boxes of 6, at trade prices.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "For still wine: the glasses would bear the “Bordeaux – Bordeaux Supérieur” logo, Paris model, 35 cl.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "For Crémant: the flutes would bear the “Crémant de Bordeaux” logo, Opale model, 17 cl.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<b>Price <u>estimated</u> at 14.40 € excl. VAT per box of 6 (i.e. 2.40 € excl. VAT per glass).</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "In order to determine the number of boxes to order (and therefore the price), we need to know how many operators may be interested. If you are interested in this offer, fill in the form.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "This is only an intention to purchase; no order will be placed online.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INTEREST IN GLASSES AT TRADE PRICES: <a href=\"https://forms.gle/wHTbmnE2v2h6oqnB8\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/verres-pro-1-235x300.png",
+            "image_alt": "",
+            "modele": "m35211138"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m2642b860"
+      },
+      {
+        "titre": "REMINDER – MARCHÉ DE NOËL DES BORDEAUX",
+        "liste_p": [
+          {
+            "texte": "<strong>Recruiting producers – artisans</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The 2025 edition of the « Marché de Noël des Bordeaux » will take place on 13 and 14 December 2025, at Planète Bordeaux. This year, we want to showcase <strong>the richness and diversity of our terroir.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We are therefore looking for members who are<strong> producers – artisans offering by-products or craft products </strong>(jams, juices, honey, pastries, grape-based cosmetics, decorative creations, etc.) to take part in this event.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Exhibitor fee: 65 €",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Opening hours: Saturday 13 and Sunday 14 December, 10am to 6pm",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As a reminder, the “Marché de Noël des Bordeaux” welcomes around 2,000 visitors every year!",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "If you would like to showcase your expertise and meet the general public in a friendly, festive atmosphere: <strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdNSkAn4IV4eUq3db6wZn9Bp3JYqeuNpgkfWjcez4PHBleQKw/viewform\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Flyer-Le-Village-de-Noel-2025_Recto-216x300.png",
+        "image_alt": "",
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m578f8772"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/James-Suckling.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Philippe BRESLAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:philippe.breslau@planete-bordeaux.pro\"><strong>philippe.breslau@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "JAMES SUCKLING TASTING (US)",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For the 3<sup>rd</sup> year running, the Syndicat des Bordeaux is offering you the chance to showcase your wine and have it scored by the media outlet “James Suckling”. <strong>Open to all colours of the 3 AOCs Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux, with no vintage restriction, whether or not present on the American market.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://forms.gle/jRtgHnVxfBMu3gM4A\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Only one wine per operator for this tasting.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>SAMPLES</strong>: delivery <strong>before 14 November 2025</strong>, 6.30pm (or taken from the promotion stock).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Limited places. Registration will close</strong> once the quota has been reached.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mcccadc4d"
+      },
+      {
+        "titre": "SAKURA AWARDS 2026 (JAPAN)",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The 13<sup>th</sup> edition of the Japanese competition « Japan Women’s Wine Awards » will take place in <strong>February 2026</strong>. This competition is<strong> open to all operators</strong>, who can take part individually.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cost: 24,200 JPY / entry (paid by the operator).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Registration has been open since early October and will close on 30 November.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00FCVMAB1cFDUsDB1MMS1VYB19LW1AEVktVBgEGBFQGAgAFU1MYVFMNUVVTA1tLVlYPUEtXUFQASwQFVAIaVA4GUQADAwEBUgAESlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Sakura-1-300x102.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<span><strong>Group shipment</strong></span>:",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "As last year, you can send your wines directly or take advantage of a grouped shipment through the Syndicate, which will be invoiced back to you.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "If you would like to take advantage of this grouped shipment:",
+            "modele": "ma258356e"
+          }
+        ],
+        "x_msonormals": [
+          {
+            "texte": "<strong>Shipping costs</strong> (which will be re-invoiced to you):<strong> €40 / reference</strong>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<strong>Delivery</strong> of the wines to the Syndicate <u>without fail before</u><strong> 14 November 2025, 6.30pm.</strong>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "<strong>REGISTRATION FOR THE GROUPED SHIPMENT </strong>: <a href=\"https://forms.gle/LLDygbgtjfyrq7pD8\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: </strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>Philippe BRESLAU</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:philippe.breslau@planete-bordeaux.pro\"><strong>philippe.breslau@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m999a0831"
+      },
+      {
+        "sous_titre": "WINE TOURISM",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – SHOWCASE YOUR WINE TOURISM OFFER!",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Do you offer a <strong>permanent wine tourism experience</strong> (visit, tasting, accommodation, workshop, food…)?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Showcase your estate and your activities</strong> on our communication channels: <strong>website, newsletters and social media</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "By sharing your information, you help to:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Increase the visibility</strong> of your estate with the general public,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Attract new visitors</strong>,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Collectively promote</strong> the richness of the AOC Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux vineyards.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>FILL IN THE FORM</strong><strong>: <a href=\"https://forms.gle/2Vse8qdx2wcYVheU6\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Registration closes on 7 November 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Oenotourisme-002-300x300.png",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mde6a3548"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "SURVEYING COMPLETED",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Since 8 August, GDON teams have surveyed more than <strong>4,300 ha</strong> of <strong>vines</strong> in <strong>206 municipalities</strong> and identified <strong>8,203 vines</strong> showing yellows symptoms.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Field data is being processed. If you have vines marked with blue or pink paint, you will receive a <strong>letter in January</strong> telling you whether the vines are to be grubbed up and how many per plot.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Read more about grubbing-up: <strong><a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Prospection-gdon-300x233.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc6f0cbb5"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

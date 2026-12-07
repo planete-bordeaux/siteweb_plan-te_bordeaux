@@ -1,0 +1,583 @@
+{
+  "page": "Our appellations",
+  "url": "/en/who-are-we/our-appellations",
+  "seo": {
+    "title": "Our appellations"
+  },
+  "pg_hero": {
+    "titre": "Our <span class=\"edo rv\">appellations</span>"
+  },
+  "lp": {
+    "bouton": "In this section",
+    "liste_li": [
+      {
+        "lien": "Presentation",
+        "lien_adresse": "/en/category/who-are-we/presentation-en",
+        "element": "<a href=\"/en/contact\">Contact</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Partners",
+        "lien_adresse": "/en/who-are-we/partners",
+        "element": "<a href=\"/en/who-are-we/partners\">Partners</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Our appellations",
+        "lien_adresse": "/en/who-are-we/our-appellations",
+        "element": "<a class=\"active\" href=\"/en/who-are-we/our-appellations\">OUR APPELLATIONS</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Contact us",
+    "texte_2": "SYNDICAT DES BORDEAUX (reception)",
+    "element": "<span>Tel.: <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+    "lien": "Contact",
+    "lien_adresse": "/en/contact",
+    "corps": [
+      {
+        "titre": "Land and production (harvest 2017)",
+        "modele": "mf3679ac1"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "AOC Bordeaux rouge : 63.89% of the production, 35 526 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "AOC Bordeaux Supérieur rouge : 17.48% of the production, 11 890 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "AOC Bordeaux blanc : 9.46% of the production, 5 792 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "AOC Bordeaux Supérieur blanc : 0.02% of the production, 13 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "AOC Bordeaux rosé : 6.40% of the production, 3 781 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "AOC Bordeaux clairet : 0.70% of the production, 497 hectares",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "AOC Crémant de Bordeaux : 2.05% of the production, 777 hectares",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m8bac5d91"
+      },
+      {
+        "titre": "The main grape varieties of Bordeaux",
+        "modele": "mf3679ac1"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "<a href=\"/en/cepages/grape-merlot\">Merlot</a> (for roundness)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<a href=\"/en/cepages/cabernet-sauvignon\">Cabernet Sauvignon</a> (for full bodiedness)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<a href=\"/en/cepages/cabernet-franc\">Cabernet Franc</a> (for finesse)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<a href=\"/en/cepages/sauvignon-blanc-gris\">Sauvignon</a> (for aroma)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<a href=\"/en/cepages/semillon\">Sémillon</a> (for structure and boldness)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<a href=\"/en/cepages/muscadelle\">Muscadelle</a> (for the bouquet)",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m940d896d"
+      },
+      {
+        "image": "/wp-content/uploads/CarteUltraSimp2011_UK-811x1024.png",
+        "modele": "mb27e675f"
+      },
+      {
+        "image": "/wp-content/uploads/appellations-bordeaux-blanc.png",
+        "image_alt": "AOC Bordeaux white",
+        "sous_titre": "AOC Bordeaux white",
+        "liste_p": [
+          {
+            "texte": "<em>Freshness has found its colour </em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Tasty whites</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Bordeaux whites are characterized by a light fruity aroma (apricot, citrus, peach), with floral (box tree, locust tree flower) and sometimes a hint of toasted aromas coming from an ageing in oak barrels. Very refreshing, no need to wait to drink these wines. Bordeaux isn’t just red but also great dry whites!",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>White food pairing</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "From the aperitif to desert, a wine like this can be appreciated anywhere and with any type of food, from an aperitif to sea food, as long as it is served at a low temperature (6 or 7 degrees). This white can also be served with white meat such as roast chicken. There is no going wrong with Bordeaux blanc. It will charm you with its delicate fruity and floral aromas.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Wine pairing:</strong>",
+        "liste_li": [
+          {
+            "element": "All type of fish",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Shell fish",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "White meats",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Goat’s cheese",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Exotic or fresh fruits",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "And as an aperitif",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Stocking time:</strong> 2 years for a dry white, 3 to 5 years for wines aged in oak barrels.",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Serving temperature:</strong> 8-10°C",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "m7c800ec8"
+      },
+      {
+        "image": "/wp-content/uploads/appellations-bordeaux-superieur-blanc.png",
+        "image_alt": "AOC Bordeaux Supérieur Blanc",
+        "sous_titre": "AOC Bordeaux Supérieur Blanc",
+        "liste_p": [
+          {
+            "texte": "<em>Not dry, nor liquorous, just sweet</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Even if this wine is made from the same grape varieties, this sweet wine isn’t anything like a dry white Bordeaux. Made with overripe grapes, this wine can be kept in the cellar for a few years. It’s very aromatic and sweet, but boasts freshness.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Wine pairing:</strong>",
+        "liste_li": [
+          {
+            "element": "For an aperitif",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Foie gras",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "White meats",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Smelly cheeses",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "With deserts",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Cellaring time:</strong> 2 to 3 years.",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Serving temperature:</strong> 9-12°C",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "mb68953d2"
+      },
+      {
+        "thumbs": [
+          {
+            "image": "/wp-content/uploads/appellations-bordeaux-rose.png",
+            "image_alt": "AOC Bordeaux Rosé and Bordeaux Clairet",
+            "modele": "m81fd6271"
+          },
+          {
+            "image": "/wp-content/uploads/appellations-bordeaux-clairet.png",
+            "image_alt": "AOC Bordeaux Rosé and Bordeaux Clairet",
+            "modele": "m81fd6271"
+          }
+        ],
+        "sous_titre": "AOC Bordeaux Rosé and Bordeaux Clairet",
+        "liste_p": [
+          {
+            "texte": "<em>La vie en rose</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Bordeaux rosé and Bordeaux clairet are said to be summer wines. These beautiful light, delicate wines are so refreshing. These soft wines boast freshness and are meant to be tasted as soon as possible. Made with love, to brighten up your table. No need to be a pro to taste these wines. Bordeaux rosé and Bordeaux clairet are simple yet so good. Sophisticated and refined, we just love them.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Bordeaux Rosé, a fruity wine for a tasty time</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Bordeaux rosé is known for its light pink colour. This comes from a short maceration of only a couple of hours, whereas Bordeaux clairet can be a few days. In this short time, the wine develops floral, citrus and even spice aromas. We recommend that you serve these wines at a low temperature (8 degrees maximum) and to always have a bottle in the refrigerator just incase. You never know…",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Bordeaux Clairet, why hesitate between a red and a rosé?</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "One of the first wines produced from the Bordelaise vineyard, Bordeaux clairet has a much deeper colour than the rosé. More vinous than rosés, but much lighter than red especially when tasted at the right temperature (11 degrees).  This wine offers an intense bouquet of red fruits and subtle tannins that make it more vinous, full bodied than a Bordeaux rosé.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Food pairing:</strong>",
+        "liste_li": [
+          {
+            "element": "Picnics and BBQ’s",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Mixed salads",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "All types of sea food",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Exotic dishes",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Red fruit deserts",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "With an aperitif, tapas or amuse-bouche",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Cellaring time:</strong> 1 to 2 years",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Serving temperature:</strong> 8-10°C",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "m90209d75"
+      },
+      {
+        "image": "",
+        "image_alt": "AOC Bordeaux Red",
+        "sous_titre": "AOC Bordeaux Red",
+        "liste_p": [
+          {
+            "texte": "<em>Simplicity in a bottle</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>A thousand shades…</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Benefiting from a vast territory , diversity of soil, climate and vines, Bordeaux offers a large range of wonderful wines to suit everyone. Even if each bottle is unique, this AOC boasts ripe fruit.",
+            "modele": "m9f6a8f54"
+          },
+          {
+            "texte": "<strong>… for the pleasures of tasting</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Bordeaux red is a moment of conviviality and we say that its simplicity is in a bottle. It doesn’t matter how fancy or not your meal is, Bordeaux red will always stand tall on a table. An easy drinking wine that everyone can afford and appreciate on any occasion. A beautiful structure with a lovely roundness in mouth.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Wine brand</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "When you think about « Bordeaux » , Château comes to mind, but Bordeaux can also mean much more. Meaning that a good red can also come from a quality blend made in trader’s wineries or wine cooperatives. Behind the label hides much more than a simple red wine, it hides a vintage of secrets just waiting to be discovered.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Food pairing:</strong>",
+        "liste_li": [
+          {
+            "element": "Most red meats",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Charcuterie platters",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Pasta « al dente »",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Strawberry or raspberry tart",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Cellaring time:</strong> 3 to 5 years",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Serving temperature:</strong> 17°-18°C",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "m8adf0251"
+      },
+      {
+        "image": "/wp-content/uploads/appellations-bordeaux-superieur-rouge.png",
+        "image_alt": "AOC Bordeaux Supérieur Red",
+        "sous_titre": "AOC Bordeaux Supérieur Red",
+        "liste_p": [
+          {
+            "texte": "<em>A fine wine for a superior time</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Extracting the best from our terroir</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Often made from old vines, an ageing of nine months minimum is required, mostly in oak barrels … To earn the appellation of Bordeaux Superieur, wine makers are particularly strict when it comes to the elaboration of their Bordeaux superieur in order to produce a quality red wine. This is also the chance for the winemaker to excel in his work.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Only time will tell </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Even if Bordeaux Superieur are consumed young, they are still very eloquent, and with a bit of patience, they turn out to be rich with aromatic intensity. Bordeaux Supérieur red reveals aromas of ripe fruits, spices and toasted notes. It is said that these wines don’t age, but improve on special occasions. Have fun discovering and of course sharing a fine bottle of Bordeaux Supérieur.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Food pairing:</strong>",
+        "liste_li": [
+          {
+            "element": "Game, Poultry, and duck",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Leg of lamb",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Simmered dishes",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Sauteed mushrooms, ceps",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Chocolate deserts",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Cellaring time:</strong> 5-8 years",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Serving temperature:</strong> 17-18°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "m21d7e3aa"
+      },
+      {
+        "image": "/wp-content/uploads/appellations-bordeaux-cremant.png",
+        "image_alt": "AOC Crémant de Bordeaux",
+        "sous_titre": "AOC Crémant de Bordeaux",
+        "liste_p": [
+          {
+            "texte": "<em>The wine with a sparkle</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Worthy of the best</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cremant already existed in the 19<sup>th</sup> century, but it wasn’t until 1990 that the AOC was made. It’s now part of the biggest wines in the region of Bordeaux. Like its cousins from Alsace, Bourgogne and Champagne, Cremant is still made with the traditional methods thanks to the famous Dom Perignon.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>L’effervescence façon Bordeaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Fine and persistent bubbles, glittering dress, Crément de Bordeaux is the perfect option for festive occasions. Served in an ice bucket at 5 to 6 degrees. Nothing better than starting off the night with a pop! Its freshness and liveliness brings out the best of an aperitif. If you wish, It can also accompany a three course meal.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<strong>Wine and food pairing:</strong>",
+        "liste_li": [
+          {
+            "element": "Shell fish",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "White meats",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Cheese",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Patisserie",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "And for an aperitif",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Cellaring time:</strong> 2 to 3 years",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Serving temperature:</strong> 6- 8°",
+            "modele": "m45744b8b"
+          }
+        ],
+        "modele": "m21d7e3aa"
+      },
+      {
+        "image": "/wp-content/uploads/fine-bordeaux.jpg",
+        "image_alt": "FINE BORDEAUX",
+        "sous_titre": "FINE BORDEAUX",
+        "liste_p": [
+          {
+            "texte": "<em>Spirits made in Bordeaux</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The geographical indication of Fine Bordeaux indicates that all eaux-de-vies must be aged in oak containers. This brandy is obtained by a double distillation of white grape varieties.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Fine Bordeaux has a distinct amber colour and characterized by its intense but subtle nose with fruity, floral and citrus fruit aromas, as well as a discreet aroma of butter and honey. In mouth, the attack is soft and pleasant expressive power and generosity in every sip. The end of mouth is persistent and subtle with a fruity side that covers the whole palate.",
+            "modele": "ma258356e"
+          }
+        ],
+        "aoc_reds": [
+          {
+            "texte": "<strong>Serving temperature:</strong> 18 degrees in summer and room temperature in winter",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Cellaring time:</strong> no limit",
+            "modele": "m45744b8b"
+          },
+          {
+            "texte": "<strong>Grades:</strong>",
+            "modele": "m45744b8b"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "« Vielle Fine » and « VSOP », eaux de vie that has been aged for at least 4 years",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "« Napoléon » eaux de vie that has been aged for at least 6 years",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "« XO » ou « Hors d’âge » eaux de vie that has been aged at least 10 years",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "The year of harvest in ten years.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m1b7d307b"
+      }
+    ]
+  },
+  "art_blk": {
+    "titre": "The art of tasting",
+    "liste_p": [
+      {
+        "texte": "To appreciate the value of Bordeaux, no need to complicate things. So here are a few tips to evaluate your Bordeaux like an expert. All you need to do is use your senses.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>Sight</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Hold your glass to the light and give it a tilt. This will allow you to see the wine’s complete colour range, reflects and clarity. You can then give the glass a quick swirl to observe the wine’s ‘legs’ or ‘tears’ that run down the side of the glass.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>Smell</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Take a sniff, without swirling the wine, then a second time with a swirl. This movement brings out more aromas. There are potentially thousands of aroma components in one glass of wine, so let the information filter through to your brain. Each person’s perception of a wine can be different.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>Taste</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Finally, take a small sip of wine and swirl it around the mouth. Breathe in air to filter the wine for about ten seconds to let it express itself. The first thing you will notice is the suppleness, freshness and volume of the wine. Then the amount of structure the wine has. The persistence of the aromas will reveal themselves when you swallow the wine.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Last tip, it is best to use a tulip shaped glass to appreciate the wines full range of flavours and aromas.",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

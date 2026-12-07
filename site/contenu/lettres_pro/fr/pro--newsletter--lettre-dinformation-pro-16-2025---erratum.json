@@ -1,0 +1,185 @@
+{
+  "titre": "Lettre d'information Planète Bordeaux Pro",
+  "url": "/pro/newsletter/lettre-dinformation-pro-16-2025-_-erratum",
+  "date": "2025-04-18",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d'information Planète Bordeaux Pro",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-16-2025-_-erratum\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°16 bis - 2025 du 18 avril",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une erreur s’est glissée dans notre newsletter d’hier (N°16 – 2025 du 17 avril) concernant le lien d’inscription pour le pavillon Bordeaux rouge et Bordeaux Supérieur rouge de Bordeaux Fête le Vin 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Veuillez nous en excuser.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ci-dessous l’article avec les bons liens.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous attendons nombreux à vous inscrire pour ce bel évènement !",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me4b19624"
+      },
+      {
+        "titre": "BORDEAUX FÊTE LE VIN",
+        "liste_p": [
+          {
+            "texte": "<strong>A vos agendas pour l’édition 2025 !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "C’est reparti pour une nouvelle édition de Bordeaux Fête le Vin, rendez-vous incontournable de notre filière, <strong>du 19 au 22 juin 2025</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Les AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux seront cette année présents sur 3 pavillons :",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "<span>Bordeaux et Bordeaux Supérieur rouge</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">INSCRIPTION PAVILLON ROUGE : </span>",
+            "lien": "<strong>CLIQUEZ ICI</strong>",
+            "lien_adresse": "/pro/wp-content/uploads/Appel-BFV-2025-Pavillon-Vins-Rouge_V2.pdf",
+            "modele": "mda4f47df"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span>Vins rosé, clairet et Crémant de Bordeaux rosé</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION PAVILLON ROSÉS : <a href=\"/pro/wp-content/uploads/Appel-BFV-2025-Pavillon-Vins-Roses_V1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span>Vins blancs secs, doux et Crémant blancs</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION PAVILLON BLANC : <a href=\"/pro/wp-content/uploads/Appel-BFV-2025-Vins-Blancs-de-Bordeaux_V1-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong><span>Avec une grande nouveauté cette année</span> : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>La possibilité donnée aux visiteurs de commander en ligne tous les vins dégustés pendant l’évènement !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Chaque vin servi devra donc être proposé à la vente sur une plateforme en ligne (Market Place) développée pour l’occasion.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>FONCTIONNEMENT DE LA MARKET PLACE : <a href=\"/pro/wp-content/uploads/Notice-operateurs-Marketplace-BFV-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>FAQ complémentaire : <a href=\"/pro/wp-content/uploads/FAQ-Operateurs-–-Marketplace-Bordeaux-Fete-le-Vin.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Appel-BFV-150x150.png",
+        "image_alt": "",
+        "image_2": "/pro/wp-content/uploads/Logo-BFV-25-150x150.png",
+        "image_2_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous attendons nombreux !",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m76b4c2a5"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

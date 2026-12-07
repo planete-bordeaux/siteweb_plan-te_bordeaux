@@ -1,0 +1,77 @@
+{
+  "titre": "Le rapport d’activité 2025",
+  "url": "/pro/news-pro/le-rapport-dactivite-2025",
+  "date": "2025",
+  "seo": {
+    "title": "Le rapport d'activité 2025 | Planète Bordeaux",
+    "description": "L’Assemblée Générale de votre Syndicat s’est tenue vendredi 13 mars 2026. Ont été validées la clôture des comptes de l’exercice 2024/2025 et des",
+    "og_title": "Le rapport d'activité 2025 | Planète Bordeaux",
+    "og_description": "L’Assemblée Générale de votre Syndicat s’est tenue vendredi 13 mars 2026. Ont été validées la clôture des comptes de l’exercice 2024/2025 et des"
+  },
+  "art": {
+    "lien": "Accueil",
+    "lien_adresse": "/pro",
+    "lien_2": "Actualités",
+    "lien_2_adresse": "/pro/news-pro",
+    "titre": "Le rapport d’activité 2025",
+    "corps": [
+      {
+        "texte": "L’Assemblée Générale de votre Syndicat s’est tenue vendredi 13 mars 2026.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Ont été validées <strong><span>la clôture des comptes de l’exercice 2024/2025 et des modifications de statuts</span></strong> par vos 164 délégués. Cette assemblée a également permis de faire un point sur <strong><span>les chiffres de récolte, d’arrachage</span></strong>, et de présenter le <strong><span>rapport d’activité 2025</span></strong> de votre Syndicat.",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>DECOUVREZ LE RAPPORT  : <a href=\"/pro/wp-content/uploads/rapport-final-V2.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "modele": "ma258356e"
+      }
+    ],
+    "texte": "Espace adhérent",
+    "lks": [
+      {
+        "lien": "Toutes les actualités pro",
+        "lien_adresse": "/pro/news-pro",
+        "modele": "m8d4713bc"
+      },
+      {
+        "lien": "L’Info des Bordeaux",
+        "lien_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+        "modele": "ma736279e"
+      },
+      {
+        "lien": "Contacts",
+        "lien_adresse": "/pro/contact",
+        "modele": "ma736279e"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

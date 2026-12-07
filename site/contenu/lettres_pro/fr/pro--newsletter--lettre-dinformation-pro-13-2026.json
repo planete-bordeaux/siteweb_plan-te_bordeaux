@@ -1,0 +1,854 @@
+{
+  "titre": "N°13 – 26 mars 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-13-2026",
+  "date": "2026-03-20",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°13 – 26 mars 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-13-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°13-2026 du 26 mars",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "CONFÉRENCE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous trouverez ci-dessous le programme de la conférence <strong>« Formes juridiques et exploitation viticole : enjeux actuels » </strong>qui se tiendra le jeudi 23 avril à 18 h au Syndicat des Bordeaux à Beychac et Caillau. Elle sera animée par Monsieur Pascal TROUILLOT, expert-comptable du Cabinet TROUILLOT à la Réole.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PROGRAMME : <a href=\"/pro/wp-content/uploads/Programme-conference-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La conférence se terminera par une séance de questions/réponses.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de confirmer votre participation par email :<strong> <a href=\"mailto:contact@planete-bordeaux.fr\">contact@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "titre": "PRÊT DE CONSOLIDATION BANCAIRE 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La circulaire encadrant la mesure a été publiée : <strong><a href=\"https://www.franceagrimer.fr/sites/default/files/2026-03/D%C3%A9cision%20FAM_GRETEA%202026_INTV-GECRI-2026-07%20.pdf?utm_source=brevo&amp;utm_campaign=894%20-%20Prt%20de%20consolidation%20Mesures%20de%20crise%20Embauche%20saisonniers%20Webinaires%20ACM%20Annonces%20diverses%20Permanences%20conseil&amp;utm_medium=email\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les demandes de prises en charge des commissions de garanties opérées par BPI France seront prises en compte à partir du 13 avril 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous pouvez vous rapprocher de vos établissements bancaires pour la mise en place de ces prêts.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Toutes les informations et formulaires sont accessibles depuis la page spéciale dédiée au dispositif.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "<strong>ACCÉDER AU SITE : <a href=\"https://www.franceagrimer.fr/aides/prets-de-consolidation-2026-prise-en-charge-des-commissions-de-garanties-operees-par-bpi?utm_source=brevo&amp;utm_campaign=894%20-%20Prt%20de%20consolidation%20Mesures%20de%20crise%20Embauche%20saisonniers%20Webinaires%20ACM%20Annonces%20diverses%20Permanences%20conseil&amp;utm_medium=email\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/FranceAgriMer-e1641311080389-300x170.jpg",
+        "image_alt": "",
+        "modele": "m114d6095"
+      },
+      {
+        "titre": "MESURES EN FAVEUR DU MONDE AGRICOLE FACE À LA CRISE DE L’ÉNERGIE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Face à la forte hausse des prix du gazole non-routier, du gaz et des engrais qui alourdit les coûts de production des agriculteurs, le Gouvernement a annoncé le 23 mars un ensemble de mesures exceptionnelles destinées à préserver leurs trésoreries et à soutenir la viabilité des exploitations et l’alimentation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://vigneron-independant-aquitaine.com/wp-content/uploads/2026/03/Mesures-de-crise.pdf?utm_source=brevo&amp;utm_campaign=894%20-%20Prt%20de%20consolidation%20Mesures%20de%20crise%20Embauche%20saisonniers%20Webinaires%20ACM%20Annonces%20diverses%20Permanences%20conseil&amp;utm_medium=email\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8819bef6"
+      },
+      {
+        "image": "/pro/wp-content/uploads/IMG_6828-@ODG-BBBS_LD-200x300.jpg",
+        "image_alt": "",
+        "titre": "MESURES DE PRÉVENTION CONTRE LE GEL DE LA VIGNE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous rappelons les mesures de prévention contre le gel de la vigne.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/MESURES-DE-PREVENTION-CONTRE-LE-GEL-DE-LA-VIGNE-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md66d91c3"
+      },
+      {
+        "sous_titre": "FERMETURES EXCEPTIONNELLES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre service Capsules sera fermé pour inventaire le <strong>mardi 31 mars</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de votre compréhension.",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Capsules-225x300.jpg",
+        "image_alt": "",
+        "modele": "mf55a83e1"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/2026_IMG_9457_LD-rotated-e1774540388441-288x300.jpg",
+            "image_alt": "",
+            "modele": "m2e0f23b1"
+          }
+        ],
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La Cave des Bordeaux sera fermée pour inventaire le <strong>lundi 30 mars</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de votre compréhension.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Raphaël Némond</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\" rel=\"noopener\" target=\"_blank\">raphael.nemond@planete-bordeaux.pro</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4727ebec"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BETTANE ET DESSEAUVE – CIVB",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le CIVB a mis en œuvre en 2026 un partenariat inédit avec les équipes de Bettane et Desseauve. <strong>Une grande dégustation de 1 000 cuvées sera réalisée à l’aveugle à Paris le 29 mai.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Toutes AOP et couleurs du vignoble Bordelais sont autorisées.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO &amp; INSCRIPTION : <a href=\"https://forms.cloud.microsoft/pages/responsepage.aspx?id=GhGtSji2BkuM-V52px1sFC_w9s_wwB1CjXnbBRK5NAJUQ1hSQlZHR1AySDFBNU5XUjJIMlhVVjJYNy4u&amp;route=shorturl\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Inscriptions ouvertes jusqu’au jeudi 2 avril 9h.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "166 places sont disponibles pour le territoire des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux. Un tirage au sort sera réalisé s’il y a trop d’inscrits.",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/QRCode-pour-Bettane-Desseauve-Dossier-special-Bordeaux-2026-300x300.png",
+            "image_alt": "",
+            "modele": "md15cde48"
+          }
+        ],
+        "modele": "m171682d2"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Etiquette_Bordeaux-Claret_FR_Rouge-300x262.png",
+        "image_alt": "",
+        "titre": "PLV BORDEAUX CLARET",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous proposons de la PLV <strong>Bordeaux claret</strong> dans le cadre de vos démarches commerciales pour vous aider à<strong> référencer vos vins ou obtenir des mises en avant dans les points de vente</strong>. Cette PLV a surtout été réfléchie pour des circuits sélectifs et être facilement transportable (pour être donnée à vos agents, commerciaux ou directement aux établissements).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous proposons (gratuitement) :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "des sacs 1 bouteille",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des sous-verres",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des stickers",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des cartes postales.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Vous produisez du Bordeaux claret et souhaitez en bénéficier ? </strong>Merci de renseigner le questionnaire suivant avant le vendredi 10 avril.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/1HoT6HpTKheju3bqcIIcKot3rDYS2pYO81IF1Uec-ecA/edit\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m0c337097"
+      },
+      {
+        "titre": "JURY DE DÉGUSTATION",
+        "liste_p": [
+          {
+            "texte": "<strong>Finale de la Sélection des Bordeaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons le plaisir de vous inviter en tant que dégustateur professionnel à la finale de la « Sélection des Bordeaux 2026  » des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Elle se déroulera le vendredi 10 avril de 10h30 à 12h30 au Syndicat des Bordeaux, en salle de dégustation.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour vous inscrire, merci de remplir le questionnaire avant le 1<sup>er</sup> avril.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION JURY : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfaT5esdtiOdUfaRXVStYGeCgxHIhJzfcichRHzX_LFnpSq_A/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Degustation-cremants-202x300.png",
+            "image_alt": "",
+            "modele": "mf237743e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m50bf1817"
+      },
+      {
+        "titre": "RAPPEL – GUIDE HACHETTE DES VINS",
+        "liste_p": [
+          {
+            "texte": "<strong>Bordeaux blanc sec et Crémant</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "C’est au tour des AOP Bordeaux blancs secs et Crémant d’être sollicités pour la prochaine dégustation pour le guide Hachette :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux blanc 2025</strong>, ou 2024 si élevé en barrique",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Crémant de Bordeaux (blanc ou rosé)</strong>, dernière mise en vente à la sortie du Guide en septembre",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Les vins ne doivent pas déjà avoir été décrits dans le Guide 2026.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins doivent être sur le marché à l’automne 2026.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ne présenter qu’un millésime par AOP",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins de marque sont limités à 3 vins toutes AOP confondues.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les négociants ne peuvent présenter que les domaines dont ils ont l’exclusivité.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déposer <strong>2 </strong><strong>échantillons par vin, capsulés en CRD, </strong>dont une bouteille nue, étiquette <strong><span>retenue par un élastique uniquement</span>.</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bien noter sur le carton : Guide Hachette des Vins + nom de l’appellation",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "Joindre <u>pour chaque vin</u> une <strong>fiche de présentation</strong> intégralement remplie, accompagnée de son <u>étiquette et sa contre-étiquette agrafées</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> : <a href=\"/pro/wp-content/uploads/Fiche-inscription-producteurs-2027.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉPOT</strong> : UNIQUEMENT les <strong>lundi 30 </strong>et <strong>mardi 31 mars 2026</strong>, de 10h à 12h et de 14h à 17h, à l’accueil du Syndicat des Bordeaux (1 route de Pasquina, 33750 Beychac et Caillau).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CALENDRIER DES DÉPÔTS : <a href=\"/pro/wp-content/uploads/Calendrier-Guide-Hachette.png\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+            "image_alt": "",
+            "modele": "mfb6b97eb"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>merveilleau.francois@outlook.fr</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mac3904eb"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "WINE ENTHUSIAST",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert aux vins présents ou non sur le marché américain. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Syndicat des Bordeaux a reconduit son partenariat avec le média Wine Enthusiast. Ouvert à toutes les couleurs des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "65$ par référence.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réduit à 52$ avec le code : <strong>BDXOST0526 </strong>(valable jusqu’au 20 mai).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong>  : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span>IMPORTANT</span></strong> : <strong>Roger Voss se déplacera au Syndicat des Bordeaux le 16 avril prochain</strong>, pour une dégustation de toutes les références inscrites au préalable sur la plateforme en ligne (Wine Enthusiast Ratings Platform).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez participer, inscrivez vous en ligne et livrez 2 bouteilles de la référence, au Syndicat des Bordeaux, <span>avant le mardi 14 avril 18h30</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "____",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat, soit 25 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur. Facture à adresser au Syndicat des Bordeaux avec justificatif d’inscription (QR code) sur la plateforme.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" rel=\"noopener\" target=\"_blank\"><strong>CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4324d801"
+      },
+      {
+        "sous_titre": "LA CAVE DES BORDEAUX",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-Cave-des-Bordeaux-300x204.png",
+            "image_alt": "",
+            "modele": "m85885bc9"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Raphaël Némond</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\" rel=\"noopener\" target=\"_blank\">raphael.nemond@planete-bordeaux.pro</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "VOTRE CAVE OUVERTE À TOUS",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span>Le saviez-vous</span> ? Au sein du site Planète Bordeaux se trouve <strong>La Cave des Bordeaux</strong>, véritable vitrine de nos AOP, avec plus de 600 références de vins. ",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En chiffre, en 2025 :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "20 000 bouteilles vendues",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "200 k€ de chiffre d’affaires",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Panier moyen : 66€ TTC",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Vous souhaitez intégrer La Cave des Bordeaux ?</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Prenez connaissance du règlement ci-dessous et faites-le-nous savoir en remplissant le formulaire d’intérêt.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "Nous reviendrons vers vous.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>RÈGLEMENT : <a href=\"/pro/wp-content/uploads/La-CAVE-des-Bordeaux-_-Nouveau-reglement-interieur_Octobre-2025-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INTÉGRER LA CAVE : </strong><strong><a data-linkindex=\"0\" data-ogsc=\"\" data-outlook-id=\"d6b09b7f-a767-4579-891f-25f6003eff49\" href=\"https://forms.gle/3q8JQ3eVXK3Nke8D9\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9ee5db1b"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Arrachage-cep-FD-300x300.jpg",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "ARRACHAGE DES CEPS INFECTES",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les ceps marqués à la peinture bleue ou rose doivent être <strong>arrachés avant le 1er avril 2026</strong>. Si vous n’avez pas reçu le courrier, contactez-nous !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour éviter la propagation de la flavescence dorée, il est indispensable d’arracher les ceps infectés avant l’éclosion des cicadelles ayant lieu à partir d’avril.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En effet, les cicadelles naissent saines mais elles absorbent la bactérie en se nourrissant sur une vigne contaminée et la transmettent ensuite à d’autres vignes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfd60193d"
+      },
+      {
+        "sous_titre": "INFORMATION INDÉPENDANTE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "CONCOURS MONDIAL DE BRUXELLES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Concours mondial de Bruxelles se déroule cette année en 4 sessions distinctes pour évaluer de manière professionnelle chaque type de vin selon leurs spécificités.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous avez manqué l’inscription pour les vins rosés (dégustation à Ciro du 27 au 29 mars prochain), vous pouvez encore vous inscrire pour les 2 sessions en cours, à savoir :",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "1_<strong>Sessions vins rouge et blanc :</strong>",
+        "liste_li": [
+          {
+            "element": "<strong>PLUS D’INFO : <a href=\"https://concoursmondial.com/fr/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>INSCRIPTION : <a href=\"https://registration.concoursmondial.com/index.php?page=identification\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Envoi des échantillons : <a href=\"https://concoursmondial.com/fr/session-vins-rouges-blancs/inscription-session-vins-rouges-et-blancs/#samples-shipping\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Date limite d’inscription : 31/03/2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>2_Sessions vins effervescent : </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "<strong>PLUS D’INFO : <a href=\"https://concoursmondial.com/fr/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>INSCRIPTION : <a href=\"https://registration.concoursmondial.com/index.php?page=identification\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Envoi des échantillons : <a href=\"https://concoursmondial.com/fr/session-vins-effervescents/inscription-session-vins-effervescents/#samples-shipping\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Date limite d’inscription : 31/03/2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Cnocurs-Mondial-Bruxelles.jpg",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre contact :",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:concours@vinopres.com\">concours@vinopres.com</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>+32 478 21 27 32</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "md372242b"
+          }
+        ],
+        "modele": "mcdb84268"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

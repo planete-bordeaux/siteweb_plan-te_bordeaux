@@ -1,0 +1,26 @@
+{
+  "titre": "Bordeaux CLARET",
+  "url": "/en/accueil/bordeaux-claret",
+  "date": "2026-02-07",
+  "seo": {
+    "title": "Bordeaux CLARET"
+  },
+  "lnav": {
+    "bouton": "In this section",
+    "lien": "Bordeaux CLARET",
+    "lien_adresse": "/en/accueil/bordeaux-claret",
+    "element": "<a class=\"active\" href=\"/en/accueil/bordeaux-claret\">Bordeaux CLARET</a>"
+  },
+  "lp_main": {
+    "corps": [
+      {
+        "texte": "Bordeaux Claret is a red wine that will surprise you. It’s a fruity, light red full of deliciousness. No strong tannins, no pronounced oak, just fruit and lovely freshness!<br/> Served chilled, it can be enjoyed at any time, especially as an aperitif. The perfect companion for an impromptu after-work drink, a game of cards, a board game with friends, an evening on the terrace or a spontaneous dinner. Bordeaux CLARET naturally finds its place in every convivial moment. With claret there are no rules: it can be drunk on its own, in a cocktail or even with ice cubes!",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Heir to a style born in the 12th century and brought back into fashion in 2025, Bordeaux Claret reconciles history and modernity.",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

@@ -1,0 +1,675 @@
+{
+  "titre": "N°38 – 17 septembre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-38-2026",
+  "date": "2026-09-14",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°38 – 17 septembre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-38-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°38 - 2026 du 17 septembre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "MATCH RUGBY UBB – LOU RUGBY",
+        "liste_p": [
+          {
+            "texte": "<strong>Samedi 3 octobre, 14h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me0769b91"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des places en catégorie 6 sont disponibles pour partager ce moment avec vos familles, fournisseurs et salariés.",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "m334e56af"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité (70 en tout)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2 places maximum par opérateur",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdej5n82Q1pIr98zQNEyMmJEne60OHLNcDYZ7IvpMRWIEyfaw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Ouverture des demandes le lundi 21 septembre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Clôture des demandes le vendredi 25 septembre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "Ce formulaire est une demande et non une confirmation de réservation. Merci d’attendre le mail de confirmation qui vous sera envoyé avant le match.",
+            "modele": "m334e56af"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AU RÉCEPTIF",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons 2 opérateurs pour présenter leurs vins lors du <strong>réceptif d’avant match</strong><strong> le samedi 3 octobre</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour chaque match nous aurons besoin <strong>42 bouteilles de rouge, 18 de blanc et 18 de rosé, en AOP Bordeaux </strong><strong>ou Bordeaux Supérieur.</strong> Celles-ci seront réparties entre les 2 opérateurs sélectionnés.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Chacun pourra venir avec un accompagnateur.rice et bénéficiera de 2 places en catégorie 6 pour assister à la rencontre.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PARTICIPATION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScW6-rV2hXVV26CH9vsXsUrzDqOsAYTulkaQChrazezIM0FWg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Clôture des demandes le vendredi 25 septembre à 9h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil </strong>(entre 2,95 € et 4,20 € HT, selon le profil).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md8255b34"
+      },
+      {
+        "titre": "BOXERS DE BORDEAUX",
+        "liste_p": [
+          {
+            "texte": "<strong>NOUVEAU PARTENARIAT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons conclu un tout nouveau partenariat avec le club de hockey <strong>Boxers de Bordeaux</strong> (Ligue Magnus).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des places sont disponibles pour assister au match.<br/>\n2 producteur.ice.s (avec 1 accompagnateur.rice chacun) seront autorisés à aller sur place faire<br/>\nla promotion de leurs vins lors des réceptifs d’avant match et entre les tiers-temps.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "sous_titre": "RENCONTRE BOXERS DE BORDEAUX – CHAMONIX",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Vendredi 2 octobre 2026, 20h15</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/boxers-de-bordeaux-logo-png_seeklogo-270529-300x300.png",
+            "image_alt": "",
+            "modele": "m6bd700fb"
+          },
+          {
+            "texte": "<strong>Patinoire Mériadeck<br/>\n</strong>95 Cours Maréchal Juin, 33000 Bordeaux",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4451e4e9"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des places sont disponibles pour partager ce moment avec vos familles, fournisseurs et salariés.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Conditions :",
+            "modele": "m334e56af"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité à 40;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2 places maximum par opérateur.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScKxNHVuvOPV339_ABtnUYkFPZkalNuDtftzJGzVkPH5vm1dw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Ouverture des demandes le lundi 21 septembre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Clôture des demandes le vendredi 25 septembre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Ce formulaire est une demande et non une confirmation de réservation. Merci d’attendre le mail de confirmation qui vous sera envoyé avant le match.",
+            "modele": "m334e56af"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AUX RÉCEPTIFS",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons 2 opérateurs pour présenter leurs vins lors des réceptifs d’avant match et entre les tiers-temps le vendredi 2 octobre.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Nous recherchons pour ce match 60 bouteilles de rouge, 24 de blanc, en AOP Bordeaux ou Bordeaux Supérieur. Celles-ci seront réparties entre les 2 opérateurs sélectionnés.<br/>\nChacun pourra venir avec un accompagnateur.rice et bénéficiera de 2 places pour assister à la rencontre.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PA</strong><strong>RTICIPATION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScwah8AloSRyZr-2VrWyVLp6YrwCRv3lMxdN_9Ju9dixB5hVQ/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Clôture des demandes le vendredi 25 septembre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil (entre 2,95 € et 4,20 € HT, selon le profil).",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "m334e56af"
+          }
+        ],
+        "modele": "m4d4bd16c"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Etiquette_Bordeaux-Claret_FR_Rouge-300x262.png",
+            "image_alt": "",
+            "modele": "mc151db8e"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:stephanie.sinoquet@planete-bordeaux.pro\">stephanie.sinoquet@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 23</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "DÉGUSTATION CLARET CAVISTE",
+        "x_elementtoproofs": [
+          {
+            "texte": "AANA organise un voyage à Bordeaux avec une <strong>vingtaine de cavistes de France</strong>. Nous avons l’opportunité de <strong>leur faire déguster des Bordeaux Claret le dimanche 5 octobre au soir</strong>.",
+            "modele": "m591c72dc"
+          },
+          {
+            "texte": "<strong>Nous cherchons 2 à 3 producteurs ou négociants</strong> pour leur faire découvrir leur Bordeaux Claret, au cours d’un dîner assis dans un restaurant à Bordeaux (lieu à confirmer). ",
+            "modele": "m591c72dc"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Fournir 3 bouteilles.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION  : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScKwU1iknbtJ4NM6d-zAhYSyMdAm7JVGMbcReSLpobY9t_ZuA/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m79ff94d8"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "VINEXPO ASIA 2027",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Syndicat envisage une présence avec un stand collectif sur le salon <b>Vinexpo Asia 2027</b>, qui se tiendra à <b>Hong Kong du</b> <b>8 au 10 juin</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le stand serait composé d’un espace de free tasting (environ 30 références) et de comptoirs individuels co-exposants, pour des producteurs d’AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, déjà présents sur le marché asiatique ou en capacité de l’être.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le Syndicat prendrait en charge l’organisation du stand en lui-même avec l’envoi des vins en amont, la logistique, la communication, la collaboration avec l’AANA…",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une partie du stand serait prise en charge par le Syndicat, mais une participation financière serait demandée aux opérateurs participants (frais de transport à leur charge + 50% du stand et de l’hébergement). Le budget restant estimé par opérateur est d’environ 3200 € HT + les frais de vol.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une dizaine d’opérateurs avaient manifesté leur intérêt lors d’un sondage réalisé en août. <b>Il est encore possible de s’inscrire.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>Si vous souhaitez participer au déplacement et être co-exposant sur le stand du Syndicat des Bordeaux lors du salon Vinexpo Asia 2027 à Hong Kong, contactez-nous par email avant le mardi 22 septembre 18h30.</b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2026-09-17-161611-300x300.png",
+            "image_alt": "",
+            "modele": "mf7aa1b83"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.pro\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m073a54ce"
+      },
+      {
+        "sous_titre": "LA CAVE DES BORDEAUX",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/Logo-Cave-des-Bordeaux-1-300x204.png",
+            "image_alt": "",
+            "modele": "m605cd9c0"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.pro\">raphael.nemond@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La Cave des Bordeaux sera <b>fermée les mardi 29 et mercredi 30 septembre</b> pour cause d’inventaire annuel.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>La réouverture aura lieu dès le jeudi 1 octobre aux horaires habituels.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous invitons donc à anticiper vos livraisons de vins.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m0af6879d"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Votre service Capsules sera fermé pour inventaire le <strong>mercredi 30 septembre toute la journée, ainsi que le jeudi 1<sup>er</sup> octobre au matin</strong>. Nous rouvrirons au public le jeudi à 14h.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de votre compréhension.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:sylvie.dutrain@planete-bordeaux.pro\"><strong>sylvie.dutrain@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 33</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/GDON-5-300x300.jpg",
+            "image_alt": "",
+            "modele": "m17881485"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">SYMPTÔMES À SIGNALER ?</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous avez repéré un ou plusieurs ceps douteux, contactez votre GDON qui pourra venir sur place faire un diagnostic. Un prélèvement pourra être effectué et le GDON prendra en charge l’analyse du laboratoire pour confirmer la présence de flavescence dorée ou de bois noir.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Pour en savoir plus, téléchargez les éventails des symptômes :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Cépages noirs : <a href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-ROUGE-WEB.pdf\">CLIQUEZ ICI</a> </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Cépages blancs : <a href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-blanc-WEB.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "md5d6c5ee"
+      },
+      {
+        "sous_titre": "INFORMATION INDÉPENDANTE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/VISUEL-CGVM-2026-e1789482877530.jpg",
+        "image_alt": "Planète Bordeaux Pro",
+        "modele": "m8a6c053e"
+      },
+      {
+        "titre": "LE CONCOURS DES GRANDS VINS DU MONDE REVIENT À MÂCON LE 20 NOVEMBRE 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Après une première édition qui a réuni des producteurs de 13 pays et un jury de 18 nationalités, le Concours des Grands Vins du Monde organise sa <strong>2ᵉ édition le vendredi 20 novembre 2026 à Mâcon</strong>, en Bourgogne.",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "Ce concours est ouvert aux vins de tous pays, toutes régions et tous cépages. Les échantillons sont évalués par un jury professionnel international, selon une feuille de notation conforme aux normes internationales.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "<strong>Dates à retenir :</strong>",
+            "modele": "m334e56af"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Inscriptions ouvertes jusqu’au 23 octobre 2026",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réception des échantillons jusqu’au 6 novembre 2026 (Cave du Comité des salons, avenue Pierre Bérégovoy, 71000 Mâcon)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Concours : vendredi 20 novembre 2026",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Publication du palmarès : samedi 21 novembre 2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Tarif : 130 € HT par échantillon.",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS ET INSCRIPTION : <a href=\"http://concoursvinsmonde.com\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:laurence.goujon@concours-des-vins.com\"><strong>laurence.goujon@concours-des-vins.com</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>03 85 21 30 40</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma3e37c20"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

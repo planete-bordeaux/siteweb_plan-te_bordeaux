@@ -1,0 +1,186 @@
+{
+  "page": "Contacts",
+  "url": "/pro/en/contact",
+  "seo": {
+    "title": "Contact & opening hours of the Syndicate | Planète Bordeaux",
+    "description": "Find the opening hours and contacts at your Syndicat des vins AOC Bordeaux & Bordeaux Supérieur.",
+    "og_title": "Contact & opening hours of the Syndicate | Planète Bordeaux",
+    "og_description": "Find the opening hours and contacts at your Syndicat des vins AOC Bordeaux & Bordeaux Supérieur.",
+    "og_image": "https://www.planete-bordeaux.fr/pro/wp-content/uploads/contact-planete-bordeaux.png"
+  },
+  "pp_hero": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "titre": "Contacts",
+    "image": "/_da/img/n_v107.webp",
+    "image_alt": "A freshly cut bunch in a hand, in the golden light of harvest time",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "ct": {
+    "corps": [
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "ct53_cs": [
+          {
+            "texte": "<strong>SYNDICAT DES BORDEAUX (reception and services for professionals)<br/> </strong>Tel.: 05 57 97 19 20<br/> Email: <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a>",
+            "modele": "m9bd9871d"
+          },
+          {
+            "texte": "<strong>PLANÈTE BORDEAUX (visit and wine shop)<br/> </strong>Tel.: 05 57 97 19 20<br/> Email: <a href=\"mailto:accueil@planete-bordeaux.pro\">accueil@planete-bordeaux.pro</a>",
+            "modele": "m9bd9871d"
+          }
+        ],
+        "texte": "<strong>RN 89 – exit 5 – 33 750 Beychac et Caillau</strong>",
+        "lien": "View on a map",
+        "lien_adresse": "https://goo.gl/maps/J8ZyMx7Dx7A2",
+        "ct53_cs_2": [
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>Opening hours (reception and services for professionals, except CAPSULE SERVICE and WINE SHOP):</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Monday to Friday from 9:00 to 12:30 and from 14:00 to 17:30.",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m70ac582f"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>CAPSULE SERVICE opening hours</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Monday to Thursday from 8:30 to 12:00 and from 14:00 to 16:30.",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Friday from 8:30 to 12:00.",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m7908811e"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>WINE SHOP opening hours (for deliveries and purchases)</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Monday to Friday from 10:00 to 12:30 and from 14:00 to 18:30.",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<em>Closed on Saturdays, Sundays and public holidays.</em>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m7908811e"
+          }
+        ],
+        "modele": "mb18d7410"
+      }
+    ],
+    "image": "/pro/wp-content/themes/planete-bordeaux/images/contact-email.png",
+    "image_alt": "View on a map",
+    "etiquette": "Company",
+    "form_groups": [
+      {
+        "etiquette": "Name <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m03bb3a6e"
+      },
+      {
+        "etiquette": "First name <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m1122c884"
+      },
+      {
+        "etiquette": "Company name",
+        "modele": "m0ac81a26"
+      },
+      {
+        "etiquette": "Address",
+        "modele": "m9afd6e20"
+      },
+      {
+        "etiquette": "Postcode",
+        "modele": "mb3150f9d"
+      },
+      {
+        "etiquette": "Town <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m1b7905a7"
+      },
+      {
+        "etiquette": "Email <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m74c2ce56"
+      },
+      {
+        "etiquette": "You are",
+        "modele": "m291df7b8"
+      },
+      {
+        "etiquette": "Your message <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m59c183d1"
+      },
+      {
+        "etiquette": "Would you like to receive our newsletter?",
+        "radio_inlines": [
+          {
+            "modele": "m9bf57f8d"
+          },
+          {
+            "modele": "m0c87e2a0"
+          }
+        ],
+        "modele": "m0a32fd6b"
+      },
+      {
+        "etiquette": "GDPR",
+        "modele": "m3bd5cee9"
+      },
+      {
+        "modele": "m4e8c0c9a"
+      }
+    ],
+    "texte": "The information collected is processed electronically. The recipients of the data are professionals in the wine industry. In accordance with the « Informatique et Libertés » law of 6 January 1978, you have the right to access and rectify the information concerning you. If you wish to exercise this right and obtain information about yourself, please contact us."
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Your information",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Contact us",
+            "bouton_adresse": "/pro/en/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "All our Infos in one click!",
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "page": "Planète Bordeaux Pro newsletter",
+  "url": "/pro/en/info-speciale-le-mot-du-president",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Planète Bordeaux Pro newsletter",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/info-speciale-le-mot-du-president\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-haut.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-centre-gauche.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-centre-right.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "texte_2": "Special info",
+    "tables": [
+      {
+        "sous_titre": "Dear Colleague,",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Clearly, there are times in life when pursuing your passion, doing your job or simply earning a living is difficult, if not impossible.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For several years, we winegrowers have been hard hit by climatic and economic conditions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "And once again, we have been hit hard by frost. Over the last two nights, temperatures dropped as low as -5°C in places, badly damaging our most advanced vines. The frost struck the low-lying areas, but also the plateaus, which are usually less exposed.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "It is still too early to assess the damage caused by this cold snap, which comes at the time when the vine is at its most fragile.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "From the information passed on by the Syndicate’s Delegates, we can see that the impact is very uneven, depending on the sector, the growth stage of the vines, the grape varieties and the exposure, but it seems more marked in the south of the department (Graves / Sauternes).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "However, we will have to wait until the risk of frost is over and monitor how our plots develop before drawing up an accurate assessment of the extent of the damage.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "In the meantime, we will need unity, solidarity and resilience to get through this particularly difficult period.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Syndicate’s elected representatives and staff remain on hand to answer your questions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Stéphane GABARD<br/> President,",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m758bc2e4"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2021\"> L'INFOS<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/news-pro/les-rendez-vous-juridiques\"> LES RDV<br/> JURIDIQUES </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\"> REGULATIONS<br/> AND FORMS </a>",
+        "modele": "mdec0c84d"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://fr.pinterest.com/planetebordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+            "image_alt": "pinterest",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "me236c64f"
+      }
+    ]
+  }
+}

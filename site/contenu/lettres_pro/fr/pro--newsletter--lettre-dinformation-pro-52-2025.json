@@ -1,0 +1,365 @@
+{
+  "titre": "Lettre d'information Planète Bordeaux Pro",
+  "url": "/pro/newsletter/lettre-dinformation-pro-52-2025",
+  "date": "2025-12-23",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d'information Planète Bordeaux Pro",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-52-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°52-2025 du 24 décembre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "image": "/pro/wp-content/uploads/Voeux-Fin-dannee-2025-slider-wordpressGP-accueil-300x125.png",
+        "image_alt": "",
+        "modele": "m2c1d9bdc"
+      },
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/affichette-212x300.png",
+            "image_alt": "",
+            "modele": "mccccf8ec"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Sandrine RODRIGUES</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:sandrine.rodrigues@planete-bordeaux.fr\">sandrine.rodrigues@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 23</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "REUNIONS DE SECTEUR 2025-2026",
+        "liste_p_2": [
+          {
+            "texte": "<strong>A vos agendas !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Sur le mois de janvier 2026, le président de votre Syndicat, Michel-Eric Jacquin, vous invite à participer aux <strong>réunions de secteur. </strong>Ces réunions sont des <strong>moments d’échanges importants</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "6 dates sont programmées. Venez à la réunion de votre secteur ou à une autre.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Au programme ?</strong> Un point sur la situation économique et l’arrachage, les mesures de crise, les élections (pour certains secteurs), la simplification (cahiers des charges), la segmentation des Bordeaux, les actions de promotions proposées et le GDON des Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO</strong> : <strong><a href=\"/pro/wp-content/uploads/T_reunion-2025-2026-dates_V2.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9d71fceb"
+      },
+      {
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En raison des fêtes de fin d’année, votre Syndicat sera exceptionnellement fermé les vendredi <strong>26 décembre</strong> et vendredi <strong>2 janvier</strong>.",
+            "modele": "maf3ea38a"
+          },
+          {
+            "texte": "Merci de votre compréhension.",
+            "modele": "mf1f7f49d"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Nous-sommes-fermes-300x300.png",
+        "image_alt": "",
+        "modele": "m9150f66a"
+      },
+      {
+        "titre": "<b><span data-olk-copy-source=\"MessageBody\">REGLES ETIQUETAGE</span></b>",
+        "x_msonormals": [
+          {
+            "texte": "La DGCCRF vient de publier un guide sur les règles d’étiquetage et de présentation des produits vitivinicoles.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "GUIDE ETIQUETAGE : <a href=\"/pro/wp-content/uploads/guide-dgccrf-regles-etiquetage-vitivinicoles-professionnels-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "Contact : DREETS 05 55 12 20 47 ou dreets-na.polec@dreets.gouv.fr",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "modele": "m6c19a938"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<b><span data-olk-copy-source=\"MessageBody\">NOUVEAU CAHIER DES CHARGES</span></b>",
+        "x_msonormals": [
+          {
+            "texte": "Une nouvelle version du cahier des charges Crémant de Bordeaux a été publiées début décembre.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Les modifications portent uniquement sur la redélimitation de l’aire d’AOC sur certaines communes (tableau récapitulatif à la fin du document).",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "CDC Crémant de Bordeaux : <a href=\"/pro/wp-content/uploads/CDC-Cremant-de-Bordeaux-2025-12-11.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "modele": "m3f119c65"
+          },
+          {
+            "texte": "Contact : <strong>Nathalie SAINT-MARC</strong>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "texte": "<strong>05 57 97 38 10</strong>",
+        "modele": "mec18f6cd"
+      },
+      {
+        "sous_titre": "PROMOTION FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "GUIDE HACHETTE DES VINS – Nouvelle dégustation",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La commission Guide Hachette réalise un nouvel<strong> appel à échantillons</strong> pour les vins suivants :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux rouge 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux Supérieur rouge 2024</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Les vins ne doivent pas déjà avoir été décrits dans le Guide 2026.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins doivent être sur le marché à l’automne 2026.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ne présenter qu’un millésime par AOC",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins de marque sont limités à 3 vins toutes AOC confondues.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les négociants ne peuvent présenter que les domaines dont ils ont l’exclusivité.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déposer <strong>2 </strong><strong>échantillons par vin, capsulés en CRD, </strong>dont une bouteille nue, étiquette <strong><span>retenue par un élastique uniquement</span>.</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bien noter sur le carton : Guide Hachette des Vins + nom de l’appellation",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "Joindre <u>pour chaque vin</u> une <strong>fiche de présentation</strong> intégralement remplie, accompagnée de son <u>étiquette et sa contre-étiquette agrafées</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> : <a href=\"/pro/wp-content/uploads/Fiche-inscription-producteurs-2027.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉPOT</strong> : UNIQUEMENT les <strong>mercredi 7 </strong>et <strong>jeudi 8 janvier 2026</strong>, de 10h à 12h et de 14h à 17h, à l’accueil du Syndicat des Bordeaux (1 route de Pasquina, 33750 Beychac et Caillau).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CALENDRIER DES DÉPÔTS : <a href=\"/pro/wp-content/uploads/Calendrier-Guide-Hachette.png\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+            "image_alt": "",
+            "modele": "mfb6b97eb"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>merveilleau.francois@outlook.fr</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7812b814"
+      },
+      {
+        "sous_titre": "GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">BILAN 2024 PAR COMMUNE</span>",
+        "x_msonormals": [
+          {
+            "texte": "En complément de la carte interactive, nous avons édité un tableau qui répertorie les observations sur toutes les communes du territoire.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Les communes sont classées par ordre alphabétique.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Tableau par commune : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/uploads/Bilan-par-commune-2025-web.pdf\" title=\"https://www.gdon-bordeaux.fr/uploads/Bilan-par-commune-2025-web.pdf\">CLIQUEZ ICI</a>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Carte interactive : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.gdon-bordeaux.fr/campagne-2025/\" title=\"https://www.gdon-bordeaux.fr/campagne-2025/\">CLIQUEZ ICI</a>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "Si vous avez des questions, n’hésitez pas à nous joindre par mail ou par téléphone.",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6003e61c"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

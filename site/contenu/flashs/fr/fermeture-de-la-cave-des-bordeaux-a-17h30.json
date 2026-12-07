@@ -1,0 +1,96 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/fermeture-de-la-cave-des-bordeaux-a-17h30",
+  "date": "2026-08-04",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "lien": "",
+      "image": "/wp-content/uploads/Slider-fermeture-17H30-4.png",
+      "image_alt": "Planète Bordeaux Pro",
+      "modele": "m55cc7c88"
+    },
+    {
+      "liste_p": [
+        {
+          "texte": "<strong>Votre cave ne pourra malheureusement pas assurer : </strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Les dégustations,",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Les conseils cave,",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "La conversion de points.",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "<strong>Veuillez nous excuser de la gêne occasionnée.</strong>",
+          "modele": "ma258356e"
+        }
+      ],
+      "modele": "mdf5b989c"
+    },
+    {
+      "texte": "<b>L’équipe de la Cave des BORDEAUX</b>",
+      "liste_p": [
+        {
+          "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "m4f8bbf36"
+    }
+  ],
+  "texte_3": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

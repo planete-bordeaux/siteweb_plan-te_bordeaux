@@ -1,0 +1,458 @@
+{
+  "titre": "Lettre d’information pro 4 – 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-4-2025",
+  "date": "2025-01-16",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 4 – 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-4-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°4-2025 du 23 janvier",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<strong><span data-olk-copy-source=\"MessageBody\">RAPPEL – LES DIFFICULTÉS FINANCIÈRES DANS VOS ENTREPRISES S’ACCUMULENT ? IL NE FAUT PAS ATTENDRE LA CESSATION DE PAIEMENT POUR RÉAGIR</span></strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont la vôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "texte": "Une permanence se tiendra le mardi<strong> 11 février 2025</strong> au Syndicat des Bordeaux, sur les créneaux horaires suivants : 14h, 15h et 16h.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces consultations sont confidentielles, gratuites et durent une heure.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "Réservation obligatoire par mail ou téléphone.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Valentine BOURDOIT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk976725\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<strong><span data-olk-copy-source=\"MessageBody\">RAPPEL – VINEXPO PARIS</span></strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Préparez vos rendez-vous professionnels !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le Syndicat met à votre disposition des espaces de rendez-vous sur son stand.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous n’avez pas de stand sur place, vous pouvez dès maintenant réserver vos créneaux pour recevoir vos clients, prospects… sur le stand du Syndicat.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Créneaux d’1h. Tarif : 50€ / créneau</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les espaces peuvent recevoir jusqu’à 4 personnes et sont composés d’une table et de chaises.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2024-08-20-171020-300x224.png",
+            "image_alt": "",
+            "modele": "m8f13eb6a"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">INSCRIPTION</span></strong> : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.office.com/e/zG9Qp0gAZi\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.office.com/e/zG9Qp0gAZi\"><b>CLIQUEZ ICI</b></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "Les opérateurs devront se présenter pour leur rendez-vous, mais ne pourront pas rester sur le stand entre chaque.",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m9e677025"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<b><span data-olk-copy-source=\"MessageBody\">COURRIERS D’ARRACHAGE</span></b>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un courrier a été envoyé aux exploitants ayant des <b>ceps marqués à la peinture rouge</b> pour un <b>arrachage avant le 1<sup>er</sup> avril 2025</b>. Si vous n’avez pas reçu le courrier, <b><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/le-gdon/nous-contacter/\" title=\"https://www.gdon-bordeaux.fr/le-gdon/nous-contacter/\">contactez-nous </a></b>!",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il est indispensable d’arracher les ceps malades avant l’éclosion des cicadelles possible à partir d’avril pour <b>éviter la propagation</b> de la flavescence dorée.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En effet, <b>les cicadelles naissent saines </b>mais elles absorbent la bactérie en se nourrissant sur une vigne contaminée et la transmettent ensuite à d’autres vignes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2025-01-21-104343-e1737452682170-282x300.png",
+            "image_alt": "",
+            "modele": "mbc00686d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md32089d9"
+      },
+      {
+        "sous_titre": "INFORMATIONS INDÉPENDANTES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "L’UNION GIRONDINE ÉVOLUE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "lien": "https://www.union-girondine.com/",
+            "image": "/pro/wp-content/uploads/bandeau.png",
+            "image_alt": "",
+            "modele": "med05db54"
+          }
+        ],
+        "modele": "m3e00f761"
+      },
+      {
+        "titre": "ÉLECTIONS CHAMBRE D’AGRICULTURE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votez en ligne ou par vote postale, jusqu’au 31 janvier 2025, pour désigner vos représentants à la Chambre d’Agriculture de Gironde, pour un mandat de 6 ans.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a href=\"https://chambres-agriculture.fr/le-reseau-chambres/qui-sommes-nous/elections-2025-des-chambres-dagriculture\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/logo_ca_gironde-1-296x300.jpg",
+            "image_alt": "",
+            "modele": "m2ae716d3"
+          }
+        ],
+        "modele": "mce63b5c6"
+      },
+      {
+        "titre": "LE GRAND TASTING® PRO 2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des vignerons de toutes les appellations, sélectionnés par les experts B+D, donnent rendez-vous aux professionnels pour une journée de dégustation.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">80 exposants et plus de 1 000 visiteurs professionnels ! (CHR, Distribution, Presse)</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Lundi 7 avril 2025 de 11h à 18h, Pavillon Wagram – Paris 17e",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFORMATIONS : <a href=\"/pro/wp-content/uploads/Le-Grand-Tasting-Pro-2025_compressed.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"/pro/wp-content/uploads/Bulletin-dinscription-Le-Grand-Tasting-Pro-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/logo-bettane-desseauve-300x206.webp",
+            "image_alt": "",
+            "modele": "m606859da"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "mc23852d9"
+      },
+      {
+        "titre": "FORMATIONS MFR DE VAYRES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">La MFR de Vayres poursuit son accompagnement auprès de vous dans la mise en conformité réglementaire pour le certificat individuel des <strong>produits phytopharmaceutiques : Certiphyto.</strong></span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a href=\"https://mfr-vayres.fr/les-formations/certiphyto/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"/pro/wp-content/uploads/Fiche-individuelle-inscription-positionnement-Certiphyto-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/MFR_de_Vayres-e1737381381369-284x300.jpg",
+        "image_alt": "",
+        "texte": "<b>Votre contact : MFR de Vayres</b><br/>\n <b><a data-linkindex=\"1\" href=\"mailto:a.jarry@mfr-vayres.fr\" title=\"mailto:a.jarry@mfr-vayres.fr\">a.jarry@mfr-vayres.fr</a></b>",
+        "texte_2": "<b>05 57 74 85 30</b>",
+        "modele": "m2ee9af99"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/logo-2-300x207.png",
+            "image_alt": "",
+            "modele": "m426630b3"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Chambre d’Agriculture de la Gironde</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"2\" href=\"mailto:concours@gironde.chambagri.fr\" title=\"mailto:concours@gironde.chambagri.fr\">concours@gironde.chambagri.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 35 51 88 </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">CONCOURS DE BORDEAUX VINS D’AQUITAINE 2025</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La 69<sup>e</sup> édition du Concours de Bordeaux Vins d’Aquitaine se tiendra le samedi 26 avril au Palais des Congrès.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFORMATIONS :<a href=\"https://www.concours-de-bordeaux.com/\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les inscriptions sont ouvertes jusqu’au 31 janvier.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://inscription.concours-de-bordeaux.com/connexion\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Tarif : 108 € TTC par échantillon",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m09d1d2d0"
+      },
+      {
+        "titre": "ÉDITION DU CONCOURS DE TAILLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La 6<sup>e</sup> édition du concours de taille aura lieu le samedi 8 mars 2025 à 9h, à la cave coopérative de Romagne.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "Inscription gratuite, par mail ou sur place avant 9h30 !",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFORMATIONS : <a href=\"/pro/wp-content/uploads/Concours-de-taille-affiche-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/concours-e1737362624680-300x139.jpg",
+            "image_alt": "",
+            "modele": "m1b78b537"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : JA du Canton de L’Entre-Deux-Mers</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:concoursdetaille0203@gmail.com\" rel=\"noopener\" target=\"_blank\"><strong>concoursdetaille0203@gmail.com</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m66a6147e"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

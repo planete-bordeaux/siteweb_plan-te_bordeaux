@@ -1,0 +1,455 @@
+{
+  "titre": "Pro newsletter 28– 2025",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-28-2025",
+  "date": "2025-07-08",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Pro newsletter 28– 2025",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-28-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 28-2025 of 10 July",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PRESIDENT’S EDITORIAL",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "IN THE FACE OF CONTEMPT, WE MOBILISE!",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Once again, the Bordeaux wine industry has been humiliated.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Once again, our work, our expertise and our passion are being sold off cheaply, trampled on and sacrificed by the supermarket chains.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Lidl has once again crossed the red line by offering an AOC Bordeaux wine at 1.99€, reduced to 1.39€ on the second item purchased.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "By putting Bordeaux wines on its shelves at prices that defy all reason, Lidl is sending a clear message: the winegrower’s work is now worth nothing.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "At these prices, no decent pay is possible.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "At these prices, our production costs are not respected in any way.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "At these prices, it is our future being sold off, our image being tarnished, our terroir being scorned.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "While we are putting forward concrete proposals to protect our profession – changes to the Egalim law, the setting up of producer organisations, a ban on selling below production costs – Lidl is choosing to play the arsonist by pouring petrol on the fire.",
+            "modele": "ma258356e"
+          }
+        ],
+        "h3s": [
+          {
+            "modele": "mc39db357"
+          },
+          {
+            "sous_titre": "Enough! Enough is enough!",
+            "modele": "m1e0a1947"
+          }
+        ],
+        "texte": "It is time to say stop. It is time to remember that behind every bottle of Bordeaux wine there is a man, a woman, a family, an estate, a story, a region.",
+        "h3s_2": [
+          {
+            "modele": "mc39db357"
+          },
+          {
+            "sous_titre": "We are therefore calling for a massive and determined mobilisation on Saturday 12 July from 6am, outside Lidl stores (more information to come in a special flash on Friday).",
+            "modele": "m1e0a1947"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Not only to challenge the retailer but to send a strong signal to our political decision-makers: regulation can wait no longer.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "If the State does not take its responsibilities, then an entire sector will be doomed.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We must stand together. We must present a united front.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Together, united, we can shift the lines.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "sous_titre": "See you on Saturday morning, in large numbers, visible and mobilised to save Bordeaux!",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Let’s believe in Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Stephane-GABARD-2-300x146.png",
+            "image_alt": "",
+            "modele": "m4eb9a8ad"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Your President,",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Stéphane Gabard",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m88ba0bff"
+      },
+      {
+        "sous_titre": "MEMBERS",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "CIVB ELECTIONS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Meeting at their general assembly on Monday 7 July, the members of the CIVB renewed their governing bodies at the end of Allan Sichel’s term of office.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Bernard Farges (winegrower) has been elected President of the interprofessional body for 3 years</strong>. In his statement of intent, he set out a roadmap drawn up jointly by the winegrowing and négoce families, built around 4 priorities: reducing the vineyard area, innovating, reviving consumption (notably by redirecting promotional investment towards converting it into sales and towards wine tourism), and supporting exports. He also announced his wish to set up a winegrowing/négoce co-presidency.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Stéphane Gabard and Stéphane Héraud were also elected to the CIVB Board</strong> as representatives of Bordeaux – Bordeaux Supérieur.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\"> GRUBBING-UP</span>",
+        "liste_p": [
+          {
+            "texte": "Wave 2 of sanitary grubbing-up has now closed (6,000 €/ha).",
+            "modele": "m5947c6f3"
+          },
+          {
+            "texte": "<strong>Individual exemptions may be considered, until the end of July</strong> (« exemptions granted by the prefect due to exceptional circumstances or in duly justified cases of force majeure » as specified in the order), at the express request of operators.",
+            "modele": "m5947c6f3"
+          },
+          {
+            "modele": "m39569c04"
+          },
+          {
+            "texte": "<strong>Your contact: DDTM</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 47 30 51 29</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "<b>Only a few days remain before the closing of the</b><b> national grubbing-up scheme known as “Ukraine”</b> (4,000 €/ha):",
+        "liste_li": [
+          {
+            "texte": "Deadline for carrying out the work and submitting grubbing-up declarations to the CVI postponed to Monday 21 July 2025.",
+            "modele": "mc4ae5491"
+          },
+          {
+            "texte": "Deadline for submitting payment applications via the PAD online service postponed to Tuesday 22 July 2025 at 12 noon.",
+            "modele": "m10604230"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: FAM</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 35 31 40 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "In the Gironde, from 1 August 2023 to 6 June 2025:",
+            "modele": "ma258356e"
+          }
+        ],
+        "sous_titre": "<strong>15,817 ha have been grubbed up</strong>",
+        "image": "/pro/wp-content/uploads/Arrachage-300x203.png",
+        "image_alt": "",
+        "modele": "m7cbe7ae4"
+      },
+      {
+        "titre": "REMINDER – STUDY ON RESTRUCTURING THE WINE INDUSTRY",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As part of the « Diversification de la filière viticole » (diversification of the wine sector) study carried out by La Cali and the Communauté de communes de Castillon Pujols, 2 public workshops are being offered to winegrowers to present the results and discuss the choice of sectors that could receive community support.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">These workshops will take place on<strong> 16 July</strong> 2025 from 9.30am to 12 noon in the Albert Camus room of the media library (Boma) in Saint Denis de Pile and on <strong>17 July</strong> 2025 from 9.30am to 12 noon in the village hall in Branne.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">For organisational and efficiency reasons, you are invited to attend only one of the 2 meetings offered.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Registration required by phone or email. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:economie@lacali.fr\" rel=\"noopener\" target=\"_blank\"><strong>economie@lacali.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 24 24 21 55 / 05 57 55 33 66 </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "BORDEAUX FETE LE VIN REVIEW",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The 2025 edition of Bordeaux Fête le Vin attracted thousands of visitors, 13% of them from abroad, with more than <strong>35,500 passes sold</strong> (vs 35,000 in 2024). Despite a heatwave, visitors came to taste the wines of Bordeaux and Nouvelle-Aquitaine, with a classic 10-tasting pass and two new options: the 4-tasting pass or the top-up.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "In total, across the 3 pavilions presenting the AOC Bordeaux – Bordeaux Supérieur – Crémant de Bordeaux, <strong>291 stand shifts </strong>were held by <strong>120 different operators</strong>, for a total of <strong>61,161 glasses tasted </strong>(vs 74,274 in 2024, with tastings down particularly at the reds pavilion because of the intense heat).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>A big THANK YOU for taking part!</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/BFV-2-300x300.png",
+            "image_alt": "",
+            "modele": "m797889ba"
+          }
+        ],
+        "modele": "mdd0120a8"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Piege-300x240.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "HOW IS THE PLACEMENT OF TRAPS DECIDED?",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The distribution is random but even across each municipality. Trap locations are rotated each year so as to cover all farms in as few years as possible.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Traps are placed as a priority:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "On contaminated plots.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "On plots where too many insects were detected the previous year or the current year.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Near abandoned plots but not inside them. The aim is not to target the neighbouring winegrower but to protect the farms around the abandoned plot by not leaving a whole risk area with too large a leafhopper population.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>List of municipalities concerned: <a href=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_piegeage_2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9b5e156b"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

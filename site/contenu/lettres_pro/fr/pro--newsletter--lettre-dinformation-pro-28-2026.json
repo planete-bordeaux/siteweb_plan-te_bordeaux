@@ -1,0 +1,450 @@
+{
+  "titre": "N°28 – 9 juillet 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-28-2026",
+  "date": "2026-07-06",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°28 – 9 juillet 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-28-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°28 - 2026 du 9 juillet 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – FERMETURE EXCEPTIONNELLE DE VOTRE SYNDICAT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous informons que votre Syndicat sera fermé le lundi 13 et le mardi 14 juillet 2026.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "Merci de votre compréhension.",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Fermeture-exceptionnelle-13-et-14-juillet-300x203.png",
+            "image_alt": "",
+            "modele": "m1c04315f"
+          }
+        ],
+        "modele": "m8819bef6"
+      },
+      {
+        "titre": "RAPPEL – RENCONTRES JURIDIQUES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des créneaux de<strong> permanence avec des professionnels – avocats, experts-comptables, administrateurs judiciaires –</strong> sont encore disponibles pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation. Ces rendez-vous sont à titre informatif et ne vous engagent dans aucune démarche juridique.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le vendredi 10 juillet :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Au Syndicat </strong>à <strong>15h30. </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Par téléphone à partir de 17h30. </strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Inscription obligatoire. Ces entretiens sont confidentiels. Durée : 1h.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8a5bc878"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">HABILITATIONS</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Les demandes d’habilitation pour un nouveau SIRET, une nouvelle activité (producteur, vinificateur, conditionneur), une nouvelle AOC, un nouveau chai, une augmentation des surfaces de +30% doivent être transmises à votre ODG au moins un mois avant la récolte.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Le dossier doit comprendre les pièces suivantes :</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "la déclaration ou modification d’identification (<strong><a href=\"/pro/wp-content/uploads/Declaration-didentification-3.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>),",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "la fiche CVI complète et à jour,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "le plan de chai complet (sauf pour les coopérateurs et vendeurs de raisin) (<strong><a href=\"/pro/wp-content/uploads/Plan-de-cave-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Tous ces documents sont téléchargeables sur notre site.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>NOTRE SITE : <a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Corinne VECCHIATO</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:corinne.vecchiato@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>corinne.vecchiato@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m5a197e1d"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "CRÉMANT DE BORDEAUX",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "Si vous souhaitez produire du Crémant de Bordeaux pour la récolte 2026, vous devez déposer à l’ODG Bordeaux, au plus tard 8 jours avant la récolte, une intention de production qui détaille la liste des parcelles affectées à cette production.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉCLARATION : <a href=\"/pro/wp-content/uploads/Intention-production-cremant-1.xlsx\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : service technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:technique@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>technique@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/02_Cremant_LD-200x300.png",
+            "image_alt": "",
+            "modele": "m0424373a"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m72ce3aee"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Visuel-principal-ccahier-des-charges-e1783605333604-300x167.jpg",
+            "image_alt": "",
+            "modele": "m85706a2f"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">CAHIERS DES CHARGES</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Une nouvelle version des cahiers des charges des AOC Bordeaux Supérieur et Crémant de Bordeaux a été publiée en juin 2026.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les modifications portent sur la re-délimitation de l’aire parcellaire sur certaines communes (cf liste à la fin des cahiers des charges).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CDC Bordeaux Supérieur : <a href=\"/pro/wp-content/uploads/CDC-Bordeaux-superieur-2026-06-11.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>CDC Crémant de Bordeaux : <a href=\"/pro/wp-content/uploads/CDC-Cremant-de-Bordeaux-2026-06-10.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : service technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:technique@planete-bordeaux.fr\" title=\"mailto:technique@planete-bordeaux.fr\">technique@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m17d8a843"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">AIDE </span>À <span data-olk-copy-source=\"MessageBody\">L’ARRACHAGE</span>",
+        "texte": "<span data-olk-copy-source=\"MessageBody\">L</span>es <strong>viticulteurs qui avaient déposé un dossier d’arrachage à l’AMI</strong> et dont<strong> le dossier a été approuvé</strong> ont reçu en fin de semaine dernière une <strong>décision d’octroi par email</strong>.",
+        "texte_2": "Depuis, ils peuvent déclarer dans <strong>PARCEL</strong> l’arrachage des vignes concernées avec le c<strong>ode spécifique  »arrachage aidé 2026-2027″</strong>. <strong>Cette déclaration doit être faite au plus tard le 1er février 2027.</strong>",
+        "texte_3": "<strong>La plateforme FranceAgriMer (PAD) de demande de paiement est ouverte jusqu’au 1er mars 2027 (12 h 00).</strong><br/>\nLa demande de paiement est à faire en une seule fois, <strong><u>une fois tous les arrachages réalisés et toutes les déclarations achevées</u>.</strong>",
+        "texte_4": "Seuls les demandeurs éligibles, qui avaient manifesté leur intérêt et ont reçu en retour une décision d’octroi d’aide, peuvent accéder à la plateforme PAD et déposer une demande de paiement. Ils y retrouveront toutes les informations sur leurs arrachages, permettant le calcul automatique de leur demande de paiement.",
+        "texte_5": "Les vignerons qui ne souhaiteraient plus intégrer le dispositif peuvent renoncer à l’aide (renonciation au dossier entier) avant le 21 juillet 2026, en utilisant le lien individuel qui figure sur leur décision d’octroi.",
+        "texte_6": "Les vignerons qui choisissent de ne pas renoncer à l’aide doivent réaliser les arrachages auxquels ils se sont engagés :",
+        "x_msonormals": [
+          {
+            "element": "pour ceux qui s’engagent à arracher toutes les parcelles, le versement de l’aide est réservé aux demandeurs ayant intégralement vidé leur casier viticole informatisé (CVI) ;",
+            "modele": "mf838ab25"
+          },
+          {
+            "element": "pour ceux qui s’engagent à n’arracher qu’une partie de leur surface plantée en vignes, le versement de l’aide est réservé aux demandeurs ayant arraché au moins 80 % de la surface demandée (sont exclues les surfaces plantées après le 1er août 2015 ou en Chardonnay).",
+            "modele": "mf838ab25"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://www.franceagrimer.fr/aides/aide-nationale-larrachage-definitif-de-vignes-2026\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Contact : France Agrimer </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"1\" href=\"mailto:vitiarrachage@franceagrimer.fr\" title=\"mailto:vitiarrachage@franceagrimer.fr\">vitiarrachage@franceagrimer.fr</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me906e1b9"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">COMMENT LE PLACEMENT DES PIÈGES EST-IL DÉCIDÉ ?</span>",
+        "liste_p": [
+          {
+            "modele": "m3033f193"
+          },
+          {
+            "texte": "La répartition est aléatoire mais homogène sur chaque partie de commune suivie par piégeage. Le placement des pièges est alterné chaque année afin de faire le tour de toutes les exploitations en un minimum d’années.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les pièges sont placés en priorité :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "sur les parcelles contaminées,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "sur les parcelles avec trop d’insectes détectés l’année précédente ou l’année en cours,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "à proximité des friches.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le but n’est pas de cibler le viticulteur à côté mais bien de protéger les exploitations autour de la friche en évitant de laisser toute une zone à risque avec une population de cicadelles trop importante.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Liste des communes concernées : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_piegeage_2026.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_piegeage_2026.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Piege-GDON-300x300.jpg",
+            "image_alt": "",
+            "modele": "m9d7e16f1"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md775eb7f"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

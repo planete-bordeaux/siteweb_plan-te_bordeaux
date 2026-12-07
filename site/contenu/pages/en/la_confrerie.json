@@ -1,0 +1,141 @@
+{
+  "page": "The Brotherhood",
+  "url": "/en/la-confrerie",
+  "seo": {
+    "title": "La Confrérie – Planète Bordeaux",
+    "description": "L’Ordre des Vignerons des Bordeaux et Bordeaux Supérieur, confrérie du Syndicat depuis 1996 : missions, chapitres, intronisations, 30 ans de l’Ordre."
+  },
+  "art_h": {
+    "lien": "Home",
+    "lien_adresse": "/en",
+    "lien_2": "The Syndicate",
+    "lien_2_adresse": "/en/le-syndicat",
+    "texte": "The Brotherhood",
+    "titre": "The <span class=\"edo rv\">Brotherhood</span>",
+    "texte_2": "The Ordre des Vignerons des Bordeaux et Bordeaux Supérieur is the wine brotherhood of the Syndicat des Bordeaux. Since 1996, it has defended and promoted the appellations and passed on their traditions.",
+    "bouton": "Read the 30th anniversary article",
+    "bouton_adresse": "/en/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur",
+    "bouton_2": "Contact the brotherhood",
+    "bouton_2_adresse": "#cf54-rejoindre"
+  },
+  "sec": {
+    "surtitre": "History",
+    "titre": "Born of the <span class=\"edo53\">Syndicate</span>",
+    "liste_p": [
+      {
+        "texte": "Founded in 1996, the brotherhood is an offshoot of the Syndicat viticole des AOC Bordeaux et Bordeaux Supérieur. Each of its members is or has been a winegrower and member of the Syndicate.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "It is 90% funded by an annual grant from the Syndicate. The rest comes from the induction chapters held throughout the year and from each member’s annual subscription.",
+        "modele": "ma258356e"
+      }
+    ],
+    "texte": "<b>Address</b><span>Planète Bordeaux, 1 route de Pasquina, 33750 Beychac-et-Caillau, France</span>",
+    "image": "/_da/img/c_confrerie_22_gaye.webp",
+    "image_alt": "Members of the Order, in robes and berets, outside the entrance to Planète Bordeaux",
+    "credit": "© Christophe Gaye",
+    "liste_li": [
+      {
+        "element": "<b>1996</b><span>The Order is founded</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<b>30 years</b><span>Celebrated on 20 June 2026 at Planète Bordeaux</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<b>2</b><span>Members on the Privy Council of the Grand Conseil du Vin de Bordeaux</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<b>2 years</b><span>Between two local chapters</span>",
+        "modele": "mbfd5a2c4"
+      }
+    ]
+  },
+  "sec_2": {
+    "surtitre": "Role and missions",
+    "titre": "Defending and promoting <span class=\"edo53\">the appellations</span>",
+    "texte": "The brotherhood defends and promotes the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux appellations, and passes on their traditions and values.",
+    "sous_titre": "At the Grand Conseil du Vin de Bordeaux",
+    "liste_p": [
+      {
+        "texte": "The Order is one of the Bordeaux wine brotherhoods belonging to the Grand Conseil du Vin de Bordeaux. Two of its members sit on its Privy Council.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "It therefore takes part in its work with the Commanderies de Bordeaux around the world, and may organise promotional events with one of them, with the prior approval of the Grand Conseil.",
+        "modele": "ma258356e"
+      }
+    ],
+    "sous_titre_2": "Alongside the Syndicate",
+    "liste_p_2": [
+      {
+        "texte": "The Syndicate calls on it to support its Promotion department: chapters during events in France and abroad, and members attending promotional tastings.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "In 2024, it offered winegrowers a trip to five cities in Japan to present a selection of twenty Bordeaux and Bordeaux Supérieur wines.",
+        "modele": "ma258356e"
+      }
+    ]
+  },
+  "sec_3": {
+    "image": "/_da/img/c_confrerie_399_gaye.webp",
+    "image_alt": "The Ordre des Vignerons procession behind its banner, on the quays",
+    "credit": "© Christophe Gaye",
+    "surtitre": "Chapters and inductions",
+    "titre": "Honouring those who make Bordeaux wines <span class=\"edo53\">shine</span>",
+    "liste_p": [
+      {
+        "texte": "Every two years, the brotherhood holds its local chapter, around the wines of the winegrowers who are members of the Cave des 1001 Châteaux, now La Cave des Bordeaux.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "At the request of a winegrower, a merchant or any other organisation, it can also hold an induction chapter to honour one or more people. To put a friend or a client forward, you send the brotherhood their candidate’s CV.",
+        "modele": "ma258356e"
+      }
+    ],
+    "sous_titre": "Some chapters",
+    "liste_li": [
+      {
+        "date": "1 September 2018",
+        "texte": "The brotherhood’s chapter at Planète Bordeaux, during the day and in the evening.",
+        "modele": "m051fc849"
+      },
+      {
+        "date": "24 June 2023",
+        "texte": "A festive chapter during Bordeaux Fête le Vin, with a gala dinner at Château Leroy Beauval.",
+        "modele": "m051fc849"
+      },
+      {
+        "date": "20 June 2026",
+        "texte": "The Order’s 30th anniversary at Planète Bordeaux, with friendly wine and food brotherhoods. Two winegrowers joined the Order and eight personalities were honoured.",
+        "modele": "m051fc849"
+      }
+    ]
+  },
+  "cf54_rejoindre": {
+    "surtitre": "Join the Order",
+    "titre": "The brotherhood is <span class=\"edo rv\">recruiting</span>",
+    "texte": "It is open to winegrowers, young and not so young, proud of their work, attached to the vineyard’s heritage and to time spent with colleagues, who want to make the appellation known in France and around the world.",
+    "texte_2": "<b>Contact the brotherhood</b><span>Monday to Friday, 9 am–12.30 pm and 2–5 pm</span>",
+    "liste_li": [
+      {
+        "element": "<a href=\"mailto:confrerie@planete-bordeaux.fr\">confrerie@planete-bordeaux.fr</a>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<a href=\"tel:+33557971920\">05 57 97 19 20</a>",
+        "modele": "mbfd5a2c4"
+      }
+    ],
+    "texte_3": "<b>The Order’s 30 years</b>On 20 June 2026, the Order celebrated its 30th anniversary at Planète Bordeaux: a medieval day open to all, inductions and an anniversary banquet.",
+    "bouton": "Read the 30th anniversary article",
+    "bouton_adresse": "/en/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur",
+    "image": "/_da/img/c_confrerie_1170_gaye.webp",
+    "image_alt": "A member of the Order in ceremonial robe, beret and medal",
+    "credit": "© Christophe Gaye"
+  }
+}

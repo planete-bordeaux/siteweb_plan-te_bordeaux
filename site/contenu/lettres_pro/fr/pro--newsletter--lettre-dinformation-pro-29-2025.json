@@ -1,0 +1,582 @@
+{
+  "titre": "Lettre d’information pro 29– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-29-2025",
+  "date": "2025-07-11",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 29– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-29-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°29-2025 du 17 juillet",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "ASSEMBLÉE GÉNÉRALE DE VOTRE SYNDICAT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’Assemblée Générale de votre Syndicat s’est tenue vendredi 11 Juillet 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "6 nouveaux administrateurs ont été élus (pour remplacer les démissionnaires) :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Christophe DUARTE",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Isabelle FALXA",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Thomas FONTEYREAUD",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Olivier GUILHON",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Jonathan MAYER",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Vincent PAILHET",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La cotisation promotion du Claret a été votée (0.45 €/hl). Une stabilité des cotisations a été votée pour les autres AOC.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Enfin, le Syndicat s’est doté d’une nouvelle feuille de route stratégique 2025 – 2028 pour faire face à la crise et répondre aux défis de demain. 12 mesures ont été priorisées et serviront de cap dans les investissements et sujets portés par votre Syndicat.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>12 MESURES : <a href=\"/pro/wp-content/uploads/Feuille-de-route-stratetique-2025-2028_version-FINALE_Juillet-2025-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2025-07-15-143649-e1752583050484-213x300.png",
+            "image_alt": "",
+            "modele": "m2f8b6b0d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m97a90dc0"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Diplome1erprix-300x212.jpg",
+            "image_alt": "",
+            "modele": "m13f1d47a"
+          }
+        ],
+        "titre": "MANIFESTATIONS VITICOLES DU 12/07",
+        "liste_p_2": [
+          {
+            "texte": "Votre Syndicat a participé à <strong>l’appel à manifestations</strong>, en collaboration avec les autres Syndicats, en réaction à une énième offre promotionnelle scandaleusement basse sur des Bordeaux rouges (1.99€ la 1ère bouteille, 1€39 la 2ème) chez LIDL.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En faisant des actions éclairs sur 5 magasins LIDL de Gironde samedi 12 juillet, nous voulions mettre <strong>la pression sur la Grande Distribution et sur le Gouvernement</strong>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_div": [
+          {
+            "liste_p": [
+              {
+                "texte": "Il est primordial que nous ayons des avancées sur les propositions que nous avons faites, pour assurer un prix plus rémunérateur à la production.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Nous remercions tous ceux qui se sont mobilisés.",
+                "modele": "m53fa09ca"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "LE CIVB a envoyé en parallèle un courrier à LIDL en réaction à ces prix insultants.",
+                "modele": "m53fa09ca"
+              }
+            ],
+            "modele": "md2900754"
+          },
+          {
+            "modele": "m74ae62d1"
+          }
+        ],
+        "texte": "<strong>Courrier LIDL : <a href=\"https://civb.cmail19.com/t/d-e-sudtlkk-ccurdhh-r/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "modele": "m48c65bdd"
+      },
+      {
+        "titre": "RENDEMENTS 2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les rendements suivants sont proposés pour la récolte 2024. Ils doivent encore être validés par l’INAO.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/OK-e1752762713732-264x300.png",
+            "image_alt": "",
+            "modele": "m389e430e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Nathalie SAINT-MARC</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:nasa@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>nasa@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1af0f861"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RAPPEL – ARRACHAGES</span>",
+        "liste_p": [
+          {
+            "texte": "L’arrachage sanitaire vague 2 est maintenant clôturé (6 000 €/ha).",
+            "modele": "m5947c6f3"
+          },
+          {
+            "texte": "<strong>Des dérogations individuelles peuvent être envisagées, jusqu’à fin juillet</strong> (« dérogations accordées par le préfet en raison de circonstances exceptionnelles ou en cas de force majeure dûment justifiées » tel que précisé dans l’arrêté), sur demande expresse des opérateurs.",
+            "modele": "m5947c6f3"
+          },
+          {
+            "modele": "m39569c04"
+          },
+          {
+            "texte": "<strong>Votre contact : DDTM</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 47 30 51 29</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "<b>Il reste quelques jours avant la clôture de l’arrachage</b><b> national dit « Ukraine »</b> (4 000 €/ha)  :",
+        "liste_li": [
+          {
+            "texte": "Date limite de réalisation des travaux et des déclarations d’arrachage au CVI reportée au lundi 21 juillet 2025.",
+            "modele": "mc4ae5491"
+          },
+          {
+            "texte": "Date limite de dépôt des demandes de paiement via le téléservice PAD reportée au mardi 22 juillet 2025 à 12h.",
+            "modele": "m10604230"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : FAM</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 35 31 40 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Arrachage-300x203.png",
+            "image_alt": "",
+            "modele": "mb0c84246"
+          }
+        ],
+        "modele": "m73d16069"
+      },
+      {
+        "sous_titre": "LA CAVE DES BORDEAUX",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BILAN DEUXIEME TRIMESTRE 2025",
+        "image": "/pro/wp-content/uploads/Bilan-cave-deuxieme-trimestre-2025-1024x597.png",
+        "image_alt": "",
+        "modele": "meca283ca"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "SELECTIONS MONDIALES DES VINS DU CANADA",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert à tous, présents ou non sur le marché</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La 32ème édition du <strong>concours international Sélections Mondiales des Vins (SMV) du Canada</strong> aura lieu à Montréal du 8 au 11 octobre 2025. Cette édition 2025 met le<strong> vin de Bordeaux à l’honneur</strong>, en partenariat avec le CIVB.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO SUR LE CONCOURS : <a href=\"https://mailchi.mp/smvcanada/lancement2025-fr-rappel?e=fa71b07e09\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Chaque opérateur peut s’inscrire en direct, avec un code promotion <strong>A3Q15</strong> permettant de bénéficier de <span>15% sur le tarif régulier</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://selectionsmondiales.ca/inscriptions/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription en ligne jusqu’au 1er septembre.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image004-300x81.png",
+            "image_alt": "",
+            "modele": "m2edd0220"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<span><strong>Envoi groupé via le Syndicat des Bordeaux :</strong></span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour envoyer vos vins, vous pouvez :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "1_Envoyer en direct à Montréal : Suivez les indications renseignées lors de votre inscription.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "OU",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "2_Faire parti de l’envoi groupé proposé par le Syndicat :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Frais d’envoi</strong> (qui seront refacturés) : <strong>estimés à 100€/référence, dédouanement inclus </strong>(ne payez pas les frais de douane sur le site SMV)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>S’inscrire au groupage : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScf4xNp-75YxeqzQ17plLV_ecakezQrcmMzO1YmsEVIfKvy6w/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>DAE obligatoire</strong> à nous envoyer (<a href=\"https://connexion.douane.gouv.fr/?url=aHR0cHM6Ly93d3cuZG91YW5lLmdvdXYuZnIvY29ubmV4aW9u\" rel=\"noopener\" target=\"_blank\">site officiel</a>)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Livraison</strong> des vins (2 bouteilles/référence inscrite) impérative avant le <strong>1 septembre 2025 18h30 à Beychac.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FRÉMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc4f03e21"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "PIÉGEAGE ET DÉCLENCHEMENT DU TRAITEMENT (+1)",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les techniciens du GDON finissent d’installer le<strong> réseau de pièges qui permet d’éviter le traitement adulticide (+1). </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Du 21 juillet au 8 août, ils observeront chaque piège une fois par semaine pour vérifier les populations de cicadelles de la flavescence dorée.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Si plus de 3 cicadelles sont détectées, un traitement (+1) sera déclenché</strong> sur les sections cadastrales situées à moins de 500 mètres du piège.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Soyez attentifs au déclenchement d’un traitement (+1), dont<strong> vou</strong><strong>s serez informés les 25 juillet, 1er et 8 août</strong> par mail via la newsletter et sur le site internet :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "• En sélectionnant votre ou vos commune(s) <strong>:<a href=\"https://www.gdon-bordeaux.fr/toutes-vos-communes/\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "• Ou sur la carte interactive : <a href=\"https://www.gdon-bordeaux.fr/carte-traitement/\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Claudie-pose_08-07-2024-1-300x300.jpg",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md36eab6a"
+      },
+      {
+        "sous_titre": "INFO COMPLEMENTAIRE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PROWEIN DUSSELDORF 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous êtes intéressé par exposer au <b>salon international Prowein, à Dusseldorf</b>, du 15 au 17 mars 2026 ? Les inscriptions auprès de l’<b>AANA</b> sont désormais ouvertes",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>PLUS D’INFO : <a data-auth=\"NotApplicable\" data-linkindex=\"3\" href=\"https://www.lab-alimentation-nouvelle-aquitaine.fr/forums/prowein-dusseldorf-2026/\" title=\"https://www.lab-alimentation-nouvelle-aquitaine.fr/forums/prowein-dusseldorf-2026/\">CLIQUEZ ICI</a></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Tarif early bird valable jusqu’au 25 juillet.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nouveauté cette année :  Réservation d’un espace de travail à la journée",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Prowein-800-300x92.gif",
+            "image_alt": "",
+            "modele": "m6537cfe3"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Contact : Julien LAYRISSE</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"4\" href=\"mailto:j.layrisse@aana.fr\" title=\"mailto:j.layrisse@aana.fr\">j.layrisse@aana.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>06 84 54 33 38</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m26537592"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

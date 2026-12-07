@@ -1,0 +1,397 @@
+{
+  "titre": "N°31 – 30 juillet 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-31-2026",
+  "date": "2026-07-20",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°31 – 30 juillet 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-31-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°31 - 2026 du 30 juillet 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "INFORMATION FILIÈRE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "LA FILIÈRE VITIVINICOLE SOLIDAIRE ET BOULEVERSÉE FACE AU DÉSASTRE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Face aux incendies d’une violence inédite qui ravagent notre territoire, la filière vitivinicole girondine exprime son choc et réaffirme sa mobilisation.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Ce désastre écologique, humain et économique nous touche toutes et tous, directement ou indirectement, au cœur de notre Région.</strong><br/>\nNos pensées accompagnent les familles, habitants et exploitants qui ont tout perdu ou ont dû être évacués.<br/>\nSur le terrain, la solidarité s’est organisée jusque dans les départements limitrophes : aux côtés de la Chambre d’agriculture et de la Préfecture de Gironde et de Nouvelle-Aquitaine, agriculteurs et viticulteurs se sont mobilisés pour mettre à disposition du matériel – tracteurs et citernes – afin de prêter main-forte dans la lutte contre le feu, <a href=\"https://civb.cmail19.com/t/d-l-wmihkd-ccurdhh-t/\" rel=\"noopener\" target=\"_blank\">dans le respect des consignes</a>.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "<strong>Nous saluons le courage, le dévouement, la ténacité de tous ceux qui luttent sans relâche contre l’incendie et orchestrent la protection de la population et celle des entreprises:</strong> sapeurs-pompiers, militaires, services de l’État, Sécurité civile, la Métropole de Bordeaux et toutes les communes touchées, la Chambre de commerce et d’industrie Bordeaux Gironde.",
+            "modele": "maf3ea38a"
+          },
+          {
+            "texte": "Afin de répondre à vos questions, un numéro dédié aux agriculteurs est mis en place par la Chambre d’Agriculture de la Gironde, de 9h à 17h sans interruption : <strong>05 24 44 99 46</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Feu-foret-300x125.png",
+            "image_alt": "",
+            "modele": "m02bceb7d"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RÉGLEMENTATION POUR LES ACTIVITÉS AGRICOLES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les canicules à répétition et les feux importants en Gironde ces derniers jours ont conduit la Préfecture à encadrer les activités agricoles, y compris en viticulture, en zone forestière particulièrement.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La Chambre d’agriculture de la Gironde met à jour en temps réel une page regroupant l’ensemble des informations utiles et les arrêtés pris par la Préfecture de la Gironde.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "N’hésitez pas à la consulter régulièrement pour prendre connaissance des consignes en vigueur.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>SITE DE LA CA33 : <a href=\"https://gironde.chambres-agriculture.fr/actualites-33/detail-de-lactualite/feux-en-gironde\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Liste des communes forestières :</strong> <a href=\"/pro/wp-content/uploads/AP-20-mai-2019-Communes-a-dominante-forestiere-33-1.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Chambre-agriculture-300x125.png",
+            "image_alt": "",
+            "modele": "m8349c2d8"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "md2113c8d"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AdobeStock_369106328_grele-LD-300x200.jpg",
+            "image_alt": "",
+            "modele": "m5be59e57"
+          }
+        ],
+        "titre": "GRÊLE 2026",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous possédez des parcelles touchées par les orages de grêle, vous pouvez vous rapprocher des mairies concernées pour savoir si les communes ont bien été recensées comme touchées par une catastrophe naturelle.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce recensement pourra donner accès à des aides.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7722c249"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "JOURNALISTE : APPEL À ÉCHANTILLON BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Pierre Vila Palleja</strong>, sommelier influent, propriétaire du restaurant le Petit Sommelier à Paris et membre du comité de sélection du journal la Revue des Vins de France, souhaite déguster des <strong>Bordeaux claret</strong>. Il aimerait goûter une grande variété : sec, avec sucres résiduels, avec édulcoration, léger ou plus intense, etc.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "Cette dégustation a pour but qu’il se fasse un avis sur les Bordeaux claret et que potentiellement :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Il référence 1 vin pour son restaurant",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Il devienne ambassadeur et présente ses coups de cœurs à ses pairs dans le cadre de 2 évènements.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfV6nXWhgpKdum7n4YrHvhwlU0a-h_ACQJIECwkbrBSp7wSww/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Livraison de 2 bouteilles, au Syndicat des Bordeaux, avant le vendredi 28 août 18h.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<span>Conditions de participation</span> :",
+        "liste_li_2": [
+          {
+            "element": "Millésime 2025",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ayant passé le contrôle produit",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Uniquement des vins conditionnés",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Shootingn°2-CIVB-EmmaTournier-29-257x300.jpg",
+            "image_alt": "",
+            "modele": "m14c527c6"
+          }
+        ],
+        "modele": "m06b99c4c"
+      },
+      {
+        "titre": "CONVENTION ECOLE DU VIN CIVB : APPEL A PARTICIPATION BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’Ecole du Vin du CIVB organise sa e-convention 2026 auprès de ses formateurs en fin d’année. Celle-ci a regroupé plus de 100 formateurs issus d’une vingtaine de pays l’année dernière. <strong>Une dégustation de Bordeaux claret est envisagée avec une explication du profil et du cahier des charges.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Shootingn°2-CIVB-EmmaTournier-109-200x300.jpg",
+        "image_alt": "",
+        "texte": "Nous cherchons un opérateur motivé pour expliquer et faire déguster son vin en visioconférence. Il doit répondre aux besoins suivants :",
+        "liste_li": [
+          {
+            "element": "Être disponible le 1<sup>er</sup> décembre de 10h à 12h et de 16h à 18h à la Cité du vin (2 sessions liées au décalage horaire)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Parler aisément anglais afin de présenter et répondre aux questions des formateurs",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Avoir une connexion internet fiable",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Livrer 14 bouteilles gratuitement (lieu à confirmer). Des échantillons (tube Vinovae) seront envoyés aux participants en amont de la visioconférence",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bordeaux claret millésime 2025, ayant passé le contrôle produit",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdsNYQuzPs4nsZdDsNb8oFxe_CbGpOSM-MC9NrUymvf009eYw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mec5c1736"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DÉCLENCHEMENT DU TRAITEMENT ADULTICIDE (+1)",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les résultats de la <strong>première semaine de relevés de pièges</strong> sont disponibles. Pour savoir si vous êtes concerné par le traitement adulticide contre la cicadelle de la flavescence dorée, consultez la carte par section cadastrale : <a href=\"https://www.gdon-bordeaux.fr/carte-traitements/\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les relevés auront lieu jusqu’au 7 août, les <strong>prochains résultats</strong> seront disponibles les <strong>vendredis 31 juillet</strong> et <strong>7 août</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En agriculture biologique : cette information ne vous concerne pas car vous avez appliqué tous les traitements contre les larves",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Releve-Piege1-300x300.jpg",
+            "image_alt": "",
+            "modele": "m6fbbccfc"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6120c8f5"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/montreal-300x300.png",
+            "image_alt": "",
+            "modele": "m604039a9"
+          }
+        ],
+        "titre": "GRANDE DÉGUSTATION DE MONTRÉAL 2026 : APPEL À CANDIDATURES",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Dans le cadre du programme d’actions au Canada, le CIVB, en concertation avec vos Territoires, constituera <strong>une délégation de 24 opérateurs bordelais </strong>à l’occasion de la Grande Dégustation de Montréal, qui se tiendra du <strong>5 au 7 novembre 2026</strong>.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\"><br/>\nLes opérateurs sélectionnés participeront</span> en amont de la dégustation (4 novembre) à <strong>l’événement professionnel « 100% Bordeaux »</strong> réunissant acheteurs et conseillers de la SAQ, agents, sommeliers, restaurateurs, médias et autres prescripteurs du marché québécois, puis à la Grande Dégustation de Montréal, au sein du stand collectif des Vins de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Candidatures jusqu’au 12 août.</strong>",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS &amp; INSCRIPTIONS : <a href=\"https://bordeauxconnect.fr/auth/connexion?destination=/canada-grande-degustation-de-montreal-appel-candidatures%3Futm_medium%3Demail%26utm_campaign%3Dflash_29_260716%26utm_content%3Dflash_29_260716%2520CID_70a554f36762c0723da9099846bf7523%26utm_source%3Dflash%26utm_term%3DEn%2520savoir%2520plus%2520et%2520candidater\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1b129b30"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

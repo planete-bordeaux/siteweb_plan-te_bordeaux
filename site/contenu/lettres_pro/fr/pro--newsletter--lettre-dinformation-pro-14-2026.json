@@ -1,0 +1,670 @@
+{
+  "titre": "N°14 – 2 avril 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-14-2026",
+  "date": "2026-03-27",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°14 – 2 avril 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-14-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°14-2026 du 2 avril",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – CONFÉRENCE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous trouverez ci-dessous le programme de la conférence <strong>« Formes juridiques et exploitation viticole : enjeux actuels » </strong>qui se tiendra le <strong>jeudi 23 avril à 18 h</strong> au Syndicat des Bordeaux à Beychac et Caillau. Elle sera animée par Monsieur Pascal TROUILLOT, expert-comptable du Cabinet TROUILLOT à la Réole.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PROGRAMME : <a href=\"/pro/wp-content/uploads/Programme-conference-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La conférence se terminera par une séance de questions/réponses.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de confirmer votre participation par email :<strong> <a href=\"mailto:contact@planete-bordeaux.fr\">contact@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "LONDON WINE FAIR",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les Vins de Bordeaux seront présents à la London Wine Fair, qui se tiendra <strong>du 18 au 20 mai 2026 à Londres </strong>et réunira <strong>plus de 9 700 professionnels du secteur.</strong> Cet événement majeur du marché britannique permettra de valoriser la diversité des vins bordelais et de renforcer leur développement au Royaume-Uni.",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/London-Wine-Fair-251x300.png",
+            "image_alt": "",
+            "modele": "md08c79b9"
+          }
+        ],
+        "modele": "ma2e18b57"
+      },
+      {
+        "titre": "STAND CIVB",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "À cette occasion, un espace « Bordeaux Wines » présentera à la fois <strong>des vins déjà distribués</strong> et une sélection de <strong>vins non encore commercialisés sur le marché UK</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le CIVB recherche <span>une délégation de 6 représentants</span>, 1 par territoire, qui présenteront chacun 3 vins non encore distribués sur le marché et représenteront leur appellation auprès des acteurs du marché.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS &amp; INSCRIPTIONS (avant le 10 avril) : <a href=\"https://forms.cloud.microsoft/pages/responsepage.aspx?id=GhGtSji2BkuM-V52px1sFGySipLmdMNJk-wsDqmHTbNUQTY5REtRTlhFOEFERTlXU0Y3M09ZS1VOMC4u&amp;origin=lprLink&amp;route=shorturl\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact CIVB : Valérie YAIGRE</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><u><a href=\"mailto:valerie.yaigre@vins-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">valerie.yaigre@vins-bordeaux.fr</a></u></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>06 37 40 11 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "STAND BORDEAUX CLARET",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Sur cet évènement, le <strong>BORDEAUX Claret</strong> sera mis à l’honneur sur un stand dédié et présenté lors d’une masterclass.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous recherchons des <span>références de Bordeaux claret</span> et éventuellement <span>2 représentants</span> pour être présents sur place et valoriser ce nouveau produit.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS &amp; INSCRIPTIONS (avant le 10 avril) : <a href=\"https://forms.gle/ihJcFBb85LKdQNW16\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Stéphanie SINOQUET</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:stephanie.sinoquet@planete-bordeaux.pro\">stephanie.sinoquet@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 25</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb123b28f"
+      },
+      {
+        "titre": "RAPPEL – WINE ENTHUSIAST",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert aux vins présents ou non sur le marché américain. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Syndicat des Bordeaux a reconduit son partenariat avec le média Wine Enthusiast. Ouvert à toutes les couleurs des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "65$ par référence.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réduit à 52$ avec le code : <strong>BDXOST0526 </strong>(valable jusqu’au 20 mai).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong>  : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span>IMPORTANT</span></strong> : <strong>Roger Voss se déplacera au Syndicat des Bordeaux le 16 avril prochain</strong>, pour une dégustation de toutes les références inscrites au préalable sur la plateforme en ligne (Wine Enthusiast Ratings Platform).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez participer, inscrivez vous en ligne et livrez 2 bouteilles de la référence, au Syndicat des Bordeaux, <span>avant le mardi 14 avril 18h30</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "____",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat, soit 25 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur pour la prise en charge du Syndicat (mais vous pouvez inscrire plusieurs cuvées avec le code promotionnel). Facture à adresser au Syndicat des Bordeaux avec justificatif d’inscription (QR code) sur la plateforme.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" rel=\"noopener\" target=\"_blank\"><strong>CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4324d801"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PRIMROSE",
+        "liste_p": [
+          {
+            "texte": "La 17<sup>e</sup> édition du Tournoi de tennis Primrose revient <strong>du 11 au 17 mai 2026</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux sont partenaires des événements privatifs de ce tournoi, durant toute la semaine. L’objectif est de promouvoir les AOP et de privilégier une consommation locale auprès du grand public bordelais dans un événement de notoriété.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<u>Nous vous proposons de participer à plusieurs temps forts sur cette semaine de PRIMROSE</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "A vous de jouer pour faire rayonner les AOP en région  !",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/primrose-1-300x200.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mdfb21b19"
+      },
+      {
+        "titre": "PRIMROSE – SOIRÉE RÉSEAUX & ENTREPRISES",
+        "liste_p": [
+          {
+            "texte": "<strong>Lundi 11 mai – 19h</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Organisée en partenariat avec les Clubs d’entreprises de la Région, la Soirée Réseaux et Entreprises clôture la Journée Business, Set & Match, sa conférence et ses rendez-vous d’affaires.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les opérateurs sont invités à proposer la dégustation des appellations : Bordeaux blanc, Bordeaux rosé, Bordeaux clairet, Bordeaux claret, Crémant de Bordeaux, Bordeaux rouge, Bordeaux supérieur rouge.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION (avant le 9 avril) : <a href=\"https://forms.gle/eveTkwUZN8S6yE3R8\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Estimation : <strong>250/300 personnes</strong>",
+            "modele": "m0765cea0"
+          }
+        ],
+        "titre_2": "PRIMROSE – SOIRÉE GARDEN PARTY",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Mardi 12 mai – 20h</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une soirée élégante et conviviale, chic et gourmande, sous forme d’un cocktail dinatoire raffiné orchestré par Capdevielle Traiteur. Lors de la soirée, un accueil avec un verre de Crémant sera proposé ainsi qu’une animation cocktail de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les opérateurs sont invités à proposer la dégustation des vins frais : Bordeaux blanc, Bordeaux rosé, Bordeaux clairet, Bordeaux claret et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION (avant le 9 avril) : <a href=\"https://forms.gle/DvozNKDngT7LtEqD6\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Estimation : <strong>350/400 personnes</strong>",
+            "modele": "m0765cea0"
+          }
+        ],
+        "modele": "m3582bfc7"
+      },
+      {
+        "titre": "PRIMROSE – BAR VILLAGE PARTENAIRES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Tous les midis de <strong>11h30 à 14h</strong>, en ouverture des déjeuners du village partenaire, nous proposons aux <strong>opérateurs</strong> de venir animer une dégustation de vins frais de Bordeaux auprès d’une cible CSP+ (entreprises et partenaires locaux).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Bordeaux blanc, Bordeaux rosé, Bordeaux clairet, Bordeaux claret, Bordeaux supérieur blanc et Crémant de bordeaux seront<strong> mis en avant pendant 7 jours auprès de 7000 visiteurs.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION (avant le 9 avril) : <a href=\"https://forms.gle/oMLJK3kp6t6rNQSr7\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/primrose-1-225x300.jpg",
+        "image_alt": "",
+        "modele": "mbaf6ea5a"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Etiquette_Bordeaux-Claret_FR_Rouge-300x262.png",
+        "image_alt": "",
+        "titre": "RAPPEL – PLV BORDEAUX CLARET",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous proposons de la PLV <strong>Bordeaux claret</strong> dans le cadre de vos démarches commerciales pour vous aider à<strong> référencer vos vins ou obtenir des mises en avant dans les points de vente</strong>. Cette PLV a surtout été réfléchie pour des circuits sélectifs et être facilement transportable (pour être donnée à vos agents, commerciaux ou directement aux établissements).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous proposons (gratuitement) :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "des sacs 1 bouteille",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des sous-verres",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des stickers",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des cartes postales.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Vous produisez du Bordeaux claret et souhaitez en bénéficier ? </strong>Merci de renseigner le questionnaire suivant avant le vendredi 10 avril.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/1HoT6HpTKheju3bqcIIcKot3rDYS2pYO81IF1Uec-ecA/edit\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m0c337097"
+      },
+      {
+        "titre": "RAPPEL – JURY DE DÉGUSTATION",
+        "liste_p": [
+          {
+            "texte": "<strong>Finale de la Sélection des Bordeaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons le plaisir de vous inviter en tant que dégustateur professionnel à la finale de la « Sélection des Bordeaux 2026  » des AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Elle se déroulera le vendredi 10 avril de 10h30 à 12h30 au Syndicat des Bordeaux, en salle de dégustation.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour vous inscrire, merci de remplir le questionnaire <strong>avant le 7 avril</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION JURY : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfaT5esdtiOdUfaRXVStYGeCgxHIhJzfcichRHzX_LFnpSq_A/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Degustation-cremants-202x300.png",
+            "image_alt": "",
+            "modele": "mf237743e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m50bf1817"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Arrachage-cep-FD-300x300.jpg",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "PUIS-JE PLANTER JUSTE APRÈS AVOIR ARRACHÉ UN CEP INFECTÉ ?",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le phytoplasme responsable de la flavescence dorée ne survit que dans l’insecte ou une plante en vie : il ne peut être transmis ni lors de la taille, ni par le sol ou les racines.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La plantation peut donc être immédiate après l’arrachage d’un cep contaminé.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LA FOIRE AUX QUESTIONS : <a href=\"https://www.gdon-bordeaux.fr/maladies/foire-aux-questions/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m438a01e6"
+      },
+      {
+        "sous_titre": "INFORMATIONS INDÉPENDANTES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "GRAND TASTING DE PARIS 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis plus de 20 ans, le Grand Tasting réunit amateurs et professionnels de la filière autour de près de 300 producteurs. Il a atteint près de 15 000 visiteurs sur deux jours en 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Il revient en 2026, <strong>les 27 et 28 novembre</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/Plaquette-de-presentation-Le-Grand-Tasting-de-Paris-2026_LD.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS : <a href=\"/pro/wp-content/uploads/Bulletin-dinscription-GTP-2026_LD.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Grand-Tasting-Bloc-Texte-Complet-300x270.png",
+            "image_alt": "",
+            "modele": "md1de691f"
+          }
+        ],
+        "modele": "m79f4d3aa"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Chambre-agriculture-300x125.png",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Chambre d’Agriculture de Gironde</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:k.reyne@gironde.chambagri.fr\" rel=\"noopener\" target=\"_blank\">k.reyne@gironde.chambagri.fr</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 79 64 07</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "CONCOURS DES VINS DE BORDEAUX",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Intégrez le jury</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les inscriptions pour devenir dégustateur du Concours de Bordeaux sont ouvertes !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Professionnels de la filière et amateurs avertis</strong> sont invités à rejoindre les jurys de cet événement emblématique, qui se tiendra le <strong>samedi 25 avril</strong> au Palais des Congrès de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/CP_CBVA2026_integrer_jury_concours_de_bordeaux.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS : <a href=\"http://www.concours-de-bordeaux.com/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb0db2c8c"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

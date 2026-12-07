@@ -1,0 +1,416 @@
+{
+  "titre": "Lettre d’information pro 36– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-36-2025",
+  "date": "2025-08-26",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 36– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-36-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°36-2025 du 4 septembre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – N’ATTENDEZ PAS LA CESSATION DE PAIEMENT POUR RÉAGIR",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont le nôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "3 créneaux (1h) sont encore disponibles le vendredi<strong> 26 septembre 2025 : 11h30, 15h30, 16h30.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Inscription obligatoire.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces entretiens sont confidentiels.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2c2f3227"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "ACHAT DE VENDANGE PAR UN RÉCOLTANT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>L’arrêté préfectoral du 11 août 2025</strong> confirme la liste des communes concernées par le cadre dérogatoire suite aux orages de grêle de mai et juin derniers.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les exploitants concernés peuvent donc acheter de la vendange dans le cadre dérogatoire à la suite d’un sinistre climatique.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : </strong><a href=\"https://fgvb.fr/achat-de-vendanges-par-un-recoltant\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/014_Raisin_KD-300x200.jpg",
+            "image_alt": "",
+            "modele": "m2ae27368"
+          }
+        ],
+        "modele": "ma5ea69f9"
+      },
+      {
+        "titre": "DÉCLARATION DE STOCK, DAI ET DRM D’AOÛT",
+        "liste_p": [
+          {
+            "texte": "<strong>A réaliser avant le 10 septembre 2025</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous devez réaliser ces 3 déclarations dans l’ordre suivant :",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "<strong>La déclaration de stock </strong>: elle permet de déclarer le stock réel détenu au chai au 31 juillet (stock fin de campagne 2024-2025). Elle doit être déposée via le téléservice STOCK sur le site de la Douane.",
+        "element_2": "<strong>La déclaration récapitulative mensuelle (DRM) </strong>permet de déclarer les sorties du chai réalisées sur le mois d’août. Sur cette déclaration, vous devez enregistrer le stock initial qui correspond aux volumes de la déclaration de stock.",
+        "element_3": "Lorsque vous voudrez déposer votre DRM sur le site de la Douane, il vous sera proposé de déposer <strong>la déclaration annuelle d’inventaire (DAI)</strong>. Elle permet de déclarer les pertes et manquants de la campagne close au 31 juillet. Elle doit obligatoirement être déposée via le téléservice CIEL sur le site de la Douane.",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Après le dépôt de la DAI, vous devrez terminer le dépôt de la DRM d’août.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Nathalie SAINT-MARC</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:nasa@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>nasa@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3e56d1eb"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Capture-decran-2025-01-14-170257-218x300.png",
+        "image_alt": "",
+        "titre": "CONDITIONS DE PRODUCTION 2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les rendements pour la récolte 2025 ont été validés par le CRINAO du 1er septembre.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Vous trouverez en cliquant ici le récapitulatif des conditions de production 2025.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"/pro/wp-content/uploads/CONDITIONS-DE-PRODUCTION-RECOLTE-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m48873155"
+      },
+      {
+        "titre": "DÉCLARATIONS OBLIGATOIRES CHAPTALISATION ET ACIDIFICATION",
+        "liste_p": [
+          {
+            "texte": "<strong>Rappel réglementation</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Conformément à la réglementation, toute opération de chaptalisation ou d’acidification doit être déclarée au préalable.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Procédure :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Déclaration préalable</strong> : la déclaration est obligatoire pour les deux pratiques au minimum 48 heures ouvrables avant le début des opérations. Une seule déclaration d’intention est à déposer en début de campagne avant la première opération.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Portail à utiliser</strong> : cette déclaration s’effectue exclusivement sur le site des douanes : douane.gouv.fr → Rubrique « ŒNO ».",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Conservation du récépissé</strong> : conservez le récépissé de votre déclaration comme justificatif.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Le non-respect de cette obligation est susceptible d’entraîner des sanctions de la part des douanes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les données de chaptalisation vous seront demandées au moment de la revendication afin de pouvoir appuyer nos demandes futures.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me36adb75"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – NEWSLETTER DE L’INFO DES BORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre newsletter de l’Info des Bordeaux est envoyée le jeudi après-midi, de façon hebdomadaire (sauf exception). Afin de résoudre les problèmes de réception de cette newsletter sur certaines adresses emails, notamment Orange et Wanadoo, <strong>nous allons changer de logiciel d’envoi courant septembre.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous en profitons pour <strong>réaliser un nettoyage de notre liste de diffusion</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Si vous souhaitez continuer à recevoir notre newsletter, inscrivez la ou les adresses emails intéressées</strong>. Les adresses non inscrites seront supprimées.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>S’INSCRIRE A LA NEWSLETTER : <a href=\"https://forms.gle/wWNednWMdfcvEjMK6\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/IDB-300x259.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous rappelons que toutes les newsletters sont consultables en ligne sur le site internet de Planète Bordeaux : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" data-ogsc=\"\" href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\" title=\"https://www.planete-bordeaux.fr/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">CLIQUEZ ICI</a>.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" data-ogsc=\"\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\"><strong data-ogsc=\"\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m410ceead"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/PhotoAteliersMFR-Vayres-300x251.png",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "FORMATION FLAVESCENCE DORÉE",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le GDON <strong>forme ce jeudi 4 septembre les étudiants du BTS Viti-Œno de la MFR de Vayres</strong>.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’objectif est de les informer sur la flavescence dorée, l’insecte vecteur et les méthodes de lutte. Ils apprendront à reconnaître les symptômes et à effectuer une prospection efficace. Cette journée renforce leurs compétences viticoles et les prépare à être vigilants sur le terrain.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Se renseigner pour <strong>SE FORMER :</strong> <strong><a href=\"https://www.gdon-bordeaux.fr/matinees-de-prospection/avantages-et-interets-2/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m462e5c13"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PESTIRIV : RÉSULTATS LE 15 SEPTEMBRE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En octobre 2021, l’Anses et Santé Publique France lançaient <strong>PestiRiv</strong>, une vaste étude pour mieux comprendre l’exposition aux pesticides des personnes vivant près de cultures viticoles.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des échantillons d’urine, de cheveux, mais aussi de poussières et d’air à l’intérieur des logements ont été recueillis auprès de 3350 personnes tirées au sort, certaines vivant dans des zones viticoles, d’autres dans des zones éloignées de toute culture, dans 6 régions françaises dont la Nouvelle-Aquitaine.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les conclusions de cette étude seront présentées lundi 15 septembre. Les instances comme le CNIV et Vin & Société ont travaillé sur le sujet pour pouvoir répondre aux questions qui émaneront de ces résultats, l’exposition aux pesticides concernant en premier lieu les viticulteurs eux-mêmes.",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "modele": "mb414347e"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

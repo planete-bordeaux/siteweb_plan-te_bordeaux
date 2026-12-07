@@ -1,0 +1,579 @@
+{
+  "titre": "N°16 – 16 avril 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-16-2026",
+  "date": "2026-04-13",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°16 – 16 avril 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-16-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°16-2026 du 16 avril",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "DEMANDES OFFICIELLES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La Fédération des Grands Vins de Bordeaux vous informe des 2 prêts en cours qui pourraient vous intéresser : « <strong>Prêts de consolidation</strong> » et « <strong>Prêt flash carburant</strong> » .",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "https://fgvb.fr/wp-content/uploads/2018/11/logo-fgvb.png",
+            "image_alt": "",
+            "modele": "m793eff36"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Florence RONDEAU (service juridique)</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:florence.rondeau@fgvb.fr\">florence.rondeau@fgvb.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 00 22 98</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "titre": "PRÊTS DE CONSOLIDATION",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Rappel : <strong>un dispositif exceptionnel de soutien à la trésorerie des exploitations agricoles a été mis en place</strong>.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Pour les exploitations agricoles, le dispositif prend la forme de prêts garantis à hauteur de 70% par l’État sur des durées de 5 à 12 ans. En 2026, il permet de souscrire un ou plusieurs prêts bancaires, pour un montant maximum global de 600 000 € auprès d’un des réseaux bancaires participants.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"/pro/wp-content/uploads/PRETS-DE-CONSOLIDATION.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "PRÊT FLASH CARBURANT",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Face à la hausse des prix des carburants, un nouveau prêt sans garantie est disponible</strong> depuis le 13 avril 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "De 5 000 € à 50 000 €, ce dispositif simplifié permet aux TPE et PME des secteurs les plus exposés de stabiliser leur trésorerie en quelques jours seulement en empruntant simplement depuis la plateforme digitale Flash.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"/pro/wp-content/uploads/PRET-FLASH-CARBURANT.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf110b003"
+      },
+      {
+        "titre": "RENCONTRES JURIDIQUES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "De nouveaux créneaux de<strong> permanences avec des professionnels – avocats, experts-comptables, administrateurs judiciaires –</strong> sont disponibles pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation. Ces rendez-vous sont à titre informatif et ne vous engagent dans aucune démarche juridique.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le <strong>vendredi 29 mai</strong>, 2 créneaux sont proposés à <strong>15h30 et 16h30.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Inscription obligatoire. Ces entretiens sont confidentiels. Durée 1h.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m43d4d401"
+      },
+      {
+        "titre": "RAPPEL – CONFÉRENCE SUR STRUCTURES JURIDIQUES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Au regard de la crise économique, il est important de se poser les bonnes questions en termes de structures juridiques pour votre entreprise.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une conférence <strong>« Formes juridiques et exploitation viticole : enjeux actuels » </strong>se tiendra le <strong>jeudi 23 avril à 18h</strong> au Syndicat des Bordeaux, à Beychac et Caillau. Elle sera animée par Monsieur Pascal TROUILLOT, expert-comptable du Cabinet TROUILLOT à la Réole.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Elle vous permettra de vous poser les bonnes questions et d’envisager des optimisations.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PROGRAMME : <a href=\"/pro/wp-content/uploads/Programme-conference-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "titre": "WEBINAIRE MILDIOU & BLACK-ROT",
+        "liste_p": [
+          {
+            "texte": "<strong>Optimisez vos stratégies cuivre en 2026</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans un contexte marqué par la réduction des solutions phytosanitaires, le renforcement des contraintes réglementaires et une pression accrue du mildiou et du black-rot, <strong>les stratégies de protection du vignoble évoluent</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La <strong>Chambre d’Agriculture de Gironde</strong> vous invite à un webinaire national dédié aux stratégies de protection du vignoble :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Date :</strong> jeudi 23 avril 2026",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Horaire :</strong> 17h00 – 18h30",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFORMATIONS ET INSCRIPTIONS :</strong> <a href=\"/pro/wp-content/uploads/Webinaire-Mildiou-et-Black-Rot.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Chambre-agriculture-300x125.png",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Chambre d’Agriculture de Gironde</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:mc.michaud@gironde.chambagri.fr\"><strong>mc.michaud@gironde.chambagri.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>06 33 35 56 48</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1deda27b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RENONCIATION AUX AUTORISATIONS DE PLANTATIONS NOUVELLES</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le règlement européen dit « Paquet Vin » entré en vigueur le 18 mars 2026 a introduit la <strong>possibilité pour les viticulteurs de renoncer à titre individuel aux autorisations de plantations nouvelles (PN) délivrées avant le 01/01/2025 et non encore périmées. </strong>En effet, ces autorisations de plantations nouvelles d’une durée de 3 ans ne sont pas prolongées contrairement aux autorisations de replantation et replantation anticipées qui passent de 3 à 8 campagnes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cette renonciation devra être demandée via une téléprocédure (PAD) qui sera prochainement déployée par FranceAgriMer (début juin).<br/>\nLa demande de renonciation devra être faite avant le 28/07/2026 pour les autorisations de plantations nouvelles délivrées en 2023, et avant le 31/12/2026 pour les autres. Les viticulteurs concernés (détenant ce type d’autorisation) seront informés de l’ouverture de cette téléprocédure par mail à l’adresse figurant sur leur compte vitiplantation.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "Cette renonciation entraînera la perte des surfaces obtenues et évitera l’application des sanctions financières pour non utilisation des autorisations.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Autorisations concernées :</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "image": "/pro/wp-content/uploads/46d0e85e-6766-4008-b8de-680d363952eb.png",
+                "image_alt": "",
+                "modele": "m8fe2a3ca"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Votre contact : service territorial de FranceAgriMer</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong>05 35 31 40 20</strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m58cc162d"
+          }
+        ],
+        "modele": "m6104f28c"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "HONG KONG WINE AND DINE FESTIVAL ET BORDEAUX EXPERIENCE A CANTON/GUANGZHOU",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Syndicat, en partenariat avec le CIVB, participe au « <strong>Hong Kong Wine and Dine 2026</strong> » (du jeudi 29 octobre au dimanche 1er novembre 2026) associé au « <strong>Bordeaux Experience à Canton/Guangzhou »</strong> (le mardi 27 octobre).",
+            "modele": "maf3ea38a"
+          },
+          {
+            "texte": "<strong>Nous avons besoin de 2 opérateurs (viticulteur/négociant)</strong> représentant nos AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux,<strong> pour chacun de ces 2 évènements.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/Note-operateurs-HKWD-Festival-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">INSCRIPTION :</span>",
+            "lien": "<b>CLIQUEZ ICI</b>",
+            "lien_adresse": "https://forms.gle/pUtwgYNzv5xBpxKb6",
+            "modele": "mece720a0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les représentants missionnés devront répondre aux critères suivants :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Parler anglais,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Être à jour de leurs obligations réglementaires à l’égard du CIVB,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Être présent sur le stand sur la totalité de l’évènement,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Faire la promotion de l’ensemble des vins des 3 AOP représentées.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une charte d’engagement sera signée par chaque représentant. <u>Celle-ci permettra notamment d’être couvert par l’assurance du CIVB en cas de problème de santé</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "Vos frais de transport et de logement seront pris en charge.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/6c84b61c-cc94-46b3-b4fd-08300c88cc7e-300x158.png",
+            "image_alt": "",
+            "modele": "m7546515c"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "<b>Votre contact : Raphaël NÉMOND</b>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" href=\"mailto:raphael.nemond@planete-bordeaux.fr\" title=\"mailto:raphael.nemond@planete-bordeaux.fr\"><b>raphael.nemond@planete-bordeaux.fr</b></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<b>05 57 97 19 20 / 07 50 54 06 00</b>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m72821339"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Attention, votre service Capsules sera fermé le <b>lundi 4 mai</b>. Merci de votre compréhension.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:capsules@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>capsules@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 33</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Capsule-rouge-mat-292x300.jpg",
+        "image_alt": "",
+        "modele": "mbd84983c"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Comptage2-1-300x300.jpg",
+            "image_alt": "",
+            "modele": "m2cecb2e4"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "COMPTAGES D’ÉMERGENCE",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dès avril, le GDON des Bordeaux participe au réseau d’observation régional pour suivre l’émergence et l’évolution des populations des larves de cicadelles de la flavescence dorée grâce à :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Des comptages hebdomadaires sur les feuilles de parcelles avec de fortes populations, réparties sur le territoire ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une cage d’éclosion étanche aux insectes et contenant des échantillons de bois de deux ans, récoltés en hiver dans des parcelles avec d’importantes populations. Des plaques de colles sont disposées à l’intérieur pour piéger les larves.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ces observations permettent à la FREDON de fixer les dates de traitement en adéquation avec le cycle des cicadelles.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m33994704"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

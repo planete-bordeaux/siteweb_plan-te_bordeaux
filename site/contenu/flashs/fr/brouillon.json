@@ -1,0 +1,141 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/brouillon",
+  "date": "2026-06-16",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "La vigne en lumière",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "<span data-olk-copy-source=\"MessageBody\">En juin, la vigne bordelaise s’épanouit sous le soleil. Les jeunes pousses s’allongent, les grappes se dessinent, et chaque feuille capte la lumière pour préparer un millésime prometteur.</span>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "C’est une période de soins attentifs dans le vignoble. L’effeuillage, le relevage et l’observation régulière de la vigne permettent au vigneron de trouver le juste équilibre entre vigueur et finesse.",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "Ce mois met en lumière le rythme naturel de la vigne et laisse entrevoir la promesse d’un été généreux, essentiel à l’élaboration des futurs vins.",
+          "modele": "ma258356e"
+        }
+      ],
+      "modele": "m6c1659e4"
+    },
+    {
+      "lien": "",
+      "image": "/wp-content/uploads/AdobeStock_245367303_Vignes-feuilles-e1780304751293.jpg",
+      "image_alt": "Planète Bordeaux Pro",
+      "modele": "m55cc7c88"
+    },
+    {
+      "titre": "LE SAVIEZ-VOUS ?",
+      "modele": "m6702e2d7"
+    },
+    {
+      "titre": "L’allié indispensable des fines bulles",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "Le <b>bidule</b> sur le bouchon de crémant, c’est un peu le garde du corps des bulles : il <b>empêche le bouchon de prendre la fuite</b> et vos bulles de s’échapper avant l’heure !",
+          "modele": "ma258356e"
+        }
+      ],
+      "modele": "m82065493"
+    },
+    {
+      "titre": "LE COUP DE CŒUR DU CAVISTE RAPHAËL",
+      "modele": "m6702e2d7"
+    },
+    {
+      "image": "/wp-content/uploads/bouteille.png",
+      "image_alt": "",
+      "titre": "<span data-olk-copy-source=\"MessageBody\">Les Essences de Sours Crémant de Bordeaux rosé !</span>",
+      "liste_div": [
+        {
+          "texte": "C’est un vin d’une couleur rose pâle avec de légères nuances argentées, les bulles sont fines, constantes et stables dans le temps, il y a une belle tenue à la mousse.",
+          "modele": "mf2c925a4"
+        },
+        {
+          "modele": "mfb81a701"
+        },
+        {
+          "texte": "Nez :",
+          "modele": "me7decfcf"
+        },
+        {
+          "modele": "m74ae62d1"
+        },
+        {
+          "texte": "Bouche :",
+          "modele": "m5c3c3a27"
+        },
+        {
+          "modele": "m74ae62d1"
+        },
+        {
+          "texte": "Assemblage :",
+          "modele": "md3e446ca"
+        },
+        {
+          "modele": "m74ae62d1"
+        },
+        {
+          "texte": "Prix :",
+          "modele": "m7c0d794a"
+        }
+      ],
+      "modele": "mefcd3a1b"
+    }
+  ],
+  "texte_3": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

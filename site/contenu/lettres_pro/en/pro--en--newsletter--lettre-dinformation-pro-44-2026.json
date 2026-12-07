@@ -1,0 +1,656 @@
+{
+  "titre": "no. 44 - 29 October 2026",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-44-2026",
+  "date": "2026-10-26",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "no. 44 - 29 October 2026",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-44-2026\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 44 - 2026 of 29 October 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "TECHNICAL",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "CRÉMANT – New inspection plan",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A new version of the inspection plan and of the schedule for handling non-compliances came into force on 16 October.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The content does not change; only the form has been updated to comply with the new common and specific control provisions for AOPs.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DOWNLOAD the new version: <a href=\"/pro/wp-content/uploads/DCS-Cremant-version-1.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Technical department</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/02_Cremant_LD-1-200x300.png",
+        "image_alt": "",
+        "modele": "mc3af43cc"
+      },
+      {
+        "titre": "DÉCLARATION DE REVENDICATION (CLAIM DECLARATION)",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We would remind you that claim declarations <strong>must reach us by 15 December 2026 at the latest</strong> at the Syndicat des Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The technical department is available for any questions about the claim document, payment of contributions, management of the regulatory volume…",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PRODUCTION CONDITIONS (including yields): <a href=\"/pro/wp-content/uploads/Conditions-production-2026-4.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Technical department</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AdobeStock_626868352-vins-300x100.jpg",
+            "image_alt": "",
+            "modele": "m43d59d6c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Technical department</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RELEASE-FOR-CONSUMPTION DATES",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Wines from the 2026 harvest may be released for sale to consumers on the following dates:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>1<sup>st</sup> December 2026</strong>: Bordeaux dry white, Bordeaux sweet white, Bordeaux rosé, Bordeaux clairet",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>15 December 2026</strong>: Bordeaux claret",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>15 January 2027</strong>: Bordeaux red, Bordeaux Supérieur white",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>1<sup>st</sup> July 2027</strong>: Bordeaux Supérieur red",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>1<sup>st</sup> December 2027</strong>: Crémant white and rosé (12 months from the date of bottling, including at least 1 month after disgorgement)",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m57ca4c33"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "POS MATERIALS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We previously published an article enabling you to benefit from preferential prices on Vins de Bordeaux POS material (11 items) ordered by the CIVB.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Because of the regular demand for POS material, your Syndicate has decided to help you by covering 75% of the cost of your order</strong>, subject to the <span>following 2 eligibility criteria</span>:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Be up to date with your subscriptions to the Syndicat des Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Have claimed Bordeaux or Bordeaux Supérieur or Crémant de Bordeaux in 2025",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>SEE THE CATALOGUE: <a href=\"/pro/wp-content/uploads/Catalogue-PLV-Vins-de-Bordeaux-Possibilite-de-commandes-groupees_V2.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The prices shown are maximum prices: they may decrease depending on the total volume ordered <span>by all operators</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "If the minimum quantity of an item is not reached (across the whole grouped order), that item will not be manufactured and you will be informed.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLACE AN ORDER: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSem3YvHMj2thOP7RsLuldGGZ3sm_Xana0JXQEdFAkW_sbBWZg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "Before Thursday 5 November 2026",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "image": "/pro/wp-content/uploads/PLV-227x300.png",
+            "image_alt": "",
+            "texte": "(Examples of items)",
+            "modele": "me30a013c"
+          },
+          {
+            "texte": "Comments:",
+            "modele": "m334e56af"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "If you register with the Bordeaux area, you will be invoiced for 25% of the order by the Syndicate and the POS material must be collected in Beychac et Caillau;",
+            "modele": "m3700a6d8"
+          },
+          {
+            "element": "There will be only one order for 2027, with no possibility of ordering again during the year. Remember to plan your needs carefully.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Annabelle MEFFRE</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:contact.promotion@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>contact.promotion@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1d901fbc"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/sac-claret.png",
+            "image_alt": "",
+            "modele": "mc51d8b93"
+          },
+          {
+            "texte": "<em>(Example visual. Non-contractual visual)</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "BORDEAUX CLARET POS MATERIALS",
+        "texte": "<strong>Two items specific to Bordeaux Claret</strong> will be offered to producers:",
+        "liste_li": [
+          {
+            "element": "1-bottle bag",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bottle neck collar",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As with the previous POS article, the Syndicate will cover 75% of the order cost for operators meeting the <span>following 2 eligibility criteria</span>:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Be up to date with subscriptions to the Syndicat des Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Have claimed Bordeaux claret in 2025 or plan to for 2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The registration link will be included in next week’s newsletter.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Annabelle MEFFRE</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:contact.promotion@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>contact.promotion@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc37ddeef"
+      },
+      {
+        "titre": "CLARET MEETING: 2026 EXPERIENCE FEEDBACK",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Following the repositioning of Bordeaux Claret as a light red, we would like to hold a discussion meeting on the lessons learned in 2026 in order to improve commercial conversion in 2027. We suggest meeting <strong>on Thursday 19 November from 5pm to 7.30pm at Planète Bordeaux.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The aim is threefold:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Share feedback from customers and consumers following the launch",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Discuss the promotional actions to build together",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Tasting the 2025 Bordeaux Clarets to understand the range of possibilities",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "texte": "This meeting is open to all professionals: producers, négociants, oenologists… whether or not you produce Claret.",
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Bouteille-Claret-ANG-1-163x300.jpg",
+            "image_alt": "",
+            "modele": "m52cdb77f"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScQrnoHeqHqpQsAiMnOM0C9lJck0dSWnCW_lYhE1yfGWFfIeg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLICK HERE </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Your registration will allow us to plan the reception accordingly.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md107a2a3"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/visuel-selection-des-Bordeaux-2-300x300.jpg",
+            "image_alt": "",
+            "modele": "m556ceda2"
+          },
+          {
+            "texte": "<strong>Your contact: <span data-olk-copy-source=\"MessageBody\">Claire BERTECHE-GASQUY</span> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\"><strong>claire.berteche-gasquy@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "REMINDER – TASTING PANEL FOR THE SÉLECTION DES BORDEAUX 2026 PRE-SELECTION",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We are pleased to invite you as a <b>professional taster</b> to the preselection for the « <b>Sélection des Bordeaux 202</b><b>6</b> » of the red AOP Bordeaux and Bordeaux Supérieur.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The pre-selection will take place on <b>Friday 6 November</b><b> from 10.</b><b>30am</b><b> to 12.30pm at Planète Bordeaux</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "To register, please fill in this questionnaire <b>before </b><b>3 November.</b><b></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "<strong>JURY REGISTRATION: <a href=\"https://forms.gle/NmTExTUAcdknTEcFA\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m14e2b69d"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "https://www.domaines-rodrigues-lalande.fr/wp-content/uploads/2022/06/Logo_800x600-1.png",
+            "image_alt": "Tasting notes by James Suckling. - Domaines Rodrigues-Lalande",
+            "modele": "m6917836c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Your contact: </span></strong><b data-olk-copy-source=\"MessageBody\">Maxime LEROUX</b>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<b><a data-linkindex=\"0\" href=\"mailto:maxime.leroux@planete-bordeaux.pro\" title=\"mailto:maxime.leroux@planete-bordeaux.pro\">maxime.leroux@planete-bordeaux.pro</a></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "(please note, an error had slipped into the phone number last week)",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">REMINDER – JAMES SUCKLING TASTING (US)</span>",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Opening up to a 2<sup>nd</sup> wine per operator</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For the 4<sup>th</sup> year running, the Syndicat des Bordeaux is offering you the chance to showcase your wine and have it scored by the media outlet “James Suckling”. <strong>Open to all colours of the 3 AOPs Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux, with no vintage restriction, whether or not present on the American market.</strong>",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://forms.gle/GQ2SNNnhLUkVzno1A\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/GQ2SNNnhLUkVzno1A\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Now open to 2 wines per operator for this tasting.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>SAMPLES</strong>: delivery <strong>before 6 November 2026</strong>, 6.30pm (or taken from the promotion stock).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Limited places. Registration will close</strong> once the quota has been reached.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md7a7f3ca"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "DATA BEING PROCESSED",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Prospecting for symptomatic vines is over. The field data are being checked and processed.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "If you have vines marked with pink paint, you will receive a letter at the beginning of the year telling you whether the vines must be grubbed up and how many per plot.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Updated map of surveyed municipalities: <a href=\"https://www.gdon-bordeaux.fr/uploads/Prospection-2026-GDON-Site-internet_compressed.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Loupiac_parcelle-SauvignonB-1-300x300.jpg",
+            "image_alt": "",
+            "modele": "ma8e3e29f"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">gdon@gdon-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf9b55c9e"
+      },
+      {
+        "sous_titre": "ADDITIONAL INFORMATION",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-Agir-Cancer-Gironde-300x170.png",
+            "image_alt": "",
+            "modele": "m959eee1b"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "CORK COLLECTION",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Don’t throw away your corks any more – drop them off at the Syndicate!</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Syndicat des Bordeaux is working with the association Agir Cancer Gironde by collecting your bottle corks to give them a second life. <strong>The proceeds from this recycling go to cancer research.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Collection bins are available at the Syndicate’s reception, at the capsule service and in the wine shop. You can drop off small quantities there or hand larger volumes (bags, boxes) directly to a member of the Syndicate staff.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md0dc64c8"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

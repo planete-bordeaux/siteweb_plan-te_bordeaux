@@ -1,0 +1,63 @@
+{
+  "titre": "Bordeaux CLARET",
+  "url": "/actualites/bordeaux-claret",
+  "date": "2026-06-18",
+  "seo": {
+    "title": "Bordeaux CLARET"
+  },
+  "art": {
+    "titre": "Bordeaux <span class=\"edo rv\">CLARET</span>",
+    "corps": [
+      {
+        "titre": "Le nouvel apéro set",
+        "modele": "mf3679ac1"
+      },
+      {
+        "image": "/wp-content/uploads/Bandeau-Bordeaux-Claret-scaled.png",
+        "image_alt": "",
+        "modele": "m43fd4ff2"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>Bordeaux Claret est un vin rouge qui va vous surprendre. C’est un rouge fruité, léger et plein de gourmandise. Pas de tanins forts, pas de bois marqué, juste du fruit et une belle fraicheur !</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Servis frais, il se savoure à tout moment, notamment à l’apéritif. Parfait compagnon d’un afterwork improvisé, d’une partie de cartes, d’un jeu de société entre amis, d’une soirée en terrasse ou d’un dîner spontané. Bordeaux CLARET s’invite naturellement dans tous les moments de convivialité. Avec le claret, pas de règles il peut se boire seul, en cocktail ou même avec des glaçons !",
+        "modele": "maf3ea38a"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "Héritier d’un style né au XIIᵉ siècle et remis au goût du jour en 2025, Bordeaux Claret réconcilie histoire et modernité.",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "texte": "<strong>Découvrez le dossier de presse : <a href=\"/pro/wp-content/uploads/Dossier-de-Presse-Claret-FR-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      }
+    ],
+    "texte": "Actualités",
+    "lks": [
+      {
+        "lien": "Toutes les actualités",
+        "lien_adresse": "/actualites",
+        "modele": "m8d4713bc"
+      },
+      {
+        "lien": "Vous êtes…",
+        "lien_adresse": "/vous-etes",
+        "modele": "ma736279e"
+      }
+    ]
+  }
+}

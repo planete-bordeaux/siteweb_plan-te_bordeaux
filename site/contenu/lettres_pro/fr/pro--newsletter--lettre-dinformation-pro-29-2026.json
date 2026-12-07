@@ -1,0 +1,222 @@
+{
+  "titre": "N°29 – 16 juillet 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-29-2026",
+  "date": "2026-07-15",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°29 – 16 juillet 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-29-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°29 - 2026 du 16 juillet 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">PLAN NATIONAL D’ARRACHAGE : OUVERTURE DE LA PLATEFORME DE PAIEMENT</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les viticulteurs qui avaient déposé en février dernier un <strong>dossier d’arrachage à l’AMI</strong> (Appel à Manifestation d’Intérêt) et dont le<strong> dossier a été approuvé</strong> ont reçu par <strong>email</strong> une <strong>décision d’octroi</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Depuis, ils peuvent <strong>déclarer dans PARCEL l’arrachage des vignes</strong> concernées avec le code spécifique « <strong>arrachage aidé</strong> <strong>2026-2027</strong> » .",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cette déclaration doit être faite au plus tard le <strong>1er février 2027</strong>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "<strong>La plateforme FranceAgriMer (PAD) de demande de paiement</strong> est désormais ouverte jusqu’au <strong>1er mars 2027</strong> (midi).",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ATTENTION</strong> : la demande de paiement est à faire en une seule fois, une fois tous les arrachages réalisés et toutes les déclarations achevées.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://www.franceagrimer.fr/aides/aide-nationale-larrachage-definitif-de-vignes-2026\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m3d68b27a"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/c8cd0317-5510-43ff-85dc-307564937cf2-146x300.png",
+        "image_alt": "",
+        "titre": "#BIENVENUECHEZLESBORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous publiez sur les réseaux sociaux Instagram et/ou Facebook ?",
+            "modele": "mbbab2aa7"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Taguez nous sur vos publications avec le <strong>@planetebordeaux et le #bienvenuechezlesbordeaux</strong>, nous partagerons vos posts pour accroître leur visibilité !",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Et entre nous… l’échange marche dans les deux sens ! <strong>On compte sur vous pour liker, commenter et partager un maximum nos publications !</strong>",
+            "modele": "m77bd4ac8"
+          }
+        ],
+        "modele": "mf9e76c6a"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">PIÉGEAGE ET DÉCLENCHEMENT DU TRAITEMENT (+1)</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les techniciens du GDON finissent d’installer le réseau de pièges qui permet d’éviter le traitement adulticide (+1).",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Du <strong>20 juillet au 7 août</strong>, ils observeront chaque piège une fois par semaine pour vérifier les populations de cicadelles de la flavescence dorée.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si plus de 3 cicadelles sont détectées, un traitement (+1) sera déclenché sur les sections cadastrales situées à moins de 500 mètres du piège.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Soyez attentifs au déclenchement d’un traitement (+1), dont vous serez informés les 24 et 31 juillet et le 7 août, par mail, via la newsletter, sur le site internet, ou sur la carte interactive : <strong><a href=\"https://www.gdon-bordeaux.fr/carte-traitements/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI.</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Claudie-pose_08-07-2024-2-225x300.jpg",
+            "image_alt": "",
+            "modele": "mc7b85282"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma8b28310"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

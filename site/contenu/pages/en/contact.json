@@ -1,0 +1,43 @@
+{
+  "page": "Contact",
+  "url": "/en/contact",
+  "seo": {
+    "title": "Contact"
+  },
+  "pg_hero": {
+    "titre": "Contact"
+  },
+  "ct": {
+    "titre": "<span class=\"edo\">Planète Bordeaux</span>",
+    "chapo": "20 minutes from Bordeaux, at the gateway to the Entre-Deux-Mers, come and discover the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux appellations.",
+    "cn54_cs": [
+      {
+        "sous_titre": "Hours – La Cave des Bordeaux",
+        "texte": "All year round, Monday to Friday, 10 am to 12.30 pm and 2 pm to 6.30 pm.",
+        "texte_2": "Tel. <a href=\"tel:+33557973817\">05 57 97 38 17</a>",
+        "modele": "m13c05618"
+      },
+      {
+        "sous_titre": "Hours – Venue hire",
+        "texte": "All year round, Monday to Friday, 9 am to 12.30 pm and 2 pm to 5.30 pm.",
+        "texte_2": "Tel. <a href=\"tel:+33557971920\">05 57 97 19 20</a>",
+        "modele": "m34c44379"
+      },
+      {
+        "sous_titre": "Hours – The Syndicate",
+        "texte": "All year round, Monday to Friday, 9 am to 12.30 pm and 2 pm to 5.30 pm.",
+        "texte_2": "Tel. <a href=\"tel:+33557971920\">05 57 97 19 20</a>",
+        "modele": "mbe35221e"
+      },
+      {
+        "sous_titre": "Hours – Capsule service",
+        "texte": "All year round, Monday to Thursday, 8.30 am to 12 pm and 2 pm to 4.30 pm; Friday, 8.30 am to 12 pm.",
+        "texte_2": "Tel. <a href=\"tel:+33557971933\">05 57 97 19 33</a>",
+        "modele": "m2d7a78dc"
+      }
+    ],
+    "texte": "<span><b>RN 89, exit 5</b> · 1, route de Pasquina · 33750 Beychac-et-Caillau<br/>Reception <a href=\"tel:+33557971920\">05 57 97 19 20</a> · <a href=\"mailto:accueil@planete-bordeaux.pro\">accueil@planete-bordeaux.pro</a></span>",
+    "image": "/wp-content/themes/planete-bordeaux/images/contact-email.png",
+    "image_alt": "See map"
+  }
+}

@@ -1,0 +1,521 @@
+{
+  "titre": "Lettre d’information pro 10– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-10-2025",
+  "date": "2025-03-03",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 10– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-10-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°10-2025 du 6 mars",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "EDITO DU PRESIDENT",
+        "modele": "m66bcebcf"
+      },
+      {
+        "liste_div": [
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Cher(e)s collègues,</span>",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "Le Salon de l’Agriculture a été, une nouvelle fois, un moment d’échange important pour notre filière d’abord avec le public mais surtout avec les pouvoirs publics.",
+            "modele": "m933a3362"
+          },
+          {
+            "texte": "La bonne fréquentation enregistrée cette année témoigne de l’attachement de la population aux agriculteurs et aux produits qu’ils façonnent avec passion. Dans le cadre de mon mandat à la CNAOC, j’ai rencontré plusieurs ministres et parlementaires afin d’avancer sur nos dossiers clés : les évolutions des lois Egalim (prévues pour le mois de juin), la création d’un décret sur les OP (Organisation de Producteurs), la gestion des vignes en friche (proposition de loi pour le 6 mars), la sauvegarde de nos solutions phytopharmaceutiques, la nouvelle OCM viti-vinicole, la transmission du foncier ; ainsi que d’échanger sur les nouvelles menaces de taxation pesant sur notre secteur.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "Les bouleversements internationaux actuels sont sources de nombreuses inquiétudes. Le retour de Donald Trump et ses choix économiques peuvent avoir des conséquences potentiellement désastreuses pour nos exportations. La pression exercée par la Russie et la Chine sur les équilibres géopolitiques rend l’avenir de nos marchés encore plus incertain. Et ce, alors que nos trésoreries sont exsangues. Des aides à la trésorerie annoncées pendant le Salon de l’Agriculture devraient être confirmées sous peu. Il ne faudra cependant pas espérer de rallonge budgétaire supplémentaire au vu des déclarations du Président hier. La priorité devrait être donnée à la défense militaire de l’Europe.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "A court terme, nous nous concentrons sur la Commission d’Enquête de l’INAO qui vient mi mars. Nous aurons à la convaincre de valider nos demandes de simplification de nos cahiers des charges et le projet Claret.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "Le printemps arrive à grand pas. Souhaitons-nous une campagne viticole plus sereine que les années passées.",
+            "modele": "mfed23651"
+          },
+          {
+            "texte": "Restons unis et mobilisés.",
+            "texte_2": "Croyons en Bordeaux",
+            "modele": "m3783c50f"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "Votre Président",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Stéphane Gabard",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Stephane-GABARD-2-300x146.png",
+            "image_alt": "",
+            "modele": "m9a499559"
+          }
+        ],
+        "modele": "m582d511a"
+      },
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "mfe9bd5c3"
+      },
+      {
+        "titre": "ARRACHAGE NATIONAL : OUVERTURE DU GUICHET DE DEMANDES DE PAIEMENT",
+        "liste_div": [
+          {
+            "modele": "m74ae62d1"
+          },
+          {
+            "modele": "m74ae62d1"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "Tous les demandeurs de l’aide d’arrachage national (4 000 €/ha) qui ont reçu une notification d’octroi de FAM et ont fini d’arracher leurs vignes peuvent déposer leurs demandes de paiement. Le guichet est ouvert depuis le lundi 3 mars et jusqu’au 3 juin 2025 à 12h.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il est rappelé que <strong>pour les demandeurs s’étant engagés à effectuer un arrachage total</strong> de la surface plantée enregistrée au CVI, le versement de l’aide est entièrement conditionné à l’arrachage de l’intégralité des surfaces notifiées dans la décision d’octroi de l’aide. Un arrachage partiel ne donne droit à aucun paiement d’aide.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cas des <strong>demandeurs s’étant engagés à effectuer un arrachage partiel</strong>, la surface effectivement arrachée doit atteindre au moins 80% des surfaces notifiées dans la décision d’octroi. L’aide versée sera alors calculée sur la base des surfaces effectivement arrachées. En revanche, un arrachage inférieur à 80% des surfaces notifiées dans la décision d’octroi de l’aide ne donne droit à aucun versement.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://www.franceagrimer.fr/Accompagner/Dispositifs-par-filiere/Aides-de-crise/Aide-nationale-a-la-reduction-definitive-du-potentiel-viticole-suite-aux-consequences-de-l-agression-de-la-Russie-contre-l-Ukraine\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a> </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m88282293"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RAPPEL – LES DIFFICULTÉS FINANCIÈRES DANS VOS ENTREPRISES S’ACCUMULENT ? IL NE FAUT PAS ATTENDRE LA CESSATION DE PAIEMENT POUR RÉAGIR</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont la nôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Une permanence se tiendra le<strong> 21 mars 2025</strong> après-midi au Syndicat des Bordeaux. 3 créneaux disponibles : 14h30 – 15h30 – 16h 30",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces consultations sont confidentielles, gratuites et durent une heure.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<b>Prise de rendez-vous obligatoire par email ou téléphone</b>. ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk240638\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "<strong>RAPPEL – JURY PRESELECTION des BORDEAUX</strong> ",
+        "liste_p": [
+          {
+            "texte": "<strong>Il reste 10 places ! </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons le plaisir de vous inviter en tant que <strong>dégustateur professionnel</strong> pour l’étape de présélection de la « Sélection des Bordeaux 2025».",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cette présélection se déroulera le <strong>vendredi 14 mars</strong> de <strong>10h à 12h30 </strong>à <strong>Planète Bordeaux</strong> en salle de dégustation.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Une session de vins frais</strong> sera proposée (Bordeaux blanc – Bordeaux rosé – Bordeaux Clairet – Crémant de Bordeaux) suivie d’<strong>une session de vins rouges </strong>(Bordeaux rouge – Bordeaux Supérieur rouge).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/UEZGg8Rf9R7odA4w8\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Avant le mardi 11 mars",
+            "modele": "m0765cea0"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/preselection-300x200.jpg",
+            "image_alt": "",
+            "modele": "m568ac8bc"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "me11eccdc"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Selection-des-Bordeaux-2-min-300x185.jpg",
+            "image_alt": "",
+            "modele": "m14c3c954"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">SELECTION DES BORDEAUX </span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour cette <b>quatrième édition</b>, vous vous êtes <b>fortement mobilisés</b> avec plus<b> de 400 inscriptions</b> pour cette Sélection des Bordeaux 2025 !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le renouveau de Bordeaux est en plein essor avec +20% de participants dans la catégorie informelle qui représente les vins souples et fruités avec un packaging surprenant pour des moments informels.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous tenions à vous remercier pour cette forte mobilisation ! <strong>Rendez-vous la première semaine d’avril pour les résultats des futurs ambassadeurs de Bordeaux.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc083e177"
+      },
+      {
+        "titre": "RAPPEL – CALENDRIER PRÉVISIONNEL 2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Le calendrier prévisionnel des actions de promotion de votre Syndicat pour cette année 2025</strong>, aussi bien auprès du consommateur que des professionnels, est disponible.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ce calendrier reste prévisionnel. Certaines opérations ne sont pas encore inscrites car pas encore planifiées avec les partenaires. Ce calendrier sera donc mis à jour à plusieurs reprises en fonction des différentes avancées que nous aurons.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONSULTER LE DOCUMENT : <a href=\"/pro/wp-content/uploads/Calendrier-actions-promotion-2025_V2_6-fevrier-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Vous trouverez également les contacts de l’équipe à votre service.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Fichier-8-300x213.png",
+            "image_alt": "",
+            "modele": "m781acefb"
+          },
+          {
+            "texte": "<sup>Crédit photo : Freepik</sup>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mdd0120a8"
+      },
+      {
+        "titre": "<strong>GUIDE HACHETTE DES VINS</strong>",
+        "texte": "La commission Guide Hachette réalise un appel à échantillons pour les vins suivants :",
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux blanc 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux blanc 2023 si élevé en barrique </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Crémant de Bordeaux</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONDITIONS DE PARTICIPATION</strong><strong> : <a href=\"/pro/wp-content/uploads/Conditions-de-participations-Guide-Hachette-des-Vins-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Joindre <u>pour chaque vin</u> une <strong>fiche de présentation</strong> intégralement remplie, accompagnée de son <u>étiquette et sa contre-étiquette agrafées</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> : <a href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00EUFMGUVBXCEtQVlBdS1VXV1BLWlBUUUsBUFYAUQFRCQQIUQUYU1ANVgQBAApLB1VVBUtXBFwBS10HBVEaDVRTVFNVVFICDgkHSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉPOT</strong> : UNIQUEMENT les <strong>jeudi 20 </strong>et <strong>vendredi 21 mars 2025</strong>, de 10h à 12h et de 14h à 17h, à l’accueil de Planète Bordeaux (1 route de Pasquina, 33750 Beychac et Caillau).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+            "image_alt": "",
+            "modele": "m90a31b60"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>MERVEILLEAU.FRANCOIS@OUTLOOK.FR</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2644571f"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">VOS QUESTIONS SUR L’ARRACHAGE</span><span data-olk-copy-source=\"MessageBody\"> DES CEPS</span>",
+        "x_msonormals": [
+          {
+            "texte": "<b>Puis-je planter juste après avoir arraché un cep infecté ?</b>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<b><br/>\n</b>La plantation peut être faite tout de suite car le phytoplasme responsable de la flavescence dorée ne survit que dans l’insecte ou une plante en vie : il ne peut être transmis ni lors de la taille, ni par le sol ou les racines.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "La plantation peut donc être immédiate.<b></b>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LA FOIRE AUX QUESTIONS : <a href=\"https://www.gdon-bordeaux.fr/maladies/foire-aux-questions/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/logo-Gdon-info2-300x170.jpg",
+            "image_alt": "",
+            "modele": "m6552f5ab"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m738a9f55"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

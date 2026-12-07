@@ -1,0 +1,542 @@
+{
+  "titre": "Lettre d’information pro 45– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-45-2025",
+  "date": "2025-11-03",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 45– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-45-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°45-2025 du 6 novembre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – QUESTIONNAIRE CLARET",
+        "liste_p": [
+          {
+            "texte": "Nous aurions besoin de connaître vos <strong>intentions de commercialisation en Bordeaux claret en 2025</strong> afin d’adapter le plan promotionnel 2026 (pays et circuits de commercialisation).<br/>\n<strong>Si vous avez produit du claret en 2025</strong>, pourriez-vous répondre au questionnaire (environ 3 min) ci-dessous ?",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>QUESTIONNAIRE : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScrV3yNXyhsm_NjUpbtUkRNyoXq9LBnYysR8gthRvAnWkxqXA/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Montage-bourguignonne-Claret-EDO_LD-88x300.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact : Stéphanie SINOQUET</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:stephanie.sinoquet@planete-bordeaux.pro\">stephanie.sinoquet@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 25 / 06 80 56 56 78</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md4682653"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong> </strong><strong>Votre contact : Valentine Bourdoit</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RAPPEL – UBB RÉCEPTIFS AVANT ET APRÈS MATCH",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons encore un opérateur produisant du blanc en AOC Bordeaux ou AOC Bordeaux Supérieur, pour présenter ses vins lors des <strong>réceptifs d’avant et d’après match </strong>pour la rencontre <strong>UBB / Scarlets</strong>, du samedi 13 décembre 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Chaque opérateur bénéficiera d’une place en tribune de face pour assister à la rencontre (pas d’accompagnant).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PARTICIPATION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfprobFXPd5ESbs3lGyGLRHAa2Nr1rJx5kjbLe9pfpRTke_WQ/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous contacterons pour vous confirmer votre participation, le cas échéant.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m703fb875"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – SAKURA AWARDS 2026 (JAPON)",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La 13<sup>e</sup> édition du concours japonais « Japan Women’s Wine Awards » aura lieu en <strong>février 2026</strong>. Ce concours est<strong> ouvert à tous les opérateurs</strong>, qui peuvent participer à titre individuel.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Coût de 24 200 JPY / inscription (à la charge de l’opérateur).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les inscriptions sont ouvertes depuis début octobre et clôtureront le 30 novembre.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00FCVMAB1cFDUsDB1MMS1VYB19LW1AEVktVBgEGBFQGAgAFU1MYVFMNUVVTA1tLVlYPUEtXUFQASwQFVAIaVA4GUQADAwEBUgAESlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Sakura-1-300x102.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<span><strong>Envoi groupé</strong></span> :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Comme l’année dernière, vous pouvez envoyer vos vins en direct ou bénéficier d’un envoi groupé via le Syndicat, envoi qui vous sera refacturé.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez bénéficier de cet envoi groupé :",
+            "modele": "ma258356e"
+          }
+        ],
+        "x_msonormals": [
+          {
+            "texte": "<strong>Frais d’envoi</strong> (qui vous seront refacturés) :<strong> 40 € / référence</strong>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<strong>Livraison</strong> des vins au Syndicat <u>impérativement avant le</u><strong> 14 novembre 2025, 18h30</strong>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "<strong>INSCRIPTION À L’ENVOI GROUPÉ </strong>: <a href=\"https://forms.gle/LLDygbgtjfyrq7pD8\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>Philippe BRESLAU</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:philippe.breslau@planete-bordeaux.pro\"><strong>philippe.breslau@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m999a0831"
+      },
+      {
+        "titre": "RAPPEL – DÉGUSTATION JAMES SUCKLING (US)",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour la 3<sup>e</sup> année consécutive, le Syndicat des Bordeaux vous propose de faire connaître et noter votre vin par le média «James Suckling». <strong>Ouvert à toutes les couleurs des 3 AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, sans restriction de millésime, présent ou non sur le marché américain.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/jRtgHnVxfBMu3gM4A\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une seule référence par opérateur pour cette dégustation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ÉCHANTILLONS</strong> : livraison <strong>avant le 14 novembre 2025</strong>, 18h30 (ou pris sur le stock promotion).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Places limitées.</strong> Les inscriptions seront closes une fois le quota atteint.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/James-Suckling.jpg",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Philippe BRESLAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:philippe.breslau@planete-bordeaux.pro\"><strong>philippe.breslau@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m5ed85d4b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/selection-mondiale-des-vins-300x169.jpg",
+            "image_alt": "",
+            "modele": "mba975205"
+          }
+        ],
+        "titre": "RÉSULTATS CONCOURS SÉLECTIONS MONDIALES DES VINS CANADA",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La 32<sup>e</sup> édition du Concours Sélections Mondiales des Vins a eu lieu au Canada, du 8 au 11 octobre dernier.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉCOUVREZ LES RÉSULTATS : <a href=\"https://selectionsmondiales.ca/edition-2025/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8db2ec60"
+      },
+      {
+        "sous_titre": "ŒNOTOURISME",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "DERNIÈRE CHANCE DE VOUS INSCRIRE :",
+            "modele": "mf3679ac1"
+          },
+          {
+            "titre": "VALORISEZ VOTRE OFFRE ŒNOTOURISTIQUE !",
+            "modele": "mf3679ac1"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous proposez une <strong>offre œnotouristique permanente</strong> (visite, dégustation, hébergement, atelier, restauration…) ?",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Mettez en avant votre propriété et vos activités</strong> sur nos supports de communication : <strong>site internet, newsletters et réseaux sociaux</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En partageant vos informations, vous contribuez à :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>1_Accroître la visibilité</strong> de votre propriété auprès du grand public,",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>2_Attirer de nouveaux visiteurs</strong>,",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>3_Valoriser collectivement</strong> la richesse du vignoble des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>COMPLÉTEZ LE FORMULAIRE : <a href=\"https://forms.gle/2Vse8qdx2wcYVheU6\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Clôture des inscriptions le 14 novembre 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1d93336e"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "TRAITEMENT DES DONNÉES EN COURS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La prospection au GDON est terminée depuis le 30 octobre. Les résultats de la campagne 2025 seront disponibles sur notre site internet à la fin de l’année.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous avez des pieds marqués à la peinture bleue ou rose, vous recevrez un <strong>courrier en janvier</strong> vous indiquant si les ceps sont à arracher et leur nombre par parcelle.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "N’hésitez pas à contacter le GDON si vous avez des questions sur le marquage et l’arrachage des ceps contaminés sur vos parcelles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En savoir plus sur l’<strong>arrachage : <a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/DSC06643-GDON-300x200.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4cf2d002"
+      },
+      {
+        "sous_titre": "INFORMATION INDÉPENDANTE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/aux-vignobles-300x134.png",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Pauline DUBOIS</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:auxvignobles@ql-events.com\">AUXVIGNOBLES@GL-EVENTS.COM</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>02 98 44 25 33</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "SALON AUX VIGNOBLES ! SIRHA BUDAPEST",
+        "texte": "Le <strong>salon Aux Vignobles</strong> s’exporte hors des frontières pour une première édition dans le cadre du <strong>SIRHA Budapest</strong>.",
+        "liste_p_2": [
+          {
+            "texte": "Le SIRHA Budapest se tiendra du <strong>3 au 5 mars 2026</strong>, pour sa 6<sup>e</sup> édition. Il attend plus de 26 000 visiteurs professionnels de la restauration, de l’hôtellerie et de l’alimentation, en provenance d’une quarantaine de pays.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "GL-events dispose de 50 espaces vignerons, réservables par les opérateurs de la filière.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"/pro/wp-content/uploads/AV-Budapest-Prospection-clients-EBMS-2.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m132deda0"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

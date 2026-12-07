@@ -1,0 +1,188 @@
+{
+  "page": "Contacts",
+  "url": "/pro/contact",
+  "seo": {
+    "title": "Contact & horaires d'ouverture du syndicat | Planète Bordeaux",
+    "description": "Retrouvez les horaires d'ouverture et les contacts au sein de votre syndicat des vins AOC Bordeaux & Bordeaux Supérieur.",
+    "og_title": "Contact & horaires d'ouverture du syndicat | Planète Bordeaux",
+    "og_description": "Retrouvez les horaires d'ouverture et les contacts au sein de votre syndicat des vins AOC Bordeaux & Bordeaux Supérieur.",
+    "og_image": "https://www.planete-bordeaux.fr/pro/wp-content/uploads/contact-planete-bordeaux.png"
+  },
+  "pp_hero": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "Contacts",
+    "lien_2_adresse": "/pro/contact",
+    "titre": "Contacts",
+    "image": "/_da/img/c_inst_planete_bordeaux.webp",
+    "image_alt": "",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "ct": {
+    "corps": [
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "modele": "mad4cc15f"
+      },
+      {
+        "ct53_cs": [
+          {
+            "texte": "<strong>SYNDICAT DES BORDEAUX (accueil et services aux professionnels)<br/>\n</strong>Tél. : 05 57 97 19 20<br/>\nEmail : <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a>",
+            "modele": "m9bd9871d"
+          },
+          {
+            "texte": "<strong>PLANÈTE BORDEAUX (visite et cave)<br/>\n</strong>Tél. : 05 57 97 19 20<br/>\nEmail : <a href=\"mailto:accueil@planete-bordeaux.pro\">accueil@planete-bordeaux.pro</a>",
+            "modele": "m9bd9871d"
+          }
+        ],
+        "texte": "<strong>RN 89 – sortie 5 – 33 750 Beychac et Caillau</strong>",
+        "lien": "Voir sur une carte",
+        "lien_adresse": "https://goo.gl/maps/J8ZyMx7Dx7A2",
+        "ct53_cs_2": [
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>Horaires (accueil et services aux professionnels, sauf SERVICE CAPSULES et CAVE) :</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Du lundi au vendredi de 9h00 à 12h30 et de 14h00 à 17h30.",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m70ac582f"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>Horaires SERVICE CAPSULES</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Du lundi au jeudi de 8h30 à 12h00 et de 14h00 à 16h30.",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Le vendredi de 8h30 à 12h00.",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m7908811e"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>Horaires CAVE (pour livraison et achats)</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Du lundi au vendredi de 10h00 à 12h30 et de 14h00 à 18h30.",
+                "modele": "m0765cea0"
+              },
+              {
+                "texte": "<em>Fermeture les samedis, dimanches et jours fériés.</em>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m7908811e"
+          }
+        ],
+        "modele": "mb18d7410"
+      }
+    ],
+    "image": "/pro/wp-content/themes/planete-bordeaux/images/contact-email.png",
+    "image_alt": "Voir sur une carte",
+    "etiquette": "Company",
+    "form_groups": [
+      {
+        "etiquette": "Nom <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m03bb3a6e"
+      },
+      {
+        "etiquette": "Prénom <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m1122c884"
+      },
+      {
+        "etiquette": "Raison sociale",
+        "modele": "m0ac81a26"
+      },
+      {
+        "etiquette": "Adresse",
+        "modele": "m9afd6e20"
+      },
+      {
+        "etiquette": "Code postal",
+        "modele": "mb3150f9d"
+      },
+      {
+        "etiquette": "Ville <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m1b7905a7"
+      },
+      {
+        "etiquette": "Email <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m74c2ce56"
+      },
+      {
+        "etiquette": "Vous êtes",
+        "modele": "m291df7b8"
+      },
+      {
+        "etiquette": "Votre message <span aria-hidden=\"true\" class=\"field_required\" role=\"presentation\">*</span>",
+        "modele": "m59c183d1"
+      },
+      {
+        "etiquette": "Souhaitez-vous recevoir notre lettre d'information ?",
+        "radio_inlines": [
+          {
+            "modele": "m2f6e4b3d"
+          },
+          {
+            "modele": "m246eee54"
+          }
+        ],
+        "modele": "m140d8834"
+      },
+      {
+        "etiquette": "RGPD",
+        "modele": "mc57aecd0"
+      },
+      {
+        "modele": "m2581ddc3"
+      }
+    ],
+    "texte": "Les informations recueillies font l’objet d’un traitement informatique. Les destinataires des données sont des professionnels de l’industrie vinicole. Conformément à la loi « Informatique et Libertés » du 6 janvier 1978, vous disposez d’un droit d’accès et de rectification des informations vous concernant. Si vous souhaitez exercer ce droit et obtenir des informations à votre sujet, veuillez nous contacter."
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

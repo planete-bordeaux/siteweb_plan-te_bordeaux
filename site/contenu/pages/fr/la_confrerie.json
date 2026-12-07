@@ -1,0 +1,141 @@
+{
+  "page": "La Confrérie",
+  "url": "/la-confrerie",
+  "seo": {
+    "title": "La Confrérie – Planète Bordeaux",
+    "description": "L’Ordre des Vignerons des Bordeaux et Bordeaux Supérieur, confrérie du Syndicat depuis 1996 : missions, chapitres, intronisations, 30 ans de l’Ordre."
+  },
+  "art_h": {
+    "lien": "Accueil",
+    "lien_adresse": "/",
+    "lien_2": "Le Syndicat",
+    "lien_2_adresse": "/le-syndicat",
+    "texte": "La Confrérie",
+    "titre": "La <span class=\"edo rv\">Confrérie</span>",
+    "texte_2": "L’Ordre des Vignerons des Bordeaux et Bordeaux Supérieur est la confrérie du Syndicat des Bordeaux. Depuis 1996, elle défend et promeut les appellations et transmet leurs traditions.",
+    "bouton": "Lire l’article des 30 ans",
+    "bouton_adresse": "/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur",
+    "bouton_2": "Contacter la confrérie",
+    "bouton_2_adresse": "#cf54-rejoindre"
+  },
+  "sec": {
+    "surtitre": "Histoire",
+    "titre": "Née du <span class=\"edo53\">Syndicat</span>",
+    "liste_p": [
+      {
+        "texte": "Créée en 1996, la confrérie est une émanation du Syndicat viticole des AOC Bordeaux et Bordeaux Supérieur. Chacun de ses membres est ou a été viticulteur adhérent du Syndicat.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Elle est financée à 90 % par une subvention annuelle du Syndicat. Le reste vient des chapitres d’intronisation organisés au fil de l’année et de la cotisation annuelle de chaque confrère.",
+        "modele": "ma258356e"
+      }
+    ],
+    "texte": "<b>Son adresse</b><span>Planète Bordeaux, 1 route de Pasquina, 33750 Beychac-et-Caillau</span>",
+    "image": "/_da/img/c_confrerie_22_gaye.webp",
+    "image_alt": "Les membres de l’Ordre, en robe et béret, devant l’entrée de Planète Bordeaux",
+    "credit": "© Christophe Gaye",
+    "liste_li": [
+      {
+        "element": "<b>1996</b><span>Création de l’Ordre</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<b>30 ans</b><span>Fêtés le 20 juin 2026 à Planète Bordeaux</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<b>2</b><span>Membres au Conseil privé du Grand Conseil du Vin de Bordeaux</span>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<b>2 ans</b><span>Entre deux chapitres locaux</span>",
+        "modele": "mbfd5a2c4"
+      }
+    ]
+  },
+  "sec_2": {
+    "surtitre": "Rôle et missions",
+    "titre": "Défendre et promouvoir <span class=\"edo53\">les appellations</span>",
+    "texte": "La confrérie assure la défense et la promotion des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, ainsi que la transmission de leurs traditions et de leurs valeurs.",
+    "sous_titre": "Au Grand Conseil du Vin de Bordeaux",
+    "liste_p": [
+      {
+        "texte": "L’Ordre est l’une des confréries bachiques bordelaises adhérant au Grand Conseil du Vin de Bordeaux. Deux de ses membres siègent à son Conseil privé.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Il participe ainsi à son activité avec les Commanderies de Bordeaux dans le monde, et peut organiser avec l’une d’elles, après accord du Grand Conseil, des opérations de promotion.",
+        "modele": "ma258356e"
+      }
+    ],
+    "sous_titre_2": "Aux côtés du Syndicat",
+    "liste_p_2": [
+      {
+        "texte": "Le Syndicat la missionne en soutien de son service Promotion : chapitres lors d’opérations en France et à l’étranger, présence de confrères lors de dégustations promotionnelles.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "En 2024, elle a proposé aux vignerons un déplacement dans cinq villes du Japon pour y présenter une sélection de vingt vins de Bordeaux et Bordeaux Supérieur.",
+        "modele": "ma258356e"
+      }
+    ]
+  },
+  "sec_3": {
+    "image": "/_da/img/c_confrerie_399_gaye.webp",
+    "image_alt": "Le cortège de l’Ordre des Vignerons derrière sa bannière, sur les quais",
+    "credit": "© Christophe Gaye",
+    "surtitre": "Chapitres et intronisations",
+    "titre": "Honorer ceux qui font <span class=\"edo53\">rayonner</span> les Bordeaux",
+    "liste_p": [
+      {
+        "texte": "Tous les deux ans, la confrérie organise son chapitre local, autour des vins des viticulteurs adhérents à la Cave des 1001 Châteaux, aujourd’hui La Cave des Bordeaux.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "À la demande d’un viticulteur, d’un négociant ou de toute autre structure, elle peut aussi organiser un chapitre d’intronisation pour honorer une ou plusieurs personnes. Pour mettre à l’honneur un ami ou un client, on soumet son CV d’impétrant à la confrérie.",
+        "modele": "ma258356e"
+      }
+    ],
+    "sous_titre": "Quelques chapitres",
+    "liste_li": [
+      {
+        "date": "1er septembre 2018",
+        "texte": "Chapitre de la confrérie à Planète Bordeaux, en journée et en soirée.",
+        "modele": "m051fc849"
+      },
+      {
+        "date": "24 juin 2023",
+        "texte": "Chapitre festif à l’occasion de Bordeaux Fête le Vin, avec un dîner de gala au château Leroy Beauval.",
+        "modele": "m051fc849"
+      },
+      {
+        "date": "20 juin 2026",
+        "texte": "Les 30 ans de l’Ordre à Planète Bordeaux, avec des confréries amies, viticoles et gastronomiques. Deux vignerons ont rejoint l’Ordre et huit personnalités ont été mises à l’honneur.",
+        "modele": "m051fc849"
+      }
+    ]
+  },
+  "cf54_rejoindre": {
+    "surtitre": "Rejoindre l’Ordre",
+    "titre": "La confrérie <span class=\"edo rv\">recrute</span>",
+    "texte": "Elle s’adresse aux vignerons, jeunes et moins jeunes, fiers de leur métier, attachés au patrimoine du vignoble et aux moments partagés entre collègues, qui veulent faire connaître l’appellation en France et dans le monde.",
+    "texte_2": "<b>Contacter la confrérie</b><span>Du lundi au vendredi, 9 h–12 h 30 et 14 h–17 h</span>",
+    "liste_li": [
+      {
+        "element": "<a href=\"mailto:confrerie@planete-bordeaux.fr\">confrerie@planete-bordeaux.fr</a>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<a href=\"tel:+33557971920\">05 57 97 19 20</a>",
+        "modele": "mbfd5a2c4"
+      }
+    ],
+    "texte_3": "<b>30 ans de l’Ordre</b>Le 20 juin 2026, l’Ordre a fêté ses 30 ans à Planète Bordeaux : journée médiévale ouverte à tous, intronisations et banquet anniversaire.",
+    "bouton": "Lire l’article des 30 ans",
+    "bouton_adresse": "/30-ans-de-lordre-des-vignerons-des-bordeaux-et-bordeaux-superieur",
+    "image": "/_da/img/c_confrerie_1170_gaye.webp",
+    "image_alt": "Une membre de l’Ordre en robe de cérémonie, béret et médaille",
+    "credit": "© Christophe Gaye"
+  }
+}

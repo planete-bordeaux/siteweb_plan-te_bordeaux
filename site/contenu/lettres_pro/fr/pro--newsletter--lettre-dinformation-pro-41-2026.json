@@ -1,0 +1,505 @@
+{
+  "titre": "N°41 – 8 octobre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-41-2026",
+  "date": "2026-10-07",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°41 – 8 octobre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-41-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°41 - 2026 du 8 octobre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "AIDES – Fonds d’urgence CASI : ouverture du guichet",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le guichet de dépôt des demandes d’aides au titre du fonds d’urgence <strong>CASI (Canicule, Adaptation, Sécheresse, Incendies)</strong> est ouvert <strong>jusqu’au 21 octobre</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cette aide s’adresse aux exploitations agricoles ayant subi :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "des <strong>conséquences directes sur leur outil de production lors des incendies </strong>survenus en Gironde à l’été 2026, et ayant engendré une grande fragilité économique",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des <strong>pertes de chiffre d’affaires </strong>substantielles dues aux épisodes de <strong>canicule et de sécheresse</strong> d’une intensité exceptionnelle de l’été 2026 (ex.baisses de rendements)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "des <strong>pertes indirectes</strong> liées à une baisse d’activité suite aux incendies (difficultés de commercialisation, pertes financières estimées suite à des annulations de marchés, etc.), notamment les ostréiculteurs, viticulteurs et maraîchers qui ont été particulièrement impactés.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a href=\"https://civb.cmail19.com/t/d-l-wjhtllk-hjkuzgly-d/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre_2": "AIDES – Un guide sur les dispositifs de soutien de la Région",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La nouvelle édition du guide <strong>« Résilience, Rebond et Riposte de la filière vitivinicole : les dispositifs de soutien de la Région Nouvelle-Aquitaine »</strong>, réalisée dans le cadre de VitiRev, est parue.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce guide a été conçu pour <strong>faciliter l’identification des leviers de financement</strong> mobilisables par les exploitations vitivinicoles et accompagner les professionnels dans leurs projets. Cette nouvelle édition intègre notamment :",
+            "modele": "m0765cea0"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "des informations sur le Plan de modernisation des élevages, pour les exploitations qui envisagent <strong>une diversification</strong> ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "un nouveau volet consacré aux <strong>fonds de garantie et aux prêts bancaires</strong>.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>VOIR LE GUIDE : <a href=\"https://civb.cmail19.com/t/d-l-wjhtllk-hjkuzgly-h/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1dbcf75b"
+      },
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AdobeStock_2040101330-1-300x200.jpeg",
+            "image_alt": "",
+            "modele": "m50f8c11b"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"OWAcdbe150f-7507-0ff0-ca97-948485061ca2\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RENCONTRES JURIDIQUES</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\"><b>Maître Darfeuille</b> sera présente dans nos locaux pour assurer une permanence juridique le <strong>vendredi</strong> <b>20 novembre 2026, de 14h à 17h</b>.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "3 créneaux horaires d’<strong>1 heure par RDV sont proposés, ces entretiens sont confidentiels. Inscription obligatoire.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ces rendez-vous sont à titre informatif et ne vous engagent dans aucune démarche juridique.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3b6054c2"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BOXERS DE BORDEAUX vs RAPACES DE GAP",
+        "liste_p": [
+          {
+            "texte": "<b>Mardi 27 octobre 2026 à 20h00</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cadre de notre partenariat avec le club de hockey des <b>Boxers de Bordeaux</b> (Ligue Magnus), des places sont mises à disposition des opérateurs de nos appellations pour assister à certains matchs à domicile.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b data-olk-copy-source=\"MessageBody\">Patinoire Mériadeck<br/>\n</b>95 cours Maréchal Juin, 33000 Bordeaux",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/boxers-de-bordeaux-logo-png_seeklogo-270529-300x300.png",
+            "image_alt": "",
+            "modele": "md57c8b18"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7b793e83"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des places sont disponibles pour partager ce moment avec vos familles, fournisseurs et salariés.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Conditions :",
+            "modele": "m334e56af"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité à 20;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2 places maximum par opérateur.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScKxNHVuvOPV339_ABtnUYkFPZkalNuDtftzJGzVkPH5vm1dw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Ouverture des demandes le lundi 12 octobre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Clôture des demandes le jeudi 15 octobre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Ce formulaire est une demande et non une confirmation de réservation. Merci d’attendre le mail de confirmation qui vous sera envoyé avant le match.",
+            "modele": "m334e56af"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AUX RÉCEPTIFS",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons 2 opérateurs pour présenter leurs vins lors des réceptifs d’avant match et entre les tiers-temps le mardi 27 octobre.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Nous recherchons pour ce match 36 bouteilles de rouge, 12 de blanc, en AOP Bordeaux ou Bordeaux Supérieur. Celles-ci seront réparties entre les 2 opérateurs sélectionnés.<br/>\nChacun pourra venir avec un.e accompagnateur.rice et bénéficiera de 2 places pour assister à la rencontre.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PA</strong><strong>RTICIPATION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScwah8AloSRyZr-2VrWyVLp6YrwCRv3lMxdN_9Ju9dixB5hVQ/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "<em>Clôture des demandes le jeudi 15 octobre à 9h.</em>",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil (entre 2,95 € et 4,20 € HT, selon le profil).",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "m334e56af"
+          }
+        ],
+        "modele": "m4d4bd16c"
+      },
+      {
+        "tables": [
+          {
+            "titre": "RAPPEL – SÉLECTION DES BORDEAUX",
+            "liste_p": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Après la sélection des Bordeaux frais réalisée au printemps, nous lançons celle dédiée aux <b>Bordeaux rouge &amp; Bordeaux Supérieur rouge (hors Claret)</b> pour élire les ambassadeurs rouges qui seront mis en avant sur l’année 2027.<br/>",
+                "modele": "m8876c23d"
+              },
+              {
+                "texte": "<strong>4 catégories sont proposées :</strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "liste_li": [
+              {
+                "element": "<b>LES INCONTOURNABLES</b> – Tradition & savoir-faire",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INCROYABLES</b> – Prestige & excellence",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INSOLITES</b> – Originalité & audace",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INFORMELS</b> – Fruit & convivialité",
+                "modele": "mbfd5a2c4"
+              }
+            ],
+            "liste_p_2": [
+              {
+                "texte": "<strong>Millésimes autorisés</strong> : 2023 et 2024",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<b>Si vous souhaitez participer, merci de livrer 3 bouteilles</b> (permettant de faire la pré-sélection et la finale pour ceux qui seront sélectionnés) <b>à l’accueil du Syndicat avant le 15 octobre et de les déposer dans les cartons correspondant à votre catégorie.</b>",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<b>INSCRIPTION : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/jMEroXW6UDZUkmen8\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/jMEroXW6UDZUkmen8\">CLIQUEZ ICI</a></b>",
+                "modele": "ma258356e"
+              }
+            ],
+            "liste_p_3": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "modele": "m47ef534c"
+              }
+            ],
+            "modele": "mce986caf"
+          },
+          {
+            "modele": "mcd8e154f"
+          },
+          {
+            "liste_p": [
+              {
+                "image": "/pro/wp-content/uploads/telecharger-2-300x76.png",
+                "image_alt": "",
+                "modele": "m533ac2f3"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Votre contact : Raphaël NEMOND </strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.pro\">raphael.nemond@planete-bordeaux.pro</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m04d142e6"
+          }
+        ],
+        "modele": "mf0a69b03"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PROSPECTION – RÉSULTATS EN COURS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis le 10 août, les équipes du GDON ont prospecté <b>6 700 parcelles</b> sur <b>171 communes </b>et ont repéré <b>6 773 ceps symptomatiques</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les données de terrain sont en cours de traitement.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous avez des pieds marqués à la peinture rose, vous recevrez un courrier en janvier vous indiquant si les ceps sont à arracher et leur nombre par parcelle.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Carte des communes prospectées : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/documentations/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/documentations/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/MarquageRouge-1-300x300.jpg",
+            "image_alt": "",
+            "modele": "meab06f12"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">gdon@gdon-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m36449909"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

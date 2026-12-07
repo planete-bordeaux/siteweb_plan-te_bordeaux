@@ -1,0 +1,140 @@
+{
+  "page": "Délégués de secteur",
+  "url": "/pro/syndicat/delegues-cantonaux",
+  "seo": {
+    "title": "Délégués cantonaux - Présentation & Rôles | Planète Bordeaux",
+    "description": "Retrouvez l'ensemble de vos délégués cantonaux et contactez-les en cas de questions ou de suggestions.",
+    "og_title": "Délégués cantonaux - Présentation & Rôles | Planète Bordeaux",
+    "og_description": "Retrouvez l'ensemble de vos délégués cantonaux et contactez-les en cas de questions ou de suggestions.",
+    "og_image": "https://www.planete-bordeaux.fr/pro/wp-content/uploads/presentation-planete-bordeaux.png"
+  },
+  "pp_hero": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "Votre syndicat",
+    "lien_2_adresse": "/pro/syndicat",
+    "titre": "Délégués de <span class=\"edo rv\">secteur</span>",
+    "image": "/_da/img/n_v109.webp",
+    "image_alt": "Un vigneron au bob, souriant, une grappe et un sécateur à la main",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "liste_li": [
+      {
+        "lien": "Présentation",
+        "lien_adresse": "/pro/syndicat/presentation",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/syndicat/presentation/roles-missions\">Rôles &amp; Missions</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/contact\">Contact</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Services",
+        "lien_adresse": "/pro/syndicat/services",
+        "liste_li": [
+          {
+            "element": "<a href=\"/pro/syndicat/services/les-services\">Les services</a>",
+            "modele": "m73df869e"
+          },
+          {
+            "element": "<a href=\"/pro/syndicat/services/organigramme\">Organigramme</a>",
+            "modele": "m73df869e"
+          }
+        ],
+        "modele": "m36d4a376"
+      },
+      {
+        "lien": "Délégués de secteur",
+        "lien_adresse": "/pro/syndicat/delegues-cantonaux",
+        "element": "<a class=\"active\" href=\"/pro/syndicat/delegues-cantonaux\">Qui sont-ils ?</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Chiffres-clés",
+        "lien_adresse": "/pro/syndicat/chiffres-cles",
+        "element": "<a href=\"/pro/syndicat/chiffres-cles\">Tout savoir sur Bordeaux Bordeaux Supérieur</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Nous contacter",
+    "texte_2": "SYNDICAT DES BORDEAUX (accueil et services aux professionnels)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tél. : <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Email : <a href=\"mailto:contact@planete-bordeaux.pro\">contact@planete-bordeaux.pro</a></span>",
+        "modele": "mb35acd76"
+      },
+      {
+        "element": "<span>Du lundi au vendredi de 9h00 à 12h30 et de 14h00 à 17h30.</span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contacts",
+    "lien_adresse": "/pro/contact",
+    "corps": [
+      {
+        "titre": "Les délégués de secteur sont élus pour trois ans lors des réunions.",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Le rôle du délégué de secteur est avant tout de suivre et faire connaître les avis des Adhérents. Il pourra ainsi faire remonter les préoccupations et propositions des viticulteurs de son secteur.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Le délégué de secteur est l’interlocuteur privilégié du Service Adhérents, il est informé en priorité des actualités. Il reçoit un appui pour cerner les problèmes économiques, règlementaires ou commerciaux afin d’apporter toute compréhension et de maîtriser l’information vers les Adhérents.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Sur le terrain, le délégué  sert aussi de relais pour les problèmes climatiques, sanitaires…",
+        "modele": "ma258356e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "titre": "Pour en savoir plus",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Téléchargez la liste officielle des délégués 2025 : <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Liste-des-delegues-2025-1.pdf\" rel=\"noopener\" target=\"_blank\">cliquez ici</a>",
+        "modele": "ma258356e"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

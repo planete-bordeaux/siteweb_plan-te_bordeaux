@@ -1,0 +1,393 @@
+{
+  "titre": "Lettre d’information pro 34– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-34-2025",
+  "date": "2025-07-28",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 34– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-34-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°34-2025 du 21 août",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BILAN TOURNÉE DES BORDEAUX À BISCAROSSE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Après une semaine sur la zone de Montalivet, le village des Bordeaux s’est installé dans les <strong>campings de Biscarosse du 30 juillet au 3 août</strong>.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Près de <strong>1 275 visiteurs</strong> sont venus à la rencontre des vignerons et des professionnels présents afin de découvrir, déguster et repartir avec vos vins, <strong>toutes couleurs des AOC Bordeaux, Bordeaux Supérieur et Crémant  de Bordeaux confondues</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Au total, <strong>2 543 verres de dégustation</strong> ont été servis et plus de <strong>700 personnes ont participé</strong> à nos ateliers œnologiques.",
+            "modele": "m0765cea0"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Tournee-Bisca-300x225.jpg",
+            "image_alt": "",
+            "modele": "m21c1fcea"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md1b1a5a5"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – SÉLECTIONS MONDIALES DES VINS DU CANADA",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert à tous, présents ou non sur le marché</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La 32<sup>e</sup> édition du <strong>concours international Sélections Mondiales des Vins (SMV) du Canada</strong> aura lieu à Montréal du 8 au 11 octobre 2025. Cette édition 2025 met le<strong> vin de Bordeaux à l’honneur</strong>, en partenariat avec le CIVB.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO SUR LE CONCOURS : <a href=\"https://mailchi.mp/smvcanada/lancement2025-fr-rappel?e=fa71b07e09\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Chaque opérateur peut s’inscrire en direct avec le code promotion <strong>A3Q15</strong> permettant de bénéficier de <span>15% de réduction sur le tarif régulier</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://selectionsmondiales.ca/inscriptions/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription en ligne jusqu’au 1er septembre.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image004-300x81.png",
+            "image_alt": "",
+            "modele": "m2edd0220"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<span><strong>Envoi</strong></span><strong> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour envoyer vos vins, vous pouvez :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "1_Envoyer directement à Montréal : suivez les indications renseignées lors de votre inscription.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "OU",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "2_Faire partie de l’envoi proposé par le Syndicat :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Frais d’envoi</strong> (qui vous seront refacturés) : <strong>estimés à 100 €/référence, dédouanement inclus </strong>(ne payez pas les frais de douane sur le site SMV)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>S’inscrire au groupage : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScf4xNp-75YxeqzQ17plLV_ecakezQrcmMzO1YmsEVIfKvy6w/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>DAE obligatoire</strong> à nous envoyer (<a href=\"https://connexion.douane.gouv.fr/?url=aHR0cHM6Ly93d3cuZG91YW5lLmdvdXYuZnIvY29ubmV4aW9u\" rel=\"noopener\" target=\"_blank\">cliquez ici pour accéder au site officiel</a>)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Livraison</strong> des vins (2 bouteilles/référence inscrite) impérativement avant le <strong>1<sup>er</sup> septembre 2025,</strong> 18h30, à Beychac.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FRÉMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m65956df0"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "NEWSLETTER DE L’INFO DES BORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre newsletter de l’Info des Bordeaux est envoyée le jeudi après-midi, de façon hebdomadaire (sauf exception). Afin de résoudre les problèmes de réception de cette newsletter sur certaines adresses emails, notamment Orange et Wanadoo, <strong>nous allons courant septembre changer de logiciel d’envoi.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous en profitons pour <strong>réaliser un nettoyage de notre liste de diffusion</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Si vous souhaitez continuer à recevoir notre newsletter, inscrivez (via le lien ci-dessous) la ou les adresses emails intéressées</strong>. Toutes les adresses non inscrites ou n’ayant pas ouvert nos envois de newsletter depuis 1 an seront supprimées de notre liste de diffusion. ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>S’INSCRIRE A LA NEWSLETTER : <a href=\"https://forms.gle/wWNednWMdfcvEjMK6\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/IDB-300x259.png",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous rappelons que toutes les newsletters sont consultables en ligne sur le site internet de Planète Bordeaux : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" data-ogsc=\"\" href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\" title=\"https://www.planete-bordeaux.fr/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">CLIQUEZ ICI</a>.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" data-ogsc=\"\" href=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\"><strong data-ogsc=\"\">CECILE.FREMONT@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mdf5f8fcb"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/MarquageBleu-300x300.jpg",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "DES TECHNICIENS DANS VOS VIGNES",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La prospection a débuté vendredi 8 août. Des équipes de 4 à 10 personnes prospectent les parcelles infectées de l’an dernier à la recherche des symptômes de flavescence dorée.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour que vous puissiez identifier les ceps contaminés par la suite, un marquage bleu est appliqué au niveau du pied, ainsi que sur un poteau en bout de rang.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO :</strong> <strong><a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/reperage-des-pieds/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m27bbdc7d"
+      },
+      {
+        "sous_titre": "INFORMATION INDÉPENDANTE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "image": "/pro/wp-content/uploads/Campagne-MSA.png",
+            "image_alt": "",
+            "modele": "ma15299c5"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "titre": "EN PÉRIODE DE RÉCOLTE, SACHONS PARTAGER LA ROUTE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis 2012, le service Santé Sécurité au Travail de la MSA Gironde et ses partenaires ont développé une campagne de prévention du risque routier pendant les vendanges. Depuis 2023, cette campagne évolue et s’étend sur l’ensemble des filières agricoles de Gironde (viticulture, grandes cultures, entretien et travaux en bord de route…).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En 2025, elle s’articule autour d’actions de communication et de prévention afin de sensibiliser les professionnels agricoles et les usagers de la route.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"https://gironde.msa.fr/lfp/web/msa-gironde/sst/risque-routier-vendange\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb38b54c1"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

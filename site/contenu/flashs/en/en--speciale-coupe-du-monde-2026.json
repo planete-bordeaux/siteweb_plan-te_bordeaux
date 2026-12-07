@@ -1,0 +1,131 @@
+{
+  "titre": "Flash Newsletter - Planète Bordeaux",
+  "url": "/en/speciale-coupe-du-monde-2026",
+  "date": "2026-06-01",
+  "seo": {
+    "title": "Flash Newsletter - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Open this newsletter in your browser</a>",
+  "lien": "/en",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "News flash from the Bordeaux and Bordeaux Supérieur AOCs",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Bandeau-cave-CDM.png",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "<b><span data-olk-copy-source=\"MessageBody\">⚽</span></b><b> Support Les Bleus… in style!</b>",
+      "liste_p": [
+        {
+          "texte": "<span data-olk-copy-source=\"MessageBody\">The 2026 World Cup has just kicked off, and at La Cave des Bordeaux we have put together <b>the perfect kit to get fired up watching the matches.</b></span>🍷",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "texte": "In the <strong>« supporter kit »</strong>, you will find:",
+      "liste_li": [
+        {
+          "element": "An <strong>« Allez Les Bleus! »</strong> <strong>t</strong><strong>ote-bag, </strong>",
+          "modele": "mbfd5a2c4"
+        },
+        {
+          "texte": "aperitif kit",
+          "liste_li": [
+            {
+              "element": "A bottle of Château Mousseyron <strong>Bordeaux Rosé</strong>,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "A<strong> corkscrew</strong>,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "A <strong>pâté</strong> with Espelette pepper,",
+              "modele": "mbfd5a2c4"
+            },
+            {
+              "element": "And a packet of <strong>aperitif toasts</strong>!",
+              "modele": "mbfd5a2c4"
+            }
+          ],
+          "modele": "maf9e8c14"
+        }
+      ],
+      "liste_p_2": [
+        {
+          "texte": "<span><strong>All for 25.70€!</strong></span>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "<strong>With friends, with family or in front of the big screen: our “supporter kit” is here to celebrate every victory!</strong>",
+          "modele": "ma258356e"
+        }
+      ],
+      "image": "/wp-content/uploads/f1a5eaef-7a6f-4872-9a99-22829be59530-e1781257328916.jpg",
+      "image_alt": "",
+      "modele": "mdaefada5"
+    },
+    {
+      "titre": "<strong>Limited offer – Stock up on good cheer and matches!</strong>",
+      "modele": "mcc4b2ef7"
+    },
+    {
+      "texte": "<b>The Cave des BORDEAUX team</b>",
+      "liste_p": [
+        {
+          "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Monday to Friday",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "10h – 12h30 / 14h – 18h30",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "m536cc25c"
+    }
+  ],
+  "texte_3": "ALCOHOL ABUSE IS DANGEROUS FOR YOUR HEALTH. DRINK IN MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "follow us",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

@@ -1,0 +1,491 @@
+{
+  "titre": "No. 24 – 11 June 2026",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-24-2026",
+  "date": "2026-06-08",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "No. 24 – 11 June 2026",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-24-2026\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 24 - 2026 of 11 June 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "MEMBERS",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – LEGAL MEETINGS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A<strong> drop-in session with professionals – lawyers, chartered accountants, court-appointed administrators –</strong> is available to direct you to the amicable or legal procedures best suited to your situation. This appointment is for information only and does not commit you to any legal proceedings.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "On <strong>Friday 19 June </strong>at<strong> 4.30pm.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Registration required. These meetings are confidential. Duration: 1 hour.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "TECHNICAL",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">REMINDER – PLOT INSPECTI</span>O<span data-olk-copy-source=\"MessageBody\">NS</span>",
+        "x_msonormals": [
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">The Board of Directors of the Syndicat des Bordeaux has asked the technicians to target the audits on vines that appear not to comply with the rules of the specifications.</span>",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "If the production conditions are not met, you can submit a renunciation of AOC production to our departments.",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Declaration of renunciation to produce: <a href=\"/pro/wp-content/uploads/DECLARATION-RENONCIATION-A-PRODUIRE-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: t</strong><strong>echnical department</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:technique@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>technique@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md09125c4"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/IMG_2842-225x300.jpeg",
+            "image_alt": "",
+            "modele": "me4b366fb"
+          }
+        ],
+        "titre": "TOURNÉE DES BORDEAUX DE L’ÉTÉ",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux AOPs are back on the Atlantic coast for a new edition! An opportunity to help holidaymakers (re)discover <b>local consumption</b>!",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Over 14 days, spread between <b>13 July and 9 August</b>, there will be activities, tastings and meetings with producers in the seaside resorts of Lacanau, Biscarrosse and Montalivet!",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "<strong>Would you like to be part of the adventure and be there for a day to promote your wines to consumers?</strong>",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>REGISTRATION: </strong><strong><a href=\"https://forms.gle/7477T5rUv3n7KSQ96\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a> </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md6a159b0"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – WINE ENTHUSIAST",
+        "liste_p": [
+          {
+            "texte": "<strong>Open to wines whether or not they are already on the American market. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For those who were unable to register for the previous tasting in April, your Syndicat des Bordeaux is continuing its partnership with the media outlet Wine Enthusiast until mid-June. Open to all colours of the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux AOCs.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "$65 per wine.",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION</strong>: <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span>IMPORTANT</span></strong>: <strong>t</strong><b>he Syndicate will arrange for the bottles to be sent to Roger Voss.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "If you would like to take part, register online and deliver 2 bottles of the wine to the Syndicat des Bordeaux <span>before Friday 12 June 6.30pm</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "____",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The Syndicate is offering to cover the equivalent of 50% of the entry fees, i.e. 25 € excl. VAT per wine.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limited to 1 reference/operator. Invoice to be sent to the Syndicat des Bordeaux with proof of registration (QR code) on the platform.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><b>cecile.fremont@planete-bordeaux.fr</b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "meb38cec5"
+      },
+      {
+        "titre": "REMINDER – DECANTER TASTING",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The Syndicat des Bordeaux </strong>is once again a partner of Decanter, with 2 four-page advertorials during 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The tasting will take place on 16 and 17 July, with the taster Valeria Tenison, for the AOPs:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux rouge 2023, 2024, 2025</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux Supérieur rouge 2023, 2024, 2025</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLScpJmXc2Osqwl4dIpESgVrJOhxlrF7xUPj-2LQNPmD37Cr3jg/viewform?usp=dialog\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "120 places available. 1 wine / operator",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 bottles / wine.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Once your <strong>registration is complete</strong>, you can <strong>bring your samples to the Syndicate</strong>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Drop-off at the Syndicat des Bordeaux<strong> until Friday 3 July 6pm.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/decanter-logo-e1772636049844-300x116.jpg",
+            "image_alt": "",
+            "modele": "m5d4f59cc"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Juliette SALVAN </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>contact.promotion@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2b152285"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/casquette_300x300.png",
+            "image_alt": "",
+            "modele": "m0cd59dd0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "titre": "<span data-olk-copy-source=\"MessageBody\">TECHNICIANS IN YOUR VINEYARDS</span>",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "From <span data-olk-copy-source=\"MessageBody\">Monday 15 June, GDON technicians will be in the vineyards to carry out larval counts.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "On 292 plots, they will examine the underside of the vine leaves to count the flavescence dorée leafhoppers.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The purpose of this count is to check the effectiveness of the larvicide treatments. If too many insects remain, the DRAAF will ask you to carry out a follow-up treatment to stop them spreading to the surrounding area. This will avoid the adulticide treatment (+1) for a larger number of growers.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>List of municipalities concerned:</strong> <a href=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_comptages_larvaires_2026.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf480dcb3"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE CIVB",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "Host professionals from the American trade!",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As three trade trips for American distributors, importers and prescribers are being organised this summer, a call for applications has been launched for properties wishing to host these US trade professionals.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "These professionals appreciate meeting the owners and their teams, and it helps to strengthen their lasting attachment to Bordeaux wines.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a href=\"https://bordeauxconnect.fr/auth/connexion?destination=/appel-candidature-voyage-dans-le-vignoble-distributeurssommeliers-usa%3Futm_medium%3Demail%26utm_campaign%3Dflash_24_260610%26utm_content%3Dflash_24_260610%2520CID_90050e0aa3cd18a5728f7a1cd3c39c28%26utm_source%3Dflash%26utm_term%3DEn%2520savoir%2520plus\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "https://i1.cmail19.com/ei/d/78/8F0/86C/csimport/4_3USA_VoyageDistribs1.145421.png",
+            "image_alt": "Bordeaux wines",
+            "modele": "mc309ffc7"
+          }
+        ],
+        "modele": "mdd0120a8"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

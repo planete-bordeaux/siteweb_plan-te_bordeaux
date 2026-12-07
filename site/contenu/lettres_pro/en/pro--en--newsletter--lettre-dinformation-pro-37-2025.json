@@ -1,0 +1,549 @@
+{
+  "titre": "Pro newsletter 37– 2025",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-37-2025",
+  "date": "2025-09-08",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Pro newsletter 37– 2025",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-37-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 37-2025 of 11 September",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PRESIDENT’S EDITORIAL",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "texte": "Dear colleagues,",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A few days after my election, I learnt that a permanent staff member of the Syndicate had been assaulted at the end of July. Fortunately, there were no lasting physical effects. But this event affected me deeply. I have also been told about recurring cases of verbal tension… No assault is minor! I am astounded and shocked by this climate. Every incident weakens our union. I am well aware that inspections weigh on our businesses and are a source of irritation. My aim is to find ways, with the INAO, to lighten these inspections.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "More broadly, we must also find a way to put an immediate end to this harmful climate of mistrust and restore a climate of respect, dialogue and solidarity. It is together that we can stop this spiral of mistrust. When I was elected, I committed to working to restore trust between the Syndicate and its members. It is one of my priorities. At the next Board of Directors meeting, I will put forward concrete, immediate proposals.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "I would like to warmly thank those who, despite the tensions, continue to take part in our discussions constructively and respectfully. It is possible to debate without tearing each other apart. Please, let us respect one another, even when we disagree. It is the only way to overcome our difficulties.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "I am going to fight to lighten the charges that weigh on our products. The many layers of wine bodies mean numerous contributions to pay. Our businesses’ accounts are very fragile and we must reduce these contributions.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "I have just taken a first look at the Syndicate’s accounts, which are fragile. My aim is to keep the Syndicate’s accounts balanced. It is a real challenge. We will have choices to make, particularly regarding the building, to reduce costs.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’Ordre des Vignerons de Bordeaux has just asked me to take an active and practical part in our 2026 action plan. Yes, of course! All willing people who want to help sell our products are welcome!",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Have a good harvest, everyone.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Let’s hold our heads high. Let’s be proud of our products.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Take care, warm regards",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Michel-Eric Jacquin, your President",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Michel-Eric-JACQUIN.png",
+            "image_alt": "",
+            "modele": "m851ca002"
+          }
+        ],
+        "modele": "md3bd6e71"
+      },
+      {
+        "sous_titre": "TECHNICAL",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The Bordeaux Claret project is in the home straight.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "It has been approved by the INAO bodies and is now awaiting signature by the ministry before it can be published.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "This should happen in the coming weeks despite the fall of the government.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "You will find a <strong><span>summary of the project</span></strong> (specifications, marketing recommendations):",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"/pro/wp-content/uploads/Bordeaux-Claret_Guide-technique-et-marketing-pour-les-operateurs_V1-Sept-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "titre": "CLARET INFORMATION MEETING",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Did you miss the information meetings in July? We are offering a catch-up video session on Thursday 18 September at 4pm to help you better understand the project:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Technical presentation (30 min)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Marketing recommendations (30 min)",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdFbsuQ6gIGlbS1ZJG6vJSGeqL1_c7h-lozW0Cjrv1K3ssK1A/viewform\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The video call link will be emailed to you before the meeting.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/IMG_5572_LD-300x225.jpg",
+            "image_alt": "",
+            "modele": "m8c57b5e6"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Corinne VECCHIATO</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:corinne.vecchiato@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>corinne.vecchiato@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m32b568be"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Claret-300x298.png",
+            "image_alt": "",
+            "modele": "m41a777d6"
+          }
+        ],
+        "titre": "NOTICE TO HISTORIC CLARET PRODUCERS",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We draw your attention to the new profile of Bordeaux Claret.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "It differs from the previous one in its lighter colour and much less pronounced tannins. ICM and IPT values frame the new profile. Remember to check that your products comply with these new rules.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Draft <strong>SPECIFICATIONS: <a href=\"/pro/wp-content/uploads/Projet-CDC-Bordeaux-en-attente-de-validation.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a>.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m39e7548b"
+      },
+      {
+        "titre": "2026 CLARET COMMUNICATION PLAN",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We need to know which <strong>Claret producers will be selling their wines in 2026</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Do you intend to produce some in 2025? Register to let us know.</strong> You can withdraw at any time if you finally decide not to claim it.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Among these producers, we are looking for volunteers to take part in building the <strong>Claret 2026 communication plan</strong>. Let us know (a few meetings are to be expected between now and the end of the year). We are planning the « kick-off » of this communication plan at the <strong>Wine Paris 2026</strong> fair.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeh_NKvKRkPpBNkrrvNOScXp9_zskD5fK3ZigMqQW6FYDJIJg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "titre": "ENRICHMENT REMINDER – 2025 HARVEST",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The prefectoral order</strong> of 4 September 2025 authorises enrichment by dry sugaring:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "of up to <strong>1.5% vol.</strong> for <strong>AOC Bordeaux, IGP Atlantique and VSIG rosés, whites and clairet</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "of up to <strong>0.5% vol.</strong> for<strong> AOC Bordeaux, AOC Bordeaux Supérieur, IGP Atlantique and VSIG reds</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AdobeStock_292381957_LD-300x200.jpg",
+            "image_alt": "",
+            "modele": "m1661444a"
+          }
+        ],
+        "modele": "m6e7f965f"
+      },
+      {
+        "titre": "PESTIRIV",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The PestiRiv study</strong>, conducted by Santé publique France and Anses, will be released on 15 September 2025. It is an unprecedented national study that aims to <strong>measure the exposure to pesticides of a population living near wine-growing areas</strong> compared with the exposure of a population living far from any crops.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As the sector most directly concerned, our industry chose to contribute to it, in a spirit of transparency and progress.<br/> Its publication will prompt questions from the media and/or associations.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Given the technical nature of some questions, we therefore suggest that, if you are approached by the press, you systematically redirect requests to the regional press contacts (Mr Christophe Château, CIVB) or to the regional representatives (Mr Bernard Farges, CIVB).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The aim is to ensure consistent, factual communication that serves our whole industry.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">WINE ENTHUSIAST</span>",
+        "liste_p": [
+          {
+            "texte": "<strong>Open to all</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Wine Enthusiast has been a partner of the AOCs Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux for many years.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "If you have not yet applied for it in 2025, you can have your wines tasted to obtain scores, <b>whether or not you are already on the market</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "_______________________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>ONLINE REGISTRATION on the Wine Enthusiast Ratings Platform (WERP): <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "$65 per wine.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Reduced to $52 with the code: <strong><span>Bordeaux101 </span></strong>(valid until 25 September).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "You can deliver 2 bottles of the registered wine to the Syndicat des AOC Bordeaux (1 route de Pasquina, 33750 Beychac et Caillau) or directly to Roger Voss, 4 Route de Mondebat, 32160 Beaumarchés, France.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "_______________________",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Syndicate is offering to cover the equivalent of 50% of the entry fees for AOC Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux wines, i.e. 25 € excl. VAT per wine.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limited to 1 reference/operator. Recharge invoice to be sent to the Syndicat des Bordeaux with proof of registration on the platform.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "_______________________",
+            "modele": "ma258356e"
+          },
+          {
+            "strongs": [
+              {
+                "texte": "<span data-olk-copy-source=\"MessageBody\" lang=\"EN-GB\">Contact for the Wine Enthusiast Ratings Platform (WERP): </span>",
+                "modele": "m72e68548"
+              },
+              {
+                "texte": "<span lang=\"EN-GB\">Kathy Buckley</span>",
+                "modele": "m72e68548"
+              }
+            ],
+            "modele": "mbabf25a0"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:buckleykmj@yahoo.com\" title=\"mailto:buckleykmj@yahoo.com\">buckleykmj@yahoo.com</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "___________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Your contact at the Syndicate: Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"1\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\">cecile.fremont@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m563b6e34"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "SURVEYING",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Since 8 August, GDON teams have surveyed 2,330 ha of vines in 153 municipalities. Leaves showing yellows symptoms have been sampled from 254 plots.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Analyses are under way to determine the presence of flavescence dorée and/or bois noir phytoplasmas.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The identification of infected vines will continue until at least 19 September.",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "Plots scheduled for surveying: <strong><a href=\"https://www.gdon-bordeaux.fr/prospection-prevue-2025/\">CLICK HERE</a></strong>",
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AG-203-300x300.jpg",
+            "image_alt": "",
+            "modele": "m0511bd0d"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m34056a7b"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

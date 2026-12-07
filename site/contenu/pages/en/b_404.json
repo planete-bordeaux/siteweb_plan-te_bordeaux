@@ -1,0 +1,36 @@
+{
+  "page": "Page not found",
+  "url": "/en/404",
+  "seo": {
+    "title": "Page not found"
+  },
+  "e404": {
+    "titre": "Sorry, the page you requested does not exist.",
+    "texte": "You can use the search engine below to search for an article on the site.",
+    "bouton": "Search",
+    "lien": "Planète Bordeaux",
+    "lien_adresse": "/en",
+    "liste_li": [
+      {
+        "element": "<a href=\"/en/contact\">Contact</a>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<a href=\"/en/legal-notice\">Legal notice</a>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<a href=\"/en/plan-site\">Site map</a>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<a href=\"/en/cookies\">Cookies</a>",
+        "modele": "mbfd5a2c4"
+      },
+      {
+        "element": "<a href=\"/en/politique-de-confidentialite\">Privacy policy</a>",
+        "modele": "mbfd5a2c4"
+      }
+    ]
+  }
+}

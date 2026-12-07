@@ -1,0 +1,549 @@
+{
+  "titre": "Lettre d’information pro 37– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-37-2025",
+  "date": "2025-09-08",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 37– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-37-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°37-2025 du 11 septembre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ÉDITO DU PRÉSIDENT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "texte": "Chers collègues,",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Quelques jours après mon élection, j’ai appris qu’un membre permanent du Syndicat avait été agressé fin juillet. Heureusement, il n’y a pas eu de séquelles physiques. Mais cet évènement m’a profondément marqué. On m’a aussi rapporté des cas de tensions verbales récurrentes… Il n’y a pas de petite agression ! Je suis abasourdi et stupéfait par ce climat. Chaque incident fragilise notre union. J’ai bien conscience que les contrôles pèsent sur nos structures et sont un facteur irritant. Ma volonté est de trouver des  moyens avec l’INAO pour alléger ces contrôles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plus largement, nous devons également trouver une solution pour que cesse immédiatement ce climat nuisible de défiance afin de rétablir un climat de respect, de dialogue et de solidarité. C’est ensemble que nous pourrons faire cesser cette spirale de défiance. Lors de mon élection, je me suis engagé à travailler pour restaurer la confiance entre le Syndicat et ses adhérents. C’est une de mes priorités. Dès le prochain Conseil d’Administration, je soumettrai des propositions concrètes immédiates.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Je tiens à remercier chaleureusement celles et ceux qui, malgré les tensions, continuent de participer de manière constructive et respectueuse à nos échanges. Il est possible de débattre sans se déchirer. S’il vous plaît, respectons-nous les uns les autres, même dans nos désaccords. C’est la seule voie pour surmonter nos difficultés.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Je vais me battre pour que les charges qui pèsent sur nos produits s’allègent. Le mille-feuille d’organismes viticoles entraîne de nombreuses cotisations à payer. Les comptes de nos entreprises sont très fragiles et nous devons réduire ces cotisations.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Je viens de porter un premier regard sur les comptes du Syndicat qui sont fragiles. Mon objectif est de maintenir à l’équilibre les comptes du Syndicat. C’est un véritable défi. Nous aurons des choix à faire, notamment sur le bâtiment, pour diminuer les charges.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’Ordre des Vignerons de Bordeaux vient de me solliciter pour participer activement et concrètement à notre plan d’actions 2026. Oui bien sûr ! Toutes les bonnes volontés qui ont envie d’aider à commercialiser nos produits sont les bienvenues !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Bonnes vendanges à toutes et à tous.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Gardons la tête haute. Soyons fiers de nos produits.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Prenez soin de vous, amitiés",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Michel-Eric Jacquin, votre Président",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Michel-Eric-JACQUIN.png",
+            "image_alt": "",
+            "modele": "m851ca002"
+          }
+        ],
+        "modele": "md3bd6e71"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Le projet du Bordeaux Claret est dans la dernière ligne droite.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Il a été validé par les instances de l’INAO et il est maintenant en attente de signature par le ministère pour pouvoir être publié.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cela devrait intervenir dans les semaines à venir malgré la chute du gouvernement.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous trouverez un <strong><span>résumé du projet</span></strong> (cahier des charges, recommandations marketing) :",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "<strong><a href=\"/pro/wp-content/uploads/Bordeaux-Claret_Guide-technique-et-marketing-pour-les-operateurs_V1-Sept-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "titre": "RÉUNION D’INFORMATION CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous avez raté les réunions d’informations de juillet ? Nous vous proposons une visio de rattrapage le jeudi 18 septembre à 16h pour mieux comprendre le projet :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Présentation technique (30 min)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Recommandations marketing (30 min)",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdFbsuQ6gIGlbS1ZJG6vJSGeqL1_c7h-lozW0Cjrv1K3ssK1A/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le lien pour la visio vous sera adressé par mail avant le rendez-vous.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/IMG_5572_LD-300x225.jpg",
+            "image_alt": "",
+            "modele": "m8c57b5e6"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Corinne VECCHIATO</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:corinne.vecchiato@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>corinne.vecchiato@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m32b568be"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Claret-300x298.png",
+            "image_alt": "",
+            "modele": "m41a777d6"
+          }
+        ],
+        "titre": "AVIS AUX PRODUCTEURS HISTORIQUES DE CLARET",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous attirons votre attention sur le nouveau profil du Bordeaux Claret.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Il se différencie du précédent par une couleur plus légère et des tannins beaucoup moins présents. Des valeurs d’ICM et d’IPT encadrent le nouveau profil. Pensez à vérifier que vos produits respectent ces nouvelles règles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Projet du <strong>CAHIER DES CHARGES : <a href=\"/pro/wp-content/uploads/Projet-CDC-Bordeaux-en-attente-de-validation.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m39e7548b"
+      },
+      {
+        "titre": "PLAN DE COMMUNICATION 2026 DU CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons besoin de connaitre les <strong>producteurs de Claret qui commercialiseront leurs vins en 2026</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Vous avez l’intention d’en produire en 2025 ? Inscrivez-vous pour nous en informer.</strong> Vous pourrez vous retirez à tout moment si finalement vous décidez de ne pas revendiquer.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Parmi ces producteurs, nous cherchons des volontaires pour participer à la construction du <strong>plan de communication Claret 2026</strong>. Faites-vous connaitre (quelques réunions sont à prévoir d’ici la fin de l’année). Nous envisageons le « coup d’envoi » de ce plan de communication lors du salon <strong>Wine Paris 2026</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeh_NKvKRkPpBNkrrvNOScXp9_zskD5fK3ZigMqQW6FYDJIJg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "titre": "RAPPEL ENRICHISSEMENT – RÉCOLTE 2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>L’arrêté préfectoral</strong> du 4 septembre 2025 autorise l’enrichissement par sucrage à sec :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "à hauteur de <strong>1,5 % vol</strong> pour les <strong>rosés, blancs et clairet en AOC Bordeaux, IGP Atlantique et VSIG</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "à hauteur de <strong>0,5 % vol</strong> pour les<strong> rouges en AOC Bordeaux, AOC Bordeaux Supérieur, IGP Atlantique et VSIG</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AdobeStock_292381957_LD-300x200.jpg",
+            "image_alt": "",
+            "modele": "m1661444a"
+          }
+        ],
+        "modele": "m6e7f965f"
+      },
+      {
+        "titre": "PESTIRIV",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>L’étude PestiRiv</strong>, conduite par Santé publique France et l’Anses, sortira le 15 septembre 2025. Il s’agit d’une étude nationale inédite qui vise à <strong>mesurer l’exposition aux pesticides d’une population vivant à proximité des zones viticoles</strong> en comparaison à l’exposition d’une population vivant loin de toute culture.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Première concernée, notre filière a choisi d’y contribuer, dans un esprit de transparence et de progrès.<br/>\nSa publication suscitera des questions de la part des médias et/ou des associations.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Au regard du caractère technique de certaines questions, nous vous proposons donc, si vous êtes sollicités par la presse, de rediriger les sollicitations systématiquement vers les référents presse au niveau régional (Mr Christophe Château, CIVB) ou vers les référents régionaux (Mr Bernard Farges, CIVB).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’objectif est d’assurer une communication cohérente et factuelle, au service de l’ensemble de notre filière.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">WINE ENTHUSIAST</span>",
+        "liste_p": [
+          {
+            "texte": "<strong>Ouvert à tous</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le média Wine Enthusiast est partenaire depuis de nombreuses années des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous ne l’avez pas encore sollicité sur cette année 2025, vous pouvez faire déguster vos références pour obtenir des notes, <b>que vous soyez déjà présent sur le marché ou non</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "_______________________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION EN LIGNE sur la Wine Enthusiast Ratings Platform (WERP) : <a href=\"https://ratingsplatform.wineenthusiast.com/login\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "65 $ par référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Réduit à 52$ avec le code : <strong><span>Bordeaux101 </span></strong>(valable jusqu’au 25 septembre).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous pouvez livrer 2 bouteilles de la référence inscrite au Syndicat des AOC Bordeaux (1 route de Pasquina, 33750 Beychac et Caillau) ou en direct auprès de Roger Voss, 4 Route de Mondebat, 32160 Beaumarchés, France.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "_______________________",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une prise en charge équivalente à 50% des frais d’inscription est proposée par le Syndicat pour les vins en AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, soit 25 € HT/référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Limité à 1 référence/opérateur. Refacturation à adresser au Syndicat des Bordeaux avec justificatif d’inscription sur la plateforme.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "_______________________",
+            "modele": "ma258356e"
+          },
+          {
+            "strongs": [
+              {
+                "texte": "<span data-olk-copy-source=\"MessageBody\" lang=\"EN-GB\">Contact pour la Wine Enthusiast Ratings Platform (WERP) : </span>",
+                "modele": "m72e68548"
+              },
+              {
+                "texte": "<span lang=\"EN-GB\">Kathy Buckley</span>",
+                "modele": "m72e68548"
+              }
+            ],
+            "modele": "mbabf25a0"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:buckleykmj@yahoo.com\" title=\"mailto:buckleykmj@yahoo.com\">buckleykmj@yahoo.com</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "___________",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Votre contact au Syndicat : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"1\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:CECILE.FREMONT@PLANETE-BORDEAUX.FR\">cecile.fremont@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m563b6e34"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PROSPECTION",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis le 8 août, les équipes du GDON ont prospecté 2 330 ha de vignes sur 153 communes. Des feuilles présentant des symptômes de jaunisses ont été prélevées sur 254 parcelles.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les analyses sont en cours pour déterminer la présence des phytoplasmes de la flavescence dorée et/ou du bois noir.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le repérage des ceps contaminés se poursuivra jusqu’au 19 septembre minimum.",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "Parcelles prévues en prospection : <strong><a href=\"https://www.gdon-bordeaux.fr/prospection-prevue-2025/\">CLIQUEZ ICI</a></strong>",
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AG-203-300x300.jpg",
+            "image_alt": "",
+            "modele": "m0511bd0d"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m34056a7b"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

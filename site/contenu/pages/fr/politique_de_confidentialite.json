@@ -1,0 +1,77 @@
+{
+  "page": "POLITIQUE DE CONFIDENTIALITÉ",
+  "url": "/politique-de-confidentialite",
+  "seo": {
+    "title": "POLITIQUE DE CONFIDENTIALITÉ"
+  },
+  "lnav": {
+    "bouton": "Dans cette rubrique",
+    "lien": "Planète Bordeaux",
+    "lien_adresse": "/",
+    "element": "<a href=\"/contact\">Contact</a>",
+    "element_2": "<a href=\"/mentions-legales\">Mentions légales</a>",
+    "element_3": "<a href=\"/plan-site\">Plan du site</a>",
+    "element_4": "<a href=\"/cookies\">Cookies</a>",
+    "element_5": "<a aria-current=\"page\" href=\"/politique-de-confidentialite\">Politique de confidentialité</a>"
+  },
+  "lp_main": {
+    "corps": [
+      {
+        "titre": "POLITIQUE DE CONFIDENTIALITÉ",
+        "modele": "mf3679ac1"
+      },
+      {
+        "sous_titre": "Données Personnelles",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "Toutes les données recueillies sur le site proviennent de l’enregistrement des coordonnées des personnes les ayant directement communiquées à <strong>planete-bordeaux.fr</strong> afin de recevoir la lettre d’information de <strong>planete-bordeaux.fr</strong> ou de bénéficier des services et fonctionnalités proposés par le site de<strong> planete-bordeaux.fr</strong>. <strong>planete-bordeaux.fr </strong> garantit que les informations enregistrées sur le site sont traitées de manière strictement confidentielle.<br/>\nFinalité : Les données que vous nous communiquez sont nécessaires au traitement de vos demandes d’information ou à l’envoi de notre newsletter. D’autre part, elles nous permettent de mieux vous connaître et de répondre aux besoins que vous nous aurez exprimés.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour toute question à ce sujet vous pouvez nous contacter par email à l’adresse dédiée <a href=\"mailto:com@planete-bordeaux.fr\">com@planete-bordeaux.fr</a> ou par courrier à l’adresse suivante : <br/>\nPlanète Bordeaux – service communication – RN 89 – sortie 5 – 33 750 Beychac et Caillau",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Droit d’accès, de modification et de suppression",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "Conformément aux dispositions de la loi Informatique et Libertés du 6 janvier 1978, vous disposez d’un droit d’accès, de rectification, de suppression aux données vous concernant et vous pouvez à tout moment demander votre désinscription.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Pour cela il vous suffit de nous en faire la demande en ligne en<a href=\"/demande-de-suppression-dexportation-de-vos-donnees-personnelles\"> <strong>cliquant ici</strong></a><strong> </strong>ou par courrier postal en nous indiquant vos nom, prénom, adresse.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "La société <strong>planete-bordeaux.fr</strong> vous garantit qu’elle n’utilisera vos données personnelles et les mettra éventuellement à la disposition de ses partenaires, membres ou tiers que si vous y avez consenti préalablement et expressément, en conformité aux finalités précisées.",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Données collectées à l’occasion de la consultation du site",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "Notre site est susceptible de collecter des données sur la date, les pages consultées, le temps de consultation, ainsi que le fournisseur d’accès, le moteur de recherche, le lien à l’origine de la consultation. Cette collecte permet d’améliorer l’ergonomie de notre site, de simplifier votre accès à notre site.",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Propriété intellectuelle",
+        "modele": "m2c58e8a7"
+      },
+      {
+        "texte": "<strong>planete-bordeaux.fr</strong> est seul titulaire des droits d’auteurs sur le contenu de son site <strong>planete-bordeaux.fr</strong>. Toute reproduction ou représentation totale ou partielle, faite sans le consentement de <strong>planete-bordeaux.fr</strong> constitue une contrefaçon pénalement sanctionnée.",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "Responsabilité quant aux liens hypertextes",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "Les liens hypertextes mis en œuvre par <strong>planete-bordeaux.fr</strong> en direction d’autres sites ne sauraient engager la responsabilité de <strong>planete-bordeaux.fr</strong>, qui garantit n’exercer aucun contrôle sur le contenu de ces sites. <strong>planete-bordeaux.fr</strong> ne pourrait être responsable du fait des contenus de ces sites. <strong>planete-bordeaux.fr</strong> ne saurait garantir aux internautes l’exactitude et la complétude des informations de toute nature fournies sur le site. En conséquence, la responsabilité de <strong>planete-bordeaux.fr</strong> ne pourra être engagée du fait de l’utilisation des informations fournies sur ce site.",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

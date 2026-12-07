@@ -1,0 +1,123 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/coffret-paques-en-edition-limitee",
+  "date": "2026-03-30",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Bandeau-cave_paques-1-scaled.png",
+  "image_3_alt": "Planète Bordeaux",
+  "titre_2": "<strong>Chers clients,</strong>",
+  "liste_p": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "À l’occasion de Pâques, nous avons le plaisir de vous dévoiler une création exclusive pensée pour ravir les amateurs de douceurs gourmandes.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "<strong>Notre coffret de Pâques réunit :</strong>",
+      "modele": "ma258356e"
+    }
+  ],
+  "image_4": "/wp-content/uploads/paques-225x300.jpg",
+  "image_4_alt": "",
+  "element": "<strong>Un vin blanc moelleux AOP Bordeaux </strong>",
+  "element_2": "<strong>De savoureux œufs en chocolat fourrés à la praline</strong>, sélectionnés pour leur gourmandise et leur finesse.",
+  "element_3": "<strong>Le tout présenté dans un élégant panier en bois</strong>",
+  "liste_p_2": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Une alliance parfaite entre fraîcheur et plaisir sucré, idéale pour célébrer ce moment festif ou pour offrir un cadeau qui fera sensation.",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "<strong>Prix du coffret : 21,50 €</strong>",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Disponible dès demain à La Cave des Bordeaux, en édition limitée.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Au plaisir de vous accueillir très prochainement,",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "texte_3": "<b>L’équipe de La Cave des BORDEAUX</b>",
+  "liste_p_3": [
+    {
+      "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Du lundi au vendredi",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "10h – 12h30 / 14h – 18h30",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "image_5": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+  "image_5_alt": "",
+  "texte_4": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_6": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_6_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/travaux-dans-votre-cave-a-vins-info-importante-%f0%9f%93%a2",
+  "date": "2025-04-08",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"/travaux-dans-votre-cave-a-vins-info-importante-%f0%9f%93%a2\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Bandeau-cave-Travaux.png",
+  "image_3_alt": "Planète Bordeaux",
+  "liste_p": [
+    {
+      "texte": "Chers amis épicuriens,",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Notre cave à vin évolue pour mieux vous accueillir ! Quelques travaux auront lieu les <strong>9, 10 et 11 avril</strong>, ce qui pourra occasionner quelques perturbations… mais <strong>nous restons ouverts</strong> pour vous conseiller et vous faire déguster nos belles cuvées.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "En revanche, nous devrons fermer <strong>du 14 au 18 avril</strong> pour finaliser ces améliorations. Nous vous retrouverons dès le mardi <strong>22 avril</strong> avec encore plus de plaisir !",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "D’ici là, passez nous voir et profitez de nos conseils avant cette courte pause. Merci pour votre compréhension et à très bientôt autour d’une belle dégustation🍷",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "texte_3": "<b>L’équipe de la Cave des BORDEAUX</b>",
+  "liste_p_2": [
+    {
+      "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "Du lundi au vendredi",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "10h – 12h30 / 14h – 18h30",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "<strong>Fermeture exceptionnelle du 14 au 18 avril pour travaux</strong>",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    }
+  ],
+  "image_4": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+  "image_4_alt": "",
+  "texte_4": "<span><sup>Crédit photo du bandeau : @Freepik</sup></span>",
+  "texte_5": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_5": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_5_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

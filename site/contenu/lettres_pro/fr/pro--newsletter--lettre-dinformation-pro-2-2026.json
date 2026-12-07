@@ -1,0 +1,676 @@
+{
+  "titre": "N°2 – 15 janvier 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-2-2026",
+  "date": "2026-01-13",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°2 – 15 janvier 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-2-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°2-2026 du 15 janvier",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Capsule-rouge-mat-292x300.jpg",
+        "image_alt": "",
+        "titre": "RAPPEL – NOUVEAU LOGICIEL",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Afin de nous conformer à la réglementation douanière, le système informatique de votre service Capsules a migré vers un nouveau logiciel de gestion.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour votre prochain achat de CRD, il faudra <strong>impérativement </strong>nous communiquer votre n° d’accises (aussi appelé n° d’agrément) que vous trouverez sur votre DMS. Vous pouvez également nous faire parvenir cette information par courriel avec votre n° CVI afin d’éviter les confusions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce nouveau système étant en rodage, nous vous demandons par avance un peu de patience si vous avez prévu de nous rendre visite prochainement. Merci pour votre compréhension.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Contact : <a href=\"mailto:capsules@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">capsules@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m60732b31"
+      },
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – RÉUNIONS DE SECTEUR 2025-2026",
+        "liste_p": [
+          {
+            "texte": "<strong>À vos agendas !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Sur le mois de janvier 2026, le président de votre Syndicat, Michel-Éric Jacquin, vous invite à participer aux <strong>réunions de secteur. </strong>Ces réunions sont des <strong>moments d’échanges importants</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "6 dates sont programmées. Venez à la réunion de votre secteur ou à une autre.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Au programme ?</strong> Un point sur la situation économique et l’arrachage, les mesures de crise, les élections (pour certains secteurs), la simplification (cahiers des charges), la segmentation des Bordeaux, les actions de promotions proposées et le GDON des Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO</strong> : <strong><a href=\"/pro/wp-content/uploads/T_reunion-2025-2026-dates_V2.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/affichette-212x300.png",
+            "image_alt": "",
+            "modele": "mccccf8ec"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Sandrine RODRIGUES</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:sandrine.rodrigues@planete-bordeaux.fr\">sandrine.rodrigues@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 23</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m12e1c4ee"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "JUMPING INTERNATIONAL DE BORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Syndicat est partenaire exclusif du Jumping International de Bordeaux qui se déroulera du<strong> 5 au 8 février au Parc des Expositions à Bordeaux</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cadre de ce partenariat, nous avons l’opportunité de mettre en avant vos vins sur l’espace <strong>Village Partenaires</strong>, au cœur de l’événement, auprès d’une cible d’entreprises bordelaises.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Nous vous proposons de participer sur une journée ou une soirée, afin de promouvoir vos vins et représenter nos appellations dans un cadre prestigieux et convivial.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Appellations éligibles : Bordeaux rouge, Bordeaux Supérieur rouge, Bordeaux blanc.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Cette opération est une occasion unique de faire rayonner les Bordeaux et Bordeaux Supérieur, de créer du lien avec des acteurs économiques locaux et de valoriser votre savoir-faire auprès d’un public professionnel.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/5d5wA9U85M3ZL9uv7\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/jumping_bordeaux-300x225.png",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mdd258fcc"
+      },
+      {
+        "titre": "MATCH UBB – VS SF PARIS",
+        "liste_p": [
+          {
+            "texte": "<strong>Samedi 24 janvier, 14h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong> </strong><strong>Votre contact : Valentine Bourdoit</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3351eff9"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous le souhaitez, des places en catégorie 6 sont disponibles pour vous ou pour partager ce moment avec vos familles, fournisseurs et salariés.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Conditions :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité (50 en tout) ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOC Bordeaux, Bordeaux Supérieur ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2 places maximum par opérateur.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS</strong> : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdUHkSSZ-nJ_vK2n9IwR0jrz8E0Jbdd88k5u5XfuiRhvW60Lw/closedform\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Ouverture des inscriptions le vendredi 16 janvier à 10h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce formulaire est une demande et non une confirmation de réservation. Merci d’attendre le mail de confirmation qui vous sera envoyé avant le match.",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AUX RÉCEPTIFS",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons 2 opérateurs pour présenter leurs vins lors des <strong>réceptifs d’avant et d’après match</strong><strong> le samedi 24 janvier</strong>. Ouvert uniquement aux AOC Bordeaux et Bordeaux Supérieur, rouge et blanc.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "1 opérateur en AOC Bordeaux ou AOC Bordeaux Supérieur, <strong>rouge</strong>, qui devra fournir <strong>42 bouteilles</strong>,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "1 opérateur en AOC Bordeaux ou AOC Bordeaux Supérieur, <strong>blanc</strong>, qui devra fournir <strong>24 bouteilles</strong>.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "texte": "Chacun bénéficiera d’une place en tribune de face pour assister à la rencontre. Pas d’accompagnant.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PARTICIPATION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScatouHPty_knQ5g1nr-Tm7YAMwEEdj4oDMV3BWNdwsOtRdtw/closedform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc1838355"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "LANCEMENT DU « FRENCH JANUARY »",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Face au Dry January, la filière vin lance le « French January », « ce mois où l’on préfère savourer plutôt que de s’interdire ».",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Orchestrée par Vin & Société, cette campagne entend défendre « une vision ouverte et responsable de l’art de vivre à la française, sans diktat, sans jugement, dans le respect des choix individuels ».",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le French January, c’est « un temps pour celles et ceux qui aiment partager un verre de vin autour d’un plat, comme pour ceux qui choisissent de ne pas boire. Parce que la convivialité n’exclut personne ! »",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"https://www.vinetsociete.fr/french-january/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>A partager sur vos réseaux #FrenchJanuary !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/french-january-240x300.png",
+        "image_alt": "",
+        "modele": "madb95343"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/gdon-3-300x300.png",
+        "image_alt": "",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RÉUNIONS DE SECTEUR",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre GDON sera présent aux prochaines réunions pour présenter les résultats de la lutte contre la flavescence dorée.<br/>\nVous pourrez consulter le bilan de campagne 2025 sur votre secteur.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les bilans de campagne des secteurs sont déjà disponibles : <strong><a href=\"https://www.gdon-bordeaux.fr/documentations/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "L’équipe sera également disponible à la fin des réunions pour échanger avec vous.",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "modele": "m33b26870"
+      },
+      {
+        "sous_titre": "INFORMATIONS INDÉPENDANTES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "LIVRE « QUEL AVENIR POUR BORDEAUX ? »",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Collectif Viti 33 vient de faire paraître un livre s’intitulant : <strong>Quel avenir pour Bordeaux ? </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cette publication n’est ni un programme, ni une solution miracle, mais une présentation du problème dans l’intérêt de notre territoire. Il est regrettable de voir l’effondrement de notre filière, mais il serait imprudent de vouloir la reconstruire à l’identique. « Nous pensons que notre crise économique est avant tout politique, due à un manque de réflexion dans la gestion de notre communauté ».",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>L’ouvrage</strong>, préfacé par Eric Sargiacomo, vice-président à l’agriculture du Parlement européen, <strong>est disponible au Syndicat des Bordeaux à Beychac au prix symbolique de 10 €</strong>.",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/livre-1-225x300.jpg",
+        "image_alt": "",
+        "modele": "m55d5a06f"
+      },
+      {
+        "titre": "FORMATIONS CERTIPHYTO",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La MFR de Vayres vous informe que des <strong>places sont encore disponibles</strong> sur les formations <strong>Certiphyto</strong> prévues au cours du <strong>1<sup>er</sup> trimestre 2026 :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "<strong>🌿 DNSEA</strong>",
+        "liste_li": [
+          {
+            "element": "Renouvellement DNSEA : 10 mars 2026",
+            "modele": "me97f6ff4"
+          },
+          {
+            "element": "Primo DNSEA : 10 et 12 février 2026",
+            "modele": "me97f6ff4"
+          },
+          {
+            "element": "Primo DNSEA : 24 et 26 mars 2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "texte_2": "<strong>🌱 Opérateur</strong>",
+        "liste_li_2": [
+          {
+            "element": "Renouvellement Opérateur : 03 mars 2026",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Renouvellement Opérateur : 31 mars 2026",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Primo Opérateur : mardi 24 et jeudi 26 février 2026",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Primo Opérateur : 17 et 19 mars 2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"/pro/wp-content/uploads/Fiche-individuelle-inscription-positionnement-Certiphyto-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8d82e156"
+      },
+      {
+        "titre": "CONCOURS DE BORDEAUX",
+        "liste_p": [
+          {
+            "texte": "<strong>Vins de Nouvelle-Aquitaine</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Concours de Bordeaux fête cette année ses 70 ans ! Il se déroulera l<strong>e samedi 25 avril 2026 au Palais des Congrès de Bordeaux</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les <strong>inscriptions sont ouvertes jusqu’au 30 janvier 2026</strong>.",
+            "modele": "m0765cea0"
+          },
+          {
+            "texte": "Il est désormais ouvert à tous les vins produits et élaborés dans les 12 départements de la région Nouvelle-Aquitaine.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS et INSCRIPTION : <a href=\"http://www.concours-de-bordeaux.com\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/concours-300x300.png",
+            "image_alt": "",
+            "modele": "m52c2c0ee"
+          }
+        ],
+        "modele": "m0c307096"
+      },
+      {
+        "titre": "FORUM DE LA DIVERSIFICATION VITICOLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Pôle Territorial Cœur Entre-deux-Mers, avec la Chambre d’Agriculture, Agrobio Gironde et d’autres partenaires, organise son 1er forum sur la diversification agricole.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m5441dc8a"
+          },
+          {
+            "texte": "<strong>DATE</strong> : mercredi 21 janvier 2026",
+            "modele": "mb504343b"
+          },
+          {
+            "texte": "<strong>LIEU</strong> : lycée Robert Badinter – Créon ",
+            "modele": "mb504343b"
+          },
+          {
+            "texte": "<strong>HORAIRES</strong> : 14h-18h (14h30-16h Table ronde témoignages / 14h-18h Stands)",
+            "modele": "mb504343b"
+          },
+          {
+            "modele": "m5441dc8a"
+          },
+          {
+            "texte": "<strong>AU PROGRAMME : </strong>retours d’expérience concrets, table ronde, témoignages d’agriculteurs et viticulteurs du territoire, stands de structures ressources : une après-midi pour échanger, s’informer et ouvrir de nouvelles perspectives pour votre exploitation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Entrée libre et inscription conseillée</strong>",
+            "modele": "m2232366a"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"https://www.coeurentre2mers.com/forum-diversification-26\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/forum-1-227x300.png",
+        "image_alt": "",
+        "modele": "mc696d3dc"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

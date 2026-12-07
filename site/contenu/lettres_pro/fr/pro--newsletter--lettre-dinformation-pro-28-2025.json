@@ -1,0 +1,455 @@
+{
+  "titre": "Lettre d’information pro 28– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-28-2025",
+  "date": "2025-07-08",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 28– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-28-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°28-2025 du 10 juillet",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ÉDITO DU PRESIDENT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "FACE AU MÉPRIS, LA MOBILISATION !",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une nouvelle fois, la filière viticole de Bordeaux est humiliée.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une nouvelle fois, notre travail, notre savoir-faire, notre passion sont bradés, piétinés, sacrifiés par la grande distribution.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Lidl vient de franchir encore une fois la ligne rouge en proposant un vin en AOC Bordeaux à 1.99€, réduit à 1.39€ sur le 2e produit acheté.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "En proposant dans ses rayons des vins de Bordeaux à des prix défiant toute raison, Lidl envoie un message clair : le travail du viticulteur ne vaut plus rien.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "À ces prix-là, aucune rémunération digne n’est possible.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "À ces prix-là, aucun respect de nos coûts de production n’est pris en compte.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "À ces prix-là, c’est notre avenir qu’on liquide, c’est notre image qu’on salit, c’est notre terroir qu’on méprise.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pendant que nous portons des propositions concrètes pour protéger notre profession – évolution de la loi Egalim, mise en place d’organisations de producteurs, interdiction de vendre en dessous des coûts de production – Lidl choisit de jouer les pyromanes en jetant de l’essence sur le feu.",
+            "modele": "ma258356e"
+          }
+        ],
+        "h3s": [
+          {
+            "modele": "mc39db357"
+          },
+          {
+            "sous_titre": "Assez ! Trop, c’est trop !",
+            "modele": "m06700885"
+          }
+        ],
+        "texte": "Il est temps de dire stop. Il est temps de rappeler que derrière chaque bouteille de vin de Bordeaux, il y a un homme, une femme, une famille, une exploitation, une histoire, un territoire.",
+        "h3s_2": [
+          {
+            "modele": "mc39db357"
+          },
+          {
+            "sous_titre": "Nous appelons donc à une mobilisation massive et déterminée samedi 12 juillet à partir de 6h00, devant les magasins Lidl (plus d’informations à venir dans un flash spécial vendredi).",
+            "modele": "m1e0a1947"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pas seulement pour interpeller l’enseigne mais pour envoyer un signal fort à nos décideurs politiques : la régulation ne peut plus attendre.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si l’État ne prend pas ses responsabilités, alors c’est toute une filière qui sera condamnée.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous devons faire bloc. Nous devons faire front.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ensemble, unis, nous pouvons faire bouger les lignes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "sous_titre": "Rendez-vous samedi matin, nombreux, visibles, mobilisés pour sauver Bordeaux !",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Croyons en Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Stephane-GABARD-2-300x146.png",
+            "image_alt": "",
+            "modele": "m4eb9a8ad"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Président,",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Stéphane Gabard",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m88ba0bff"
+      },
+      {
+        "sous_titre": "ADHERENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "ELECTIONS CIVB",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Réunis lundi 7 juillet en assemblée générale, les membres du CIVB ont renouvelé leurs instances à l’occasion de la fin du mandat  d’Allan Sichel.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Bernard Farges (viticulteur) a été élu pour 3 ans à la présidence de l’interprofession</strong>. Dans son discours d’intention, il a exposé une feuille de route coconstruite entre les familles de la viticulture et du négoce, qui se déploie autour de 4 axes : réduire le vignoble, innover, relancer la consommation (grâce notamment à l’inflexion des investissements de promotion vers la transformation en ventes et l’œnotourisme), et soutenir l’export. Il a également annoncé le souhait de mettre en place une co-présidence viticulture/négoce.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Stéphane Gabard et Stéphane Héraud ont été également élus au Bureau du CIVB</strong> en tant que représentants Bordeaux – Bordeaux Supérieur.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "md4fbe524"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\"> ARRACHAGES</span>",
+        "liste_p": [
+          {
+            "texte": "L’arrachage sanitaire vague 2 est maintenant clôturé (6 000 €/ha).",
+            "modele": "m5947c6f3"
+          },
+          {
+            "texte": "<strong>Des dérogations individuelles peuvent être envisagées, jusqu’à fin juillet</strong> (« dérogations accordées par le préfet en raison de circonstances exceptionnelles ou en cas de force majeure dûment justifiées » tel que précisé dans l’arrêté), sur demande expresse des opérateurs.",
+            "modele": "m5947c6f3"
+          },
+          {
+            "modele": "m39569c04"
+          },
+          {
+            "texte": "<strong>Votre contact : DDTM</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 47 30 51 29</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "<b>Il reste quelques jours avant la clôture de l’arrachage</b><b> national dit « Ukraine »</b> (4 000 €/ha)  :",
+        "liste_li": [
+          {
+            "texte": "Date limite de réalisation des travaux et des déclarations d’arrachage au CVI reportée au lundi 21 juillet 2025.",
+            "modele": "mc4ae5491"
+          },
+          {
+            "texte": "Date limite de dépôt des demandes de paiement via le téléservice PAD reportée au mardi 22 juillet 2025 à 12h.",
+            "modele": "m10604230"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : FAM</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 35 31 40 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En Gironde, du 1er août 2023 au 6 juin 2025 :",
+            "modele": "ma258356e"
+          }
+        ],
+        "sous_titre": "<strong>15 817 ha ont été arrachés</strong>",
+        "image": "/pro/wp-content/uploads/Arrachage-300x203.png",
+        "image_alt": "",
+        "modele": "m7cbe7ae4"
+      },
+      {
+        "titre": "RAPPEL – ETUDE RESTRUCTURATION DE LA FILIERE VITICOLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cadre de l’étude « Diversification de la filière viticole » réalisée par la Cali et la Communauté de communes de Castillon Pujols, 2 ateliers publics sont proposés aux viticulteurs afin de leur présenter les résultats et d’échanger sur le choix des filières qui pourraient bénéficier d’un soutien communautaire.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Ces ateliers se dérouleront le<strong> 16 juillet</strong> 2025 de 9h30 à 12h dans la salle Albert Camus de la médiathèque (Boma) à Saint Denis de Pile et le <strong>17 juillet</strong> 2025 de 9h30 à 12h dans la salle des fêtes de Branne.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Pour des raisons d’organisation et d’efficacité, vous êtes invités à participer à une seule des 2 réunions proposées.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription obligatoire par téléphone ou par mail. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:economie@lacali.fr\" rel=\"noopener\" target=\"_blank\"><strong>economie@lacali.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 24 24 21 55 / 05 57 55 33 66 </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "BILAN BORDEAUX FETE LE VIN",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’édition 2025 de Bordeaux Fête le Vin a attiré des milliers de visiteurs, dont 13% d’étrangers, pour plus de <strong>35 500 pass vendus</strong> (vs 35 000 en 2024). Malgré une chaleur caniculaire, les visiteurs sont venus déguster les vins de Bordeaux et de nouvelle Aquitaine, avec un pass classique 10 dégustations et deux nouveautés : le pass 4 dégustations ou la recharge.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Au total, sur les 3 pavillons présentant les AOC Bordeaux – Bordeaux Supérieur – Crémant de Bordeaux, <strong>291 permanences </strong>ont été réalisées par <strong>120 opérateurs différents</strong>, pour un total de <strong>61 161 verres dégustés </strong>(vs 74 274 en 2024, dégustations en baisse notamment sur le pavillon des rouges en raison des fortes chaleurs).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Un grand MERCI à vous pour votre participation !</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/BFV-2-300x300.png",
+            "image_alt": "",
+            "modele": "m797889ba"
+          }
+        ],
+        "modele": "mdd0120a8"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Piege-300x240.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "COMMENT LA PLACEMENT DES PIÈGES EST-IL  DÉCIDÉ ?",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La répartition est aléatoire mais homogène sur chaque commune. Le placement des pièges est alterné chaque année afin de faire le tour de toutes les exploitations en un minimum d’années.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les pièges sont placés en priorité :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Sur les parcelles contaminées.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Sur les parcelles avec trop d’insectes détectés l’année précédente ou l’année en cours.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "A proximité des friches mais pas dedans. Le but n’étant pas de cibler le viticulteur à côté mais bien de protéger les exploitations autour de la friche en ne laissant pas toute une zone à risque avec une population de cicadelles trop importante.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Liste des communes concernées : <a href=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_piegeage_2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9b5e156b"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

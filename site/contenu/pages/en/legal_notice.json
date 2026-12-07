@@ -1,0 +1,134 @@
+{
+  "page": "Legal notice",
+  "url": "/en/legal-notice",
+  "seo": {
+    "title": "Legal notice"
+  },
+  "pg_hero": {
+    "titre": "Legal <span class=\"edo rv\">notice</span>"
+  },
+  "lp": {
+    "bouton": "In this section",
+    "lien": "Planète Bordeaux",
+    "lien_adresse": "/en",
+    "element": "<a aria-current=\"page\" href=\"/en/legal-notice\">Terms of use</a>",
+    "element_2": "<a href=\"/en/cookies\">Cookies</a>",
+    "element_3": "<a href=\"/en/contact\">Contact</a>",
+    "corps": [
+      {
+        "titre": "Publisher",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "This website is the property of Planète Bordeaux. Its purpose is to provide you with information about the brand & the products offered by Planète Bordeaux, whose registered office is located at:",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "RN 89 – Exit 5 <br/> 33750 BEYCHAC ET CAILLAU<br/> Tel.: 05 57 97 19 20",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Publication director",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Bernard FARGES<br/> President",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Design and creation",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Citron Pressé<br/> 61 cours Pasteur<br/> 33000 Bordeaux<br/> <a href=\"http://www.citronpresse.fr/\" rel=\"noopener\" target=\"_blank\" title=\"Agence AND\">www.citronpresse.fr</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Technical development",
+        "modele": "mf3679ac1"
+      },
+      {
+        "lien": "Digital Agency – Bordeaux",
+        "lien_adresse": "http://www.and-digital.fr/",
+        "modele": "m7c3ef2a5"
+      },
+      {
+        "liste_p": [
+          {
+            "texte": "33000 Bordeaux, France<br/> 05 57 34 37 46",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"http://www.and-digital.fr/\" rel=\"noopener\" target=\"_blank\" title=\"Agence AND\">www.and-digital.fr</a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2a7c7619"
+      },
+      {
+        "titre": "Intellectual property",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "The content of this website is the property of Planète Bordeaux.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "You are authorised to consult the data it contains solely for your own personal, non-commercial use, which excludes any commercial exploitation at local, national or international level.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "In particular, no logo, text, graphic or image contained on the site may be copied, reproduced, modified, published, broadcast, posted, transmitted or distributed by any means whatsoever without the prior written permission of Planète Bordeaux.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Hypertext Links",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "The pages of this website may contain links to other sites or refer to other sites.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Planète Bordeaux does not vouch for the content of these other sites and cannot be held liable for any damage resulting from the use of content from these sites.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Links to other sites are provided solely for the convenience of the user of this website.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Liability",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Planète Bordeaux cannot be held liable for any direct or indirect damage resulting from any interruption or malfunction of any kind, for any reason whatsoever, or for any direct or indirect damage that may result in any way from a connection to the site.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Any person’s connection to the site is entirely at their own risk.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "Personal data protection",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "This Website is in the process of being declared to the Commission Nationale Informatique et Libertés (CNIL). In accordance with Article 27 of the Data Protection Act of 6 January 1978, the information essential for processing and carrying out requests is marked with an asterisk. The other information requested, for which answering is optional, is intended to help us get to know users better and thus improve the services offered to them.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "In accordance with Article 27 of the Data Protection Act of 6 January 1978, users have the right to access, rectify and delete the data concerning them.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "To exercise this right, contact:",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Planète Bordeaux<br/> RN 89 – Exit 5 <br/> 33750 BEYCHAC ET CAILLAU<br/> Tel.: 05 57 97 19 24<br/> Email: <a href=\"mailto:com@planete-bordeaux.fr\">com@planete-bordeaux.fr</a>",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

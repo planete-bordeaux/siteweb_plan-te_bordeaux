@@ -1,0 +1,274 @@
+{
+  "titre": "L’Info des Bordeaux 2026",
+  "url": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+  "date": "2026-01-15",
+  "seo": {
+    "title": "L’Info des Bordeaux 2026 - Planète Bordeaux",
+    "og_title": "L’Info des Bordeaux 2026 - Planète Bordeaux",
+    "og_description": "Receive all the latest news straight to your inbox and stay up to date. Never miss out on information again! Would you like to receive L’Info des Bordeaux? com@planete-bordeaux.pro"
+  },
+  "pp_hero": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "titre": "L’Info des Bordeaux 2026",
+    "image": "/_da/img/n_v107.webp",
+    "image_alt": "A freshly cut bunch in a hand, in the golden light of harvest time",
+    "image_2": "/_da/img/tampon.svg",
+    "image_2_alt": ""
+  },
+  "lp": {
+    "bouton": "In this section",
+    "lien": "L'Info des Bordeaux",
+    "lien_adresse": "/pro/actus/bordeaux-info",
+    "liste_li": [
+      {
+        "element": "<a class=\"active\" href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026\">L’Info des Bordeaux 2026</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L'Info des Bordeaux 2024</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2023\">L'Info des Bordeaux 2023</a>",
+        "modele": "m73df869e"
+      }
+    ],
+    "corps": [
+      {
+        "texte": "Receive all the latest <strong>news </strong>straight to your inbox and stay up to date.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Never miss out on information again!",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Would you like to receive L’Info des Bordeaux? <a href=\"mailto:com@planete-bordeaux.pro\">com@planete-bordeaux.pro</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "sous_titre": "no. 44 - 29 October 2026",
+        "bouton": "see",
+        "bouton_adresse": "/pro/en/newsletter/lettre-dinformation-pro-44-2026",
+        "sous_titre_2": "no. 43 - 22 October 2026",
+        "bouton_2": "see",
+        "bouton_2_adresse": "/pro/en/newsletter/lettre-dinformation-pro-43-2026",
+        "sous_titre_3": "No. 42 – 15 October 2026",
+        "bouton_3": "see",
+        "bouton_3_adresse": "/pro/en/newsletter/lettre-dinformation-pro-42-2026",
+        "sous_titre_4": "No. 41 – 8 October 2026",
+        "bouton_4": "see",
+        "bouton_4_adresse": "/pro/en/newsletter/lettre-dinformation-pro-41-2026",
+        "sous_titre_5": "No. 40 – 1 October 2026",
+        "bouton_5": "see",
+        "bouton_5_adresse": "/pro/en/newsletter/lettre-dinformation-pro-40-2026",
+        "sous_titre_6": "No. 39 – 24 September 2026",
+        "bouton_6": "see",
+        "bouton_6_adresse": "/pro/en/newsletter/lettre-dinformation-pro-39-2026",
+        "sous_titre_7": "No. 38 – 17 September 2026",
+        "bouton_7": "see",
+        "bouton_7_adresse": "/pro/en/newsletter/lettre-dinformation-pro-38-2026",
+        "sous_titre_8": "No. 37 – 10 September 2026",
+        "bouton_8": "see",
+        "bouton_8_adresse": "/pro/en/newsletter/lettre-dinformation-pro-37-2026",
+        "sous_titre_9": "No. 36 – 3 September 2026",
+        "bouton_9": "see",
+        "bouton_9_adresse": "/pro/en/newsletter/lettre-dinformation-pro-36-2026",
+        "sous_titre_10": "No. 35 – 27 August 2026",
+        "bouton_10": "see",
+        "bouton_10_adresse": "/pro/en/newsletter/lettre-dinformation-pro-35-2026",
+        "sous_titre_11": "No. 34 – 20 August 2026",
+        "texte": "No Newsletter",
+        "sous_titre_12": "No. 33 – 13 August 2026",
+        "bouton_11": "see",
+        "bouton_11_adresse": "/pro/en/newsletter/lettre-dinformation-pro-33-2026",
+        "sous_titre_13": "No. 32 – 6 August 2026",
+        "bouton_12": "see",
+        "bouton_12_adresse": "/pro/en/newsletter/lettre-dinformation-pro-32-2026",
+        "sous_titre_14": "No. 31 – 30 July 2026",
+        "bouton_13": "see",
+        "bouton_13_adresse": "/pro/en/newsletter/lettre-dinformation-pro-31-2026",
+        "sous_titre_15": "No. 30 – 23 July 2026",
+        "bouton_14": "see",
+        "bouton_14_adresse": "/pro/en/newsletter/lettre-dinformation-pro-30-2026",
+        "sous_titre_16": "No. 29 – 16 July 2026",
+        "bouton_15": "see",
+        "bouton_15_adresse": "/pro/en/newsletter/lettre-dinformation-pro-29-2026",
+        "sous_titre_17": "No. 28 – 9 July 2026",
+        "bouton_16": "see",
+        "bouton_16_adresse": "/pro/en/newsletter/lettre-dinformation-pro-28-2026",
+        "sous_titre_18": "No. 27 – 2 July 2026",
+        "bouton_17": "see",
+        "bouton_17_adresse": "/pro/en/newsletter/lettre-dinformation-pro-27-2026",
+        "sous_titre_19": "No. 26 – 25 June 2026",
+        "bouton_18": "see",
+        "bouton_18_adresse": "/pro/en/newsletter/lettre-dinformation-pro-26-2026",
+        "sous_titre_20": "No. 25 – 18 June 2026",
+        "bouton_19": "see",
+        "bouton_19_adresse": "/pro/en/newsletter/lettre-dinformation-pro-25-2026",
+        "sous_titre_21": "No. 24 – 11 June 2026",
+        "bouton_20": "see",
+        "bouton_20_adresse": "/pro/en/newsletter/lettre-dinformation-pro-24-2026",
+        "sous_titre_22": "No. 23 – 04 June 2026",
+        "bouton_21": "see",
+        "bouton_21_adresse": "/pro/en/newsletter/lettre-dinformation-pro-23-2026",
+        "sous_titre_23": "No. 22 – 28 May 2026",
+        "bouton_22": "see",
+        "bouton_22_adresse": "/pro/en/newsletter/lettre-dinformation-pro-22-2026",
+        "sous_titre_24": "No. 21 – 21 May 2026",
+        "bouton_23": "see",
+        "bouton_23_adresse": "/pro/en/newsletter/lettre-dinformation-pro-21-2026",
+        "sous_titre_25": "No. 20 – 14 May 2026",
+        "bouton_24": "see",
+        "bouton_24_adresse": "/pro/en/newsletter/lettre-dinformation-pro-20-2026",
+        "sous_titre_26": "No. 19 – 07 May 2026",
+        "bouton_25": "see",
+        "bouton_25_adresse": "/pro/en/newsletter/lettre-dinformation-pro-19-2026",
+        "sous_titre_27": "No. 18 – 30 April 2026",
+        "bouton_26": "see",
+        "bouton_26_adresse": "/pro/en/newsletter/lettre-dinformation-pro-18-2026",
+        "sous_titre_28": "No. 17 – 23 April 2026",
+        "bouton_27": "see",
+        "bouton_27_adresse": "/pro/en/newsletter/lettre-dinformation-pro-17-2026",
+        "sous_titre_29": "No. 16 – 16 April 2026",
+        "bouton_28": "see",
+        "bouton_28_adresse": "/pro/en/newsletter/lettre-dinformation-pro-16-2026",
+        "sous_titre_30": "No. 15 – 9 April 2026",
+        "bouton_29": "see",
+        "bouton_29_adresse": "/pro/en/newsletter/lettre-dinformation-pro-15-2026",
+        "sous_titre_31": "No. 14 – 2 April 2026",
+        "bouton_30": "see",
+        "bouton_30_adresse": "/pro/en/newsletter/lettre-dinformation-pro-14-2026",
+        "sous_titre_32": "No. 13 – 26 March 2026",
+        "bouton_31": "see",
+        "bouton_31_adresse": "/pro/en/newsletter/lettre-dinformation-pro-13-2026",
+        "sous_titre_33": "No. 12 – 19 March 2026",
+        "bouton_32": "see",
+        "bouton_32_adresse": "/pro/en/newsletter/lettre-dinformation-pro-12-2026",
+        "sous_titre_34": "No. 11 – 12 March 2026",
+        "bouton_33": "see",
+        "bouton_33_adresse": "/pro/en/newsletter/lettre-dinformation-pro-11-2026",
+        "sous_titre_35": "No. 10 – 5 March 2026",
+        "bouton_34": "see",
+        "bouton_34_adresse": "/pro/en/newsletter/lettre-dinformation-pro-10-2026",
+        "sous_titre_36": "No. 9 – 26 February 2026",
+        "bouton_35": "see",
+        "bouton_35_adresse": "/pro/en/newsletter/lettre-dinformation-pro-9-2026",
+        "sous_titre_37": "No. 7 – 19 February 2026",
+        "bouton_36": "see",
+        "bouton_36_adresse": "/pro/en/newsletter/lettre-dinformation-pro-7-2026",
+        "sous_titre_38": "No. 6 – 13 February 2026",
+        "bouton_37": "see",
+        "bouton_37_adresse": "/pro/en/newsletter/lettre-dinformation-pro-6-2026",
+        "sous_titre_39": "No. 5 – 5 February 2026",
+        "bouton_38": "see",
+        "bouton_38_adresse": "/pro/en/newsletter/lettre-dinformation-pro-5-2026",
+        "sous_titre_40": "No. 4 – 29 January 2026",
+        "bouton_39": "see",
+        "bouton_39_adresse": "/pro/en/newsletter/lettre-dinformation-pro-4-2026",
+        "sous_titre_41": "No. 3 – 22 January 2026",
+        "bouton_40": "see",
+        "bouton_40_adresse": "/pro/en/newsletter/lettre-dinformation-pro-3-2026",
+        "sous_titre_42": "No. 2 – 15 January 2026",
+        "bouton_41": "see",
+        "bouton_41_adresse": "/pro/en/newsletter/lettre-dinformation-pro-2-2026",
+        "sous_titre_43": "No. 1 - 8 January 2026",
+        "bouton_42": "see",
+        "bouton_42_adresse": "/pro/en/newsletter/lettre-dinformation-pro-1-2026",
+        "modele": "m1491efb0"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      },
+      {
+        "modele": "mf926221c"
+      }
+    ]
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Your information",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Contact us",
+            "bouton_adresse": "/pro/en/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "All our Infos in one click!",
+        "element": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

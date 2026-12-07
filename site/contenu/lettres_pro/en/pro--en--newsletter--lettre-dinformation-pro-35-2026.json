@@ -1,0 +1,855 @@
+{
+  "titre": "No. 35 – 27 August 2026",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-35-2026",
+  "date": "2026-08-24",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "No. 35 – 27 August 2026",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-35-2026\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 35 - 2026 of 27 August 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "TECHNICAL",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "PROCEDURE FOR PURCHASING HARVESTED GRAPES",
+        "liste_p": [
+          {
+            "texte": "<strong>New declaration procedure on the Customs website</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Customs recently updated the method for declaring <em>harvest purchases</em>, in order to simplify the monitoring of volumes and harmonise checks between operators. This change directly concerns harvesters buying grapes or must from a third party.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>🔧</strong><strong> What changes for operators</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "A reorganised declaration form on the Customs portal.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Clarification of the volumes to be reported depending on the type of purchase (grapes, musts, juice).",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Harmonised entry deadlines to avoid discrepancies between harvest declarations and purchase declarations.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Easier inspections thanks to more clearly structured data.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "👉 <strong>Go to the section:</strong> <em>Documentation → Annual production conditions → Purchase of harvest by a grower.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: </strong><a href=\"https://fgvb.fr/conditions-de-production-recolte-2026\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo_Douanes_et_Droits_indirects.svg_-300x153.png",
+            "image_alt": "",
+            "modele": "mb415a119"
+          }
+        ],
+        "modele": "m782e432f"
+      },
+      {
+        "titre": "ACIDIFICATION – Regulatory reminder",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For all products, the overall limit is 4 g/l expressed as tartaric acid (i.e. 53.3 mEq/l).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "cellule": "<strong>Acidification</strong>",
+        "cellule_2": "<strong>Deacidification</strong>",
+        "cellule_3": "<strong>Limits</strong>",
+        "cellule_4": "Maximum: 4 g/l expressed as tartaric acid, i.e. 53.3 mEq/l",
+        "liste_p_2": [
+          {
+            "texte": "Maximum: – 1 g/l as tartaric acid,",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "i.e. – 13.3 mEq/l (± 0.65 g/l H2SO4)",
+            "modele": "ma258356e"
+          }
+        ],
+        "cellule_5": "<strong>Period</strong>",
+        "liste_p_3": [
+          {
+            "texte": "Must: in a single operation",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Wine: all year round, can be split",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "texte": "Must: in a single operation",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Wine: all year round, can be split",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_5": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Acidification and enrichment – like acidification and deacidification – are mutually exclusive for the same product category.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The product categories are: grape must, new wine still fermenting, wine.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "For example, it is possible to enrich a must and acidify the wine made from it after alcoholic fermentation, or an intermediate product (new wine still fermenting).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The dates of the treatments and the products/batches concerned must be specified in the handling register.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>VIEW THE OFFICIAL DOCUMENT: <a href=\"/pro/wp-content/uploads/Acidification-maj-26-aout-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m0b5e184c"
+      },
+      {
+        "titre": "REMINDER – WINE ENRICHMENT",
+        "liste_p": [
+          {
+            "texte": "<strong>Prefectoral order of 7 August 2026</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The prefectoral order on <strong>increasing the natural alcoholic strength by volume </strong>for making still white, sweet, rosé and clairet wines, as well as <strong>Crémants de Bordeaux and Vins sans Indication Géographique</strong> from the <strong>2026 harvest</strong>, was published on <strong>7 August 2026</strong><strong><strong>.</strong></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span><strong>Main provisions</strong></span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_div": [
+          {
+            "texte": "It authorises enrichment by <strong>dry sugaring</strong> up to:",
+            "liste_li": [
+              {
+                "element": "<strong>1.5% vol</strong> for <strong>rosés and whites of the AOC Crémant de Bordeaux,</strong>",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<strong>0.5% vol</strong> for <strong>reds, rosés and whites in AOC Bordeaux and Bordeaux Supérieur.</strong>",
+                "modele": "mbfd5a2c4"
+              }
+            ],
+            "modele": "m8657aec0"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<span><strong>Special case – Hail-hit municipalities</strong></span>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Exceptionally, for <strong>wine-growing municipalities that have suffered hail damage</strong>, enrichment is <strong>raised to 1.5% vol. for all wines and all grape varieties</strong>, in accordance with <strong>Annex 3</strong> of the prefectoral order.",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              }
+            ],
+            "liste_p_2": [
+              {
+                "texte": "<span><strong>Official reference</strong></span>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "Prefectoral order of <strong>7 August 2026</strong>, signed by the <strong>Prefect of the Nouvelle‑Aquitaine region</strong>, available at the following link: <a href=\"/pro/wp-content/uploads/arrete-chaptalisation-07082026.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE </strong></a>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m943b0f5b"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Enrichment remains <strong>strictly regulated</strong> by European and national regulations,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "The operations must be <strong>declared on the customs website (oeno section) and recorded (handling or chaptalisation register)</strong> in accordance with authorised oenological practices.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "A request has been made for Bordeaux +4g (sweet) at <strong>1.5% vol</strong>. We will keep you informed if it is approved.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m3b696c91"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "PHOTO SHOOTS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "To <strong>show the dynamism of our area and all the riches of our PDOs</strong>, we are updating our photo library.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "We would like to produce <strong>new photos (and video footage) that are modern, dynamic, friendly and colourful</strong>, reflecting our AOPs. Far from concerns about grubbing-up or crisis, we need to show proudly who we are and what our products are.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/shooting-300x75.png",
+            "image_alt": "",
+            "modele": "m19d94a87"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "These photos will be used on our various communication materials, from the website to press releases, as well as social media, media listings or any promotion of our area.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Several photo shoot days will be organised during this second half of the year, to capture:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "1 _ Moments specific to work in the vineyard",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 _ The product",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "3 _ Moments of consumption.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>We are therefore looking for volunteers willing to be photographed </strong><strong>to feature in this new wave of visual materials. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>O</strong><strong>n your own, with your family, at work, from behind, from afar, just your hands…, come and embody the modern and friendly face of the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux area.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://forms.gle/L54F29p43sAkL7W38\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The first photo session will cover the harvest period. Among others, we are looking for properties that harvest by hand.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We will get back to you depending on the selection made.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8852f870"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "WINE SPECTATOR DELEGATION",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As part of a partnership between the CIVB and the American magazine Wine Spectator, Bordeaux Wines will be the exclusive sponsor of one of the lunches at the <strong><a href=\"https://www.nywineexperience.com/\" rel=\"noopener\" target=\"_blank\">New York Wine Experience 2026</a></strong>, to be held on <strong>Friday 23 October 2026</strong> at the New York Marriott Marquis hotel.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "800 people are expected at this event (80 tables of 10) (“<em>serious wine lovers and connoisseurs”</em>).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "In this context, a delegation of 6 representatives from the Bordeaux areas is expected on site to present 6 cuvées, which must have received a score of 89 or more from the Wine Spectator tasters (see the following list).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LIST OF AUTHORISED WINES (2 tabs): </strong><a href=\"/pro/wp-content/uploads/listesNOTES_WineSpect_Mill2019-2022.xlsx\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Do you have an AOP Bordeaux, Bordeaux Supérieur or Crémant de Bordeaux cuvée that is on this list, and are you interested and available? </strong>Contact us!",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO ON THE CRITERIA: </strong><a href=\"/pro/wp-content/uploads/Delegation-Wine-Spectator-–-New-York-Wine-Experience-2026.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/wine-spec-2-300x121.png",
+            "image_alt": "",
+            "modele": "md4e94376"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mcd74892c"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "REMINDER – <span data-olk-copy-source=\"MessageBody\">ON THE ROAD TO THE 2027 TRADE SHOWS</span>",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "<strong>The Syndicate is considering taking part in an international trade fair in Asia in 2027: ProWine Tokyo (13–15 April) or Vinexpo Hong Kong (8–10 June).</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We would offer a collective stand with producers (AOP Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux) already present on the Asian market or able to be.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Part of the stand would be covered by the Syndicate, but a financial contribution would be requested from the participating operators (travel costs at their expense + part of the stand and accommodation).",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>To assess whether it would be worthwhile for us to attend such a trade fair, we would like to know whether this is an operation that might interest you.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "<strong>MORE INFO AND INTENTION TO ATTEND:</strong> <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/V4xhPSEL95HZvexn7\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/V4xhPSEL95HZvexn7\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Your Syndicat des Bordeaux will also have a stand in 2027 at:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Wine Paris, 15 to 17 February</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>ProWein Düsseldorf, 7 to 9 March</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><b>cecile.fremont@planete-bordeaux.fr</b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf73dcdd4"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "UBB RUGBY MATCH",
+        "liste_p": [
+          {
+            "texte": "Your Syndicate is renewing its partnership with the UBB club for the 2026-2027 season. As last year, seats will be available for you to attend the match, and 2 producers (each with 1 companion) will be allowed on site to promote their wines.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The first match is coming up in the very first week of September.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "sous_titre": "UBB MATCH – RACING 92",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Saturday 5 September, 9.15pm</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "texte": "<strong>Your contact: </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "meb9d91e9"
+      },
+      {
+        "titre": "TICKETS FOR THE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "If you wish, category 6 seats are available for you or to share this moment with your families, suppliers and employees.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Conditions:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Limited number of places (70 in total);",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Reserved for operators producing AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Only one application per organisation is accepted;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2 places maximum per operator.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>TICKET REQUEST</strong>: <a href=\"https://forms.gle/9wh6RfgHwch3zvjc7\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Registration opens on Friday 28 August at 9am.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "This <strong>form is a request</strong> and <strong>not a booking confirmation.</strong> Please <strong>wait for the confirmation email</strong>, which will be sent to you before the match.",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "INBOUND TOUR OPERATORS",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We are looking for 2 operators to present their wines at the <strong>pre- and post-match receptions</strong><strong> on Saturday 5 September</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For each match we are looking for <strong>42 bottles of red, 18 of white and 18 of rosé, AOP Bordeaux or Bordeaux Supérieur.</strong> These will be shared between the 2 selected operators.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Each person may bring a companion and will receive 2 seats in category 6 to watch the match.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>APPLICATION TO TAKE PART: <a href=\"https://forms.gle/Y4AfMQCjNvsd3GBv8\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>The wines will be purchased by the Syndicat des Bordeaux at the “stock outil” price </strong>(between €2.95 and €4.20 excl. VAT, depending on the profile).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We will contact you directly to confirm your participation, where applicable.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma74ca26e"
+      },
+      {
+        "titre": "REMINDER – JOURNALIST: CALL FOR BORDEAUX CLARET SAMPLES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Pierre Vila Palleja</strong>, influential sommelier, owner of the restaurant Le Petit Sommelier in Paris and member of the selection committee of La Revue du Vin de France, would like to taste <strong>Bordeaux claret</strong>. He would like to taste a wide variety: dry, with residual sugar, sweetened, light or more intense.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The aim of this tasting is to form an opinion on Bordeaux claret and, potentially:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "He lists 1 wine for his restaurant",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "They become an ambassador and present their favourites to their peers at 2 events.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfV6nXWhgpKdum7n4YrHvhwlU0a-h_ACQJIECwkbrBSp7wSww/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Delivery of 2 bottles to the Syndicat des Bordeaux, before Friday 28 August, 6pm.",
+            "modele": "ma258356e"
+          }
+        ],
+        "texte": "<span>Conditions of participation</span>:",
+        "liste_li_2": [
+          {
+            "element": "2025 vintage",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Having passed the product check",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Packaged wines only",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Shootingn°2-CIVB-EmmaTournier-29-257x300.jpg",
+            "image_alt": "",
+            "modele": "m14c527c6"
+          }
+        ],
+        "modele": "m06b99c4c"
+      },
+      {
+        "titre": "REMINDER – CIVB ÉCOLE DU VIN AGREEMENT: CALL FOR PARTICIPATION, BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The CIVB’s École du Vin is holding its 2026 e-convention for its trainers at the end of the year. Last year, it brought together more than 100 trainers from around twenty countries. <strong>A tasting of Bordeaux claret is planned, with an explanation of its profile and specifications.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Shootingn°2-CIVB-EmmaTournier-109-200x300.jpg",
+        "image_alt": "",
+        "texte": "We are looking for a motivated operator to explain their wine and offer it for tasting by videoconference. They must meet the following requirements:",
+        "liste_li": [
+          {
+            "element": "Be available on 1<sup>st</sup> December from 10am to 12pm and from 4pm to 6pm at the Cité du vin (2 sessions owing to the time difference),",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Speak English fluently in order to give presentations and answer the trainers’ questions,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Deliver 14 bottles free of charge (venue to be confirmed). Samples (Vinovae tubes) will be sent to participants ahead of the video conference,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bordeaux claret, 2025 vintage, having passed the product check.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdsNYQuzPs4nsZdDsNb8oFxe_CbGpOSM-MC9NrUymvf009eYw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me344a744"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/Prospection-300x300.jpg",
+            "image_alt": "",
+            "modele": "m20bacdad"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "SURVEYING UNDER WAY",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As part of the monitoring and control of flavescence dorée, the GDON des Bordeaux is this year resuming surveys in municipalities that have not been visited for several years.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The surveys began on 10 August and will continue until the end of September, with teams of 5 to 6 people on foot as well as 2 quads working independently.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "See the list of municipalities and areas concerned: <a href=\"https://www.gdon-bordeaux.fr/uploads/Communes_Surface_NP-et-QUAD_2026.pdf\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m133e8f6d"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

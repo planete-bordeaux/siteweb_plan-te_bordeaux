@@ -1,0 +1,513 @@
+{
+  "page": "Espace pro - Syndicat des vins AOC Bordeaux & Bordeaux Supérieur",
+  "url": "/pro",
+  "seo": {
+    "title": "Espace pro - Syndicat des vins AOC Bordeaux & Bordeaux Supérieur",
+    "description": "Site officiel pour les professionnels du Syndicat des vins AOC de Bordeaux & Bordeaux Supérieur pour retrouver vos outils et nos services dans votre espace.",
+    "og_title": "Espace pro - Syndicat des vins AOC Bordeaux & Bordeaux Supérieur",
+    "og_description": "Site officiel pour les professionnels du Syndicat des vins AOC de Bordeaux & Bordeaux Supérieur pour retrouver vos outils et nos services dans votre espace."
+  },
+  "ph_hero": {
+    "texte": "Espace <span class=\"edo rv\">adhérent</span>",
+    "texte_2": "Syndicat viticole des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux et IG Fine Bordeaux",
+    "pr54_cs": [
+      {
+        "lien": "#documents",
+        "image": "/_da/img/d_raisin_samuel.webp",
+        "image_alt": "Une grappe de raisin blanc doré sur sa vigne",
+        "texte": "Base documentaire",
+        "texte_2": "Les documents",
+        "modele": "m1a4fc58c"
+      },
+      {
+        "lien": "#capsules",
+        "image": "/_da/img/d_cave_samuel.webp",
+        "image_alt": "Des bouteilles rangées dans les casiers en bois",
+        "texte": "Service capsules",
+        "texte_2": "Le service",
+        "modele": "m126c41d7"
+      },
+      {
+        "lien": "#cave",
+        "image": "/_da/img/d_am220576.webp",
+        "image_alt": "Une allée de la Cave des Bordeaux, entre les casiers de bouteilles",
+        "texte": "Mettre son vin à la Cave",
+        "texte_2": "Le dépôt-vente",
+        "modele": "m0cb521bf"
+      },
+      {
+        "lien": "#info",
+        "image": "/_da/img/d_piote_076.webp",
+        "image_alt": "Une feuille de vigne posée sur une caisse de raisin noir fraîchement vendangé",
+        "texte": "Newsletter · L’Info des Bordeaux",
+        "texte_2": "Les lettres",
+        "modele": "m8be3f746"
+      },
+      {
+        "lien": "#agenda-pro",
+        "image": "/_da/img/d_bonhoste_108.webp",
+        "image_alt": "Des bouteilles couchées, capsules dorées, dans la pénombre du chai",
+        "texte": "Agenda pro",
+        "texte_2": "Publier un événement",
+        "modele": "mad970226"
+      },
+      {
+        "lien": "#equipe",
+        "image": "/_da/img/d_carsin_024.webp",
+        "image_alt": "Des grappes de raisin noir mûr sur un pied de vigne",
+        "texte": "L’équipe du Syndicat",
+        "texte_2": "Les permanents",
+        "modele": "m1a4fc58c"
+      }
+    ]
+  },
+  "documents": {
+    "surtitre": "Base documentaire",
+    "titre": "Règlements et formulaires",
+    "texte": "De la Déclaration d’identification au registre unique de manipulation, tous les documents nécessaires aux adhérents des Bordeaux et Bordeaux Supérieur sont téléchargeables.",
+    "corps": [
+      {
+        "titre": "Tout ce qu’il vous faut savoir, en un seul clic !",
+        "modele": "mf3679ac1"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "sous_titre": "DE NOUVEAUX CÉPAGES A BORDEAUX",
+        "modele": "m1e0a1947"
+      },
+      {
+        "doc_lis": [
+          {
+            "element": "Consultation de la liste des <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Nouveaux-Cepages.pdf\">nouveaux cépages</a> (actualisé le 23/05/2022) et leurs <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Conditions-de-production-nouveaux-cepages.pdf\">conditions de production</a>.",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "Pour toutes autres questions : <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/FAQ-Nouveaux-Cepages.pdf\">FAQ nouveaux cépages</a>",
+            "modele": "m8e6ed67d"
+          }
+        ],
+        "modele": "m591a6b8a"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "sous_titre": "CONDITIONS DE PRODUCTIONS",
+        "modele": "m2c58e8a7"
+      },
+      {
+        "element": "Consultez les <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Conditions-production-2026-3.pdf\" rel=\"noopener\" target=\"_blank\">conditions de production 2026</a>",
+        "modele": "m92ebcd05"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "sous_titre": "CAHIERS DES CHARGES, PLANS D’INSPECTION ET LISTES DES DÉFAUTS",
+        "modele": "m1e0a1947"
+      },
+      {
+        "doc_lis": [
+          {
+            "element": "Consultation des Cahiers des Charges : <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/CDC-Bordeaux-2026-05-21_compressed.pdf\" rel=\"noopener\" target=\"_blank\">AOC Bordeaux</a> – <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/CDC-Bordeaux-superieur-2026-06-11-1.pdf\" rel=\"noopener\" target=\"_blank\">AOC Bordeaux Supérieur</a> –<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/CDC-Cremant-de-Bordeaux-2026-06-10-1.pdf\" rel=\"noopener\" target=\"_blank\"> AOC Crémant de Bordeaux</a> – <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/CDC-Fine-Bordeaux-2025-04-17-3.pdf\" rel=\"noopener\" target=\"_blank\">IG Fine Bordeaux</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "Consultation des plans d’inspection : <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/PI-Cremant-C7-1.pdf\" rel=\"noopener\" target=\"_blank\">Crémant de Bordeaux</a> – <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/PI-Fine-Bordeaux-1.pdf\" rel=\"noopener\" target=\"_blank\">Fine Bordeaux</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/LISTE_DES_DEFAUTS_UTILISES_LORS_DES_CONTROLES_PRODUITS-AOC_Bx_BX_Sup_Cremant_.pdf\">Liste des défauts AOC Bordeaux, Bordeaux Supérieur, Crémant </a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Liste-des-défauts-IG-Fine-Bordeaux.pdf\">Liste des défauts IG Fine Bordeaux</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "Consultation des dispositions de contrôle communes aux <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/DCC-AOC-Viticoles-1.pdf\" rel=\"noopener\" target=\"_blank\">AOC viticoles (DCC)</a> et dispositions de contrôle spécifiques (DCS) : <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/DCS-Bordeaux-version-4-2026-04-21-1.pdf\" rel=\"noopener\" target=\"_blank\">Bordeaux</a> – <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/DCS-Bordeaux-Superieur-version-2-2025-08-26.pdf\" rel=\"noopener\" target=\"_blank\">Bordeaux Supérieur</a>",
+            "modele": "m8e6ed67d"
+          }
+        ],
+        "modele": "mf9fa047e"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "sous_titre": "DOSSIER D’IDENTIFICATION",
+        "modele": "m1e0a1947"
+      },
+      {
+        "texte": "Documents nécessaires à une première identification :",
+        "modele": "ma258356e"
+      },
+      {
+        "doc_lis": [
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Declaration-didentification-2.pdf\">Formulaire de déclaration d’identification</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Notice-DI-2.pdf\">Notice de la déclaration d’identification</a>",
+            "modele": "m8e6ed67d"
+          }
+        ],
+        "element": "La fiche CVI à récupérer auprès du service des Douanes",
+        "element_2": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Plan-général-de-cave.pdf\" rel=\"noopener\" target=\"_blank\">Le plan général de cave</a>",
+        "element_3": "Pensez à bien indiquer votre N° de SIRET ainsi que votre N° CVI dans le document d’identification. Vous devez retourner l’ensemble de ces documents complétés et signés à l’ODG.",
+        "element_4": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Cessation-dactivite-1.pdf\">Formulaire de cessation d’activité</a>",
+        "modele": "m3eeded02"
+      },
+      {
+        "texte": "Documents pour modification d’identification :",
+        "modele": "ma258356e"
+      },
+      {
+        "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Modification-didentification-2.pdf\">Modification d’identification</a>",
+        "liste_li": [
+          {
+            "element": "Si les modifications concernent votre parcellaire ou votre cuverie, merci de bien vouloir joindre votre CVI et votre plan de chai.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Il est également nécessaire de joindre ces documents si vous changez de raison sociale, d’activité (producteur de raisin – vinificateur – conditionneur) ou de SIQO (Bordeaux – Bordeaux Supérieur – Crémant de Bordeaux).",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "me0b1096c"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "sous_titre": "REGISTRES",
+        "modele": "m1e0a1947"
+      },
+      {
+        "doc_lis": [
+          {
+            "lien": "Registre Unique de Manipulation",
+            "lien_adresse": "/pro/wp-content/uploads/FGVB-Registre-Manipulations-reedition-2025.pdf",
+            "doc_lis": [
+              {
+                "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Registre-entree-de-vendange.pdf\">Registre d’entrée vendanges</a>",
+                "modele": "m8e6ed67d"
+              },
+              {
+                "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Registre-chaptalisation.pdf\">Registre d’enrichissement</a>",
+                "modele": "m8e6ed67d"
+              },
+              {
+                "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Registre-sous-produits.pdf\">Registre des sous-produits de vinification</a>",
+                "modele": "m8e6ed67d"
+              },
+              {
+                "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Registre-acidification-desacidification.pdf\">Registre d’acidification et de désacidification</a>",
+                "modele": "m8e6ed67d"
+              },
+              {
+                "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Registre-conditionnement.pdf\">Registre de conditionnement</a>",
+                "modele": "m8e6ed67d"
+              },
+              {
+                "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Registre-copeaux.pdf\">Registre copeaux</a>",
+                "modele": "m8e6ed67d"
+              },
+              {
+                "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Registre-coupage.pdf\">Registre coupage</a>",
+                "modele": "m8e6ed67d"
+              }
+            ],
+            "modele": "m141131d4"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Liste-parcelles-à-manquants.pdf\">Tableau des parcelles de 20% et plus de manquants</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"xlsx\" href=\"/pro/wp-content/uploads/Liasse-VSI-2021.xlsx\" rel=\"noopener\" target=\"_blank\">Liasse VSI </a>",
+            "modele": "m8e6ed67d"
+          }
+        ],
+        "modele": "mdcc658e0"
+      },
+      {
+        "modele": "m62581a01"
+      },
+      {
+        "sous_titre": "DÉCLARATIONS",
+        "modele": "m1e0a1947"
+      },
+      {
+        "doc_lis": [
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/P2-COM-Ligne-éditoriale-le-Flash.pdf\">Déclaration préalable d’affectation parcellaire</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Déclaration-de-renonciation-à-produire.pdf\">Déclaration de renonciation à produire</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Déclaration-de-déclassement.pdf\" rel=\"noopener\" target=\"_blank\">Déclaration de déclassement</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "<a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Declaration-de-repli.pdf\" rel=\"noopener\" target=\"_blank\">Déclaration de repli</a>",
+            "modele": "m8e6ed67d"
+          },
+          {
+            "element": "Crémant de Bordeaux : <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Intention-production-cremant-4.pdf\" rel=\"noopener\" target=\"_blank\">Déclaration d’intention de production</a> (PDF) – <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Carnet-de-pressoir.pdf\" rel=\"noopener\" target=\"_blank\">Carnet de pressurage</a>.",
+            "modele": "m8e6ed67d"
+          }
+        ],
+        "modele": "mf9fa047e"
+      },
+      {
+        "sous_titre": "Kit communication",
+        "texte": "Les visuels de la campagne sont à votre disposition.",
+        "lien": "Téléchargez le kit",
+        "lien_adresse": "/pro/wp-content/uploads/bordeaux-superieur-kit-communication.zip",
+        "modele": "m7c79b09a"
+      }
+    ]
+  },
+  "cave": {
+    "surtitre": "La Cave des Bordeaux",
+    "titre": "Mettre son vin à la Cave",
+    "texte": "Dépôt-vente, 36 bouteilles minimum.",
+    "sous_titre": "La Cave des Bordeaux",
+    "liste_p": [
+      {
+        "texte": "Du lundi au vendredi, 10 h–12 h 30 et 14 h–18 h 30",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<a href=\"tel:+33557971920\">05 57 97 19 20</a>",
+        "modele": "ma258356e"
+      }
+    ],
+    "lien": "La Cave des Bordeaux",
+    "lien_adresse": "/la-cave-des-bordeaux"
+  },
+  "capsules": {
+    "surtitre": "Services à l’adhérent",
+    "titre": "Service capsules",
+    "texte": "Capsules, CRD, BIB, pions fiscaux et habillage pour les producteurs de toutes les AOP.",
+    "card54s": [
+      {
+        "corps": [
+          {
+            "titre": "Horaires d’ouverture",
+            "modele": "mf3679ac1"
+          },
+          {
+            "texte": "Votre service Capsules est ouvert aux horaires suivants toute l’année, sauf les jours fériés :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Lundi de 8h30 à 12h et de 14h à 16h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Mardi de 8h30 à 12h et de 14h à 16h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Mercredi de 8h30 à 12h et de 14h à 16h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Jeudi de 8h30 à 12h et de 14h à 16h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Vendredi de 8h30 à 12h</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces horaires sont susceptibles d’être exceptionnellement modifiés, voir <a href=\"/pro/services/service-capsules/actualite\" rel=\"noopener\" target=\"_blank\">actualités.</a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m62581a01"
+          },
+          {
+            "modele": "m62581a01"
+          },
+          {
+            "titre": "Apurement DAE",
+            "modele": "mf3679ac1"
+          },
+          {
+            "texte": "Si vous avez fait un achat de CRD en droits suspendus, vous devez désormais apurer votre DAE sur le site des Douanes.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Procédure : <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Apurer-un-DAE_Mars-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb4885f1b"
+      },
+      {
+        "corps": [
+          {
+            "sous_titre": "Catalogue",
+            "modele": "m1e0a1947"
+          },
+          {
+            "sous_titre": "Pour consulter notre catalogue, cliquez <a class=\"doc-a\" data-ext=\"pdf\" href=\"/pro/wp-content/uploads/Catalogue-Capsules-Beychac-V2024-2.pdf\" rel=\"noopener\" target=\"_blank\">ICI</a>",
+            "modele": "m1e0a1947"
+          },
+          {
+            "modele": "m62581a01"
+          },
+          {
+            "modele": "m62581a01"
+          },
+          {
+            "texte": "<a href=\"tel:+33557971933\">Comptoir · 05 57 97 19 33</a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma2591d13"
+      }
+    ]
+  },
+  "info": {
+    "texte": "Les actus de l’<span class=\"edo rv\">espace</span>",
+    "lien": "Toutes les actualités pro",
+    "lien_adresse": "/pro/news-pro",
+    "rcs": [
+      {
+        "lien": "/pro/news-pro/bordeaux-claret",
+        "image": "/pro/wp-content/uploads/Bordeaux-claret-1-800x390.png",
+        "image_alt": "",
+        "etiquette": "Actualité pro",
+        "sous_titre": "BORDEAUX CLARET",
+        "texte": "Bordeaux est une terre de traditions vivantes. Depuis des siècles, son vignoble n’a cessé d’évoluer, d’innover et de se réinventer sans jamais renier …",
+        "modele": "m2600e69f"
+      },
+      {
+        "lien": "/pro/news-pro/week-end-gourmand-2022",
+        "image": "/pro/wp-content/uploads/Ouvre-ses-portes-We-decembre-800x390.png",
+        "image_alt": "",
+        "etiquette": "Actualité pro",
+        "sous_titre": "Week-End Gourmand 2022",
+        "texte": "Notre Week-End Gourmand aura lieu les samedi 17 et dimanche 18 décembre 2022, à Planète Bordeaux.",
+        "modele": "m2600e69f"
+      },
+      {
+        "lien": "/pro/news-pro/salon-du-bien-etre-2022le-salon-du-bien",
+        "image": "/pro/wp-content/uploads/Salon-BienEtre2022-800x390.jpg",
+        "image_alt": "",
+        "etiquette": "Actualité pro",
+        "sous_titre": "Salon du Bien-Être 2022",
+        "texte": "Le salon du Bien-Être a lieu les 15 et 16 octobre 2022.",
+        "modele": "m2600e69f"
+      }
+    ],
+    "yrs": [
+      {
+        "lien": "<span>L’Info des Bordeaux</span><b>2026</b>",
+        "lien_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+        "modele": "maf3612a1"
+      },
+      {
+        "lien": "<span>L’Info des Bordeaux</span><b>2025</b>",
+        "lien_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+        "modele": "maf3612a1"
+      },
+      {
+        "lien": "<span>L’Info des Bordeaux</span><b>2024</b>",
+        "lien_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2024",
+        "modele": "maf3612a1"
+      },
+      {
+        "lien": "<span>L’Info des Bordeaux</span><b>2023</b>",
+        "lien_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2023",
+        "modele": "maf3612a1"
+      }
+    ]
+  },
+  "agenda_pro": {
+    "surtitre": "Agenda",
+    "titre": "Publier dans l’agenda",
+    "texte": "Vos événements et offres œnotouristiques dans l’agenda de Planète Bordeaux, sans compte : votre adresse e-mail suffit.",
+    "card54s": [
+      {
+        "sous_titre": "Proposer un événement",
+        "texte": "Un rendez-vous à date précise ou une offre toute l’année. Relu par l’équipe sous 3 jours ouvrés.",
+        "lien": "Proposer un événement",
+        "lien_adresse": "/proposer-un-evenement",
+        "modele": "mfa09155c"
+      },
+      {
+        "sous_titre": "Suivi de mes propositions",
+        "texte": "Retrouvez, corrigez ou actualisez vos publications.",
+        "modele": "m47dd89cd"
+      }
+    ]
+  },
+  "equipe": {
+    "surtitre": "Le Syndicat",
+    "titre": "L’équipe",
+    "texte": "Les permanents qui travaillent à l’année dans les différents services : adhérents, technique, promotion.",
+    "sous_titre": "Personnel du Syndicat des Bordeaux",
+    "texte_2": "<a href=\"/pro/wp-content/uploads/Organigramme-2025.pdf\">Téléchargez la liste du personnel du Syndicat des Bordeaux</a>",
+    "lien": "Les élus et l’organigramme",
+    "lien_adresse": "/pro/syndicat/services/organigramme"
+  },
+  "contact": {
+    "titre": "Services à <span class=\"edo rv\">l'adhérent</span>",
+    "titre_2": "Nous contacter",
+    "liste_p": [
+      {
+        "texte": "Besoin d’information particulière sur l’utilisation de votre portail ? d’outils en particulier pour votre quotidien ? …",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Contactez-nous pour toutes vos demandes :<br/>\n<strong>Syndicat Viticole des AOC Bordeaux &amp; Bordeaux Supérieur</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>1, route de Pasquina</strong><br/>\n<strong>33750 Beychac et Caillau</strong><br/>\n<a href=\"https://goo.gl/maps/nCjdEwTx8dC2\" rel=\"noopener\" target=\"_blank\">Localiser sur GoogleMaps</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>Tél : 33 (0)5 57 97 19 20</strong><br/>\n<strong>Fax : 33 (0)5 56 72 81 02</strong>",
+        "modele": "ma258356e"
+      }
+    ],
+    "bouton": "Nous contacter par email",
+    "bouton_adresse": "/pro/contact"
+  },
+  "infos": {
+    "liste_div": [
+      {
+        "liste_div": [
+          {
+            "sous_titre": "Vos infos",
+            "modele": "md925da22"
+          },
+          {
+            "bouton": "Nous contacter",
+            "bouton_adresse": "/pro/contact",
+            "modele": "m6ef57110"
+          }
+        ],
+        "modele": "m9fa92af0"
+      },
+      {
+        "texte": "En un clic, consultez toutes nos Infos !",
+        "element": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\">L’Info des Bordeaux 2025</a>",
+        "element_2": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\">L’Info des Bordeaux 2024</a>",
+        "modele": "m304d966b"
+      }
+    ]
+  }
+}

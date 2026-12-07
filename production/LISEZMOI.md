@@ -38,14 +38,14 @@ Après une modification de la DA 54 (`build_da54.py`), relancer `build_productio
 - **Adresses à paramètres :** elles sont servies par `index--<paramètres>.html`.
 - **404 :** en français ou en anglais selon l'adresse.
 - **En-têtes :** sécurité, gzip et cache.
-- **Variables :** `SITE_DIR` (par défaut `site.nosync`), `PORT`, `CANON_HOST`. `/sante` répond `ok`.
+- **Variables :** `SITE_DIR` (par défaut `site.nosync`), `PORT`, `CANON_HOST`, `PAGES_DIR` (pages construites pour le CMS, médias cherchés ensuite dans `SITE_DIR`). `/sante` répond `ok`.
 
 ## Pas encore fait (à faire sur place)
 
 - **Formulaires :** contact, salles, newsletter et proposition d'événement n'envoient rien pour l'instant.
 - **Hébergement :** le service et les domaines.
 - **DNS :** relevé dans `dns-avant-bascule-2026-12-06.txt`. La messagerie est sur Microsoft 365 : MX, autodiscover, DKIM selector1 et selector2, DMARC et SPF sont à recopier à l'identique.
-- **CMS :** pas branché pour l'instant.
+- **CMS :** prêt dans `site/` (voir `site/LISEZMOI.md`) : pages construites par `node site/construire.mjs`, servies avec `PAGES_DIR=site/sortie.nosync`. À brancher à la mise en ligne du CMS.
 
 ## État au 6 décembre
 

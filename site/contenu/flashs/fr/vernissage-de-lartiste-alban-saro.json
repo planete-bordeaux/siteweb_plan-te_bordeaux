@@ -1,0 +1,150 @@
+{
+  "titre": "Newsletter Flash - Planète Bordeaux",
+  "url": "/vernissage-de-lartiste-alban-saro",
+  "date": "2026-05-18",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Bandeau-cave-Horaires-VERNISSAGE.png",
+  "image_3_alt": "Planète Bordeaux",
+  "tables": [
+    {
+      "titre": "INVITATION AU VERNISSAGE DE L’ARTISTE ALBAN SARO",
+      "liste_p": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "<span data-olk-copy-source=\"MessageBody\">Planète Bordeaux a le plaisir de vous convier au vernissage de l’artiste Alban SARO pour une soirée placée sous le signe de l’art et de la convivialité.</span>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "À cette occasion, venez découvrir l’univers artistique d’Alban SARO tout en profitant d’une dégustation de vins AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "📅 <strong>Vendredi 29 mai 2026</strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "🕰️ <strong>À partir de 19h</strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "📍 <strong>Planète Bordeaux, 1 route de pasquina – 33750 Beychac et Caillau</strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "<span data-olk-copy-source=\"MessageBody\">📩</span> Merci de confirmer votre présence par mail <a data-linkindex=\"0\" href=\"mailto:albansaro@gmail.com\" rel=\"noopener\" target=\"_blank\" title=\"mailto:albansaro@gmail.com\">albansaro@gmail.com</a>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "texte": "<span data-olk-copy-source=\"MessageBody\">Une belle rencontre entre création artistique et patrimoine viticole, à partager dans une ambiance chaleureuse. 🎨🍷</span>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "liste_p_2": [
+        {
+          "modele": "m47ef534c"
+        },
+        {
+          "strongs": [
+            {
+              "texte": "<span>La Cave des Bordeaux sera ouverte </span>",
+              "modele": "m72e68548"
+            },
+            {
+              "texte": "<span>pendant </span>",
+              "modele": "m72e68548"
+            },
+            {
+              "texte": "<span>toute la durée du vernissage !</span>",
+              "modele": "m72e68548"
+            }
+          ],
+          "modele": "m298cc887"
+        },
+        {
+          "texte": "<strong><span>Venez découvrir + de 600 références de vins locaux, à prix producteurs.</span></strong>",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/1988643d-3bd5-4360-812d-6bc217164ff9-e1779100260903.png",
+      "image_alt": "Planète Bordeaux Pro",
+      "modele": "m2c928327"
+    },
+    {
+      "texte": "<b>L’équipe de la Cave des BORDEAUX</b>",
+      "liste_p": [
+        {
+          "texte": "1 route de Pasquina – 33750 Beychac et Caillau",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "Du lundi au vendredi",
+          "modele": "ma258356e"
+        },
+        {
+          "texte": "10h – 12h30 / 14h – 18h30",
+          "modele": "ma258356e"
+        },
+        {
+          "modele": "m47ef534c"
+        }
+      ],
+      "image": "/wp-content/uploads/Logo-la-Cave-des-Bordeaux-V2-300x191.png",
+      "image_alt": "",
+      "modele": "ma3ee11fe"
+    }
+  ],
+  "texte_3": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

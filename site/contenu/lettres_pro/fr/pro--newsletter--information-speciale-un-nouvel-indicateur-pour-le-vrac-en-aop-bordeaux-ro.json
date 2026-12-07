@@ -1,0 +1,303 @@
+{
+  "titre": "Lettre d'information Planète Bordeaux Pro",
+  "url": "/pro/newsletter/information-speciale-un-nouvel-indicateur-pour-le-vrac-en-aop-bordeaux-rouge",
+  "date": "2026-10-19",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d'information Planète Bordeaux Pro",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/information-speciale-un-nouvel-indicateur-pour-le-vrac-en-aop-bordeaux-rouge\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "Info spéciale - 20 octobre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ÉDITO DU PRÉSIDENT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "REDONNER DE LA VALEUR À NOS VINS : UNE RESPONSABILITÉ COLLECTIVE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous traversons une crise sans précédent. Chaque jour, des exploitations et des structures de notre filière sont fragilisées, parfois jusqu’à la faillite. Derrière cette réalité, ce sont des femmes et des hommes, des familles et tout un patrimoine viticole qui sont menacés.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le déséquilibre entre l’offre et la demande, la perte de confiance des marchés et un contexte économique défavorable ont entraîné nos vins dans une spirale de dévalorisation. Depuis trop longtemps, certains contrats « spots » se négocient à des prix qui atteignent à peine la moitié de nos coûts de production sur notre appellation Bordeaux rouge. Un tel niveau de prix met directement en péril la pérennité de nos exploitations et accélère la destruction de la valeur de notre appellation. Aucun marché, en France comme à l’export, n’est désormais à l’abri de cette mécanique.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous ne pouvons pas nous résigner à subir. Nous devons agir pour reprendre en main la valeur de notre production.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "C’est tout le sens de la démarche engagée autour de l’article 172 ter de la réglementation européenne, mobilisée pour la première fois par les interprofessions des Côtes du Rhône et de Bordeaux. Cet outil, étendu en début d’année aux vins en vrac, permet de communiquer un <strong>prix d’orientation</strong> pour les produits sous signe de qualité, afin de donner un repère au marché et de contribuer à protéger la valeur de nos vins.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Validé au sein de l’interprofession, ce prix d’orientation a été calculé à partir des coûts de production constatés et des prix moyens de vente constatés pour l’AOP Bordeaux rouge en vrac (hors bio). En ce début de campagne 2026-2027, il s’établit à<strong> 1 100 € le tonneau</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Soyons clairs : cet outil ne résoudra pas, à lui seul, la crise que nous traversons. Mais il nous donne un levier supplémentaire pour remettre le prix au cœur des échanges commerciaux et sortir d’une spirale où chaque transaction à la baisse fragilise un peu plus la suivante.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "J’entends les critiques sur le niveau du prix proposé et je les comprends : après des années de dégradation de nos revenus, chacun aspire légitimement à une meilleure rémunération de son travail. Mais ce prix se veut pragmatique, en tenant compte à la fois des coûts de production et de la réalité actuelle du marché. Il n’est pas une finalité, encore moins un plafond. Notre ambition est de construire progressivement les conditions d’une meilleure valorisation de nos vins. La progression des prix moyens des transactions devra nous permettre de faire évoluer ce repère à la hausse, dans une démarche lisible et adaptée aux réalités du marché.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La réussite de cette initiative dépendra de nous tous. Parce qu’il est interprofessionnel, cet accord engage aussi bien les producteurs que les opérateurs commerciaux. Même facultatif, cet indicateur ne prendra tout son sens que si chacun s’en empare et contribue à le faire vivre dans les négociations.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le chemin sera long et les difficultés resteront importantes. Mais nous n’avons plus le luxe de l’attentisme. Face à la crise, nous devons faire le choix de l’action, de la solidarité et de la responsabilité collective.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un prix d’orientation n’aura de portée que si nous sommes collectivement déterminés à le défendre. J’appelle chaque viticulteur, chaque metteur en marché, chaque opérateur de la filière à s’en saisir et à le faire vivre dans les échanges commerciaux. Nous ne pouvons pas, d’un côté, réclamer une meilleure valorisation de nos vins et, de l’autre, laisser s’installer des pratiques qui détruisent leur valeur.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "C’est maintenant que nous devons faire bloc. Pour défendre le revenu des producteurs, préserver nos exploitations et restaurer la confiance des marchés. Pour que les Bordeaux retrouvent la valeur qu’ils méritent.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>La reconquête ne se décrétera pas : elle se construira par nos actes, transaction après transaction. À nous, tous ensemble, de la faire réussir.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Croyons en Bordeaux.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Stephane-GABARD-2-300x146.png",
+            "image_alt": "",
+            "modele": "mdd907c7a"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Président,",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Stéphane GABARD",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mcef4c2fc"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "ECLAIRER LE MARCHÉ ET ACCOMPAGNER LA VALORISATION :",
+            "modele": "mb918f263"
+          },
+          {
+            "titre": "PUBLICATION D’UN INDICATEUR D’ORIENTATION DES PRIX DU VRAC EN AOP BORDEAUX ROUGE",
+            "modele": "mb918f263"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans un contexte de dévalorisation constante des vins vendus en vrac en AOP Bordeaux rouge, l’interprofession constate régulièrement <strong>des prix pratiqués à des </strong><strong>niveaux particulièrement dégradés</strong>, qui sapent l’image de qualité de cette appellation et empêchent une juste rétribution des acteurs de la filière.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’évolution récente de la réglementation européenne et, plus récemment, française, témoigne d’une volonté croissante du législateur de mieux prendre en compte les enjeux des productions agricoles. Elle ouvre ainsi la possibilité de travailler sur des questions de prix, dans le respect des règles de concurrence et de la liberté de fixation des prix.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans ce contexte, l’interprofession poursuit ses travaux visant à apporter davantage de repères économiques aux opérateurs de la filière et franchit une nouvelle étape: elle<strong> publie un indicateur facultatif sur l’orientation des prix du vin en vrac pour l’AOP Bordeaux rouge (hors bio), dans le cadre de l’article 172ter du règlement européen portant organisation commune des marchés agricoles (OCM).</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cet indicateur a été calculé à partir des coûts de production moyens et des prix moyens de vente en vrac constatés pour l’AOP Bordeaux rouge (hors bio). En ce début de campagne 2026-2027, il s’établit à<strong> 1 100 € le tonneau</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cet indicateur constitue <strong>une donnée économique supplémentaire</strong> mise à la disposition des vignerons et négociants dans le cadre de leurs relations commerciales lors de la première transaction (vente de vins en vrac entre le viticulteur ou la cave coopérative et son premier acheteur, le plus souvent le négociant). Les parties restent libres de le prendre ou non en compte dans leurs négociations, parmi d’autres arguments et données économiques.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Ce qu’il n’est pas </strong>: il ne s’agit ni d’un prix plancher, ni d’une consigne de prix, ni d’une recommandation de prix minimum ou de prix maximum. Cet indicateur est également distinct du dispositif de « tunnel de prix » prévu par la loi d’urgence agricole. Il ne concerne pas toutes les AOP du vignoble bordelais, ni les ventes en bouteille.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cette mesure s’inscrit dans le contexte de crise durable que traverse le vignoble bordelais depuis plusieurs années déjà. La gravité de la situation est sans appel : près de 24 000 hectares de vignes arrachés, une dévalorisation significative des vins sous signe de qualité, quand les coûts de production ne cessent de croître (baisse des rendements, hausse du smic, hausse du prix du gasoil…).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cet indicateur<strong> a vocation à être actualisé</strong> afin de tenir compte de l’évolution de la situation du marché et des données économiques sur lesquelles il repose.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Sa publication s’inscrit dans <strong>une volonté des deux familles</strong> (production et négoce) de <strong>tendre à un meilleur équilibre</strong> entre préservation du produit (valeur et image de qualité) et conditions de marché, dans le respect de la liberté de fixation des prix, pour une <strong>plus juste rémunération</strong> des acteurs de la filière.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b data-olk-copy-source=\"MessageBody\">Bernard FARGES,</b><br/>\nCoprésident du CIVB ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Philippe TAPIE,</b><br/>\nCoprésident du CIVB<br/>\nPrésident de la Fédération des Négociants de Bordeaux et Libourne ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Stéphane HERAUD,</b><br/>\nCoprésident de la Commission Economique du CIVB ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Jean-Raymond CLARENC,</b><br/>\nCoprésident de la Commission Economique du CIVB",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m35a5254d"
+      },
+      {
+        "texte": "<strong>TÉLÉCHARGEZ LE DOCUMENT : <a href=\"/pro/wp-content/uploads/PourBAT_CPIndicateur_AOPBordeauxRougeVRAC.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "modele": "ma535551f"
+      },
+      {
+        "image": "/pro/wp-content/uploads/logo-3-300x83.png",
+        "image_alt": "",
+        "modele": "m50be0718"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

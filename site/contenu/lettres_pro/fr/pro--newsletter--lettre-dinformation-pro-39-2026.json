@@ -1,0 +1,579 @@
+{
+  "titre": "N°39 – 24 septembre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-39-2026",
+  "date": "2026-09-23",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°39 – 24 septembre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-39-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°39 - 2026 du 24 septembre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "WINE PARIS 2027 !",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Syndicat des Bordeaux sera présent en 2027 sur le salon <strong>Wine Paris, du 15 au 17 février, </strong>avec un stand collectif (via l’AANA) pour représenter nos AOC Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux et IG Fine Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le stand sera similaire à celui des années précédentes avec :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Un <strong>espace de free tasting</strong> pour faire découvrir la richesse de produits et de couleurs de nos appellations. Environ 80 références. Gratuit.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Des <strong>espaces de rendez-vous</strong> mis à disposition des opérateurs n’ayant pas de stand. Créneaux d’1h, sur réservation.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une/des <b>masterclass(es)</b> dédiée(s) à un produit",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les inscriptions ouvriront début décembre.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le Syndicat sera également présent sur le salon <strong>Prowein Düsseldorf 2027</strong> avec un stand plus petit, sans espace de rendez-vous (cette prestation est proposée par l’AANA pour ceux qui sont intéressés).",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/IMG_8737-1-300x225.jpeg",
+            "image_alt": "",
+            "modele": "me7c1bd16"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a data-linkindex=\"0\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m030de53b"
+      },
+      {
+        "tables": [
+          {
+            "liste_p": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "modele": "m47ef534c"
+              }
+            ],
+            "titre": "SÉLECTION DES BORDEAUX",
+            "liste_p_2": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "Après la sélection des Bordeaux frais réalisée au printemps, nous lançons celle dédiée aux <b>Bordeaux rouge &amp; Bordeaux Supérieur rouge (hors Claret)</b> pour élire les ambassadeurs rouges qui seront mis en avant sur l’année 2027.<br/>",
+                "modele": "m8876c23d"
+              },
+              {
+                "texte": "<strong>4 catégories sont proposées :</strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "liste_li": [
+              {
+                "element": "<b>LES INCONTOURNABLES</b> – Tradition & savoir-faire",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INCROYABLES</b> – Prestige & excellence",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INSOLITES</b> – Originalité & audace",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "<b>LES INFORMELS</b> – Fruit & convivialité",
+                "modele": "mbfd5a2c4"
+              }
+            ],
+            "liste_p_3": [
+              {
+                "texte": "<strong>Millésimes autorisés</strong> : 2023 et 2024",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<b>Si vous souhaitez participer, merci de livrer 3 bouteilles</b> (permettant de faire la pré-sélection et la finale pour ceux qui seront sélectionnés) <b>à l’accueil du Syndicat avant le 15 octobre et de les déposer dans les cartons correspondant à votre catégorie.</b>",
+                "modele": "ma258356e"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<b>INSCRIPTION : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/jMEroXW6UDZUkmen8\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/jMEroXW6UDZUkmen8\">CLIQUEZ ICI</a></b>",
+                "modele": "ma258356e"
+              }
+            ],
+            "liste_p_4": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "modele": "m47ef534c"
+              }
+            ],
+            "modele": "m65472bec"
+          },
+          {
+            "modele": "mcd8e154f"
+          },
+          {
+            "liste_p": [
+              {
+                "image": "/pro/wp-content/uploads/telecharger-2-300x76.png",
+                "image_alt": "",
+                "modele": "m533ac2f3"
+              },
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Votre contact : Raphaël NEMOND </strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.pro\">raphael.nemond@planete-bordeaux.pro</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m04d142e6"
+          }
+        ],
+        "modele": "m348ceac9"
+      },
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_div": [
+          {
+            "modele": "mfb81a701"
+          },
+          {
+            "liste_p": [
+              {
+                "image": "/pro/wp-content/uploads/AdobeStock_2040101330-1-300x200.jpeg",
+                "image_alt": "",
+                "modele": "m3f60fba7"
+              },
+              {
+                "modele": "m47ef534c"
+              }
+            ],
+            "modele": "m5d48b546"
+          },
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"OWAcdbe150f-7507-0ff0-ca97-948485061ca2\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.pro</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong>05 57 97 19 20 </strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "ma5969fe5"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RENCONTRES JURIDIQUES</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Deux <b>permanences avec un avocat </b>seront disponibles pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ces rendez-vous sont à titre informatif et ne vous engagent dans aucune démarche juridique.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "3 créneaux horaires d’<strong>1 heure par RDV sont proposés, ces entretiens sont confidentiels. Inscription obligatoire.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<b><u>Vendredi 16 octobre</u> :</b> <b>14h, 15h et 16h.</b>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<b><u>Vendredi 27 novembre</u> : 14h, 15h et 16h.</b>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "ma48d0928"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "VINEXPO ASIA 2027",
+        "sous_titre": "Dernière chance pour vous inscrire",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre Syndicat envisage une présence avec un stand collectif sur le salon <b>Vinexpo Asia 2027</b>, qui se tiendra à <b>Hong Kong du</b> <b>8 au 10 juin</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le stand serait composé d’un espace de free tasting (environ 30 références) et de comptoirs individuels co-exposants, pour des producteurs d’AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, déjà présents sur le marché asiatique ou en capacité de l’être.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le Syndicat prendrait en charge l’organisation du stand en lui-même avec l’envoi des vins en amont, la logistique, la communication, la collaboration avec l’AANA…",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une partie du stand serait prise en charge par le Syndicat, mais une participation financière serait demandée aux opérateurs participant (frais de transport à leur charge + 50% du stand et de l’hébergement). Le budget restant estimé par opérateur est d’environ 3 200 € HT + les frais de vol.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Si vous souhaitez participer au déplacement et être co-exposant sur le stand du Syndicat des Bordeaux lors du salon Vinexpo Asia 2027 à Hong Kong, contactez-nous par email avant le vendredi 25 septembre 16h.</b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2026-09-17-161611-300x300.png",
+            "image_alt": "",
+            "modele": "mf7aa1b83"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.pro\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf1bea7b3"
+      },
+      {
+        "sous_titre": "LA CAVE DES BORDEAUX",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Capture-decran-2026-09-24-121741-300x285.png",
+        "image_alt": "",
+        "titre": "RAPPEL – FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La Cave des Bordeaux sera <b>fermée les mardi 29 et mercredi 30 septembre</b> pour cause d’inventaire.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>La réouverture aura lieu dès le jeudi 1 octobre aux horaires habituels.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous invitons donc à anticiper vos livraisons de vins.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m069d9632"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "FERMETURE EXCEPTIONNELLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Votre service Capsules sera<strong> fermé le mercredi 30 septembre toute la journée et le matin du jeudi 1<sup>er</sup> octobre pour inventaire</strong>. Merci de votre compréhension.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:capsules@planete-bordeaux.pro\"><strong>capsules@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 33</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb414347e"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "https://i6.cmail20.com/ei/d/B3/EA9/81A/csimport/capturedecanter1.152349.png",
+            "image_alt": "Vins de Bordeaux",
+            "modele": "m1d63f81d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "DECANTER : UN DOSSIER 100 % VINS ROUGES DE BORDEAUX",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Dans le cadre d’un partenariat et suite à l’appel à échantillons 100% vins rouges partagé par vos Territoires en mai dernier, <strong>près de 120 vins, toutes AOP</strong>, ont été dégustés à l’aveugle par Valeria Tenison mi-juin, au CIVB.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Le dossier « Bordeaux – One region, many voices » est paru dans le numéro de septembre</strong>, dans lequel Valeria Tenison souligne le nouveau souffle de Bordeaux à l’appui d’une sélection de 40 cuvées. Ce dossier fait suite à un premier dossier paru en avril dernier 100% vins blancs (sec et crémant) de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>VOIR L’ARTICLE : <a href=\"https://www.decanter.com/wine/bordeaux/bordeaux-one-region-many-voices/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4b7daaf2"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "<span data-olk-copy-source=\"MessageBody\">SYMPTÔMES À SIGNALER ?</span>",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "mcedf1518"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "Si vous avez repéré un ou plusieurs ceps douteux, contactez votre GDON qui viendra sur place faire un diagnostic.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Un prélèvement sera effectué et le GDON prendra en charge l’analyse du laboratoire pour confirmer la présence de flavescence dorée ou de bois noir.",
+            "modele": "m0765cea0"
+          }
+        ],
+        "texte": "Pour vous aider à repérer les symptômes dans vos vignes, téléchargez l’éventail des symptômes :",
+        "liste_li": [
+          {
+            "element": "<strong>Cépages noirs : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-ROUGE-WEB.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-ROUGE-WEB.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Cépages blancs : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-blanc-WEB.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/EVENTAIL-DES-SYMPTOMES-GDON-blanc-WEB.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/SymptomesFD_SB-2-300x300.jpg",
+            "image_alt": "",
+            "modele": "ma7278399"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>gdon@gdon-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mcfd0cba4"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

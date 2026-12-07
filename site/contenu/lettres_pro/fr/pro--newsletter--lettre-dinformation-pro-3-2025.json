@@ -1,0 +1,606 @@
+{
+  "titre": "Lettre d’information pro 3 – 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-3-2025",
+  "date": "2025-01-13",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 3 – 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-3-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°3-2025 du 16 janvier",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Affiche-reunions-de-Secteur-2024-2025_Recto-212x300.png",
+        "image_alt": "",
+        "titre": "RAPPEL – RÉUNIONS DE SECTEUR 2024-2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis début décembre, le Président de votre Syndicat, Stéphane GABARD, vous invite à participer aux <strong>réunions de secteur. </strong>Ces réunions sont des <strong>moments d’échanges importants</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il reste deux réunions : aujourd’hui et le 23 janvier.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Au programme :</strong> un point sur la situation macro-économique et de commercialisation, les mesures mises en place, celles à venir, les élections (pour certains secteurs), l’avenir de la filière et de nos AOC… ",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO</strong> : <strong><a href=\"/pro/wp-content/uploads/T_reunion-2024-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma008b63d"
+      },
+      {
+        "titre": "<strong>RAPPEL – LES DIFFICULTÉS FINANCIÈRES DANS VOS ENTREPRISES S’ACCUMULENT ? IL NE FAUT PAS ATTENDRE LA CESSATION DE PAIEMENT POUR RÉAGIR</strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plusieurs ODG, dont la vôtre, ont mis en place des <strong>permanences avec des professionnels – avocats, experts comptables, administrateurs judiciaires –</strong> pour vous orienter vers les procédures amiables ou judiciaires les mieux adaptées à votre situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une première permanence se tiendra le<strong> 17 janvier 2025</strong> après-midi au Syndicat des Bordeaux. Ces consultations sont confidentielles, gratuites et durent une heure.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Prise de rendez-vous obligatoire par email ou téléphone.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mee046853"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – RVF : TOUR DE FRANCE DES VIGNOBLES",
+        "liste_p": [
+          {
+            "texte": "<strong>Faites partie des 100 références dégustées !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une nouvelle fois, votre Syndicat participe au <strong>tour de France des vignobles</strong> avec la Revue du Vin de France, pour son numéro de juillet/août 2025 !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les conditions :",
+            "modele": "m0765cea0"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "AOC concernées : 33 Bordeaux rouge / 33 Bordeaux blanc et 33 Bordeaux Supérieur rouge",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Référence disponible à la vente en juillet 2025",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Prix public TTC maximum : 15€",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une cuvée par adhérent",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Livraison d’une bouteille <strong><u>sous CRD</u></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Dépôt des échantillons jusqu’au <strong><u>31 janvier</u></strong>",
+            "modele": "me97f6ff4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION :</strong> <strong><a href=\"https://forms.gle/1MdhCWT6CqPsViuKA\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/RVF-1-150x150.png",
+            "image_alt": "",
+            "modele": "m284bf5f8"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Raphaël NÉMOND</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.fr\">raphael.nemond@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md2ac0578"
+      },
+      {
+        "titre": "<strong><span data-olk-copy-source=\"MessageBody\">CONCOURS SAUVIGNON SELECTION</span></strong>",
+        "liste_p": [
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "Une nouvelle édition du concours<strong> Sauvignon Selection By CMB </strong>aura lieu <strong>du 11 au 13 avril 2025 </strong>à Bourgas, en <strong>Bulgarie</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le concours est ouvert à tous les vins élaborés majoritairement (min 51%) avec du Sauvignon blanc et/ou Sauvignon gris.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Frais d’inscription : 125€/référence </b>avec le code PLANETE 25 (spécifique au Bordeaux blanc)",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS EN LIGNE : <a href=\"https://sauvignonselection.com/fr/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ouvertes jusqu’au 7 mars 2025",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong><u>Envoi groupé via le Syndicat</u></strong><strong> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Vous pouvez bénéficier d’un envoi groupé via le Syndicat (gratuit).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Date limite de réception </strong>: 14 mars 2025",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Adresse de livraison </strong>: 1 route de Pasquina 33750 Beychac et Caillau",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image003.jpg",
+            "image_alt": "",
+            "modele": "m49eaa2c8"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Raphaël NÉMOND</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.fr\">raphael.nemond@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m374f27bf"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<strong>RAPPEL – LAIWC 2025</strong>",
+        "liste_p": [
+          {
+            "texte": "<strong>Date de dépôt repoussée au 31 janvier</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La nouvelle édition du concours<strong> Los Angeles International Wine Competition</strong> aura lieu le<strong> 1<sup>er </sup>et 3 avril 2025 </strong>à Los Angeles. <strong>Malgré les feux qui ravagent actuellement Los Angeles, les organisateurs confirment la tenue de cet évènement.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Chaque opérateur en AOC Bordeaux et/ou Bordeaux Supérieur peut participer.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Coût de 80$ / inscription. <strong>Inscription en ligne jusqu’au 23 février.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-LAIWC-1-300x90.png",
+            "modele": "mbabdf695"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong><u>Envoi groupé via le Syndicat</u> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous pouvez envoyer vos vins en direct ou bénéficier d’un envoi groupé :",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez bénéficier de l’envoi groupé via le Syndicat :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Frais d’envoi</strong> (qui seront refacturés) :<strong> estimés à 70€/référence</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Livraison</strong> des vins impérative avant le <strong><span>31 janvier 2025</span> 18h30 à Beychac. Bouteilles sous CRD obligatoirement.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION À L’ENVOI :</strong> <a href=\"https://forms.gle/YnpTFkKGfrbMzTeU7\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FRÉMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.pro\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc4e307f6"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Webinaire_IFV-ITAB-300x157.png",
+            "image_alt": "",
+            "modele": "mccd42e16"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : GDON</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<b><span data-olk-copy-source=\"MessageBody\">MALADIES ET RAVAGEURS ÉMERGENTS</span></b>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous souhaitez connaître les actualités sur la flavescence dorée et les émergents (scarabée japonais, maladie de Pierce, cicadelle africaine…) ?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Certains sont déjà détectés en France et d’autres sont dans des pays voisins.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Participez au <b>webinaire,</b> organisé par l’IFV et l’ITAB, mardi<b> 21 janvier 2025</b> de <b>16h à 17h30.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m3033f193"
+          },
+          {
+            "texte": "<strong>PROGRAMME et INSCRIPTION : <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://mailchi.mp/7cfa105b391c/newsletter-ifv-octobre-17083342?e=e3aa56c40d\" rel=\"noopener\" target=\"_blank\" title=\"https://mailchi.mp/7cfa105b391c/newsletter-ifv-octobre-17083342?e=e3aa56c40d\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4b7daaf2"
+      },
+      {
+        "sous_titre": "INFORMATIONS INDÉPENDANTES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "JOURNÉES TECHNIQUES VIGNE & VIN BIO",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les journées techniques vigne & vin bio se tiendront <strong>les 13 et 14 mars 2025</strong>, à Saint-Ciers-sur-Gironde (33).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Deux jours pour tout savoir sur les dernières tendances de la filière vin Bio !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFORMATION : <a href=\"https://mailchi.mp/c6dd63080e40/save-the-date-journes-techniques-vigne-vin-bio-14088066?e=b00c593297\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/4d9921be-541c-7e64-a3f6-c692c9663876-300x150.jpeg",
+            "image_alt": "",
+            "modele": "m083a7785"
+          }
+        ],
+        "modele": "m699f87c9"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/logo_ca_gironde-1-296x300.jpg",
+            "image_alt": "",
+            "modele": "m16e6ff1c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "<b>Votre contact : Audrey BOURLON</b><br/>\n<a href=\"mailto:concoursparis@gironde.chambagri.fr\" rel=\"noopener\" target=\"_blank\"><span data-olk-copy-source=\"MessageBody\">concoursparis@gironde.chambagri.fr</span></a>",
+        "texte_2": "<b>05 56 35 58 54</b>",
+        "titre": "<span data-olk-copy-source=\"MessageBody\">CONCOURS GÉNÉRAL AGRICOLE</span>",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Participez aux présélections !​</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b><span data-olk-copy-source=\"MessageBody\">1811</span></b> vins sont inscrits au Concours Général Agricole 2025 !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Tous ne participeront pas à la Finale de Paris le samedi 22 février, seuls ceux retenus lors des présélections en Gironde auront cette chance.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Prenez part à ces rendez-vous !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFORMATIONS : <a href=\"https://gironde.chambre-agriculture.fr/actualites/detail-de-lactualite/actualites/concours-general-agricole-participez-aux-preselections/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma9c5b01e"
+      },
+      {
+        "titre": "FORMATIONS MFR DE VAYRES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La MFR de Vayres, en partenariat avec France Luxe Business School, propose <b>quatre formations courtes.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b><span data-olk-copy-source=\"MessageBody\">1. Intelligence artificielle au service de la filière viti-vinicole </span></b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<b>Date</b> : 21 janvier 2025 (7 heures)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>INSCRIPTION :<a href=\"https://mfr-vayres.fr/les-formations/lintelligence-artificielle-au-service-de-la-filiere-viti-vinicole/\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI</a></strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "texte": "<b><span data-olk-copy-source=\"MessageBody\">2. </span>Ouvrir sa chambre d’hôte </b>",
+        "element": "<b>Date</b> : 4 février 2025 (7 heures)",
+        "element_2": "<strong>INSCRIPTION :<a href=\"https://mfr-vayres.fr/les-formations/ouvrir-une-chambre-dhote/\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI</a></strong>",
+        "texte_2": "<b><span data-olk-copy-source=\"MessageBody\">3. </span>Optimiser la fixation du prix d’une bouteille de vin </b>",
+        "element_3": "<b>Date</b> : 11 février 2025 (7 heures)",
+        "element_4": "<strong>INSCRIPTION : <a href=\"https://mfr-vayres.fr/les-formations/fixation-prix-bouteille-vin/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b><span data-olk-copy-source=\"MessageBody\">4. </span>Organiser la montée en gamme dans l’œnotourisme </b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "element_5": "<b>Date</b> : 17 mars 2025 (7 heures)",
+        "element_6": "<strong>INSCRIPTION : <a href=\"https://mfr-vayres.fr/les-formations/organiser-une-montee-en-gamme-dans-loenotourisme/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte_3": "<b>Votre contact : MFR de Vayres</b><br/>\n <b><a data-linkindex=\"1\" href=\"mailto:a.jarry@mfr-vayres.fr\" title=\"mailto:a.jarry@mfr-vayres.fr\">a.jarry@mfr-vayres.fr</a></b>",
+        "texte_4": "<b>05 57 74 85 30</b>",
+        "modele": "mca11265e"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

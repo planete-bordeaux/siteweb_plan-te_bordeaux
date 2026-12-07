@@ -1,0 +1,508 @@
+{
+  "titre": "Lettre d’information pro 43– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-43-2025",
+  "date": "2025-10-15",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 43– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-43-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°43-2025 du 23 octobre",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DÉCLARATION DE RÉCOLTE – MODIFICATION DE PROCÉDURE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le site internet des douanes pour la saisie des déclarations de récolte a évolué, avec une rubrique qui s’appelle désormais <strong>« VENDANGES ».</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "N’attendez <strong>pas le dernier moment</strong> pour déposer votre déclaration de récolte.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous conseillons d’aller dès maintenant découvrir cette nouvelle interface car il y a une réelle rupture dans la présentation, à savoir :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Les lignes ont changé de nom,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les coopérateurs et vendeurs de raisin ne remplissent pas les lignes des volumes revendiqués,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "La déclaration de récolte doit se faire par site de vinification,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Il n’y a plus de dépôt temporaire. Si vous saisissez un brouillon, vous devez obligatoirement le déposer avant le 10 décembre sinon il disparaîtra et ne laissera aucune trace,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "La date butoir de dépôt reste le 10 décembre à 23h59. <strong>Attention, tout dépôt au-delà de la date du 10 décembre reste considéré comme une infraction à la réglementation.</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Le dépôt définitif est maintenant modifiable jusqu’au 31/07/N+1. Un dépôt définitif est considéré comme un document officiel et peut servir de base à un contrôle des douanes.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Nathalie SAINT-MARC</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6bbe0349"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Claret-300x298.png",
+            "image_alt": "",
+            "modele": "md6a3c949"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Corinne VECCHIATO</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "CAHIER DES CHARGES AOC BORDEAUX",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Détail des modifications</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "De nombreuses modifications ont été apportées au <strong>cahier des charges de l’AOC Bordeaux. </strong>Les évolutions portent notamment sur la mention « claret », ainsi que sur certains chapitres qui ont été simplifiés. Pour le claret, la pratique de l’édulcoration n’est pas encore autorisée pour l’AOC.",
+            "modele": "m0765cea0"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉTAIL DES MODIFICATIONS : <a href=\"/pro/wp-content/uploads/CDC-Bordeaux-2025-comparaison-evolutions.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>NOUVEAU CDC : <a href=\"/pro/wp-content/uploads/CDC-Bordeaux-2025-10-16.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mefd06c21"
+      },
+      {
+        "titre": "BORDEAUX CLARET – CONTRÔLE PRODUIT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous attirons votre attention sur les modalités de <strong>contrôle produit pour le Bordeaux claret</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Toute <strong>déclaration de retiraison ou de conditionnement</strong> est soumise à un contrôle systématique en vrac (comme pour les opérateurs au grade C pour lesquels les cuves sont scellées).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La retiraison ou le conditionnement ne peuvent pas avoir lieu avant de recevoir les résultats du contrôle produit.",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Claret_AdobeStock_338496725-300x200.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Ana GOMEZ BALSERA</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ana.gomez-balsera@planete-bordeaux.pro\">ana.gomez-balsera@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 79 16</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfa591119"
+      },
+      {
+        "titre": "APPEL À ÉCHANTILLONS : BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cadre de la formation des dégustateurs pour Quali-Bordeaux, nous lançons un appel à échantillons de <strong>Bordeaux claret 2025</strong>. Ces échantillons seront anonymisés et permettront de caler puis de former les dégustateurs aux différentes attentes de l’ODG.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Merci de contacter Ana GOMEZ BALSERA avant le 15 novembre si vous souhaitez participer.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Il faudra fournir 2 bouteilles par référence avant le vendredi 21 novembre.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Ana GOMEZ BALSERA</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ana.gomez-balsera@planete-bordeaux.pro\">ana.gomez-balsera@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 79 16</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mee046853"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "MARCHÉ DE NOËL DES BORDEAUX",
+        "liste_p": [
+          {
+            "texte": "<strong>Recrutement de producteurs – artisans</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’édition 2025 du « Marché de Noël des Bordeaux » aura lieu les 13 et 14 décembre 2025, à Planète Bordeaux. Nous souhaitons cette année mettre en avant <strong>la richesse et la diversité de notre terroir.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons donc des adhérents<strong> producteurs – artisans proposant des produits dérivés ou artisanaux </strong>(confitures, jus, miel, pâtisseries, produits cosmétiques à base de raisin, créations décoratives, etc.) pour participer à cet évènement.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Participation exposant : 65 €",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Horaires (samedi 13 et dimanche 14 décembre) : de 10h à 18h",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour rappel, le « Marché de Noël des Bordeaux » accueille chaque année environ 2 000 visiteurs !",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "Si vous souhaitez valoriser vos savoir-faire et rencontrer le grand public dans une ambiance conviviale et festive : <strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdNSkAn4IV4eUq3db6wZn9Bp3JYqeuNpgkfWjcez4PHBleQKw/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Flyer-Le-Village-de-Noel-2025_Recto-216x300.png",
+        "image_alt": "",
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m578f8772"
+      },
+      {
+        "sous_titre": "ŒNOTOURISME",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "VALORISEZ VOTRE OFFRE ŒNOTOURISTIQUE !",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous proposez une <strong>offre œnotouristique permanente</strong> (visite, dégustation, hébergement, atelier, restauration…) ?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Mettez en avant votre propriété et vos activités</strong> sur nos supports de communication : <strong>site internet, newsletters et réseaux sociaux</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "En partageant vos informations, vous contribuez à :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Accroître la visibilité</strong> de votre propriété auprès du grand public,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Attirer de nouveaux visiteurs</strong>,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Valoriser collectivement</strong> la richesse du vignoble des AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>COMPLÉTEZ LE FORMULAIRE</strong><strong> : <a href=\"https://forms.gle/2Vse8qdx2wcYVheU6\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Clôture des inscriptions le 7 novembre 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Oenotourisme-002-300x300.png",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mde6a3548"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/vins-et-societe-300x300.png",
+            "image_alt": "",
+            "modele": "mc1b4c5ae"
+          }
+        ],
+        "titre": "RÉSEAUX SOCIAUX",
+        "liste_p": [
+          {
+            "texte": "<strong>Optimisez vos contenus !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vin & Société accompagne les acteurs de la filière vin dans leurs <strong>prises de parole sur les réseaux sociaux et leur création de contenu,</strong> pour les aider à amplifier l’impact de leur message et valoriser leur image auprès du public.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Consultez les tutoriels sur YouTube pour vous aider au quotidien dans la création de contenu et la gestion de vos réseaux sociaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>TUTORIELS : <a href=\"https://www.youtube.com/playlist?list=PLGN13UdAQoaEX-T0mvv70R10R2IQSUtKi\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1cb07f19"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PROSPECTION – RÉSULTATS EN COURS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La recherche de ceps atteints de jaunisse est terminée. Les données de terrain sont en cours de traitement.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous avez des pieds marqués à la peinture bleue ou rose, vous recevrez un courrier en janvier vous indiquant si les ceps sont à arracher et leur nombre par parcelle.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En savoir plus sur l’arrachage : <strong><a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/MarquageBleu-1-300x300.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m91e8c4ec"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

@@ -1,0 +1,177 @@
+{
+  "page": "Cookies",
+  "url": "/en/cookies",
+  "seo": {
+    "title": "Cookies"
+  },
+  "pg_hero": {
+    "titre": "Cookies"
+  },
+  "lp": {
+    "bouton": "In this section",
+    "lien": "Planète Bordeaux",
+    "lien_adresse": "/en",
+    "element": "<a href=\"/en/legal-notice\">Terms of use</a>",
+    "element_2": "<a aria-current=\"page\" href=\"/en/cookies\">Cookies</a>",
+    "element_3": "<a href=\"/en/contact\">Contact</a>",
+    "corps": [
+      {
+        "titre": "1. Cookie statement",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "<strong>1.1. About cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Websites use useful and clever techniques to make them more user-friendly and as interesting as possible for each visitor. Cookies are one of the best-known techniques. They can be used by website owners or by third parties, such as advertisers, who communicate via the website you are visiting.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Cookies are small text files stored by websites on users’ computers. The information contained in cookies can also be used to track your browsing across different websites that use the same cookie.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Cookies are classified by duration and by source.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "We believe it is essential to provide you with information about the cookies used on our website and their purpose. The aim is threefold: to guarantee the protection of your privacy, to make our website more user-friendly and to ensure its development. The following information will tell you more about the cookies used on our website and their purpose.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "2. Our use of cookies",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "We use cookies to collect statistics on the number of visitors and to record information about your preferences when you browse websites. We use cookies to improve your use of the site while you browse.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "3. The different cookies and their functions",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "We use different types of cookies depending on their purpose.<br/> Below you will find a list of the most common cookies and a description of their purpose.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>3.1. Session cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "A session cookie is stored temporarily in your computer’s memory while you browse a site. Session cookies are not stored on your computer for a long time and disappear as soon as you close your web browser.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>3.2. First-party cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "These cookies are set by the Website itself (the same domain as the one shown in the browser’s address bar) and can only be read by this site. These cookies are generally used to store information, for example your preferences, which will be used on your next visit to the site.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<strong>3.4. Third-party cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Third-party cookies are set by a domain other than the one shown in the browser’s address bar, i.e. by an organisation other than the owner of the site.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "For example, the cookies used to collect web statistics may be third-party cookies.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "As third-party cookies make it possible to generate more in-depth surveys of the user’s browsing habits, they are considered more sensitive in terms of integrity. This is why most web browsers allow you to change your settings so as to refuse them.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "4. Managing cookies",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "<strong>4.1. Viewing cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "As cookies are simple text files, they can be viewed with most text editors or word-processing programs. You can click on a cookie to open it. The list below explains how to view cookies in different browsers. If you use a different browser, consult the cookie information specific to that browser. If you use a mobile phone, refer to its user manual for more information.",
+        "modele": "ma258356e"
+      },
+      {
+        "liste_li": [
+          {
+            "element": "Firefox: <a href=\"https://support.mozilla.org/en-US/kb/cookies-information-Websites-store-on-your-computer\" rel=\"noopener\" target=\"_blank\">https://support.mozilla.org/en-US/kb/cookies-information-Websites-store-on-your-computer</a>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Chrome: <a href=\"https://support.google.com/chrome/bin/answer.py?hl=en&amp;answer=95647&amp;topic=14666&amp;ctx=topic\" rel=\"noopener\" target=\"_blank\">https://support.google.com/chrome/bin/answer.py?hl=en&amp;answer=95647&amp;topic=14666&amp;ctx=topic</a>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Internet Explorer 8 and above: <a href=\"http://windows.microsoft.com/en-US/internet-explorer/delete-manage-cookies\" rel=\"noopener\" target=\"_blank\">http://windows.microsoft.com/en-US/internet-explorer/delete-manage-cookies</a>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m9639f419"
+      },
+      {
+        "texte": "<strong>4.2. Disabling/enabling or deleting cookies</strong>",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "To restrict or block cookies, you need to go to your browser settings.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "If you do not want a website to place a cookie on your computer, your browser can be set to warn you before a cookie is placed. Your browser can also be set to refuse all cookies, or only third-party cookies. Likewise, you can delete any cookie already placed on your computer. Note that you will need to change the settings separately for each browser and each computer you use.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Please also note that if you do not accept cookies, we will no longer be able to guarantee that our website works properly. Some features of the site may become inaccessible, or you may no longer be able to access certain websites.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "Each browser uses a different method to change settings. Where necessary, consult your browser’s help function to set the appropriate settings.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "To disable cookies on your mobile phone, please refer to its user manual for more information.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "To find out more about cookies and the Internet, visit <a href=\"http://www.aboutcookies.org/\" rel=\"noopener\" target=\"_blank\">www.aboutcookies.org</a>",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "5. Unexpected/other cookies",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "Given the way the Internet and websites work, we do not always have information about cookies set by third parties on our Website. This is particularly true when our web page contains embedded elements, such as texts, documents, images or short films stored on a third-party site but displayed on or via our Website.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "So please do not hesitate to contact us if you come across a cookie of this type on our website that is not listed above. You can also contact the third-party site concerned directly to obtain more information about the cookies installed, their purpose and duration, and also to find out to what extent your privacy is protected.",
+        "modele": "ma258356e"
+      },
+      {
+        "titre": "6. Contact",
+        "modele": "mf3679ac1"
+      },
+      {
+        "texte": "This Statement may be amended periodically in line with changes made to our website or to the regulations on cookies. We are authorised to change the content of this Statement and the cookies listed at any time and without notice. You can consult this web page for the latest version.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "For any questions or comments, please contact us.",
+        "modele": "ma258356e"
+      },
+      {
+        "texte": "<em>July 2016</em>",
+        "modele": "ma258356e"
+      }
+    ]
+  }
+}

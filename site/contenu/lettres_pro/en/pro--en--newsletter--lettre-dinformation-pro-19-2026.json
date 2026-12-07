@@ -1,0 +1,517 @@
+{
+  "titre": "No. 19 – 07 May 2026",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-19-2026",
+  "date": "2026-05-04",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "No. 19 – 07 May 2026",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-19-2026\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 19 - 2026 of 07 May 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "YOUR SYNDICATE",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "EXCEPTIONAL CLOSURE OF THE SYNDICATE’S OFFICES ON 15 MAY 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Please note: on <strong>Friday 15 May 2026</strong> the <strong>Syndicate’s offices will be closed. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Only reception and La Cave Des Bordeaux</strong> will remain <strong>open</strong> to welcome you.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Thank you for your understanding.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfce26855"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "TERRE DE VINS",
+        "texte": "<strong>Bordeaux rosés 2025 tasting! </strong>",
+        "liste_p": [
+          {
+            "texte": "Your Syndicate has been asked by Terre de Vins magazine for a tasting for an article dedicated to Bordeaux rosés!",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The tasting is open to all wines in the AOC Bordeaux rosé 2025.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Participation criteria: </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Limited to one cuvée per member",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Delivery of 1 bottle per reference to the Syndicat des Bordeaux, <strong>until 11 May.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b data-olk-copy-source=\"MessageBody\">REGISTRATION:</b> <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/P5wq41M5RyVgEix47\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/P5wq41M5RyVgEix47\"><b>CLICK HERE</b></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_div": [
+          {
+            "modele": "m74ae62d1"
+          },
+          {
+            "modele": "m74ae62d1"
+          },
+          {
+            "modele": "m74ae62d1"
+          },
+          {
+            "image": "https://media.licdn.com/dms/image/v2/D4E0BAQHGaCmGM2mN_A/company-logo_200_200/B4EZc73H4GHIAI-/0/1749055996265/terre_de_vins_logo?e=2147483647&v=beta&t=RDnBbpiAPpu5KWhJzAF2l9-DLpvGJ4mT-L3mjCNhhag",
+            "image_alt": "Terre de Vins | LinkedIn",
+            "modele": "me1fda268"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "texte": "<strong>Your contact: Raphaël NÉMOND</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">raphael.nemond@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m0da997bd"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "LAIWC 2026 RESULTS",
+        "liste_p": [
+          {
+            "texte": "<strong>Lots of medals for our AOCs!</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Los Angeles International Wine Competition took place from 25 to 27 March 2026 in Los Angeles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>VIEW THE RESULTS: <a href=\"https://fairplex.com/competitions/wine-competition/#results\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-LAIWC-1-300x90.png",
+            "modele": "m9c9f0676"
+          }
+        ],
+        "modele": "mc0137669"
+      },
+      {
+        "titre": "DECANTER RESULTS",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The journalist Georgie HINDLE came to taste our Bordeaux blanc, Bordeaux Clairet, Bordeaux Claret and Bordeaux rosé AOCs, as well as our white and rosé Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "In total, <strong>121 references were tasted</strong>, including<strong>: </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>6 Bordeaux WHITE (2024, barrel-aged), </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>49 Bordeaux WHITE (2025), </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>13 Bordeaux CLAIRET (2025), </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>11 Bordeaux CLARET (2025), </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>26 Bordeaux ROSÉ (2025), </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>13 Crémant de Bordeaux WHITE and </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>3 Crémant de Bordeaux ROS<span class=\"gs_tkn show\">É</span>.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A 4-page article was published following this tasting.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>READ THE ARTICLE: <a href=\"/pro/wp-content/uploads/DES322.adv02_bordeaux_superieur_v12-IP.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/IMG_9438-225x300.jpg",
+            "image_alt": "",
+            "modele": "mf329f010"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m137d777f"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE CIVB",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "Foncière d’Avenir en Gironde: call for expressions of interest (AMI) now open",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The aim of this experimental scheme is to support the restructuring of the Gironde vineyard, to give farms economic prospects again and to encourage the emergence of projects to diversify and revalue the land.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The <strong>call for expressions of interest (AMI)</strong> launched today is open to owner-operators and non-operating owners who wish to sell bare land resulting from vine grubbing-up and cultivated vineyards due to be grubbed up in 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Its purpose is to identify the agricultural plots that landowners would like to sell, buy or exchange. The results of the AMI will make it possible to map the priority areas and define relevant acquisition priorities.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>IMPORTANT: Responding to the AMI does not constitute an application for aid or approval to benefit from the scheme.</strong>",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "<strong>Applications must be submitted from 6 May to 7 June 2026</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a href=\"https://demarche.numerique.gouv.fr/commencer/ami-fonciere-davenir-en-gironde\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mee046853"
+      },
+      {
+        "titre": "Crisis distillation: last few days to submit your application",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As announced on 10 January 2026 by the Minister for Agriculture and Food Sovereignty, the Government has drawn on the European crisis reserve to fund exceptional aid for crisis distillation, in order to remove surplus volumes from the market and rebalance supply.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Funded with <strong>40 million euros</strong> from European funds, this measure relies on certified distillers and is aimed at <strong>wine producers, cooperative wineries, producer organisations, négociants, négociant-vinifiers,</strong> and concerns <strong>red or rosé wines only.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Amount of the aid:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>€30/hl</strong> for operators,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>€3/hl</strong> for distillers",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Total: 33 €/hl</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>The PAD scheme will close on 12 May 2026 at 12pm.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a href=\"https://www.franceagrimer.fr/aides/aide-la-distillation-de-crise-2026\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m763320f0"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "#BIENVENUECHEZLESBORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Our 2 Instagram and Facebook accounts share all the wine tourism content from our AOCs to promote our hospitality, our friendliness and the diversity of our wines!",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "To do this, <strong>tag @PlaneteBordeaux when you post on your social networks and we will share your posts!</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "And for those of you who are not on social media, send us the communication materials (images, photos, flyers, videos…) for your events.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/com-3-157x300.png",
+            "image_alt": "",
+            "modele": "mf79bcf51"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Your contact: Claire BERTECHE-GASQUY</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"14\" href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\" title=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mf38b88bc"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "<span data-olk-copy-source=\"MessageBody\">NUMBER AND DATES OF THE FIRST TREATMENTS</span>",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "The number of treatments, now set by cadastral section, and the first dates of compulsory treatments in 2026 against the flavescence dorée leafhopper are available on the GDON website.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a href=\"https://www.gdon-bordeaux.fr/documentations/\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/larve-300x300.jpg",
+            "image_alt": "",
+            "modele": "mce4a58d4"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> </strong><a href=\"mailto:GDON@GDON-BORDEAUX.FR\"><strong>GDON@GDON-BORDEAUX.FR</strong></a><strong> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "maa369c1e"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

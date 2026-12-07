@@ -1,0 +1,656 @@
+{
+  "titre": "n°44 - 29 octobre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-44-2026",
+  "date": "2026-10-26",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "n°44 - 29 octobre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-44-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°44 - 2026 du 29 octobre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "CRÉMANT – Nouveau plan de contrôle",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une nouvelle version du plan de contrôle ainsi que le répertoire de traitement des manquements est entré en vigueur le 16 octobre dernier.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le contenu ne change pas, seule la forme a évolué pour être conforme aux nouvelles dispositions de contrôles communes et spécifiques des AOP.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>TÉLÉCHARGER la nouvelle version : <a href=\"/pro/wp-content/uploads/DCS-Cremant-version-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Service technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/02_Cremant_LD-1-200x300.png",
+        "image_alt": "",
+        "modele": "mc3af43cc"
+      },
+      {
+        "titre": "DÉCLARATION DE REVENDICATION",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous rappelons que les déclarations de revendication <strong>doivent nous parvenir au plus tard le 15 décembre 2026</strong> au Syndicat des Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le service technique est à votre disposition pour toutes questions sur le document de revendication, le paiement des cotisations, la gestion du volume régulateur…",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONDITIONS DE PRODUCTION (dont rendements) : <a href=\"/pro/wp-content/uploads/Conditions-production-2026-4.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Service technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AdobeStock_626868352-vins-300x100.jpg",
+            "image_alt": "",
+            "modele": "m43d59d6c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Service technique</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "DATES DE MISE À LA CONSOMMATION",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les vins de la récolte 2026 pourront être mis en marché à destination des consommateurs aux dates suivantes :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>1<sup>er</sup> décembre 2026</strong> : Bordeaux blanc sec, Bordeaux blanc moelleux, Bordeaux rosé, Bordeaux clairet",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>15 décembre 2026</strong> : Bordeaux claret",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>15 janvier 2027</strong> : Bordeaux rouge, Bordeaux Supérieur blanc",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>1<sup>er</sup> juillet 2027</strong> : Bordeaux Supérieur rouge",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>1<sup>er</sup> décembre 2027</strong> : Crémant blanc et rosé (12 mois à compter de la date de tirage, dont au moins 1 mois après dégorgement)\n",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "modele": "m57ca4c33"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PLV",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons précédemment diffusé un article pour vous permettre de bénéficier de tarifs préférentiels, sur de la PLV Vins de Bordeaux (11 articles) commandés par le CIVB.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>En raison de la demande régulière de PLV, votre Syndicat a décidé de vous aider en prenant en charge 75% des coûts de votre commande</strong>, sous réserve des <span>2 critères d’attribution suivants</span> :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Être à jour de vos cotisations au Syndicat des Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Avoir revendiqué en Bordeaux ou Bordeaux Supérieur ou Crémant de Bordeaux en 2025",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>VOIR LE CATALOGUE : <a href=\"/pro/wp-content/uploads/Catalogue-PLV-Vins-de-Bordeaux-Possibilite-de-commandes-groupees_V2.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les prix indiqués sont des prix maximum : ils pourront diminuer selon le volume total commandé <span>par l’ensemble des opérateurs</span>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si la quantité minimale d’un article n’est pas atteinte (sur la totalité de la commande groupée), cet article ne sera pas fabriqué et vous en serez informé.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PASSER COMMANDE : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSem3YvHMj2thOP7RsLuldGGZ3sm_Xana0JXQEdFAkW_sbBWZg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "Avant le jeudi 5 novembre 2026",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "image": "/pro/wp-content/uploads/PLV-227x300.png",
+            "image_alt": "",
+            "texte": "(Exemples d’articles)",
+            "modele": "me30a013c"
+          },
+          {
+            "texte": "Remarques :",
+            "modele": "m334e56af"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "En  vous inscrivant auprès du territoire Bordeaux, vous serez facturés des 25% de la commande par le Syndicat et la PLV devra être récupérée à Beychac et Caillau;",
+            "modele": "m3700a6d8"
+          },
+          {
+            "element": "Il n’y aura qu’une seule commande pour 2027, sans possibilité de commander à nouveau en cours d’année. Pensez à bien anticiper vos besoins.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Annabelle MEFFRE</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:contact.promotion@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>contact.promotion@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1d901fbc"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/sac-claret.png",
+            "image_alt": "",
+            "modele": "mc51d8b93"
+          },
+          {
+            "texte": "<em>(Exemple de visuel. Visuel non contractuel)</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "PLV BORDEAUX CLARET",
+        "texte": "<strong>Deux articles spécifiques au Bordeaux Claret</strong> vont être proposés aux producteurs :",
+        "liste_li": [
+          {
+            "element": "Sac 1 bouteille",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Collerette bouteille",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "De la même manière que l’article PLV précédent, une prise en charge de 75% du coût de commande sera proposée par le Syndicat, pour les opérateurs remplissant les <span>2 critères d’attribution suivants</span> :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Être à jour de ses cotisations au Syndicat des Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Avoir revendiqué du Bordeaux claret en 2025 ou à venir pour 2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le lien d’inscription sera diffusé dans la newsletter de la semaine prochaine.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Annabelle MEFFRE</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:contact.promotion@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>contact.promotion@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc37ddeef"
+      },
+      {
+        "titre": "RÉUNION CLARET : RETOURS D’EXPÉRIENCES 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Suite au repositionnement du Bordeaux Claret en rouge léger, nous aimerions organiser une réunion d’échanges sur les enseignements de l’année 2026 afin d’améliorer la transformation commerciale 2027. Nous vous proposons de nous retrouver <strong>le jeudi 19 novembre de 17h à 19h30 à Planète Bordeaux.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’objectif est triple :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Partager les retours des clients et des consommateurs suite au lancement",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Échanger sur les actions de promotion à construire ensemble",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déguster les Bordeaux Claret 2025 afin de comprendre l’étendue des possibilités",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "texte": "Cette réunion est ouverte à tous les professionnels : producteurs, négociants, œnologues… que vous produisiez ou non du Claret.",
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Bouteille-Claret-ANG-1-163x300.jpg",
+            "image_alt": "",
+            "modele": "m52cdb77f"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScQrnoHeqHqpQsAiMnOM0C9lJck0dSWnCW_lYhE1yfGWFfIeg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Votre inscription permettra de prévoir l’accueil en conséquence.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md107a2a3"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/visuel-selection-des-Bordeaux-2-300x300.jpg",
+            "image_alt": "",
+            "modele": "m556ceda2"
+          },
+          {
+            "texte": "<strong>Votre contact : <span data-olk-copy-source=\"MessageBody\">Claire BERTECHE-GASQUY</span> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\"><strong>claire.berteche-gasquy@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RAPPEL – JURY DÉGUSTATION PRÉSÉLECTION SÉLECTION DES BORDEAUX 2026",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons le plaisir de vous inviter en tant que <b>dégustateur professionnel</b> à la présélection de la « <b>Sélection des Bordeaux 202</b><b>6</b>  » des AOP Bordeaux et Bordeaux Supérieur, rouges.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La présélection se déroulera le <b>vendredi 6 novembre</b><b> de 10h</b><b>30</b><b> à 12h30 à Planète Bordeaux</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour vous inscrire, merci de remplir ce questionnaire <b>avant le </b><b>3 novembre.</b><b></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION JURY :  <a href=\"https://forms.gle/NmTExTUAcdknTEcFA\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m14e2b69d"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "https://www.domaines-rodrigues-lalande.fr/wp-content/uploads/2022/06/Logo_800x600-1.png",
+            "image_alt": "Notes de dégustation de James Suckling. - Domaines Rodrigues-Lalande",
+            "modele": "m6917836c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : </span></strong><b data-olk-copy-source=\"MessageBody\">Maxime LEROUX</b>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<b><a data-linkindex=\"0\" href=\"mailto:maxime.leroux@planete-bordeaux.pro\" title=\"mailto:maxime.leroux@planete-bordeaux.pro\">maxime.leroux@planete-bordeaux.pro</a></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "(attention, une erreur s’était glissée dans le numéro de téléphone la semaine dernière)",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RAPPEL – DÉGUSTATION JAMES SUCKLING (US)</span>",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Ouverture à une 2<sup>e</sup> référence/opérateur</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour la 4<sup>e</sup> année consécutive, le Syndicat des Bordeaux vous propose de faire connaître et noter votre vin par le média «James Suckling». <strong>Ouvert à toutes les couleurs des 3 AOP Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, sans restriction de millésime, présent ou non sur le marché américain.</strong>",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://forms.gle/GQ2SNNnhLUkVzno1A\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/GQ2SNNnhLUkVzno1A\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Ouvert désormais à 2 références par opérateur pour cette dégustation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ÉCHANTILLONS</strong> : livraison <strong>avant le 6 novembre 2026</strong>, 18h30 (ou pris sur le stock promotion).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Places limitées. Les inscriptions seront closes</strong> une fois le quota atteint.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md7a7f3ca"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DONNÉES EN COURS DE TRAITEMENT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La prospection des ceps symptomatiques est terminée. Les données de terrain sont en cours de vérification et de traitement.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous avez des pieds marqués à la peinture rose, vous recevrez un courrier en début d’année vous indiquant si les ceps sont à arracher et leur nombre par parcelle.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Carte des communes prospectées à jour : <a href=\"https://www.gdon-bordeaux.fr/uploads/Prospection-2026-GDON-Site-internet_compressed.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Loupiac_parcelle-SauvignonB-1-300x300.jpg",
+            "image_alt": "",
+            "modele": "ma8e3e29f"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">gdon@gdon-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf9b55c9e"
+      },
+      {
+        "sous_titre": "INFORMATION COMPLÉMENTAIRE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-Agir-Cancer-Gironde-300x170.png",
+            "image_alt": "",
+            "modele": "m959eee1b"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "RÉCUPÉRATION DE BOUCHONS",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Ne jetez plus vos bouchons, déposez-les au Syndicat !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Syndicat des Bordeaux collabore avec l’association Agir Cancer Gironde en récoltant vos bouchons de bouteilles pour leur donner une deuxième vie. <strong>Les profits de cette revalorisation sont reversés pour la recherche contre le cancer.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des bacs de récupération sont disponibles à l’accueil du Syndicat, au service capsules et à la cave. Vous pouvez y déposer de petites quantités ou donner directement à un membre du Syndicat des volumes plus importants (sacs, cartons).",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md0dc64c8"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

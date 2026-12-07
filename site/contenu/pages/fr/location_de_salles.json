@@ -1,0 +1,357 @@
+{
+  "page": "Six espaces pour recevoir jusqu’à 250 personnes",
+  "url": "/location-de-salles",
+  "seo": {
+    "title": "Location de salles – Planète Bordeaux",
+    "description": "Six espaces pour recevoir jusqu’à 250 personnes au milieu des vignes, à Beychac-et-Caillau : séminaires, réunions, réceptions."
+  },
+  "s_hero": {
+    "tiles": [
+      {
+        "image": "/_da/img/c_salle_02_salle.webp",
+        "image_alt": "La salle Merlot, 217 m², carrelage clair et baies vitrées ouvertes sur les vignes",
+        "texte": "<span>Louer une salle</span><span>chez <span class=\"edo\">Planète Bordeaux</span></span>",
+        "modele": "md5d0a024"
+      },
+      {
+        "image": "/_da/img/c_salle_01_voile.webp",
+        "image_alt": "L’entrée de Planète Bordeaux et sa voile « Bienvenue sur la Planète Bordeaux »",
+        "modele": "mf7771351"
+      },
+      {
+        "image": "/_da/img/c_salle_salle_degustation.webp",
+        "image_alt": "La salle de dégustation et ses postes alignés",
+        "modele": "mbb9aa67c"
+      }
+    ]
+  },
+  "sa54_in": {
+    "lien": "Accueil",
+    "lien_adresse": "/",
+    "texte": "Location de salles",
+    "titre": "Six espaces pour <span class=\"edo rv\">recevoir</span> jusqu’à 250 personnes",
+    "chapo": "Une assemblée de 200 vignerons, un séminaire de 15, un repas d’entreprise sur la terrasse : choisissez votre espace, l’équipe répond à votre demande.",
+    "texte_2": "<span>Dès</span><b>300 €</b><span>/ journée</span>"
+  },
+  "equip": {
+    "titre": "Le matériel, compris ou presque",
+    "texte": "Tout est sur place. Dites-nous ce dont vous avez besoin dans votre demande.",
+    "eqs": [
+      {
+        "texte": "Vidéoprojecteur et écran",
+        "texte_2": "Dans chaque salle, HDMI et USB-C",
+        "modele": "m0508039a"
+      },
+      {
+        "texte": "Paperboards",
+        "texte_2": "Et tableaux blancs mobiles",
+        "modele": "m1e5bdbc2"
+      },
+      {
+        "texte": "Local traiteur",
+        "texte_2": "Attenant à la salle Merlot",
+        "modele": "m1290d74b"
+      },
+      {
+        "texte": "Terrasse",
+        "texte_2": "Face aux vignes, côté Merlot",
+        "modele": "m5d843f75"
+      }
+    ],
+    "texte_2": "<b>Dans toutes les salles</b><span>Sonorisation</span><span>Accès Wi-Fi</span><span>Vidéoprojecteur</span><span>Paperboards</span><span>Micro</span>"
+  },
+  "espaces": {
+    "sa54_cs": [
+      {
+        "texte": "Photo à venir",
+        "sous_titre": "Espace Bordeaux",
+        "texte_2": "385 m² · modulable",
+        "texte_3": "Le plus grand espace de Planète Bordeaux : 385 m² d’un seul tenant, que l’on cloisonne à la demande. Pour les assemblées générales, les salons de vignerons et les grandes réceptions.",
+        "resume": "En savoir plus <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacités selon la configuration",
+        "entete": "Configuration",
+        "entete_2": "Personnes",
+        "entete_3": "Théâtre",
+        "cellule": "250",
+        "entete_4": "Classe",
+        "cellule_2": "120",
+        "entete_5": "Banquet",
+        "cellule_3": "200",
+        "entete_6": "Cocktail",
+        "cellule_4": "250",
+        "liste_li": [
+          {
+            "element": "Accès de plain-pied",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Accès terrasse",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Local traiteur",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Terrasse",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Demander cette salle",
+        "lien_adresse": "#devis",
+        "modele": "mddcb23e6"
+      },
+      {
+        "image": "/_da/img/c_salle_03_salle.webp",
+        "image_alt": "La salle Merlot, ses baies vitrées ouvertes sur les vignes et son carrelage clair",
+        "sous_titre": "Merlot",
+        "texte": "217 m² · modulable",
+        "texte_2": "Lumineuse, ouverte sur l’extérieur, avec son local traiteur et sa terrasse. La salle des repas d’entreprise et des réceptions qui débordent dehors.",
+        "resume": "En savoir plus <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacités selon la configuration",
+        "entete": "Configuration",
+        "entete_2": "Personnes",
+        "entete_3": "Théâtre",
+        "cellule": "100",
+        "entete_4": "Classe",
+        "cellule_2": "50",
+        "entete_5": "Banquet",
+        "cellule_3": "80",
+        "entete_6": "Cocktail",
+        "cellule_4": "100",
+        "liste_li": [
+          {
+            "element": "Accès de plain-pied",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Accès terrasse",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Local traiteur",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Terrasse",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Modulable avec Sauvignon",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Demander cette salle",
+        "lien_adresse": "#devis",
+        "modele": "m51d601db"
+      },
+      {
+        "texte": "Photo à venir",
+        "sous_titre": "Sauvignon",
+        "texte_2": "92 m² · modulable",
+        "texte_3": "Une salle à taille humaine pour une journée de réunion ou de formation, avec la lumière du jour. Entre la salle Cabernet et la salle Merlot.",
+        "resume": "En savoir plus <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacités selon la configuration",
+        "entete": "Configuration",
+        "entete_2": "Personnes",
+        "entete_3": "Théâtre",
+        "cellule": "80",
+        "entete_4": "Classe",
+        "cellule_2": "40",
+        "entete_5": "Banquet",
+        "cellule_3": "60",
+        "entete_6": "Cocktail",
+        "cellule_4": "80",
+        "liste_li": [
+          {
+            "element": "Accès de plain-pied",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Modulable avec Cabernet et Merlot",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Demander cette salle",
+        "lien_adresse": "#devis",
+        "modele": "mbc1d1373"
+      },
+      {
+        "image": "/_da/img/c_salle_01_salle.webp",
+        "image_alt": "La salle Cabernet installée en rangées de chaises face à l’écran",
+        "sous_titre": "Cabernet",
+        "texte": "76 m² · modulable",
+        "texte_2": "Une salle à taille humaine pour une journée de réunion ou de formation, avec la lumière du jour. Collée à la salle Sauvignon.",
+        "resume": "En savoir plus <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacités selon la configuration",
+        "entete": "Configuration",
+        "entete_2": "Personnes",
+        "entete_3": "Théâtre",
+        "cellule": "60",
+        "entete_4": "Classe",
+        "cellule_2": "30",
+        "entete_5": "Banquet",
+        "cellule_3": "40",
+        "entete_6": "Cocktail",
+        "cellule_4": "60",
+        "liste_li": [
+          {
+            "element": "Accès de plain-pied",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Modulable avec Sauvignon",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Demander cette salle",
+        "lien_adresse": "#devis",
+        "modele": "mdde46ecc"
+      },
+      {
+        "image": "/_da/img/c_salle_05_salle.webp",
+        "image_alt": "La salle Louis Marinier et ses grandes tables de travail",
+        "sous_titre": "Louis Marinier",
+        "texte": "76 m²",
+        "texte_2": "Pour les grandes réunions de travail, de 40 à 60 places assises.",
+        "resume": "En savoir plus <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacités selon la configuration",
+        "entete": "Configuration",
+        "entete_2": "Personnes",
+        "entete_3": "Théâtre",
+        "cellule": "60",
+        "entete_4": "Classe",
+        "cellule_2": "30",
+        "entete_5": "En U",
+        "cellule_3": "40",
+        "entete_6": "Banquet",
+        "cellule_4": "40",
+        "entete_7": "Cocktail",
+        "cellule_5": "60",
+        "element": "À l’étage",
+        "lien": "Demander cette salle",
+        "lien_adresse": "#devis",
+        "modele": "m587a2410"
+      },
+      {
+        "image": "/_da/img/c_salle_salle_degustation.webp",
+        "image_alt": "La salle de dégustation et ses postes alignés",
+        "sous_titre": "Salle de dégustation",
+        "texte": "120 m²",
+        "texte_2": "Quarante postes de dégustation, avec éviers et lumière neutre, au cœur de Planète Bordeaux. Pour un atelier commenté, un jury de concours ou une formation à la dégustation.",
+        "resume": "En savoir plus <span aria-hidden=\"true\">↓</span>",
+        "legende": "Capacités selon la configuration",
+        "entete": "Configuration",
+        "entete_2": "Personnes",
+        "entete_3": "Postes de dégustation",
+        "cellule": "40",
+        "entete_4": "Cocktail",
+        "cellule_2": "50",
+        "liste_li": [
+          {
+            "element": "40 postes équipés",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Accès de plain-pied",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "lien": "Demander cette salle",
+        "lien_adresse": "#devis",
+        "modele": "m9da01a27"
+      }
+    ]
+  },
+  "sa54_cave": {
+    "texte": "La Cave des Bordeaux est à votre disposition pour les vins de vos événements.",
+    "bouton": "En savoir plus sur la Cave",
+    "bouton_adresse": "/la-cave-des-bordeaux",
+    "bouton_2": "Contacter la Cave",
+    "bouton_2_adresse": "mailto:accueil@planete-bordeaux.pro"
+  },
+  "devis": {
+    "titre": "Demande de <span class=\"edo rv\">renseignement</span>",
+    "chapo": "Deux minutes pour nous dire l’essentiel. L’équipe des salles vous rappelle pour affiner.",
+    "image": "/_da/img/c_salle_01_salle.webp",
+    "image_alt": "Une salle de Planète Bordeaux prête à recevoir",
+    "texte": "Une question avant ? <a href=\"tel:+33557971920\"><b>05 57 97 19 20</b></a> · <a href=\"mailto:accueil@planete-bordeaux.pro\"><b>accueil@planete-bordeaux.pro</b></a>",
+    "sous_titre": "Votre événement",
+    "fls": [
+      {
+        "etiquette": "Type d’événement",
+        "modele": "m3881a58d"
+      },
+      {
+        "etiquette": "Date souhaitée",
+        "modele": "md6167fc3"
+      }
+    ],
+    "legende": "Vous êtes",
+    "labels": [
+      {
+        "texte": "Particulier",
+        "modele": "m8a6855eb"
+      },
+      {
+        "texte": "Entreprise",
+        "modele": "m2543e245"
+      },
+      {
+        "texte": "Professionnel du vin",
+        "modele": "m99079e86"
+      }
+    ],
+    "fgs": [
+      {
+        "fls": [
+          {
+            "etiquette": "Nombre de personnes",
+            "modele": "m82d3d4ea"
+          },
+          {
+            "etiquette": "Salle souhaitée <span class=\"opt\">(facultatif)</span>",
+            "modele": "m944aa33f"
+          }
+        ],
+        "modele": "mb70f7718"
+      },
+      {
+        "fls": [
+          {
+            "etiquette": "Nom et prénom",
+            "modele": "m89861d43"
+          },
+          {
+            "etiquette": "Société ou association <span class=\"opt\">(facultatif)</span>",
+            "modele": "m80e8c887"
+          }
+        ],
+        "modele": "m20873603"
+      },
+      {
+        "fls": [
+          {
+            "etiquette": "E-mail",
+            "modele": "mec557532"
+          },
+          {
+            "etiquette": "Téléphone <span class=\"opt\">(facultatif)</span>",
+            "modele": "m9a00da1d"
+          }
+        ],
+        "modele": "mc408c5e1"
+      }
+    ],
+    "etiquette": "Votre message <span class=\"opt\">(facultatif)</span>",
+    "texte_2": "J’accepte que Planète Bordeaux utilise ces informations pour me répondre. Elles ne sont jamais transmises à des tiers.",
+    "bouton": "Envoyer ma demande",
+    "bouton_2": "Télécharger le flyer",
+    "bouton_2_adresse": "#devis",
+    "sous_titre_2": "Merci, c’est bien parti.",
+    "texte_3": "L’équipe des salles vous rappelle pour répondre à votre demande. Voici ce que nous avons noté :",
+    "bouton_3": "Faire une autre demande",
+    "bouton_4": "Retour à l’accueil",
+    "bouton_4_adresse": "/"
+  }
+}

@@ -1,0 +1,587 @@
+{
+  "titre": "Lettre d’information pro 27– 2025",
+  "url": "/pro/newsletter/lettre-dinformation-pro-27-2025",
+  "date": "2025-07-01",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "Lettre d’information pro 27– 2025",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-27-2025\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°27-2025 du 3 juillet",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – RÉUNIONS D’INFORMATIONS BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Depuis plusieurs mois, votre Syndicat travaille pour encadrer le <strong>profil du Claret </strong>(mention déjà présente dans notre cahier des charges Bordeaux mais non définie), <strong>en rouge souple, peu tannique, fruité, gourmand, à boire frais</strong>. <span data-olk-copy-source=\"MessageBody\">Le Claret renoue ainsi avec ses origines tout en s’adaptant aux palais contemporains afin de séduire la jeune génération et les amateurs de rouges légers.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des <strong>réunions d’information avec dégustation </strong>sont organisées afin de vous présenter le profil du vin attendu, le cahier des charges validé, les clés marketing pour réussir son packaging et sa communication (étude Kedge).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Gamme-V2-300x69.png",
+            "image_alt": "",
+            "modele": "m7804ce65"
+          },
+          {
+            "texte": "<strong><span>Dates &amp; lieux</span> :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Mardi 8 juillet, 16h,</strong> à la salle des fêtes, à Saint-Brice",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Mardi 15 juillet, 16h,</strong> à la salle polyvalente, à Gauriaguet <strong>(NOUVELLE DATE)</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Limité à 30 personnes/date. Uniquement sur inscription. Ouvert aux viticulteurs, négociants, techniciens & œnologues… Durée estimée : 1h30.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Merci de vous inscrire uniquement sur 1 réunion.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription obligatoire :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "En ligne : <strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://docs.google.com/forms/d/e/1FAIpQLSe9Ui7L6-a4BLxBYx61mYnxpsAWo-D7zQ_O5RBYGqn67jTyGA/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "texte": "<strong>ou</strong>",
+        "element_2": "Par téléphone au numéro ci-dessous",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Ana GOMEZ-BALSERA </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:ana.gomez-balsera@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">ana.gomez-balsera@planete-bordeaux.pro</a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 79 16</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2204fa44"
+      },
+      {
+        "titre": "ETUDE RESTRUCTURATION DE LA FILIERE VITICOLE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cadre de l’étude « Diversification de la filière viticole » réalisée par la Cali et la Communauté de communes de Castillon Pujols, 2 ateliers publics sont proposés aux viticulteurs afin de leur présenter les résultats et d’échanger sur le choix des filières qui pourraient bénéficier d’un soutien communautaire.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Ces ateliers se dérouleront le<strong> 16 juillet</strong> 2025 de 9h30 à 12h dans la salle Albert Camus de la médiathèque (Boma) à Saint Denis de Pile et le <strong>17 juillet</strong> 2025 de 9h30 à 12h dans la salle des fêtes de Branne.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Pour des raisons d’organisation et d’efficacité, vous êtes invités à participer à une seule des deux réunions proposées.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription obligatoire par téléphone ou par mail. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:economie@lacali.fr\" rel=\"noopener\" target=\"_blank\"><strong>economie@lacali.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05-24-24-21-55 / 05-57-55-33-66 </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m6ecc0503"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "RAPPEL – NE MANQUEZ PAS LA GUINGUETTE DES BORDEAUX !",
+            "modele": "m4c9c7082"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Sans-titre-4.png",
+            "image_alt": "",
+            "modele": "ma5379df3"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "<strong>La Guinguette des Bordeaux c’est ce week-end !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une occasion idéale de mettre en lumière vos AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux auprès du grand public dans une ambiance conviviale et festive.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Au programme</strong> : musique, dégustations, foodtrucks et la belle énergie des AOC.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Venez en famille, entre amis ou tout simplement pour profiter d’un beau moment collectif autour de ce qui nous unit : le vin et le plaisir de le partager.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Partagez l’évènement sur vos réseaux sociaux :",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "<strong> FACEBOOK : <a href=\"https://www.facebook.com/events/705115778946344?locale=fr_FR\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSTAGRAM : <a href=\"https://www.instagram.com/planeteBordeaux/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Diffusez le flyer de l’événement à votre réseau :",
+            "modele": "m53fa09ca"
+          },
+          {
+            "texte": "<strong>FLYER : <a href=\"/pro/wp-content/uploads/La-Guinguette-des-Bordeaux-2025-1.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A diffuser sans modération !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma42b5087"
+      },
+      {
+        "titre": "RAPPEL – DÉGUSTATION RVF",
+        "liste_p": [
+          {
+            "texte": "<strong>Point de collecte au Syndicat des Bordeaux</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour son numéro de novembre 2025, La Revue du vin de France mettra en lumière <strong>« Les plus beaux Crémants de France »</strong>. Ce dossier sera réalisé par le journaliste dégustateur Romain Becker.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’idée est de parcourir les régions productrices de Crémant et de présenter les formidables cuvées.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 références par opérateur/marque peuvent être présentées :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "La cuvée la plus vendue de la gamme",
+            "modele": "m7ee1ffad"
+          },
+          {
+            "element": "Une cuvée millésimée (le millésime doit apparaitre)",
+            "modele": "m7ee1ffad"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSebCO2xMplsdPahAN33W7QM6TpZhLxOInIUSU4i6HPX-1X0fA/viewform\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "1 bouteille par référence",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<span>Date limite de livraison à Beychac : <strong>lundi 7 juillet</strong></span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/RVF-1-300x300.png",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Raphaël NEMOND </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:raphael.nemond@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>raphael.nemond@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "me0c28076"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/h-2-300x225.jpg",
+            "image_alt": "",
+            "modele": "mfbe04c9e"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RAPPEL – TOURNÉE DES BORDEAUX DE L’ÉTÉ",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Plus que quelques dates disponibles !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cet été, les AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux prennent l’air marin avec la Tournée des Bordeaux, un événement itinérant dans les campings des grandes stations balnéaires de la région :<strong> Montalivet, Lacanau et Biscarrosse.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’objectif est d’aller à la rencontre d’un public de vacanciers pour leur faire découvrir les vins dans une ambiance estivale et conviviale.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons des adhérents pour représenter leur domaine, faire déguster leurs cuvées et partager un bon moment au plus près du public.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/WFGGSicz2oLHPmjK9\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m71263e67"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m66bcebcf"
+      },
+      {
+        "titre": "RAPPEL – DÉGUSTATION DECANTER",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Dans le cadre du partenariat avec le média Decanter, la deuxième dégustation aura lieu fin août pour les AOC :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Bordeaux rouge",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bordeaux supérieur rouge",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION :<a href=\"https://docs.google.com/forms/u/0/d/e/1FAIpQLSeVHW5LkFPHqkx2ynHAOqJXyoOCt_N9vLTDpgiEC9UWVbWVCg/closedform\" rel=\"noopener\" target=\"_blank\"> CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "120 places disponibles. 1 référence / opérateur",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "2 bouteilles / référence.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Réception au Syndicat des Bordeaux <strong>jusqu’au vendredi 18 juillet 18h.</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/image003-1-225x300.jpg",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"0\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" id=\"LPlnk249483\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m8278f3b6"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m66bcebcf"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Claudie-pose_08-07-2024-1-300x300.jpg",
+            "image_alt": "",
+            "modele": "m0fb4f362"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "POSE DE PIÈGES DANS LE VIGNOBLE",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des techniciens du GDON seront dans les vignes à partir du lundi 7 juillet et jusqu’au vendredi 8 août pour poser des pièges dans certaines parcelles de vignes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plus de <b>2 250 pièges</b> seront placés sur le territoire afin de <b>vérifier les populations de cicadelles de la flavescence dorée</b> et permettre d’<b>éviter un traitement </b>adulticide pendant l’été.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous serez avertis par e-mail une fois la pose effectuée si un piège est présent sur votre exploitation.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La liste des communes et le nombre de pièges prévu sur chacune est consultable ci-dessous.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LISTES DES COMMUNES : <a data-auth=\"NotApplicable\" href=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_piegeage_2025.pdf\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/uploads/Liste_communes_piegeage_2025.pdf\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a data-auth=\"NotApplicable\" href=\"https://www.gdon-bordeaux.fr/lutter/maitriser-les-populations-de-vecteur/suivi-des-insectes/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/lutter/maitriser-les-populations-de-vecteur/suivi-des-insectes/\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m527b8048"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

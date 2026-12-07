@@ -1,0 +1,1007 @@
+{
+  "titre": "N°4 – 29 janvier 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-4-2026",
+  "date": "2026-01-28",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "N°4 – 29 janvier 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-4-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°4-2026 du 29 janvier",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHERENT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "RAPPEL – CONTRÔLE PRODUIT BORDEAUX CLARET",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous attirons votre attention sur les modalités de contrôle produit pour le Bordeaux claret.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Toute déclaration de retiraison ou de conditionnement est soumise à un <strong>contrôle systématique en vrac</strong> (comme pour les opérateurs au grade C pour lesquels les cuves sont scellées).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La déclaration doit être déposée à Quali-Bordeaux au plus tôt 30 jours ouvrés et au plus tard 15 jours ouvrés avant le conditionnement ou la retiraison.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "La retiraison ou le conditionnement ne peuvent pas avoir lieu avant de recevoir les résultats du contrôle produit.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous rappelons que <strong>l’édulcoration n’est pas encore autorisée</strong> (demande en cours auprès de l’INAO).",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Bouteille-Claret-ANG-1-163x300.jpg",
+            "image_alt": "",
+            "modele": "md48691e3"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Ana GOMEZ BALSERA</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ana.gomez-balsera@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">ana.gomez-balsera@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m4fe4bbd0"
+      },
+      {
+        "titre": "RAPPEL – DÉLAIS DES DÉCLARATIONS DE RETIRAISON ET DE CONDITIONNEMENT",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "1_Déclarations de <strong>conditionnement</strong> – par le conditionneur",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Au moins 2 jours ouvrés avant le conditionnement pour les vins non stockés dans les installations de l’opérateur",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Au plus tard 2 jours ouvrés après le conditionnement pour les vins restant au moins un mois en stock chez l’opérateur.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "Au moins 4 bouteilles de chaque lot doivent être conservées par l’opérateur.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "2_Déclarations de <strong>retiraison</strong> des lots non conditionnés – par l’opérateur acheteur du lot",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Au plus tôt 30 jours ouvrés et au plus tard 5 jours ouvrés avant la retiraison",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "3_Déclarations d’expédition des lots non conditionnés <strong>en dehors du territoire français</strong> – par l’opérateur vendeur du lot",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Au plus tôt 30 jours ouvrés et au plus tard 10 jours ouvrés avant la retiraison",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "4_Pour les opérateurs en <strong>procédure renforcée</strong> (grade C ou pour le Claret)",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Au plus tôt 30 jours ouvrés et au plus tard 15 jours ouvrés avant le conditionnement ou la retiraison.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Toutes ces déclarations sont accompagnées de l’analyse du lot.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Ana GOMEZ BALSERA</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ana.gomez-balsera@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">ana.gomez-balsera@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 38 10</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m72545553"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DÉGUSTATION RVF – CIVB",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le CIVB propose une collaboration avec le média RVF pour un <strong>dossier spécial Bordeaux de 30 pages dans le numéro de juillet / août 2026</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cet article mettra en avant plus d’une centaine de références (environ 20 par territoire), suite à une dégustation qui sera réalisée fin février.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour le territoire des <strong>AOC Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux</strong>, une soixantaine de références seront dégustées sur le thème « <strong>Quoi boire de nouveau cet été à Bordeaux</strong>« .",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/RVF-1-150x150.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=GhGtSji2BkuM-V52px1sFC_w9s_wwB1CjXnbBRK5NAJUODEyT0FDUk1aNDlYTzU1V1dUTDJXQVFNSC4u\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Critères de participation :",
+            "modele": "m0765cea0"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "1 seule référence par structure, sur tout le vignoble (même si AOP différente)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "En cours de commercialisation en France (parution du magazine fin juin)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservé aux AOC Bordeaux claret, Crémant de Bordeaux et Bordeaux blanc Insolites (en terme d’élevage et cépages)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Clôture des inscriptions le vendredi 6 février à 12h30",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Présélection effectuée selon le nombre de réponses",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Email de confirmation (ou non) envoyé le 6 février",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Livraison d’une bouteille par référence sélectionnée, à déposer au Syndicat des Bordeaux ou directement au CIVB, avant le vendredi 20 février 2026.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"2\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m73957a2f"
+      },
+      {
+        "titre": "MATCH UBB – CASTRES",
+        "liste_p": [
+          {
+            "texte": "<strong>Samedi 14 février à 14h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m0706553d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong> </strong><strong>Votre contact : Valentine Bourdoit</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:ACCUEIL@PLANETE-BORDEAUX.FR\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3351eff9"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous le souhaitez, des places en catégorie 6 sont disponibles pour vous ou pour partager ce moment avec vos familles, fournisseurs et salariés. Des places sont aussi disponibles via le CIVB.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Conditions :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité (50 en tout) ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOC Bordeaux, Bordeaux Supérieur ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée ;",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "2 places maximum par opérateur.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS</strong> : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfnckFF4DiXOPl7eVFEd5rzKNcEL0WfVxXkNpxxTwFySaGw7Q/viewform?usp=header\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Ouverture des inscriptions le vendredi 30 janvier à 10h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce formulaire est une demande et non une confirmation de réservation. Merci d’attendre le mail de confirmation qui vous sera envoyé avant le match.",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AUX RÉCEPTIFS",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons 2 opérateurs pour présenter leurs vins lors des <strong>réceptifs d’avant et d’après match</strong><strong> le samedi 14 février</strong>. Ouvert uniquement aux AOC Bordeaux et Bordeaux Supérieur, rouge et blanc.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "1 opérateur en AOC Bordeaux ou AOC Bordeaux Supérieur, <strong>rouge</strong>, qui devra fournir <strong>42 bouteilles</strong>,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "1 opérateur en AOC Bordeaux ou AOC Bordeaux Supérieur, <strong>blanc</strong>, qui devra fournir <strong>24 bouteilles</strong>.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "texte": "Chacun bénéficiera d’une place en tribune de face pour assister à la rencontre. Pas d’accompagnant.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PARTICIPATION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSflqDMVEAanFKBshaKXNxweSLbEtveNb_vyuTMofDQPIvXIbw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Ouverture des inscriptions le vendredi 30 janvier à 10h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8b60ca05"
+      },
+      {
+        "titre": "DERNIER RAPPEL – CONCOURS NATIONAL DES CRÉMANTS 2026",
+        "liste_p": [
+          {
+            "texte": "<strong>Délégation bordelaise</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La <strong>35<sup>e</sup> édition du Concours National des Crémants</strong> aura lieu du<strong> 16 au 18 avril 2026</strong>, au Luxembourg.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les inscriptions au concours ouvriront prochainement.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/concours-cremant-1-300x127.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cet évènement regroupe tous les ans les délégations de chaque région productrice de Crémant en France.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Une <strong>délégation bordelaise d’une douzaine de participants</strong> sera donc amenée à faire le déplacement et porter les couleurs du Crémant de Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous souhaitez <strong>faire partie de la délégation bordelaise : <a href=\"https://forms.gle/rZ3QiPGc91K1powS6\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les frais de déplacements, hôtellerie et restauration sont pris en charge.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me12d22d3"
+      },
+      {
+        "titre": "RAPPEL – RENCONTRES PROFESSIONNELLES WINE PARIS 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Syndicat prévoit sur son stand des espaces de rendez-vous à votre disposition. Ils peuvent recevoir jusqu’à 4 personnes et sont composés d’une table et de chaises.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Si vous n’avez pas de stand sur place, réservez vos créneaux pour recevoir vos clients, prospects… sur le stand du Syndicat.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>INSCRIPTION : <a href=\"https://forms.gle/iQp4iK18cFsrxFB26\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong>Réservation par créneaux d’1h</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>Tarif : 50 € HT / rendez-vous réalisé.</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "image": "/pro/wp-content/uploads/IMG_3468_LD-300x225.jpg",
+            "image_alt": "",
+            "modele": "md5055d96"
+          },
+          {
+            "texte": "<strong> </strong><strong>Votre contact : Cécile FREMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:cecile.fremont@planete-bordeaux.fr\">cecile.fremont@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m997bca3e"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "DERNIER RAPPEL – LAIWC 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une nouvelle édition du concours<strong> Los Angeles International Wine Competition</strong> aura lieu du <strong>25 au 27 mars 2026 </strong>à Los Angeles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Chaque opérateur en AOC Bordeaux, Bordeaux Supérieur ou Crémant de Bordeaux peut participer.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Coût de $ 90 / inscription.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFO : <a href=\"/pro/wp-content/uploads/2026-Bordeaux-Bordeaux-Superieur-Division-Categories-USE.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Inscription en ligne jusqu’au 27 février 2026.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-LAIWC-1-300x90.png",
+            "modele": "mbabdf695"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong><u>Envoi groupé via le Syndicat</u> :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous pouvez envoyer vos vins en direct ou bénéficier d’un envoi groupé via le Syndicat.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Si vous souhaitez bénéficier de l’envoi groupé via le Syndicat :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Frais d’envoi</strong> (refacturés) :<strong> estimés à 70 €/référence</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Livraison</strong> des vins impérative avant le<strong> vendredi 30 janvier 2026, 18h30, à Beychac. Bouteilles sous CRD obligatoirement.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> <strong>AU GROUPAGE :</strong> <a href=\"https://forms.gle/mZzTDwXQA3F6wmcEA\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : </strong><strong>Philippe BRESLAU</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:philippe.breslau@planete-bordeaux.pro\"><strong>philippe.breslau@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 38 17</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "me097ac85"
+      },
+      {
+        "sous_titre": "COMMUNICATION",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "#BIENVENUECHEZLESBORDEAUX",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nos 2 comptes Instagram et Facebook relaient tous les contenus œnotouristiques de nos AOC pour promouvoir notre hospitalité, notre convivialité, notre diversité de vins !",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour cela, <strong>taguez @PlaneteBordeaux lors de vos communications sur vos réseaux et nous nous occupons de les rediffuser !</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Et pour tous ceux qui n’ont pas de réseaux sociaux, envoyez-nous vos supports de communication (images, photos, flyers, vidéos…) de vos évènements.",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Com-191x300.png",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9e9ffc38"
+      },
+      {
+        "sous_titre": "SERVICE CAPSULES",
+        "modele": "m919f7d9b"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Capsules-225x300.jpg",
+        "image_alt": "",
+        "titre": "RAPPEL – NOUVEAU LOGICIEL",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Afin de nous conformer à la réglementation douanière, le système informatique de votre service Capsules a migré vers un nouveau logiciel de gestion.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour votre prochain achat de CRD, il faudra <strong>impérativement </strong>nous communiquer votre n° d’accises (aussi appelé n° d’agrément) que vous trouverez sur votre DMS. Vous pouvez également nous faire parvenir cette information par courriel avec votre n° CVI afin d’éviter les confusions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce nouveau système étant en rodage, nous vous demandons par avance un peu de patience si vous avez prévu de nous rendre visite prochainement. Merci pour votre compréhension.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Contact : <a href=\"mailto:capsules@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">capsules@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mc01aa6b6"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "PRÈS DE 1000 VIGNES ABANDONNÉES RECENSÉES",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Lors de la campagne 2025, le GDON a recruté deux techniciens pour recenser les vignes non cultivées sur deux territoires pilotes.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’implication des ODG et des mairies ainsi que la recherche de parcelles à partir de photographies aériennes ont permis de renforcer le recensement de vignes abandonnées.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"https://www.gdon-bordeaux.fr/actualites/recensement-des-vignes-non-cultivees/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/GDON-2-300x300.jpg",
+        "image_alt": "",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mf5fa5de2"
+      },
+      {
+        "sous_titre": "EVENEMENTS INDEPENDANTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "image": "/pro/wp-content/uploads/Bettanedesseauve.png",
+        "image_alt": "",
+        "titre": "BETTANE+DESSEAUVE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La nouvelle édition du « Concours Prix Plaisir » aura lieu <strong>du 20 au 21 mars 2026.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS et INSCRIPTIONS : <a href=\"https://selectionbd.bettanedesseauve.com/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8b605437"
+      },
+      {
+        "titre": "FORMATION ŒNOTOURISME",
+        "liste_p": [
+          {
+            "texte": "<strong>Mercredi 11 mars 2026</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La MFR de Vayres renouvelle sa formation : « <strong>Organiser la montée en gamme de l’œnotourisme ».</strong> L’opportunité pour vous d’approfondir vos compétences, structurer votre offre oenotouristique et renforcer l’attractivité de votre domaine ou de votre structure.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cette formation se découpe en 2 modules :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Identifier et comprendre les attentes des clients haut de gamme",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Communiquer pour engendrer l’émotion du client",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS : <a href=\"/pro/wp-content/uploads/fiche_formation_FC_oenotourisme.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>CONTRAT DE FORMATION : <a href=\"/pro/wp-content/uploads/CONTRAT-DE-FORMATION-PROFESSIONNELLE-CONTINUE-Montee-en-gamme-dans-loenotourisme-11-mars-26.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/MFR-300x300.jpg",
+            "image_alt": "",
+            "modele": "m40904e14"
+          }
+        ],
+        "modele": "m60e9c5be"
+      },
+      {
+        "h2s": [
+          {
+            "modele": "m5a7284fa"
+          },
+          {
+            "image": "/pro/wp-content/uploads/concours-300x300.png",
+            "image_alt": "",
+            "modele": "m52c2c0ee"
+          }
+        ],
+        "titre": "RAPPEL – CONCOURS DE BORDEAUX",
+        "liste_p": [
+          {
+            "texte": "<strong>Vins de Nouvelle-Aquitaine</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Derniers jours</strong> pour vous inscrire au Concours de Bordeaux, Vins de Nouvelle-Aquitaine.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Concours de Bordeaux fête cette année ses 70 ans ! Il se déroulera le <strong>samedi 25 avril 2026 au Palais des Congrès de Bordeaux</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>PLUS D’INFOS et INSCRIPTION : <a href=\"https://www.concours-de-bordeaux.com/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m1817ec61"
+      },
+      {
+        "image": "/pro/wp-content/uploads/telecharger-300x300.png",
+        "image_alt": "",
+        "titre": "RAPPEL – CHALLENGE INTERNATIONAL<br/>\nDU VIN",
+        "liste_p": [
+          {
+            "modele": "mfc16837b"
+          },
+          {
+            "texte": "La 50<sup>e</sup> édition aura lieu les <b><u>27 et 28 mars 2026</u></b>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "à la citadelle de Bourg sur Gironde.",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "mfc16837b"
+          },
+          {
+            "texte": "Inscriptions producteurs jusqu’au 28 février.",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "Dépôt des échantillons possible au Syndicat des Bordeaux, du lundi 26 janvier au vendredi 13 février 2026.",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "mfc16837b"
+          },
+          {
+            "texte": "<strong>INFORMATIONS :</strong> <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.challengeduvin.com/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.challengeduvin.com/\"><b>CLIQUEZ ICI</b></a><b></b>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS :</strong> <a data-auth=\"NotApplicable\" data-linkindex=\"1\" href=\"https://www.challengeduvin.com/vous-etes-producteur/comment-sinscrire/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.challengeduvin.com/vous-etes-producteur/comment-sinscrire/\"><b>CLIQUEZ ICI</b></a><b></b>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "<b>Votre contact : </b>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a href=\"mailto:info@challengeduvin.com\" rel=\"noopener\" target=\"_blank\"><b>info@challengeduvin.com</b></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<b>05 57 68 25 66</b>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/thumbnail_image008.png",
+            "image_alt": "",
+            "modele": "m5dc1a68d"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image009.png",
+            "image_alt": "",
+            "modele": "m2fbc3593"
+          },
+          {
+            "image": "/pro/wp-content/uploads/image010.png",
+            "image_alt": "",
+            "modele": "ma73f9a1a"
+          }
+        ],
+        "modele": "mc4871ba5"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

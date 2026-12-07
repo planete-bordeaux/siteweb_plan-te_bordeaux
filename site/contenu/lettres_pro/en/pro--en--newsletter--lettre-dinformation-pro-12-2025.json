@@ -1,0 +1,574 @@
+{
+  "titre": "Pro newsletter 12– 2025",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-12-2025",
+  "date": "2025-03-17",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Pro newsletter 12– 2025",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-12-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 12-2025 of 20 March",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "MEMBERS",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – ARE FINANCIAL DIFFICULTIES PILING UP IN YOUR BUSINESS?",
+        "liste_p": [
+          {
+            "texte": "<strong>Don’t wait for insolvency to take action.</strong>",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Several ODGs, including ours, have set up <strong>advice sessions with professionals – lawyers, chartered accountants, court-appointed administrators –</strong> to guide you towards the amicable or court procedures best suited to your situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "<strong>Drop-in sessions will be held at the Syndicat des Bordeaux:</strong>",
+        "x_msonormals": [
+          {
+            "element": "<strong>On </strong><b>Thursday 3 April </b>the available slots are: 9:30 – 10:30 – 11:30<b></b>",
+            "modele": "mf838ab25"
+          },
+          {
+            "element": "<b>On Friday 18 April </b>the available slots are: 3pm – 4pm",
+            "modele": "mf838ab25"
+          },
+          {
+            "element": "<b><span data-olk-copy-source=\"MessageBody\">On Thursday 15 May </span></b>the available slots: 9.30am – 10.30am – 11.30am",
+            "modele": "mf838ab25"
+          },
+          {
+            "element": "<b>On Friday 6 June </b>the available slots are: 2pm – 3pm – 4pm",
+            "modele": "mf838ab25"
+          }
+        ],
+        "texte_2": "<b>Appointment required </b>by email <strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk559242\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong> or by phone on <strong>05 57 97 19 20.</strong>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "These consultations are confidential, free and last one hour.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<u>As a reminder</u>: you can also contact the C.I.V.B.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"LPlnk240638\" title=\"mailto:accueil@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb556e83e"
+      },
+      {
+        "h2s": [
+          {
+            "titre": "<span data-olk-copy-source=\"MessageBody\">REMINDER – MEDIUM-TERM LOANS TO RESTORE THE CASH FLO</span><span data-olk-copy-source=\"MessageBody\">W</span><span data-olk-copy-source=\"MessageBody\"> OF FARMS</span><span data-olk-copy-source=\"MessageBody\"> (PRETEA)</span>",
+            "modele": "mf3679ac1"
+          },
+          {
+            "modele": "m5a7284fa"
+          }
+        ],
+        "liste_p": [
+          {
+            "texte": "This exceptional scheme to support farms’ cash flow is a joint effort by the State and volunteer banks (Banque Populaire, Caisse d’Epargne, CIC, Crédit Agricole and Crédit Mutuel groups) to make it possible to benefit from <strong>medium-term cash-flow rebuilding loans on preferential terms,</strong> with the State contributing through an interest-rate subsidy.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>The online service closes when the budget is used up, or on 30 May 2025 (2pm) at the latest.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>READ MORE: <a href=\"https://www.franceagrimer.fr/Accompagner/Dispositifs-par-filiere/Aides-de-crise/Prets-de-REconstitution-de-Tresorerie-des-Exploitations-Agricoles-PRETEA\" rel=\"noopener\" target=\"_blank\">CLICK HERE </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>ACCESS THE ONLINE SERVICE: <a href=\"https://padcollecte.franceagrimer.fr/padcollecte-usager/#/creation-dossier/2317\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a> </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m0faf444e"
+      },
+      {
+        "titre": "VIN ET SOCIÉTÉ – LEGAL GUIDE TO TASTING AND SELLING",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">The new legal guide to tasting and selling, produced by Vin et Société and covering drinks licences, is available. </span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>READ THE GUIDE: <a href=\"/pro/wp-content/uploads/Guide-de-la-degustation-et-de-la-vente-de-vin-VS_mars-2025-1-1.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE </a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m8819bef6"
+      },
+      {
+        "sous_titre": "CAPSULE SERVICE",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "CLOSED FOR STOCKTAKING",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Plan ahead! Your capsule service will be closed for stocktaking on <b>Monday 31 March</b>. Thank you for your understanding.",
+            "modele": "ma258356e"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/ferme-300x300.png",
+        "image_alt": "",
+        "modele": "m23c44d42"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – 34<sup>th</sup> CONCOURS NATIONAL DES CRÉMANTS",
+        "liste_p": [
+          {
+            "texte": "<strong>Come and present your wines!</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte": "The 34<sup>th</sup> edition of the Concours National des Crémants will take place in Beaune. A delegation from each crémant-producing region will be present to sit on the jury.",
+        "element": "<b>Registration:</b> until 11 April",
+        "x_msolistparagraphs": [
+          {
+            "element": "<b>Sample drop-off:</b> until 14 April",
+            "modele": "mb43b1547"
+          },
+          {
+            "element": "<b>Quantity: </b>6 bottles per entry",
+            "modele": "mb43b1547"
+          },
+          {
+            "element": "<b>Venue:</b> Planète Bordeaux – 1 route de Pasquina – 33750 Beychac et Caillau",
+            "modele": "mb43b1547"
+          },
+          {
+            "element": "<b>Payment by cheque: </b>57 € per entry, payable to <b>Syndicat des AOC Bordeaux et Bordeaux Supérieur</b>",
+            "modele": "mb43b1547"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b><u>We stress that the batch number given at registration must appear on the sample bottle and match the analysis.</u></b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte_2": "<b>RULES TO READ: <a href=\"/pro/wp-content/uploads/Reglement-Concours-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></b>",
+        "texte_3": "<b>REGISTRATION: <a data-auth=\"NotApplicable\" data-linkindex=\"2\" href=\"https://cremants.com/concours-national-des-cremants/\" rel=\"noopener\" target=\"_blank\" title=\"https://cremants.com/concours-national-des-cremants/\">CLICK HERE</a></b>",
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/bf250c5b-3081-497e-aaaf-e9a27ea52eaf-300x99.png",
+            "image_alt": "",
+            "modele": "mf69d4e86"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Raphaël NÉMOND</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:raphael.nemond@planete-bordeaux.fr\">raphael.nemond@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m582830c5"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/OBXE_007-1-300x200.jpg",
+            "image_alt": "",
+            "modele": "m3fdbf5c4"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "<b><span data-olk-copy-source=\"MessageBody\">REMINDER – JURY INVITATION – FINAL OF THE S</span></b>É<b><span data-olk-copy-source=\"MessageBody\">LE</span></b><b><span data-olk-copy-source=\"MessageBody\">CTION DES BORDEAUX</span></b>",
+        "texte": "We are pleased to invite you as a professional taster to the final tasting of the « Sélection des Bordeaux 2025».",
+        "texte_2": "It will take place on <b>Friday 28 March</b> from <b>10.30am to 12.30pm </b>at <b>Planète Bordeaux</b> in the tasting room.",
+        "texte_3": "<b>The finalist entries will be tasted in 2 sessions. </b>A first session of<b> fresh wines</b> (Bordeaux blanc – Bordeaux rosé – Bordeaux Clairet – Crémant de Bordeaux) followed by a session of<b> red wines </b>(Bordeaux rouge – Bordeaux Supérieur rouge).",
+        "texte_4": "To register, please fill in this questionnaire <u>before Friday 21 March</u>.",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeLOLSIWUsIsP48RzEh3-qzi_k9I3fNbLNQVVIRXNw7sYV14g/viewform\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m55c2c5e9"
+      },
+      {
+        "titre": "<strong>REMINDER – GUIDE HACHETTE DES VINS</strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Guide Hachette committee is issuing a call for samples for the following wines:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux blanc 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux blanc 2023 if barrel-aged </strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Crémant de Bordeaux</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux moelleux and Supérieur blanc 2023 and 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux rosé 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux clairet 2024</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CONDITIONS OF ENTRY</strong><strong>: <a href=\"/pro/wp-content/uploads/Conditions-de-participations-Guide-Hachette-des-Vins-2026.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Enclose <u>for each wine</u> a fully completed <strong>presentation sheet</strong>, with its <u>label and back label stapled to it</u>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION</strong>: <a href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f00EUFMGUVBXCEtQVlBdS1VXV1BLWlBUUUsBUFYAUQFRCQQIUQUYU1ANVgQBAApLB1VVBUtXBFwBS10HBVEaDVRTVFNVVFICDgkHSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DROP-OFF</strong>: ONLY on <strong>Thursday 20 </strong>and <strong>Friday 21 March 2025</strong>, from 10am to 12pm and from 2pm to 5pm, at the Planète Bordeaux reception desk (1 route de Pasquina, 33750 Beychac et Caillau).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+            "image_alt": "",
+            "modele": "m90a31b60"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>MERVEILLEAU.FRANCOIS@OUTLOOK.FR</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mee351aeb"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Photos-via-sensoria-300x169.jpg",
+            "image_alt": "",
+            "modele": "m9d883840"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\">claire.berteche-gasquy@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">R</span>E<span data-olk-copy-source=\"MessageBody\">SULTS VIA SENSORIA</span>",
+        "x_msonormals": [
+          {
+            "texte": "For this <b>first edition of Via Sensoria</b>, you answered the call with more than<b> 40 producers </b>of<b> clairets </b>taking part!",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "A big thank you!",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "texte": "Twelve winners will be showcased from 3 April to 3 November in the <b>Via Sensoria sensory trail </b>at the Cité du Vin.",
+        "texte_2": "Bordeaux Clairet will be presented to 30,000 visitors by a host-sommelier trained in our AOCs, giving the appellation great exposure.",
+        "x_msonormals_2": [
+          {
+            "texte": "Congratulations to all the winners!",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "<strong>RESULTS: <a href=\"/pro/wp-content/uploads/Clairet.png\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "modele": "mb4e91423"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/AG-500-1-300x240.jpg",
+            "image_alt": "",
+            "modele": "md4605568"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a> </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<b><span data-olk-copy-source=\"MessageBody\">WHY GRUB UP 1 VINE?</span></b>",
+        "x_msonormals": [
+          {
+            "modele": "m2ccd4253"
+          },
+          {
+            "texte": "<b>A single vine</b> contaminated with flavescence dorée <b>constitutes a source of infection</b>.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "A S<i>caphoideus titanus</i> leafhopper feeding on a leaf can infect all the surrounding vines. The spread of the disease is <b>exponential</b>.",
+            "modele": "m83f6a4b8"
+          },
+          {
+            "texte": "There is currently no treatment to cure an infected vine. A vine affected by flavescence dorée will produce less and may die in the following years.",
+            "modele": "m83f6a4b8"
+          }
+        ],
+        "texte": "<strong>READ MORE: <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\" title=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\">CLICK HERE</a></strong>",
+        "modele": "m7f9b0a1e"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2024\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

@@ -16,6 +16,9 @@
 // Dépôt des fichiers (DEPOT_TOKEN défini) : curl -T site.tar -H "Authorization: Bearer $DEPOT_TOKEN" https://…/_depot
 // ajoute ou remplace les fichiers de l'archive tar (ou tar.gz) dans SITE_DIR. GET /_admin/formulaires.jsonl et
 // /_admin/newsletter.csv (même en-tête) donnent les envois.
+// Site modifiable dans le CMS (site/construire.mjs) : PAGES_DIR=site/sortie.nosync sert les pages construites ;
+// ce qui n'y est pas (médias de l'ancien site, 2,9 Go) est cherché dans SITE_DIR (volume), y compris dans une
+// recopie de l'ancien site (www/…, pro/…). _hotes.json est alors ignoré : un seul site, celui de PAGES_DIR.
 'use strict';
 const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
 const { spawn } = require('child_process');
@@ -24,6 +27,7 @@ const DATA = path.resolve(process.env.DATA_DIR || path.join(path.dirname(ROOT), 
 const PORT = +process.env.PORT || 8080;
 const CANON = process.env.CANON_HOST || 'www.planete-bordeaux.fr';
 const TOKEN = process.env.DEPOT_TOKEN || '';
+const PAGES = process.env.PAGES_DIR ? path.resolve(process.env.PAGES_DIR) : null;
 const NOS_DOMAINES = /(^|\.)planete-bordeaux\.fr$/;
 const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.xml': 'application/xml; charset=utf-8', '.xsl': 'application/xml; charset=utf-8',
@@ -44,8 +48,9 @@ const qslug = (q) => q.replace(/[^a-zA-Z0-9=&_-]/g, '').replace(/[=&]/g, '-');
 // sites : relus après chaque dépôt
 let HOTES = null, SITES = {};
 function charge() {
-  HOTES = lireJSON(path.join(ROOT, '_hotes.json'), null);
+  HOTES = PAGES ? null : lireJSON(path.join(ROOT, '_hotes.json'), null);
   SITES = {};
+  if (PAGES) { SITES[''] = { root: PAGES, redir: lireJSON(path.join(PAGES, '_redirects.json'), {}) }; return; }
   const dossiers = HOTES ? [...new Set(Object.values(HOTES).filter((v) => !v.startsWith('=')))] : [''];
   for (const d of dossiers) {
     const r = path.join(ROOT, d);
@@ -198,6 +203,14 @@ function admin(req, res, rest) {
   texte(res, 404, 'Introuvable');
 }
 
+// fichiers absents des pages construites (PAGES_DIR) : médias du volume, à plat ou dans une recopie www/ et pro/
+function secours(rest) {
+  const essais = [path.join(ROOT, rest)];
+  if (rest.startsWith('/pro/')) essais.push(path.join(ROOT, 'pro', rest.slice(4)));
+  else essais.push(path.join(ROOT, 'www', rest));
+  return essais.find((f) => (f === ROOT || f.startsWith(ROOT + path.sep)) && isFile(f));
+}
+
 // ---------- requêtes
 http.createServer((req, res) => {
   const host = (req.headers.host || '').toLowerCase().replace(/:\d+$/, '');
@@ -255,10 +268,11 @@ http.createServer((req, res) => {
   if (q) essais.push(path.join(dir, 'index--' + qslug(q) + '.html'));
   if (path.extname(rest)) essais.push(dir);
   essais.push(path.join(dir, 'index.html'));
-  const f = essais.find(isFile);
+  let f = essais.find(isFile);
+  if (!f && PAGES && path.extname(rest)) f = secours(rest);
   if (f) return sendFile(req, res, f, 200, extra);
   const en = /^\/(pro\/)?en(\/|$)/.test(rest) && path.join(S.root, 'en', '404', 'index.html');
   const f404 = en && isFile(en) ? en : path.join(S.root, '404', 'index.html');
   if (isFile(f404)) return sendFile(req, res, f404, 404, extra);
   res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); res.end('Page introuvable');
-}).listen(PORT, () => console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'));
+}).listen(PORT, () => console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + (PAGES ? PAGES + ' puis ' : '') + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'));

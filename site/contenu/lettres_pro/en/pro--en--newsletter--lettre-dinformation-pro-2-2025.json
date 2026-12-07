@@ -1,0 +1,843 @@
+{
+  "titre": "Pro newsletter 2 – 2025",
+  "url": "/pro/en/newsletter/lettre-dinformation-pro-2-2025",
+  "date": "2025-01-07",
+  "seo": {
+    "title": "Planète Bordeaux Pro newsletter"
+  },
+  "mail_h": {
+    "lien": "Members’ area",
+    "lien_adresse": "/pro/en",
+    "lien_2": "L’Info des Bordeaux 2025",
+    "lien_2_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Newsletter</span>",
+    "texte_2": "Pro newsletter 2 – 2025",
+    "bouton": "Back to the list",
+    "bouton_adresse": "/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/en/newsletter/lettre-dinformation-pro-2-2025\">Open this newsletter in your browser</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "No. 2-2025 of 9 January",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "PRESIDENT’S EDITORIAL",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "Let’s dare to believe in the future – Best wishes for 2025",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "As 2025 begins, all the elected representatives and staff of the Syndicat des Bordeaux join me in sending you our most sincere wishes. We hope this year brings you strength, peace of mind and success in your personal and professional projects despite the crisis we are going through together.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We are fully aware of the challenges we face, in an economic, social and political context marked by strong global instability. In France and at European level, the political changes under way are a source of stagnation and uncertainty, but they can also be an opportunity to drive positive change for our sector. That is why, in 2025, we will remain closely involved with the public authorities to defend your interests and obtain concrete solutions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Our priorities include:",
+            "modele": "ma258356e"
+          }
+        ],
+        "element": "<strong>Fair prices and value sharing </strong>by taking part in changes to the Egalim law and in the creation of producer organisations in winegrowing.",
+        "element_2": "<strong>The evolution of our practices</strong> by having the INAO approve our project to simplify the Specifications, and by introducing new practices and new product profiles (sweetening, Claret…).",
+        "element_3": "<strong>The fight against abandoned vineyards </strong>by supporting local and national initiatives to reduce the health and landscape nuisances they cause.",
+        "element_4": "<strong>The promotion of our wines and AOC Bordeaux </strong>by fighting to keep European aid and to push back proposals from the anti-alcohol lobby.",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Even if the future remains uncertain, let us not forget that great changes are often born in the most difficult times, thanks to joining forces. May this new year be an opportunity for each of us to reinvent ourselves and to look to the future with more hope. Our work, our passion and our resilience are the foundation of a promising future for Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Let’s believe in Bordeaux",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Your President",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Stéphane Gabard",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Signature-Stephane-GABARD-2-300x146.png",
+            "image_alt": "",
+            "modele": "m9a499559"
+          }
+        ],
+        "modele": "m3e2cd36b"
+      },
+      {
+        "sous_titre": "MEMBERS",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "REMINDER – 2024-2025 SECTOR MEETINGS",
+        "liste_p": [
+          {
+            "texte": "<strong>Save the date!</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Since December, the president of your Syndicate, Stéphane GABARD, has been inviting you to take part in the <strong>sector meetings. </strong>These meetings are <strong>important opportunities for discussion</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "There are still 4 dates left. The next one is this evening, Thursday 9 January, at the village hall in Pian sur Garonne.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>On the programme?</strong> An update on the macro-economic and market situation, the measures put in place, those to come, the elections (for certain sectors), the future of the industry and of our AOCs…",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Come to your sector’s meeting or another one.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO</strong>: <strong><a href=\"/pro/wp-content/uploads/T_reunion-2024-2025.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Affiche-reunions-de-Secteur-2024-2025_Recto-212x300.png",
+            "image_alt": "",
+            "modele": "ma3b57fa4"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Sandrine RODRIGUES</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:sandrine.rodrigues@planete-bordeaux.fr\">sandrine.rodrigues@planete-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 23</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m9122897b"
+      },
+      {
+        "titre": "<strong>ARE FINANCIAL DIFFICULTIES BUILDING UP IN YOUR BUSINESS? DON’T WAIT FOR INSOLVENCY TO ACT</strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Several ODGs, including yours, have therefore set up <strong>advice sessions with professionals – lawyers, chartered accountants, court-appointed administrators –</strong> to guide you towards the amicable or court procedures best suited to your situation.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A first advice session will be held on the afternoon of<strong> 17 January 2025</strong> at the Syndicat des Bordeaux. It will be confidential and free of charge.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Appointment (1 hour) required, by email or phone.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mee046853"
+      },
+      {
+        "titre": "<strong>CASH-FLOW SUPPORT FOR FARMS IN DIFFICULTY</strong>",
+        "liste_p": [
+          {
+            "texte": "<strong>Medium-term Cash Flow Rebuilding Loans for Farms (PRETEA)</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Ministry of Agriculture and Food Sovereignty (MASA) is setting up an exceptional aid scheme to support the cash flow of farms facing short-term difficulties caused by climate, health and/or market hazards.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The State aid consists of covering the interest on loans taken out to rebuild medium-term cash flow (24 or 36 months).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The implementation arrangements are set out in FranceAgriMer decision no. INTV-GECRI-2024-90 of 30 December 2024 (boma 02/01/25): <a href=\"https://info.agriculture.gouv.fr/boagri/instruction-2024-737\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Information (application procedure, dates…) can be found on the FranceAgrimer website: <a href=\"https://www.franceagrimer.fr/Accompagner/Dispositifs-par-filiere/Aides-de-crise/Prets-de-moyen-terme-de-REconstitution-de-Tresorerie-des-Exploitations-Agricoles-PRETEA\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a href=\"/pro/wp-content/uploads/SOUTIEN-A-LA-TRESORERIE-DES-EXPLOITATIONS-AGRICOLES-EN-DIFFICULTE.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3f22bf01"
+      },
+      {
+        "titre": "SUBSIDISED LOANS FOR VITICULTURE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "To support wine businesses in difficulty, <strong>subsidised loans (2.5%)</strong> are available to ease State-guaranteed loans (PGE).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "They are aimed at <strong>wine-growing businesses and cooperatives with an outstanding PGE (State-guaranteed loan)</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Please note that this aid is subject to the de minimis rules.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MORE INFO: <a href=\"/pro/wp-content/uploads/chambre-agri.pdf\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Théa TIEN-SENG </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 47 30 51 23 / 05 47 30 52 91 </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mee046853"
+      },
+      {
+        "sous_titre": "FRANCE PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "RVF: TOUR DE FRANCE OF THE VINEYARDS",
+        "liste_p": [
+          {
+            "texte": "<strong>Be one of the 100 wines tasted!</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Your Syndicate is once again taking part in the <strong>tour de France des vignobles</strong> with the Revue des Vins de France, for its July/August 2025 issue!",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Conditions:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "AOC concerned: 33 Bordeaux red / 33 Bordeaux white and 33 Bordeaux Supérieur red",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Wine available for sale in July 2025",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Maximum retail price incl. VAT: 15€",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "One cuvée per member",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Delivery of one bottle <strong><u>with CRD capsule</u></strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Drop off samples until <strong><u>31 January</u></strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION:</strong> <strong><a href=\"https://forms.gle/1MdhCWT6CqPsViuKA\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Registration opens on 13 January at 10am.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>We will contact you directly to confirm your participation, where applicable.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/RVF-1-150x150.png",
+            "image_alt": "",
+            "modele": "m284bf5f8"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Raphaël NÉMOND</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:raphael.nemond@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>RAPHAEL.NEMOND@PLANETE-BORDEAUX.FR</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mcf2ef9d7"
+      },
+      {
+        "titre": "UBB MATCH / LYON",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>On Saturday 25 January 2025</strong>, the UBB team will play Lyon at 9.15pm at the Chaban Delmas stadium.",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "m5492b083"
+          }
+        ],
+        "modele": "m0c7983d1"
+      },
+      {
+        "titre": "Come and present your wines!",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "For this operation, we are looking for <strong>5</strong> <strong>members</strong> to present their wines at the post-match receptions. For this operation, we are only looking for <strong>red Bordeaux</strong>, <strong>red Bordeaux Supérieur</strong> and <strong>white Bordeaux</strong>.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "You can present several cuvées.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "You will be required on site.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Each participant may bring a person of their choice and will receive 2 seats in the main stand to watch the match.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>APPLICATION TO TAKE PART: <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeXDdSFHgioR0Y1tJSvSTqAFNKckheVgw68M9-ZsqFeI3EGUQ/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>We will contact you directly to confirm your participation, where applicable.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Raphaël NÉMOND</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\">raphael.nemond@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20 / 07 50 54 06 00</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "titre_2": "Tickets for the match",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "If you wish, seats are available in category 6 for you, your families, your suppliers or your employees.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>TICKET REQUEST</strong>:<strong> <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSebiVrRh_GWmNk9h-RFncX6lfRWP_g8ZM1nmDQgZzNnT4mXVQ/viewform?usp=sf_link\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Registration opens on Monday 13 January</em> <em>at 10am. </em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>6 places maximum.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<u>Please note, places are limited and reserved for members of the Syndicate </u>!",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Confirmation – or not – will be sent to you by email one week before the match, with the tickets (remember to check your spam folder).",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Valentine BOURDOIT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\">accueil@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m27ecf4e8"
+      },
+      {
+        "titre": "FINAL REMINDER – VINEXPO PARIS: FREE TASTING",
+        "liste_p": [
+          {
+            "texte": "<strong> 15 places still available in Unusual wines</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We already have <strong>125</strong><b> wines</b> registered for presentation at the Syndicat des Bordeaux free tasting at the <b>Vinexpo Paris<strong> 2025 </strong></b>trade fair, stand 7.1 B25.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "We have 15 places left in the “Unusual Wine” category. Do you have a single-variety cuvée made from a usually minor grape variety, or one with a particular ageing? Register your wine.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "<strong>REGISTRATION: <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01TUlMJXAMGD0sBA1RYS1VSBFJLW1IEBUtWAgYFBwdUBFAHBwMYBQEBVwQEVVxLUwQGBEtXBlUDS1wGU1caBAFTVghWAVFWDltSSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\" rel=\"noopener\" target=\"_blank\" title=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01TUlMJXAMGD0sBA1RYS1VSBFJLW1IEBUtWAgYFBwdUBFAHBwMYBQEBVwQEVVxLUwQGBEtXBlUDS1wGU1caBAFTVghWAVFWDltSSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Once you have registered, wait for the « Référence validée » (Wine approved) confirmation email.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/vinexpo-2-300x90-1.png",
+            "modele": "ma5ba719a"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "modele": "m4fa41408"
+          },
+          {
+            "texte": "<strong> Your contact: Cécile FREMONT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"2\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\">cecile.fremont@planete-bordeaux.fr</a></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong><strong> </strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "mc21e9663"
+      },
+      {
+        "titre": "<strong><span data-olk-copy-source=\"MessageBody\">REMINDER – VINEXPO PARIS</span></strong>",
+        "liste_p": [
+          {
+            "texte": "<strong>Prepare your business meetings!</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "The Syndicate is providing meeting areas on its stand for your use.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "If you do not have a stand on site, you can book your slots now to meet your customers, prospects… on the Syndicate’s stand.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>1-hour slots. Price: 50€ / slot</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "The areas can accommodate up to 4 people and consist of a table and chairs.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Cécile FREMONT</strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2024-08-20-171020-300x224.png",
+            "image_alt": "",
+            "modele": "m8f13eb6a"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">REGISTRATION</span></strong>: <a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.office.com/e/zG9Qp0gAZi\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.office.com/e/zG9Qp0gAZi\"><b>CLICK HERE</b></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "Operators must come for their meeting, but will not be able to stay on the stand between meetings.",
+            "modele": "m156e4dd5"
+          },
+          {
+            "modele": "m98ea6bcf"
+          }
+        ],
+        "modele": "md3131311"
+      },
+      {
+        "sous_titre": "EXPORT PROMOTION",
+        "modele": "m6489c269"
+      },
+      {
+        "titre": "<strong>REMINDER – LAIWC 2025</strong>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A new edition of the<strong> Los Angeles International Wine Competition</strong> will take place on<strong> 20 and 21 March 2025 </strong>in Los Angeles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Any operator in the Bordeaux and/or Bordeaux Supérieur AOCs can take part.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cost: $80 / entry.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Online registration until 23 February.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Logo-LAIWC-1-300x90.png",
+            "modele": "mbabdf695"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<strong><u>Grouped shipment via the Syndicate</u>:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "You can send your wines directly or benefit from a grouped shipment via the Syndicate.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "If you would like to take advantage of the grouped shipment via the Syndicate:",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Shipping costs</strong> (which will be re-invoiced):<strong> estimated at €70/reference</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Delivery</strong> of the wines required before<strong> 17 January 2025, 6.30pm, in Beychac. Bottles must be under CRD capsule.</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>REGISTRATION</strong>: <a href=\"https://forms.gle/YnpTFkKGfrbMzTeU7\" rel=\"noopener\" target=\"_blank\"><strong>CLICK HERE</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact: Cécile FRÉMONT</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:cecile.fremont@planete-bordeaux.pro\"><strong>cecile.fremont@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m3dc1fe75"
+      },
+      {
+        "sous_titre": "MESSAGE FROM THE GDON",
+        "modele": "m6489c269"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/MarquageRouge-300x300.jpg",
+            "image_alt": "",
+            "modele": "m5bf99614"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Your contact:</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a data-linkindex=\"1\" href=\"mailto:GDON@GDON-BORDEAUX.FR\" title=\"mailto:GDON@GDON-BORDEAUX.FR\">GDON@GDON-BORDEAUX.FR</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "<strong>VINES PAINTED RED</strong>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Following the survey work and data analysis, a letter will shortly be sent to <strong>growers with vines marked in red paint</strong>. It will indicate the plots concerned (with aerial photo) and the number of infected vines to be grubbed up per plot.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "You can already view the results of the 2024 campaign (trapping and surveying) on our website.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INTERACTIVE MAP: <a href=\"https://www.gdon-bordeaux.fr/communes/\" rel=\"noopener\" target=\"_blank\">CLICK HERE</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mfe961330"
+      },
+      {
+        "sous_titre": "Find your news feed in one click:",
+        "cellule": "<a href=\"/pro/en/actus/bordeaux-info/linfo-des-bordeaux-2025\" rel=\"noopener\" target=\"_blank\"> L'INFO<br/> DES BORDEAUX </a>",
+        "cellule_2": "<a href=\"/pro/en/contact\" rel=\"noopener\" target=\"_blank\"> OPENING HOURS<br/> AND CONTACTS </a>",
+        "cellule_3": "<a href=\"/pro/en/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\"> REGULATIONS <br/> AND FORMS </a>",
+        "cellule_4": "<a href=\"/pro/en/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\"> TOOL<br/> BOX </a>",
+        "modele": "mdfdd3cd2"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "follow us",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "You are receiving L'Info des Bordeaux because you are a member of our Syndicate or a professional in the sector.<br/> <a href=\"mailto:com@planete-bordeaux.fr\">Click here to unsubscribe.</a> <br/> <br/>",
+        "modele": "m1a10301e"
+      }
+    ]
+  }
+}

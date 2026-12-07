@@ -1,0 +1,89 @@
+{
+  "page": "Histoire",
+  "url": "/syndicat/histoire",
+  "seo": {
+    "title": "Histoire"
+  },
+  "pg_hero": {
+    "titre": "Histoire"
+  },
+  "lp": {
+    "bouton": "Dans cette rubrique",
+    "liste_li": [
+      {
+        "element": "<a href=\"/category/syndicat/presentation\">Présentation</a>",
+        "modele": "m73df869e"
+      },
+      {
+        "lien": "Nos partenaires",
+        "lien_adresse": "/syndicat/partenaires",
+        "element": "<a href=\"/syndicat/partenaires\">Nos partenaires</a>",
+        "modele": "mbbc17a62"
+      },
+      {
+        "lien": "Nos appellations",
+        "lien_adresse": "/syndicat/nos-appellations",
+        "element": "<a href=\"/syndicat/nos-appellations\">NOS APPELLATIONS</a>",
+        "modele": "mbbc17a62"
+      }
+    ],
+    "texte": "Nous contacter",
+    "texte_2": "Horaires des bureaux administratifs du Syndicat des Bordeaux (accueil, location de salles et services aux professionnels)",
+    "liste_li_2": [
+      {
+        "element": "<span>Tél. : <a href=\"tel:+33557971920\">05 57 97 19 20</a></span>",
+        "modele": "mc5a4758d"
+      },
+      {
+        "element": "<span>Toute l’année, du lundi au vendredi de 9h à 12h30 et de 14h00 à 17h30<br/><em>Fermeture les samedis et dimanches et jours fériés.</em></span>",
+        "modele": "md132423f"
+      }
+    ],
+    "lien": "Contact",
+    "lien_adresse": "/contact",
+    "corps": [
+      {
+        "image": "/wp-content/uploads/1936.jpg",
+        "image_alt": "1936",
+        "titre": "1936",
+        "texte": "Décret des 6 AOC Bordeaux et Bordeaux Supérieur",
+        "modele": "mb83a15d2"
+      },
+      {
+        "titre": "1967",
+        "texte": "Naissance du Syndicat Viticole Régional des AOC Bordeaux et Bordeaux Supérieur, à Bordeaux.",
+        "image": "/wp-content/uploads/1967.jpg",
+        "image_alt": "1967",
+        "modele": "m6af56c52"
+      },
+      {
+        "image": "/wp-content/uploads/1998.jpg",
+        "image_alt": "1979",
+        "titre": "1979",
+        "texte": "Édification de la Maison de la Qualité, à Beychac et Caillau.",
+        "modele": "mb83a15d2"
+      },
+      {
+        "titre": "1990",
+        "texte": "Création de l’AOC Crémant de Bordeaux.",
+        "image": "/wp-content/uploads/Crémant.jpg",
+        "image_alt": "1990",
+        "modele": "m6af56c52"
+      },
+      {
+        "image": "/wp-content/uploads/Photo_Planete_1998.jpg",
+        "image_alt": "1998",
+        "titre": "1998",
+        "texte": "Création du site touristique « Planète Bordeaux » au Siège du Syndicat des Bordeaux.",
+        "modele": "mb83a15d2"
+      },
+      {
+        "titre": "2014",
+        "texte": "Reconnaissance de l’IG Fine Bordeaux",
+        "image": "/wp-content/uploads/fine-bordeaux.jpg",
+        "image_alt": "2014",
+        "modele": "m6af56c52"
+      }
+    ]
+  }
+}
