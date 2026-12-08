@@ -65,6 +65,10 @@ const CSS_TRIAINA = `
 [data-triaina-largeur]{width:calc(var(--triaina-largeur) * 1px);max-width:none;box-sizing:border-box}
 [data-triaina-hauteur]{min-height:calc(var(--triaina-hauteur) * 1px)}
 @media (min-width:992px){[data-triaina-offset][style*="--triaina-"]{translate:calc(var(--triaina-x,0px) * 100 / var(--triaina-taille,100)) calc(var(--triaina-y,0px) * 100 / var(--triaina-taille,100))}}
+/* Lettres d'information : le cadre prend la largeur de la lettre (tableaux de 810 px, comme sur pro.planete-bordeaux.fr) ;
+   à 860 px, la lettre restait collée à gauche avec une bande blanche à droite. */
+.mail-frame{max-width:810px}
+.mail-frame table[width="810"]{margin-left:auto;margin-right:auto}
 `;
 
 // Contrôle d'âge : passé d'office dans l'aperçu du CMS (pages servies sous /apercu/<jeton>/), jamais sur le site.
