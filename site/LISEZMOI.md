@@ -110,6 +110,16 @@ réglages « Style » de l'élément sélectionné (taille en %, largeur, hauteu
   copyright, liens légaux, bouton) ont `<bloc>_decalage` / `<bloc>_apparence`. Ils se règlent depuis ce contenu.
 - CSS commune dans `construire.mjs` (`--triaina-x/-y`, `zoom` pour la taille, `width` / `min-height`).
 
+## Recherche de l'en-tête
+
+L'index (`_da/index-fr.json`, `index-en.json`) est refait à chaque construction par `site/recherche.mjs` : les titres
+des pages (index de la maquette + pages créées dans le CMS) et leurs **rubriques** — intertitres h2/h3, surtitres
+(`kick53`, `kk54`…), cartes qui mènent à une section (`href="#…"`). Une rubrique ouvre sa page à l'endroit voulu :
+`#id` de la rubrique ou de la section qu'elle titre, sinon fragment de texte `#:~:text=…` (aucun id ajouté : l'iso
+compare les attributs). Sont écartés l'habillage (en-tête, menu, pied), les pages de liste (`/page/2`, auteurs…) et
+les libellés présents sur plus de 25 pages. Classement (`render` de `_da/da40.js`, source
+`presentation/outils/recopie/script_da40.js`) : libellé exact, puis titres de pages, puis rubriques.
+
 ## Limites connues
 
 - Les listes dynamiques de la DA (actualités récentes de l'accueil, agenda) sont des listes modifiables à la main.

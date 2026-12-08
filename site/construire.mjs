@@ -16,6 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marqueBoites } from './boites.mjs';
+import { construitIndex } from './recherche.mjs';
 
 const SITE = path.dirname(fileURLToPath(import.meta.url));
 const PROJ = path.dirname(SITE);
@@ -308,6 +309,7 @@ function main() {
   const faites = new Set();
   const pages = [];
   let rendues = 0;
+  const pourIndex = { fr: [], en: [] };
 
   const ecritPage = (rel, h) => {
     const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
@@ -317,6 +319,8 @@ function main() {
     fs.mkdirSync(path.dirname(f), { recursive: true });
     fs.writeFileSync(f, h);
     pages.push(rel);
+    const titre = (h.match(/<title>([^<]*)<\/title>/) || [])[1];
+    pourIndex[lang].push({ adresse: '/' + rel, titre: titre ? titre.replace(/&amp;/g, '&').split(' – ')[0].trim() : '', html: h, nouvelle: false });
   };
 
   const parcours = (d, reld) => {
@@ -361,7 +365,19 @@ function main() {
   for (const [rel, pg] of modifiables) {
     if (faites.has(rel)) continue;
     ecritPage(rel, rendPage(pg));
+    for (const l of ['fr', 'en']) { const d = pourIndex[l][pourIndex[l].length - 1]; if (d && d.adresse === '/' + rel) d.nouvelle = true; }
     rendues++;
+  }
+
+  // index de la recherche : titres des pages + rubriques (intertitres, surtitres, cartes vers une section)
+  let rubriquesIndexees = 0;
+  for (const l of ['fr', 'en']) {
+    const f = path.join(OUT, '_da', 'index-' + l + '.json');
+    if (!fs.existsSync(f)) continue;
+    const base = JSON.parse(fs.readFileSync(f, 'utf8'));
+    const idx = construitIndex(base, pourIndex[l]);
+    rubriquesIndexees += idx.filter((x) => x.length > 2).length;
+    fs.writeFileSync(f, JSON.stringify(idx));
   }
 
   // médias déposés depuis le CMS
@@ -382,7 +398,7 @@ function main() {
   }
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'),
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + urls.join('\n') + '\n</urlset>\n');
-  console.log(`${pages.length} pages (${rendues} depuis le CMS), ${urls.length} dans le sitemap -> ${OUT} (${((Date.now() - t0) / 1000).toFixed(1)} s)`);
+  console.log(`${pages.length} pages (${rendues} depuis le CMS), ${rubriquesIndexees} rubriques dans la recherche, ${urls.length} dans le sitemap -> ${OUT} (${((Date.now() - t0) / 1000).toFixed(1)} s)`);
 }
 
 main();

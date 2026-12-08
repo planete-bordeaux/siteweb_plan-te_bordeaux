@@ -46,8 +46,12 @@ function loadIdx(){if(IDX)return Promise.resolve(IDX);if(!idxP)idxP=fetch(BASE+'
 const norm=s=>String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'');
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function render(input,out){const v=norm(input.value.trim());if(!v){out.innerHTML='';return;}
- loadIdx().then(d=>{const w=v.split(/\s+/);const r=d.filter(x=>{const t=norm(x[0]+' '+x[1]);return w.every(k=>t.includes(k));}).slice(0,12);
-  out.innerHTML=r.length?r.map(x=>'<a href="'+esc(x[1])+'"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg><span><b>'+esc(x[0])+'</b><small>'+esc(x[1].replace(BASE,''))+'</small></span></a>').join(''):'<p class="empty">'+esc(out.dataset.empty||'')+'</p>';});}
+ loadIdx().then(d=>{const w=v.split(/\s+/);
+  /* [titre, page] ou rubrique [libellé, page#ancre, titre de la page] : libellé exact d'abord, puis titres de pages, puis rubriques */
+  const sc=x=>{const l=norm(x[0]),t=l+' '+norm(x[1].split('#')[0])+' '+(x[2]?norm(x[2]):'');if(!w.every(k=>t.includes(k)))return -1;
+   return (l===v?8:0)+(x[2]?0:4)+(w.every(k=>l.includes(k))?2:0)+(l.startsWith(v)?1:0);};
+  const r=d.map((x,i)=>[sc(x),i,x]).filter(a=>a[0]>=0).sort((a,b)=>b[0]-a[0]||a[1]-b[1]).slice(0,12).map(a=>a[2]);
+  out.innerHTML=r.length?r.map(x=>'<a href="'+esc(x[1])+'"><svg class="rd" aria-hidden="true"><use href="#raisin"/></svg><span><b>'+esc(x[0])+'</b><small>'+esc(x[2]?x[2]:x[1].replace(BASE,''))+'</small></span></a>').join(''):'<p class="empty">'+esc(out.dataset.empty||'')+'</p>';});}
 function openSearch(){closeMenu();search.classList.add('open');sbtn.setAttribute('aria-expanded','true');loadIdx();setTimeout(()=>q.focus(),30);}
 function closeSearch(){if(!search||!search.classList.contains('open'))return;search.classList.remove('open');sbtn.setAttribute('aria-expanded','false');}
 if(search){
