@@ -57,7 +57,7 @@ if(search){
 }
 $$('form.sform').forEach(f=>{const inp=$('input[type=search]',f);const out=f.parentElement.querySelector('.sres')||sres;
  inp&&inp.addEventListener('input',()=>render(inp,out));
- f.addEventListener('submit',e=>{e.preventDefault();loadIdx().then(()=>{render(inp,out);const a=out.querySelector('a');if(a)location.href=a.getAttribute('href');});});});
+ f.addEventListener('submit',e=>{e.preventDefault();loadIdx().then(()=>{render(inp,out);const a=out.querySelector('a');if(a)a.click();});});});
 addEventListener('keydown',e=>{if((e.metaKey||e.ctrlKey)&&e.key.toLowerCase()==='k'&&search){e.preventDefault();openSearch();}if(e.key==='Escape'){closeSearch();closeMenu();closeDd();}});
 
 /* ---------- barre « Espace adhérent » (mobile : repliable) ---------- */
