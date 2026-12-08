@@ -4359,11 +4359,13 @@ content:
           inline: true
           name: texte
           label: Texte
+          max: 120
         - type: richtext
           format: html
           inline: true
           name: sous_titre
           label: Sous-titre
+          max: 120
         - type: richtext
           format: html
           inline: true
@@ -5617,11 +5619,13 @@ content:
           inline: true
           name: texte
           label: Texte
+          max: 120
         - type: richtext
           format: html
           inline: true
           name: sous_titre
           label: Sous-titre
+          max: 120
         - type: richtext
           format: html
           inline: true
@@ -13680,11 +13684,13 @@ content:
           inline: true
           name: sous_titre
           label: Sous-titre
+          max: 120
         - type: richtext
           format: html
           inline: true
           name: texte
           label: Texte
+          max: 120
         - type: richtext
           format: html
           inline: true
@@ -13742,6 +13748,7 @@ content:
       inline: true
       name: texte
       label: Texte
+      max: 120
     - name: texte_decalage
       label: Position (ordinateur)
       type: object
@@ -13995,11 +14002,13 @@ content:
           inline: true
           name: sous_titre
           label: Sous-titre
+          max: 120
         - type: richtext
           format: html
           inline: true
           name: texte
           label: Texte
+          max: 120
         - type: richtext
           format: html
           inline: true
@@ -14057,6 +14066,7 @@ content:
       inline: true
       name: texte
       label: Texte
+      max: 120
     - name: texte_decalage
       label: Position (ordinateur)
       type: object
@@ -16483,6 +16493,7 @@ content:
           inline: true
           name: texte_2
           label: Texte 2
+          hidden: true
         - name: decalage
           label: Position (ordinateur)
           type: object
@@ -17534,11 +17545,13 @@ content:
           inline: true
           name: sous_titre
           label: Sous-titre
+          max: 120
         - type: richtext
           format: html
           inline: true
           name: texte
           label: Texte
+          max: 120
         - name: decalage
           label: Position (ordinateur)
           type: object
@@ -35063,6 +35076,7 @@ content:
       inline: true
       name: sous_titre
       label: Sous-titre
+      max: 120
     - name: sous_titre_decalage
       label: Position (ordinateur)
       type: object
@@ -35111,6 +35125,7 @@ content:
       inline: true
       name: texte
       label: Texte
+      max: 120
     - name: texte_decalage
       label: Position (ordinateur)
       type: object
@@ -35185,11 +35200,13 @@ content:
           inline: true
           name: sous_titre
           label: Sous-titre
+          max: 120
         - type: richtext
           format: html
           inline: true
           name: texte
           label: Texte
+          max: 120
         - type: richtext
           format: html
           inline: true
@@ -35881,6 +35898,7 @@ content:
       inline: true
       name: sous_titre
       label: Sous-titre
+      max: 120
     - name: sous_titre_decalage
       label: Position (ordinateur)
       type: object
@@ -35929,6 +35947,7 @@ content:
       inline: true
       name: texte
       label: Texte
+      max: 120
     - name: texte_decalage
       label: Position (ordinateur)
       type: object
@@ -36003,11 +36022,13 @@ content:
           inline: true
           name: sous_titre
           label: Sous-titre
+          max: 120
         - type: richtext
           format: html
           inline: true
           name: texte
           label: Texte
+          max: 120
         - type: richtext
           format: html
           inline: true

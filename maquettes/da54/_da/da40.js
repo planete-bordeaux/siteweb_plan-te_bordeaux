@@ -227,19 +227,24 @@ segB.forEach((b,i)=>{b.addEventListener('click',()=>{cfgK=b.dataset.k;segB.forEa
 renderFit();
 document.addEventListener('click',e=>{const b=e.target.closest('[data-salle]');if(b){const s=$('#fSalle');s.value=b.dataset.salle;if(b.tagName==='BUTTON'){location.hash='#devis';}}
  const t=e.target.closest('[data-type]');if(t){$('#fType').value=t.dataset.type;}});
+}
+/* demande de renseignements des salles : aussi sans la liste des salles (DA 54, page servie par le CMS) */
+if($('#quote')){
 const form=$('#quote'),fsum=$('#fsum'),thx=$('#thanks');
+{const ta=$('#fTelAide');if(ta&&!ta.textContent.trim())ta.textContent=lang==='en'?'Your number is only used to contact you about this request, never for advertising.':'Votre numéro sert uniquement à vous recontacter au sujet de cette demande, jamais à des fins publicitaires.';}
 $('#fDate').min=new Date().toISOString().slice(0,10);
 const setErr=(el,msg)=>{const fl=el.closest('.fl');if(!fl)return;fl.classList.toggle('bad',!!msg);const m=fl.querySelector('.msg');if(m)m.textContent=msg||'';el.setAttribute('aria-invalid',msg?'true':'false');};
 form.addEventListener('submit',e=>{e.preventDefault();const errs=[];const chk=(id,cond,msg)=>{const el=$(id);const bad=!cond(el.value.trim());setErr(el,bad?msg:'');if(bad)errs.push([el,msg]);};
  chk('#fType',v=>!!v,'Choisissez un type d’événement.');chk('#fDate',v=>!!v,'Indiquez une date, même approximative.');chk('#fPpl',v=>+v>=1&&+v<=250,'Entre 1 et 250 personnes.');
  chk('#fName',v=>v.length>1,'Indiquez votre nom.');chk('#fMail',v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v),'Vérifiez l’adresse e-mail (exemple : nom@domaine.fr).');
+ if($('#fTel'))chk('#fTel',v=>v.replace(/\D/g,'').length>=9,lang==='en'?'Enter a phone number so we can call you back.':'Indiquez un numéro de téléphone pour que nous puissions vous rappeler.');
  if(!$('#fOk').checked)errs.push([$('#fOk'),'Cochez la case pour que nous puissions vous répondre.']);
  if(errs.length){fsum.innerHTML=(errs.length===1?'Une information manque : ':errs.length+' informations manquent : ')+errs.map(x=>x[1]).join(' ');fsum.classList.add('show');fsum.focus();return;}
  fsum.classList.remove('show');const salle=$('#fSalle');const d=new Date($('#fDate').value+'T12:00:00');
- const rows=[['Événement',$('#fType').value],['Date',d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})],['Durée',$('input[name=dur]:checked').value],['Personnes',$('#fPpl').value],['Salle',salle.value?salle.options[salle.selectedIndex].text:'À conseiller'],['Contact',$('#fMail').value]];
+ const rows=[['Événement',$('#fType').value],['Date',d.toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long',year:'numeric'})],['Durée',$('input[name=dur]:checked').value],['Personnes',$('#fPpl').value],['Salle',salle.value?salle.options[salle.selectedIndex].text:'À conseiller'],['Contact',$('#fMail').value]].concat($('#fTel')&&$('#fTel').value.trim()?[[lang==='en'?'Phone':'Téléphone',$('#fTel').value.trim()]]:[]);
  $('#thxDl').innerHTML=rows.map(([k,v])=>'<dt>'+k+'</dt><dd>'+esc(v)+'</dd>').join('');$('#thxT').textContent='Merci '+$('#fName').value.trim().split(/\s+/)[0]+', c’est bien parti.';
  form.hidden=true;thx.classList.add('show');thx.focus();});
-$('#again').addEventListener('click',()=>{thx.classList.remove('show');form.hidden=false;form.reset();renderFit();$('#fType').focus();});
+$('#again').addEventListener('click',()=>{thx.classList.remove('show');form.hidden=false;form.reset();if(typeof renderFit==='function')renderFit();$('#fType').focus();});
 }
 
 /* ================= médecin des images (contenu) =================

@@ -70,7 +70,51 @@ const CSS_TRIAINA = `
    à 860 px, la lettre restait collée à gauche avec une bande blanche à droite. */
 .mail-frame{max-width:810px}
 .mail-frame table[width="810"]{margin-left:auto;margin-right:auto}
+/* Titres : noir (et rouge pour les mots en accent), jamais le gris des paragraphes d'introduction. */
+:is(.sh,.sh53,.pro54-h) p.t2{color:var(--ink)}
+/* Salles : mention sous le téléphone (obligatoire, jamais utilisé pour de la publicité). */
+.aide54{display:block;margin-top:6px;font-size:.8rem;line-height:1.4;color:var(--ink2)}
 `;
+
+// Cartes d'aperçu des articles et actus (listes, « actus de l'espace ») : titre et chapô limités à 120 caractères,
+// coupés au mot, pour des blocs de même taille. Le CMS impose la même limite aux champs de ces cartes.
+const LIMITE_CARTE = 120;
+function coupeHtml(h, max = LIMITE_CARTE) {
+  const toks = [...h.matchAll(/<[^>]+>|&[#\w]+;|[^<&]+/g)].map((m) => m[0]);
+  const unites = []; // [indice du morceau, caractère ou entité]
+  let avantEspace = true;
+  toks.forEach((t, i) => {
+    if (t[0] === '<') return;
+    if (t[0] === '&') {
+      const esp = t === '&nbsp;' || t === '&#160;';
+      if (esp && avantEspace) return;
+      unites.push([i, t]); avantEspace = esp; return;
+    }
+    for (const c of t.replace(/\s+/g, ' ')) {
+      if (c === ' ' && avantEspace) continue;
+      unites.push([i, c]); avantEspace = c === ' ';
+    }
+  });
+  while (unites.length && (unites.at(-1)[1] === ' ' || unites.at(-1)[1] === '&nbsp;')) unites.pop();
+  if (unites.length <= max) return h;
+  const espace = (u) => u === ' ' || u === '&nbsp;' || u === '&#160;';
+  let fin = max - 1;
+  while (fin > max * 0.6 && !espace(unites[fin][1])) fin--;
+  if (fin <= max * 0.6) fin = max - 1;
+  while (fin > 0 && (espace(unites[fin - 1][1]) || /^[,;:.\-–—(«\[]$/.test(unites[fin - 1][1]))) fin--;
+  const garde = new Map();
+  for (let j = 0; j < fin; j++) garde.set(unites[j][0], (garde.get(unites[j][0]) ?? '') + unites[j][1]);
+  const dernier = unites[fin - 1][0];
+  return toks.map((t, i) => (t[0] === '<' ? t : (garde.get(i) ?? '') + (i === dernier ? '…' : ''))).join('');
+}
+const coupeTitreEtTexte = (bloc) => bloc
+  .replace(/(<(h[2-4])\b[^>]*>)([\s\S]*?)(<\/\2>)/, (_, o, _b, inner, c) => o + coupeHtml(inner) + c)
+  .replace(/(<p\b[^>]*>)([\s\S]*?)(<\/p>)/, (_, o, inner, c) => o + coupeHtml(inner) + c);
+function limiteCartes(h) {
+  return h
+    .replace(/<div class="item [^"]*\bcard\b[^"]*"[^>]*>(?:(?!<div class="item )[\s\S])*?<div class="content">[\s\S]*?<\/div>/g, coupeTitreEtTexte)
+    .replace(/<a class="rc"[^>]*>[\s\S]*?<\/a>/g, coupeTitreEtTexte);
+}
 
 // Contrôle d'âge : passé d'office dans l'aperçu du CMS (pages servies sous /apercu/<jeton>/), jamais sur le site.
 const AGE = "if(sessionStorage.getItem('pb40-age')==='ok')";
@@ -315,6 +359,7 @@ function main() {
     const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
     h = chrome(h, rel ? '/' + rel : '/', lang);
     h = h.replace(AGE, AGE_APERCU);
+    h = limiteCartes(h);
     const f = path.join(OUT, rel, 'index.html');
     fs.mkdirSync(path.dirname(f), { recursive: true });
     fs.writeFileSync(f, h);
