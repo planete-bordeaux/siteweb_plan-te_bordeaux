@@ -16,7 +16,7 @@
     "image": "/_da/img/c_cave_02_cave.webp",
     "image_alt": "Une allée de la Cave des Bordeaux, bordée de casiers de bouteilles",
     "titre": "<span class=\"sr\">La Cave des Bordeaux : </span>Le prix du producteur, la dégustation en plus.",
-    "chapo": "Plus de 500 vins des vignerons de Bordeaux et Bordeaux Supérieur, vendus au prix du domaine. On goûte avant d’acheter, gratuitement, et on repart avec les bons conseils.",
+    "chapo": "Plus de 500 références de vins des producteurs de Bordeaux, Bordeaux Supérieur et Crémant de Bordeaux, vendus au prix propriété. On goûte avant d’acheter, gratuitement, et on repart avec les bons conseils.",
     "liste_li": [
       {
         "element": "<span><span class=\"st\" data-st=\"cave\"><span class=\"lab\">—</span><span class=\"txt\"></span></span><br/>Du lundi au vendredi, 10 h–12 h 30 et 14 h–18 h 30</span>",
@@ -27,7 +27,7 @@
         "modele": "mf2762ce5"
       },
       {
-        "element": "<span><b>Atelier à 8 € par personne</b>, offert dès 150 € d’achat</span>",
+        "element": "<strong>Atelier dégustation à 12 € par personne</strong>, offert dès 150 € d’achat (2 personnes minimum)",
         "modele": "m763d7752"
       },
       {
