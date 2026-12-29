@@ -22,7 +22,13 @@
 'use strict';
 const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
 const { spawn } = require('child_process');
-const ROOT = path.resolve(process.env.SITE_DIR || path.join(__dirname, 'site.nosync'));
+// Site du CMS (PAGES_DIR) avec un volume Railway : les médias vont toujours sur le volume, même si SITE_DIR est oublié
+const VOLUME = process.env.RAILWAY_VOLUME_MOUNT_PATH ? path.resolve(process.env.RAILWAY_VOLUME_MOUNT_PATH) : '';
+const surVolume = (d) => !!VOLUME && (d === VOLUME || d.startsWith(VOLUME + path.sep));
+const ROOT = (() => {
+  const d = path.resolve(process.env.SITE_DIR || path.join(__dirname, 'site.nosync'));
+  return process.env.PAGES_DIR && VOLUME && !surVolume(d) ? path.join(VOLUME, 'site') : d;
+})();
 const DATA = path.resolve(process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(path.dirname(ROOT), 'donnees'));
 const PORT = +process.env.PORT || 8080;
 const CANON = process.env.CANON_HOST || 'www.planete-bordeaux.fr';
@@ -208,7 +214,6 @@ function admin(req, res, rest) {
 // le volume sont copiés depuis l'ancien site vers SITE_DIR/www/… et SITE_DIR/pro/… ; ensuite, plus rien n'en dépend.
 // Après la bascule (www pointe ici), l'ancien site n'est plus joignable à ces adresses : la copie ne se lance plus
 // (il ne manque rien) ; MEDIAS_COPIE=non la désactive. État public, sans détail sensible : /sante/medias
-const VOLUME = process.env.RAILWAY_VOLUME_MOUNT_PATH || '';
 const COPIE = { etat: 'inactive', total: 0, presents: 0, copies: 0, octets: 0, echecs: [] };
 const enPlace = (h, p) => path.join(ROOT, h, p);
 function dejaLa(h, p) {
@@ -225,7 +230,7 @@ async function copieMedias() {
   COPIE.presents = liste.length - manque.length;
   if (!manque.length) { COPIE.etat = 'terminée'; return; }
   // jamais hors d'un volume : le disque d'un conteneur est effacé à chaque déploiement
-  if (process.env.MEDIAS_COPIE !== 'oui' && (!VOLUME || !(ROOT === path.resolve(VOLUME) || ROOT.startsWith(path.resolve(VOLUME) + path.sep)))) { COPIE.etat = 'pas de volume'; return; }
+  if (process.env.MEDIAS_COPIE !== 'oui' && !surVolume(ROOT)) { COPIE.etat = 'aucun volume attaché au service'; return; }
   COPIE.etat = 'en cours';
   console.log('médias : ' + manque.length + ' à copier sur le volume');
   let i = 0;
