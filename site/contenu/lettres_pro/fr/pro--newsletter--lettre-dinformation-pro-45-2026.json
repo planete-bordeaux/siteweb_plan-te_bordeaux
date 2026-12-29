@@ -1,0 +1,598 @@
+{
+  "titre": "n°45 - 5 novembre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-45-2026",
+  "date": "2026-11-04",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "n°45 - 5 novembre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-45-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°45 - 2026 du 5 novembre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "ADHÉRENTS",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/AdobeStock_2040101330-1-300x200.jpeg",
+            "image_alt": "",
+            "modele": "me081b700"
+          },
+          {
+            "texte": "<b data-olk-copy-source=\"MessageBody\">Votre contact :</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a data-linkindex=\"0\" href=\"mailto:accueil@planete-bordeaux.fr\" id=\"OWA97381e76-b92f-e23f-21dc-39a53c3c79c5\" title=\"mailto:accueil@planete-bordeaux.fr\"><b>accueil@planete-bordeaux.pro</b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>05 57 97 19 20 </b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RENCONTRES JURIDIQUES",
+        "liste_div": [
+          {
+            "texte": "vendredis 20 et 27 novembre 2026",
+            "modele": "m447a4f95"
+          },
+          {
+            "modele": "mfb81a701"
+          },
+          {
+            "texte": "2 créneaux d’1 heure sont proposés :",
+            "modele": "mf2c925a4"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Vendredi 20 novembre : </strong>de 15h30 à 16h30.",
+            "modele": "m7fad3fd7"
+          },
+          {
+            "element": "<strong>Vendredi 27 novembre : </strong>de 15h à 16h.",
+            "modele": "m7fad3fd7"
+          }
+        ],
+        "liste_div_2": [
+          {
+            "modele": "mfb81a701"
+          },
+          {
+            "texte": "confidentiels, gratuits et sans engagement juridique",
+            "modele": "mad60906e"
+          },
+          {
+            "texte": "Inscription obligatoire.",
+            "modele": "mf2c925a4"
+          }
+        ],
+        "modele": "m8b36bfe5"
+      },
+      {
+        "titre": "AIDES : CARBURANT",
+        "texte": "<strong>Aide pour l’acquisition de GNR agricole</strong>",
+        "liste_p": [
+          {
+            "texte": "Cette aide consiste en une subvention de 15 centimes d’euro par litre de gazole non routier livré au cours des mois de septembre, octobre, novembre ou décembre 2026.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Demande à déposer via le site du gouvernement (cliquer sur « Domaines, facturation, Remboursement de taxes »)",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>FAIRE LA DEMANDE : <a href=\"https://civb.cmail20.com/t/d-l-wtittik-hjkuzgly-k/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "texte_2": "<strong>Prime carburant : plafond d’exonération relevé</strong>",
+        "liste_p_2": [
+          {
+            "texte": "L’employeur peut prendre en charge tout ou partie des frais de carburant d’un véhicule et des frais d’alimentation d’un véhicule électrique, hybride rechargeable ou hydrogène engagés par ses salariés. Cette prise en charge prend la forme d’une prime carburant, qui peut être exonérée de cotisations sociales.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>PLUS D’INFORMATIONS : <a href=\"https://civb.cmail20.com/t/d-l-wtittik-hjkuzgly-u/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2026-11-04-170035-300x234.png",
+            "image_alt": "",
+            "modele": "mf3200933"
+          }
+        ],
+        "modele": "m892cf4c3"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "INVITATION JURY DÉGUSTATION FINALE SÉLECTION DES BORDEAUX 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons le plaisir de vous inviter en tant que <b>dégustateur professionnel</b> à la finale de la « <b>Sélection des Bordeaux 202</b><b>6</b>  » des AOC Bordeaux rouge et Bordeaux Supérieur rouge.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Elle se déroulera le <b><u>jeudi 26 novembre</u></b><b><u> de 10h</u></b><b><u>30</u></b><b><u> à 12h à Planète Bordeaux</u></b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour vous inscrire, merci de remplir ce questionnaire <b>avant le </b><b>19/11. </b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>INSCRIPTION : </b><b></b><strong><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/dA7vKCvExkzDUHUG6\" rel=\"noopener\" target=\"_blank\" title=\"https://forms.gle/dA7vKCvExkzDUHUG6\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Capture-decran-2026-11-04-144409-295x300.png",
+            "image_alt": "",
+            "modele": "m7fffd54c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : <span data-olk-copy-source=\"MessageBody\">Claire BERTECHE-GASQUY</span></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\"><strong>claire.berteche-gasquy@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m46ab7708"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Colerettes_Bordeaux-CLARET-09-300x185.png",
+            "image_alt": "",
+            "modele": "m8e553a12"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Annabelle MEFFRE</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:contact.promotion@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>contact.promotion@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "PLV BORDEAUX CLARET",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>2 articles spécifiques au Bordeaux Claret</strong> vont être proposés aux producteurs :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Sac 1 bouteille",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Collerette bouteille",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une prise en charge de 75% du coût de commande sera proposée par le Syndicat, pour les opérateurs remplissant les 2 critères d’attribution suivants :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Être à jour de ses cotisations au Syndicat des Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Avoir revendiqué du Bordeaux Claret en 2025 ou à venir pour 2026",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_div": [
+          {
+            "texte": "Date limite de commande : lundi 16 novembre à 9h",
+            "modele": "m46266631"
+          },
+          {
+            "modele": "m74ae62d1"
+          }
+        ],
+        "texte": "<strong>FORMULAIRE COMMANDE : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSd1miMEM2YGAL82KIGQcQiIGr88yQq0FFeIXBw6kuFTlqulIA/viewform?usp=publish-editor\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+        "modele": "m27678944"
+      },
+      {
+        "titre": "RÉUNION CLARET : RETOURS D’EXPÉRIENCES 2026",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous aimerions organiser une réunion d’échanges sur les enseignements de l’année 2026 afin d’améliorer la transformation commerciale 2027. Nous vous proposons de nous retrouver <strong>le jeudi 19 novembre de 17h à 19h30 à Planète Bordeaux.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "L’objectif est triple :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Partager les retours des clients et des consommateurs suite au lancement",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Échanger sur les actions de promotion à construire ensemble",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déguster les Bordeaux Claret 2025 afin de comprendre l’étendue des possibilités",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Cette réunion est ouverte à tous les professionnels : producteurs, négociants, œnologues… que vous produisiez ou non du Claret.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Colerettes_Bordeaux-CLARET-07-300x300.png",
+            "image_alt": "",
+            "modele": "m3c5b4d02"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTIONS : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLScQrnoHeqHqpQsAiMnOM0C9lJck0dSWnCW_lYhE1yfGWFfIeg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI </a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Votre inscription permettra de prévoir l’accueil en conséquence.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "mf95856fb"
+      },
+      {
+        "titre": "MATCH RUGBY UBB – MONTPELLIER HÉRAULT RUGBY",
+        "liste_p": [
+          {
+            "texte": "<strong>Samedi 28 novembre 2026, 14h30</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Horaire susceptible d’être avancé à 13h30 en fonction du parcours de l’équipe en Nations Cup.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "mf187dd8c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:accueil@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>accueil@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m7aa664e0"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des places en catégorie 6 sont disponibles pour partager ce moment avec vos familles, fournisseurs et salariés.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité (66 en tout)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>2 places maximum par opérateur</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS : </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdej5n82Q1pIr98zQNEyMmJEne60OHLNcDYZ7IvpMRWIEyfaw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Ouverture des demandes le lundi 16 novembre à 9h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Clôture des demandes le jeudi 19 novembre à 9h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce formulaire est une demande et non une confirmation de réservation. Merci d’attendre le mail de confirmation qui vous sera envoyé avant le match.",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AU RÉCEPTIF",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons <strong>2 opérateurs</strong> pour présenter leurs vins lors du <strong>réceptif d’avant-match le samedi 28 novembre.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour chaque match, nous aurons besoin de <strong>42 bouteilles de rouge, 18 de blanc et 18 de rosé, en AOP Bordeaux ou Bordeaux Supérieur.</strong> Celles-ci seront réparties entre les 2 opérateurs sélectionnés.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Chacun pourra venir avec un accompagnateur·rice et bénéficiera de 2 places en catégorie 6 pour assister à la rencontre.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PARTICIPATION : </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLScW6-rV2hXVV26CH9vsXsUrzDqOsAYTulkaQChrazezIM0FWg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Ouverture des demandes le jeudi 12 novembre à 9h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Clôture des demandes le lundi 16 novembre à 9h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil</strong> (entre 2,95 € et 4,20 € HT, selon le profil).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m5e95b675"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">LE GDON EST SUR LINKEDIN</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Rejoignez-nous pour être informé sur :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Les actualités,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les informations techniques,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "La flavescence dorée et la cicadelle vectrice,",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les stratégies de gestion et de prévention.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>POUR SUIVRE LA PAGE : <a href=\"https://www.linkedin.com/company/gdon-des-bordeaux/posts/?feedView=all\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/LinkedIn_icon.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "mb75c533e"
+          }
+        ],
+        "modele": "ma5f82ac8"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\r\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\r\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\r\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\r\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

@@ -1,0 +1,729 @@
+{
+  "titre": "n°49 - 3 décembre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-49-2026",
+  "date": "2026-12-02",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "n°49 - 3 décembre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-49-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°49 - 2026 du 3 décembre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "VOTRE SYNDICAT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">ALERTE – TENTATIVE DE FRAUDE</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Nous avons été informés que certains d’entre vous ont reçu un email annonçant une prétendue « réorganisation de notre gestion comptable » et communiquant de nouvelles coordonnées bancaires pour le règlement de nos factures.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous confirmons que ce message est frauduleux et n’émane pas de notre structure. Nos coordonnées bancaires n’ont pas été modifiées.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous demandons de ne procéder à aucun paiement, de ne transmettre aucun document et de ne donner aucune suite à ce message.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En cas de doute, vous pouvez contacter le service comptabilité du Syndicat.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Service comptabilité</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:compta@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\">compta@planete-bordeaux.pro</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 34</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m43d4d401"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">PRIME D’ARRACHAGE</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Nous vous rappelons les échéances suivantes si vous avez demandé des primes d’arrachage :</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<b>Arrachage des parcelles : avant le 31 décembre 2026</b>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déclaration de fin de travaux d’arrachage sur le site des douanes : avant le 31 janvier 2027",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Demande de paiement : avant le 7 mars 2027 à midi",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il n’y aura pas de report de ces dates et des sanctions seront appliquées en fonction du non-respect de ces règles.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "https://upload.wikimedia.org/wikipedia/fr/b/be/FranceAgrimer_logo.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+            "image_alt": "FranceAgriMer — Wikipédia",
+            "modele": "m3293d640"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : <a href=\"https://www.franceagrimer.fr/\" rel=\"noopener\" target=\"_blank\">FranceAgriMer</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m550bdb2d"
+      },
+      {
+        "titre": "DISTILLATION DE CRISE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Une troisième période de distillation de crise est ouverte pour consommer le reliquat d’enveloppe, dans les mêmes conditions que les précédentes.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le <b>dépôt des engagements</b> sur le PAD de France Agrimer doit être réalisé <b>avant le 13 janvier 2027 à midi.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Les opérateurs doivent passer par le distillateur qu’ils ont désigné.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>SYNTHÈSE DES CONDITIONS : <a href=\"/pro/wp-content/uploads/DISTILLATION-DE-CRISE-2026-2027.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DÉCISION FAM : <a href=\"/pro/wp-content/uploads/INTV-GPASV-2026-077_decision-DC-3eme-periode.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "modele": "mc07ce3b8"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">RENCONTRES PROFESSIONNELLES</span>",
+        "liste_p": [
+          {
+            "texte": "<strong> Wine Paris 2027</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le Syndicat sera présent sur le salon Wine Paris 2027, <strong>stand H7.1 – D017</strong>, du 15 au 17 février 2027.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "texte": "<strong>6 espaces de rendez-vous seront à votre disposition</strong>, composés d’une table et de chaises, pour accueillir jusqu’à 4 personnes.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m890d3837"
+          },
+          {
+            "texte": "Si vous souhaitez réserver des créneaux pour recevoir vos clients et prospects sur le stand du Syndicat, inscrivez-vous.",
+            "modele": "m77bd4ac8"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/wine-paris-300x164.jpg",
+            "image_alt": "",
+            "modele": "m450ca14d"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "texte": "<b>INSCRIPTION : <a href=\"https://forms.gle/gCMqoxLp1qfNv7zL8\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>Modalités de réservation :</b>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Réservation par créneau d’1h",
+            "modele": "m3f909a55"
+          },
+          {
+            "element": "Tarif : 50 € HT par rendez-vous réalisé. Facturation après le salon",
+            "modele": "m3f909a55"
+          },
+          {
+            "element": "Attribution des créneaux par ordre d’arrivée des inscriptions, selon les disponibilités",
+            "modele": "m3f909a55"
+          },
+          {
+            "element": "3 rendez-vous maximum par opérateur, avec possibilité de créneaux supplémentaires le mercredi",
+            "modele": "m3f909a55"
+          },
+          {
+            "element": "Cotisations au Syndicat des Bordeaux et à l’interprofession CIVB à jour.",
+            "modele": "m3f909a55"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m8d6b4c9c"
+          },
+          {
+            "texte": "A la différence des années précédentes, il n’y aura pas d’espace de free tasting sur le stand du Syndicat des Bordeaux. Le CIVB sera présent avec un free tasting représentant tous les territoires bordelais.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "modele": "m91a006a7"
+      },
+      {
+        "titre": "RAPPEL – MARCHÉ DE NOËL DES BORDEAUX",
+        "liste_p": [
+          {
+            "texte": "<strong>Présentez vos vins aux visiteurs</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "A l’occasion du marché de Noël des Bordeaux, nous recherchons encore <strong>2 à 3 opérateurs souhaitant promouvoir leurs vins</strong> au public, sur la journée du<strong> dimanche 13 décembre. </strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>INSCRIPTION : </b><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/5PvqqSsVEtAhv5fn7\" id=\"OWAd3b3ebb3-b3fc-90e3-317a-c33fc501cd1d\" rel=\"noopener\" target=\"_blank\" title=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01RUwMCBQFXCksCBgMOS1VVVVZLAQUGUUtTAAQABAMGAl4GUwYYBwMOUAQGBQpLUQcEUktXClJSS1xSUwcaDAAHAgkEAAIKBwoHSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\"><b><u>CLIQUEZ ICI</u></b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En 2025, le Marché de Noël a accueilli plus de 1 000 visiteurs et près de 1 300 bouteilles ont été vendues à la Cave des Bordeaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous comptons sur vous pour en parler à votre entourage (famille, amis, clients…), nous suivre sur Instagram <a href=\"https://www.instagram.com/planeteBordeaux/\" rel=\"noopener\" target=\"_blank\"><strong>@planetebordeaux</strong></a> et partager nos publications.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Flyer-Le-Marche-de-Noel-des-Bordeaux-2026_Recto-213x300.jpg",
+            "image_alt": "",
+            "modele": "m088325ec"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b>Votre contact : </b><b>Raphael NÉMOND – 05 57 97 19 38 </b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" href=\"mailto:raphael.nemond@planete-bordeaux.fr\" id=\"OWA611b5cf6-38f9-7cc7-486e-ac4010fe59b6\" rel=\"noopener\" target=\"_blank\" title=\"mailto:raphael.nemond@planete-bordeaux.fr\"><b><u>raphael.nemond@planete-bordeaux.fr</u></b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "m6ce0cdaa"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/visuel_eventalaUne_rencontresPRO-300x133.jpg",
+            "image_alt": "",
+            "modele": "m7684aa6b"
+          },
+          {
+            "image": "/pro/wp-content/uploads/TDV_SD_02_070424_AV-114-1024x683-1-300x200.jpg",
+            "image_alt": "",
+            "modele": "mb990f362"
+          },
+          {
+            "texte": "DÉROULÉ DE L’ÉVÉNEMENT : <a href=\"/pro/wp-content/uploads/Explications-partenariat-TDV-pour-operateurs.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "texte_2": "INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfM2Kvcoe3-Z9pOHJevzwCWQNOqKMuOZ8UR7RjoE3ma4bN-rQ/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "m700d0a06"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Stéphanie SINOQUET </strong><br/>\n<a href=\"mailto:stephanie.sinoquet@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>stephanie.sinoquet@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "RAPPEL – RENCONTRES PROS <br/>\nTERRE DE VINS",
+        "liste_p_2": [
+          {
+            "texte": "Nous allons être partenaires des « Rencontres Pros » de Terre de vins. Cet évènement BTOB permet à des opérateurs de vin de rencontrer et faire déguster leurs vins à des professionnels des circuits sélectifs (CHR et cavistes) les dimanche 21 mars et lundi 22 mars 2027, à Paris.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Plutôt que de vous inscrire en direct sur la journée du 22, nous vous proposons de bénéficier de notre partenariat.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous recherchons 4 opérateurs de Crémant de Bordeaux et 4 opérateurs de Bordeaux Claret.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions de participation : </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "texte": "Être en mesure de commercialiser en direct dans ces circuits (caviste ou restauration)",
+            "modele": "m4f4ccc4b"
+          },
+          {
+            "texte": "Frais de participation : 750 € HT/opérateur",
+            "modele": "m7f059d61"
+          },
+          {
+            "texte": "Vins à fournir gratuitement",
+            "modele": "m7f059d61"
+          },
+          {
+            "texte": "Frais de déplacements à votre charge",
+            "modele": "m4f4ccc4b"
+          }
+        ],
+        "modele": "mf14cf6ef"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "image": "/pro/wp-content/uploads/Degustation_Decanter-Rouge_Syndicat-des-Bordeaux_Juillet-2026-rotated-e1796219732469-300x270.jpeg",
+            "image_alt": "",
+            "modele": "m689bb829"
+          },
+          {
+            "modele": "m98ea6bcf"
+          },
+          {
+            "texte": "<strong><span data-olk-copy-source=\"MessageBody\">Votre contact : Cécile FREMONT</span></strong>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" href=\"mailto:cecile.fremont@planete-bordeaux.fr\" title=\"mailto:cecile.fremont@planete-bordeaux.fr\"><strong>cecile.fremont@planete-bordeaux.fr</strong></a>",
+            "modele": "m156e4dd5"
+          },
+          {
+            "texte": "<strong>05 57 97 90 48 / 07 50 54 04 18</strong>",
+            "modele": "m156e4dd5"
+          }
+        ],
+        "titre": "PUBLIREPORTAGE DECANTER",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "La journaliste Valeria TENISON est venue en juillet dernier déguster <strong>112 références</strong> en <strong>AOP Bordeaux rouge</strong> et <strong>Bordeaux Supérieur rouge</strong>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Un article de 4 pages a été publié dans le numéro de décembre du magazine Decanter.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>LIRE L’ARTICLE : <a href=\"/pro/wp-content/uploads/Bordeaux-Bdx-sup-12-26_compressed.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "md89218ef"
+      },
+      {
+        "sous_titre": "ŒNOTOURISME",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/A-vos-agendas-_-fetes-oenotouristiques-de-Bordeaux-300x200.png",
+            "image_alt": "",
+            "modele": "m99694aea"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Claire BERTECHE-GASQUY</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:claire.berteche-gasquy@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>claire.berteche-gasquy@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 22 / 07 50 54 06 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "À VOS AGENDAS : PARTAGEZ VOS ÉVÉNEMENTS DE FIN D’ANNÉE !",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Portes ouvertes, marchés de Noël, animations au domaine, dégustations ou encore idées de sorties festives… avant le lundi 7 janvier.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Vous organisez des événements au sein de votre propriété en décembre ?",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Faites-nous en part ! Nous souhaitons mettre en lumière vos initiatives œnotouristiques de fin d’année et relayer vos événements auprès du grand public sur nos réseaux sociaux.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m3033f193"
+          },
+          {
+            "texte": "<b>Pour bénéficier de cette visibilité, envoyez-nous vos informations : date, lieu, descriptif, visuel…</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous comptons sur vous pour faire rayonner les propriétés et les appellations à l’approche des fêtes !",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "ma6827423"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Loupiac_parcelle-SauvignonB-1-300x300.jpg",
+            "image_alt": "",
+            "modele": "mab6a2dbf"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">gdon@gdon-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "titre": "<span data-olk-copy-source=\"MessageBody\">TRAITEMENT DES DONNÉES EN COURS</span>",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Les observations de la campagne 2026 sont </span><span data-olk-copy-source=\"MessageBody\">en cours d’analyse et de traitement.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Si vous avez des pieds marqués à la peinture rouge, vous recevrez un courrier en début d’année vous indiquant si les ceps sont à arracher et leur nombre par parcelle.</span>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "N’hésitez pas à contacter le GDON si vous avez des questions.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>En savoir plus sur l’arrachage : <a href=\"https://www.gdon-bordeaux.fr/lutter/eliminer-les-pieds-malades/arracher-les-pieds-malades/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2a7a5b3d"
+      },
+      {
+        "sous_titre": "INFORMATION INDÉPENDANTE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "VINALIES 2027 : LES INSCRIPTIONS SONT OUVERTES",
+        "liste_div": [
+          {
+            "liste_p": [
+              {
+                "texte": "L’Union des Œnologues de France ouvre les inscriptions à ses deux concours 2027. <strong>Les Vinalies Internationales</strong> se tiendront à Nice et les <strong>Vinalies France</strong> se dérouleront en région. Cette édition 2027 arrive avec des tarifs en baisse, de nouvelles médailles et un nouveau site.",
+                "modele": "m334e56af"
+              },
+              {
+                "modele": "m696c7cfd"
+              },
+              {
+                "texte": "<strong>Vinalies Internationales</strong>",
+                "modele": "m334e56af"
+              }
+            ],
+            "liste_li": [
+              {
+                "element": "Inscriptions jusqu’au 7 février 2027",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "Concours du 26 février au 2 mars 2027, résultats le 5 mars",
+                "modele": "mbfd5a2c4"
+              }
+            ],
+            "liste_p_2": [
+              {
+                "modele": "m47ef534c"
+              },
+              {
+                "texte": "<strong>Vinalies France</strong>",
+                "modele": "m334e56af"
+              }
+            ],
+            "liste_li_2": [
+              {
+                "element": "Inscriptions du 2 décembre 2026 au 20 février 2027",
+                "modele": "mbfd5a2c4"
+              },
+              {
+                "element": "Concours en région du 6 au 20 mars 2027, résultats le 21 mars",
+                "modele": "mbfd5a2c4"
+              }
+            ],
+            "modele": "m3f1c1f07"
+          },
+          {
+            "modele": "m7603bbc2"
+          }
+        ],
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "liste_div_2": [
+          {
+            "liste_p": [
+              {
+                "texte": "<strong>TÉLÉCHARGER LE COMMUNIQUÉ : <a href=\"/pro/wp-content/uploads/CP-ANNONCE-CONCOURS-VINALIES-INTERNATIONALES-2027-VFr.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+                "modele": "ma258356e"
+              },
+              {
+                "texte": "<strong>SITE WEB : <a href=\"https://concours-oenologues.com/fr\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+                "modele": "ma258356e"
+              }
+            ],
+            "modele": "m3c58068f"
+          },
+          {
+            "modele": "mca7e3d4b"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "image": "/pro/wp-content/uploads/Medaille-2027-300x271.png",
+            "image_alt": "",
+            "modele": "meb69680d"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Helga Barroso</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong> <a href=\"mailto:h.barroso@oenologuesdefrance.fr\">h.barroso@oenologuesdefrance.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>01 58 52 20 28</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m63143c41"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\r\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\r\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\r\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\r\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

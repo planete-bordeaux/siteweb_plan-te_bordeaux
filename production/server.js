@@ -203,6 +203,64 @@ function admin(req, res, rest) {
   texte(res, 404, 'Introuvable');
 }
 
+// ---------- copie des médias de l'ancien site sur le volume (une fois, avant la bascule DNS)
+// production/medias.tsv liste tous les fichiers appelés par le site. Au démarrage sur Railway, ceux qui manquent sur
+// le volume sont copiés depuis l'ancien site vers SITE_DIR/www/… et SITE_DIR/pro/… ; ensuite, plus rien n'en dépend.
+// Après la bascule (www pointe ici), l'ancien site n'est plus joignable à ces adresses : la copie ne se lance plus
+// (il ne manque rien) ; MEDIAS_COPIE=non la désactive. État public, sans détail sensible : /sante/medias
+const VOLUME = process.env.RAILWAY_VOLUME_MOUNT_PATH || '';
+const COPIE = { etat: 'inactive', total: 0, presents: 0, copies: 0, octets: 0, echecs: [] };
+const enPlace = (h, p) => path.join(ROOT, h, p);
+function dejaLa(h, p) {
+  const essais = [enPlace(h, p), path.join(ROOT, h === 'pro' ? 'pro' : '', p)];
+  return essais.some((f) => { try { const st = fs.statSync(f); return st.isFile() && st.size > 0; } catch (e) { return false; } });
+}
+async function copieMedias() {
+  if (!PAGES || process.env.MEDIAS_COPIE === 'non') return;
+  let liste;
+  try { liste = fs.readFileSync(path.join(__dirname, 'medias.tsv'), 'utf8').split('\n').filter(Boolean).map((l) => l.split('\t')); } catch (e) { return; }
+  liste = liste.filter(([h, p]) => (h === 'www' || h === 'pro') && p && p.startsWith('/wp-content/') && !p.split('/').includes('..'));
+  COPIE.total = liste.length;
+  const manque = liste.filter(([h, p]) => !dejaLa(h, p));
+  COPIE.presents = liste.length - manque.length;
+  if (!manque.length) { COPIE.etat = 'terminée'; return; }
+  // jamais hors d'un volume : le disque d'un conteneur est effacé à chaque déploiement
+  if (process.env.MEDIAS_COPIE !== 'oui' && (!VOLUME || !(ROOT === path.resolve(VOLUME) || ROOT.startsWith(path.resolve(VOLUME) + path.sep)))) { COPIE.etat = 'pas de volume'; return; }
+  COPIE.etat = 'en cours';
+  console.log('médias : ' + manque.length + ' à copier sur le volume');
+  let i = 0;
+  const un = async ([h, p]) => {
+    const f = enPlace(h, p), tmp = f + '.part';
+    for (let essai = 1; ; essai++) {
+      try {
+        const st = fs.statfsSync(ROOT);
+        if (st.bavail * st.bsize < 100e6) { COPIE.etat = 'volume plein'; return; }
+        const r = await fetch('https://' + h + '.planete-bordeaux.fr' + encodeURI(p).replace(/[?#]/g, encodeURIComponent),
+          { headers: { 'user-agent': 'PlaneteBordeaux-Copie/1.0' }, signal: AbortSignal.timeout(180000) });
+        if (!r.ok || (r.headers.get('content-type') || '').startsWith('text/html')) {
+          await r.arrayBuffer().catch(() => {});
+          if (r.status >= 500 || r.status === 429) throw new Error('statut ' + r.status);
+          COPIE.echecs.push(h + p); return;
+        }
+        const b = Buffer.from(await r.arrayBuffer());
+        const attendu = +r.headers.get('content-length');
+        if (!b.length || (attendu && !r.headers.get('content-encoding') && attendu !== b.length)) throw new Error('fichier incomplet');
+        await fs.promises.mkdir(path.dirname(f), { recursive: true });
+        await fs.promises.writeFile(tmp, b); await fs.promises.rename(tmp, f);
+        COPIE.copies++; COPIE.octets += b.length; return;
+      } catch (e) {
+        if (essai >= 4) { COPIE.echecs.push(h + p); return; }
+        await new Promise((ok) => setTimeout(ok, 2000 * essai));
+      }
+    }
+  };
+  fs.mkdirSync(ROOT, { recursive: true });
+  const ouvrier = async () => { while (i < manque.length && COPIE.etat === 'en cours') await un(manque[i++]); };
+  await Promise.all(Array.from({ length: 6 }, ouvrier));
+  if (COPIE.etat === 'en cours') COPIE.etat = 'terminée';
+  console.log('médias : ' + COPIE.etat + ', ' + COPIE.copies + ' copiés, ' + COPIE.echecs.length + ' échecs');
+}
+
 // médias de l'ancien site (www ou pro), relayés tels quels ; mis en cache une journée par le navigateur
 function relaie(req, res, rest, extra) {
   const pro = rest.startsWith('/pro/');
@@ -230,6 +288,7 @@ http.createServer((req, res) => {
   const url = req.url || '/';
   const i = url.indexOf('?'), p0 = i < 0 ? url : url.slice(0, i), q = i < 0 ? '' : url.slice(i + 1);
   if (p0 === '/sante') return texte(res, 200, 'ok');
+  if (p0 === '/sante/medias') return texte(res, 200, JSON.stringify({ ...COPIE, manquants: Math.max(0, COPIE.total - COPIE.presents - COPIE.copies) }), 'application/json');
   let rest;
   try { rest = decodeURIComponent(p0) || '/'; } catch (e) { return texte(res, 400, 'Adresse invalide'); }
   if (rest === '/_depot' && (req.method === 'PUT' || req.method === 'POST')) return depot(req, res);
@@ -283,12 +342,17 @@ http.createServer((req, res) => {
   essais.push(path.join(dir, 'index.html'));
   let f = essais.find(isFile);
   if (!f && PAGES && path.extname(rest)) f = secours(rest);
-  // Avant la bascule (adresse Railway) : médias de l'ancien site absents du volume → relayés depuis l'ancien site en
-  // ligne (pas de redirection : l'aperçu du CMS ne suit pas une redirection vers un autre site).
-  if (!f && PAGES && ailleurs && /^\/(pro\/)?wp-content\//.test(rest)) return relaie(req, res, rest, extra);
+  // adresses à emoji : la DA range ces pages sous leur nom encodé (« …-%f0%9f%93%a2 »)
+  if (!f && /[^\x00-\x7f]/.test(rest)) {
+    const enc = path.join(S.root, encodeURI(rest).toLowerCase(), 'index.html');
+    if (enc.startsWith(S.root + path.sep) && isFile(enc)) f = enc;
+  }
+  // Pendant la copie seulement (adresse Railway) : médias pas encore sur le volume → relayés depuis l'ancien site
+  // (pas de redirection : l'aperçu du CMS ne suit pas une redirection vers un autre site). Copie finie : plus aucun appel.
+  if (!f && PAGES && ailleurs && COPIE.etat !== 'terminée' && /^\/(pro\/)?wp-content\//.test(rest)) return relaie(req, res, rest, extra);
   if (f) return sendFile(req, res, f, 200, extra);
   const en = /^\/(pro\/)?en(\/|$)/.test(rest) && path.join(S.root, 'en', '404', 'index.html');
   const f404 = en && isFile(en) ? en : path.join(S.root, '404', 'index.html');
   if (isFile(f404)) return sendFile(req, res, f404, 404, extra);
   res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); res.end('Page introuvable');
-}).listen(PORT, () => console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + (PAGES ? PAGES + ' puis ' : '') + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'));
+}).listen(PORT, () => { copieMedias().catch((e) => console.error('médias :', e)); console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + (PAGES ? PAGES + ' puis ' : '') + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'); });

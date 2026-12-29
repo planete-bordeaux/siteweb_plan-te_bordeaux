@@ -1,0 +1,783 @@
+{
+  "titre": "n°48 - 26 novembre 2026",
+  "url": "/pro/newsletter/lettre-dinformation-pro-48-2026",
+  "date": "2026-11-18",
+  "seo": {
+    "title": "Lettre d'information Planète Bordeaux Pro"
+  },
+  "mail_h": {
+    "lien": "Espace adhérent",
+    "lien_adresse": "/pro",
+    "lien_2": "L’Info des Bordeaux 2026",
+    "lien_2_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026",
+    "texte": "<span class=\"tag\" style=\"--c:var(--rouge);--tc:#fff\">Lettre d’information</span>",
+    "texte_2": "n°48 - 26 novembre 2026",
+    "bouton": "Retour à la liste",
+    "bouton_adresse": "/pro/actus/bordeaux-info/linfo-des-bordeaux-2026"
+  },
+  "lettre": {
+    "texte": "<a href=\"/pro/newsletter/lettre-dinformation-pro-48-2026\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+    "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-left-2024-A.jpg",
+    "image_alt": "Planète Bordeaux Pro",
+    "image_2": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-top-right-2024-A.jpg",
+    "image_2_alt": "Planète Bordeaux Pro",
+    "texte_2": "N°48 - 2026 du 26 novembre 2026",
+    "image_3": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/header-bottom-2024-A.jpg",
+    "image_3_alt": "Planète Bordeaux Pro",
+    "tables": [
+      {
+        "sous_titre": "VOTRE SYNDICAT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "VIGILANCE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous avons été informés que certains d’entre vous auraient reçu un email annonçant une « Réorganisation de notre gestion comptable ». Ce message vous demande de fournir « l’ensemble des factures impayées à ce jour » et vous communique de nouvelles coordonnées bancaires, censées remplacer celles actuellement utilisées, pour le règlement des factures.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il s’agit d’un email malveillant dont nous ne sommes pas à l’origine. Nos coordonnées bancaires n’ont pas été modifiées.<strong> Surtout, ne procédez à aucun paiement et ne donnez pas suite à cette sollicitation.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "En cas de doute, contactez-nous directement.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mb414347e"
+      },
+      {
+        "sous_titre": "TECHNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">PRIME D’ARRACHAGE</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<span data-olk-copy-source=\"MessageBody\">Nous vous rappelons les échéances suivantes si vous avez demandé des primes d’arrachage :</span>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<b>Arrachage des parcelles : avant le 31 décembre 2026</b>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déclaration de fin de travaux d’arrachage sur le site des douanes : avant le 31 janvier 2027",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Demande de paiement : avant le 7 mars 2027 à midi",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Il n’y aura pas de report de ces dates et des sanctions seront appliquées en fonction du non-respect de ces règles.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Pour information, il n’y aura pas de prime d’arrachage en 2027.",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "https://upload.wikimedia.org/wikipedia/fr/b/be/FranceAgrimer_logo.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=original",
+            "image_alt": "FranceAgriMer — Wikipédia",
+            "modele": "m3293d640"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : <a href=\"https://www.franceagrimer.fr/\" rel=\"noopener\" target=\"_blank\">FranceAgriMer</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "ma71bcb35"
+      },
+      {
+        "sous_titre": "PROMO FRANCE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "MATCH RUGBY UBB – DHL STORMERS en CCUP",
+        "liste_p": [
+          {
+            "texte": "<strong>Dimanche 13 décembre 2026, 16h15</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "image": "/pro/wp-content/uploads/1200px-Logo_Union_Bordeaux_Begles_2018.svg_-300x300.png",
+            "image_alt": "",
+            "modele": "mf187dd8c"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:accueil@planete-bordeaux.fr\" rel=\"noopener\" target=\"_blank\"><strong>accueil@planete-bordeaux.fr</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 57 97 19 20</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "me0769b91"
+      },
+      {
+        "titre": "PLACES POUR LE MATCH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Des places en catégorie 6 sont disponibles pour partager ce moment avec vos familles, fournisseurs et salariés.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Nombre de places limité (66 en tout)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Réservées aux opérateurs produisant des AOP Bordeaux, Bordeaux Supérieur, Crémant de Bordeaux",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Une seule demande par structure est acceptée",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>2 places maximum par opérateur</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE BILLETS : </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdej5n82Q1pIr98zQNEyMmJEne60OHLNcDYZ7IvpMRWIEyfaw/viewform?usp=header\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Ouverture des demandes le lundi 30 novembre à 9h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<em>Clôture des demandes le jeudi 3 décembre à 9h.</em>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Ce formulaire est une demande et non une confirmation de réservation. Merci d’attendre le mail de confirmation qui vous sera envoyé avant le match.",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre_2": "OPÉRATEURS AU RÉCEPTIF",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous recherchons <strong>2 opérateurs</strong> pour présenter leurs vins lors du <strong>réceptif d’avant-match le samedi 28 novembre.</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Pour chaque match, nous aurons besoin de <strong>42 bouteilles de rouge, 18 de blanc et 18 de rosé, en AOP Bordeaux ou Bordeaux Supérieur.</strong> Celles-ci seront réparties entre les 2 opérateurs sélectionnés.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Chacun pourra venir avec un accompagnateur·rice et bénéficiera de 2 places en catégorie 6 pour assister à la rencontre.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>DEMANDE DE PARTICIPATION : </strong><a href=\"https://docs.google.com/forms/d/e/1FAIpQLScW6-rV2hXVV26CH9vsXsUrzDqOsAYTulkaQChrazezIM0FWg/viewform?usp=header\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Les vins seront achetés par le Syndicat des Bordeaux, au tarif stock outil</strong> (entre 2,95 € et 4,20 € HT, selon le profil).",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous vous contacterons directement pour vous confirmer votre participation, le cas échéant.",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m20958371"
+      },
+      {
+        "titre": "RENCONTRES PROS <br/>\nTERRE DE VINS",
+        "liste_p": [
+          {
+            "texte": "Nous allons être partenaires des « Rencontres Pros » de Terre de vins. Cet évènement BTOB permet à des opérateurs de vin de rencontrer et faire déguster leurs vins à des professionnels des circuits sélectifs (CHR et cavistes) les dimanche 21 mars et lundi 22 mars 2027, à Paris.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Plutôt que de vous inscrire en direct sur la journée du 22, nous vous proposons de bénéficier de notre partenariat.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous recherchons 4 opérateurs de Crémant de Bordeaux et 4 opérateurs de Bordeaux Claret.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions de participation : </strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "texte": "Être en mesure de commercialiser en direct dans ces circuits (caviste ou restauration)",
+            "modele": "m4f4ccc4b"
+          },
+          {
+            "texte": "Frais de participation : 750 € HT/opérateur",
+            "modele": "m7f059d61"
+          },
+          {
+            "texte": "Vins à fournir gratuitement",
+            "modele": "m7f059d61"
+          },
+          {
+            "texte": "Frais de déplacements à votre charge",
+            "modele": "m4f4ccc4b"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/visuel_eventalaUne_rencontresPRO-300x133.jpg",
+            "image_alt": "",
+            "modele": "m7c7323a6"
+          },
+          {
+            "image": "/pro/wp-content/uploads/TDV_SD_02_070424_AV-114-1024x683-1-300x200.jpg",
+            "image_alt": "",
+            "modele": "m6423c8bb"
+          },
+          {
+            "texte": "DÉROULÉ DE L’ÉVÉNEMENT : <a href=\"/pro/wp-content/uploads/Explications-partenariat-TDV-pour-operateurs.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "texte_2": "INSCRIPTION : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSfM2Kvcoe3-Z9pOHJevzwCWQNOqKMuOZ8UR7RjoE3ma4bN-rQ/viewform?usp=header\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a>",
+            "modele": "m700d0a06"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : Stéphanie SINOQUET </strong><br/>\n<a href=\"mailto:stephanie.sinoquet@planete-bordeaux.pro\" rel=\"noopener\" target=\"_blank\"><strong>stephanie.sinoquet@planete-bordeaux.pro</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "mbdedd66c"
+      },
+      {
+        "titre": "GUIDE HACHETTE DES VINS",
+        "liste_p": [
+          {
+            "texte": "<strong>Édition 2028</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Les dégustations pour le Guide Hachette édition 2028 commencent. Le premier <strong>appel à échantillons</strong> concerne les vins suivants :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<strong>Bordeaux rouge 2024</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Bordeaux Supérieur rouge 2024</strong>",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>INSCRIPTION</strong> : <strong><a href=\"/pro/wp-content/uploads/Fiche-inscription-producteurs-Guide-hachette-2028.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "Dépôt les <strong>lundi 14 </strong>et <strong>mardi 15 décembre 2026</strong>, de 10h à 12h et de 14h à 17h, à l’accueil du Syndicat des Bordeaux.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Joindre <u>pour chaque vin</u> une <strong>fiche de présentation</strong> intégralement remplie, accompagnée de son <u>étiquette et sa contre-étiquette agrafées</u>.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "image": "/pro/wp-content/uploads/Guide-Hachette2-300x234-1.jpg",
+        "image_alt": "",
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>CALENDRIER DES DÉPÔTS : <a href=\"/pro/wp-content/uploads/Planning-depot-Beychac-et-Caillau_Guide-hachette-2028.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Conditions :</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_3": [
+          {
+            "element": "Les vins ne doivent pas déjà avoir été décrits dans le Guide 2027.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins doivent être sur le marché à l’automne 2027.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Ne présenter qu’un millésime par AOP",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les vins de marque sont limités à 3 vins toutes AOP confondues.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Les négociants ne peuvent présenter que les domaines dont ils ont l’exclusivité.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Déposer <strong>2 </strong><strong>échantillons par vin, capsulés en CRD, </strong>dont une bouteille nue, étiquette <strong><span>retenue par un élastique uniquement</span>.</strong>",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bien noter sur le carton : Guide Hachette des Vins + nom de l’appellation",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Votre contact : François MERVEILLEAU</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a href=\"mailto:merveilleau.francois@outlook.fr\"><strong>merveilleau.francois@outlook.fr</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m2920fa62"
+      },
+      {
+        "titre": "<span data-olk-copy-source=\"MessageBody\">LE VILLAGE DE NOËL DES BORDEAUX</span>",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b data-olk-copy-source=\"MessageBody\">La cave</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Le Syndicat des Bordeaux organise son traditionnel <b>Marché de Noël avec une édition haute en couleurs</b> !",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Cet incroyable événement aura lieu les <b>samedi 12</b> et <b>dimanche 13 décembre</b> à <b>Planète Bordeaux</b>.",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<b data-olk-copy-source=\"MessageBody\">Nous avons besoin de vous !</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous recherchons 2 à 3 opérateurs pour présenter leurs vins au grand public le dimanche 13 décembre.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "Nous attendons <b>une belle fréquentation avec plus d’un millier de visiteurs.</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>Pour rappel : l’année dernière la cave a vendu plus <u>1 300 bouteilles !</u></b>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Nous vous proposons donc de <b>venir promouvoir vos vins lors de cet évènement</b> sur 1 journée.",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>INSCRIPTION : </b><a data-auth=\"NotApplicable\" data-linkindex=\"0\" href=\"https://forms.gle/5PvqqSsVEtAhv5fn7\" id=\"OWAd3b3ebb3-b3fc-90e3-317a-c33fc501cd1d\" rel=\"noopener\" target=\"_blank\" title=\"https://newsletterpro.planete-bordeaux.fr/lt.php?tid=f01RUwMCBQFXCksCBgMOS1VVVVZLAQUGUUtTAAQABAMGAl4GUwYYBwMOUAQGBQpLUQcEUktXClJSS1xSUwcaDAAHAgkEAAIKBwoHSlFTCVVWUANWSwZVU1NLUQIFBxpUBAheHF0IAAQADQQDUVcMXw\"><b><u>CLIQUEZ ICI</u></b></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/Mobile_MdN26-1-213x300.png",
+            "image_alt": "",
+            "modele": "m6e24c6a5"
+          },
+          {
+            "texte": "<b>Votre contact :</b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<b>CAVE : Raphael NÉMOND – 05 57 97 19 38 </b>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<a data-linkindex=\"1\" href=\"mailto:raphael.nemond@planete-bordeaux.fr\" id=\"OWA611b5cf6-38f9-7cc7-486e-ac4010fe59b6\" rel=\"noopener\" target=\"_blank\" title=\"mailto:raphael.nemond@planete-bordeaux.fr\"><b><u>raphael.nemond@planete-bordeaux.fr</u></b></a>",
+            "modele": "ma258356e"
+          },
+          {
+            "modele": "m47ef534c"
+          }
+        ],
+        "modele": "ma77ed61b"
+      },
+      {
+        "sous_titre": "PROMO EXPORT",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "APPEL D’OFFRE CLARET NORVÈGE",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Vinmonopolet</strong>, le monopole norvégien des vins et spiritueux, vient de publier un appel d’offres pour un Bordeaux Claret AOP, millésime 2025 ou 2026, avec les critères suivants :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "Minimum 20 % de Cabernet Franc",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Certification biologique et/ou Terra Vitis, Biodyvin, Demeter. (HVE non accepté)",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Bouche : juteuse, avec une extraction mesurée",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Qualité du fruit : un fruit net et franc.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Boisé : aucun arôme boisé perceptible.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Prix d’achat recherché : idéalement entre 4 et 5 € HT départ propriété, avec un maximum de 6 € par bouteille",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "Date limite de soumission : 14 janvier 2027",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le potentiel est estimé prudemment à 10 000 – 15 000 bouteilles par an, voire plus selon le succès commercial. Ces volumes ne sont pas garantis.<br/>\nNous avons été contactés par un importateur qui souhaiterait être mis en relation avec des producteurs.",
+            "modele": "m53fa09ca"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>MISE EN RELATION : <a href=\"https://docs.google.com/forms/d/1grPoBx10wEcXpqhti4QX-FfgvJcy5PqyZlsAN1imMAo/viewform?edit_requested=true\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "m53fa09ca"
+          }
+        ],
+        "modele": "m58029f43"
+      },
+      {
+        "sous_titre": "LE CIVB COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "image": "/pro/wp-content/uploads/bg-wine-300x185.webp",
+            "image_alt": "",
+            "modele": "me23384a9"
+          },
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>EN SAVOIR PLUS : <a href=\"https://civb.cmail19.com/t/d-l-wiruiyk-ihjjkdtrkk-m/\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI</a></strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "titre": "CONCOURS DE VINS",
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>La liste des concours 2027</strong>",
+            "modele": "m334e56af"
+          },
+          {
+            "texte": "Retrouvez sur Bordeauxconnect une liste (non exhaustive) des concours de vin à venir pour 2027 – nationaux et internationaux, avec les liens et dates limites d’inscription. Cette page sera mise à jour au fur et à mesure des annonces des organismes.",
+            "modele": "m334e56af"
+          },
+          {
+            "modele": "m696c7cfd"
+          },
+          {
+            "texte": "<strong>Les concours auxquels s’inscrire avant la fin de l’année :</strong>",
+            "modele": "m334e56af"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "<a href=\"https://civb.cmail19.com/t/d-l-wiruiyk-ihjjkdtrkk-k/\" rel=\"noopener\" target=\"_blank\">Concours général agricole</a>",
+            "modele": "m3700a6d8"
+          },
+          {
+            "element": "<a href=\"https://civb.cmail19.com/t/d-l-wiruiyk-ihjjkdtrkk-u/\" rel=\"noopener\" target=\"_blank\">Concours des vignerons indépendants</a>",
+            "modele": "m3700a6d8"
+          },
+          {
+            "element": "<a href=\"https://civb.cmail19.com/t/d-l-wiruiyk-ihjjkdtrkk-o/\" rel=\"noopener\" target=\"_blank\">Challenge millésime bio</a>",
+            "modele": "m3700a6d8"
+          },
+          {
+            "element": "<a href=\"https://civb.cmail19.com/t/d-l-wiruiyk-ihjjkdtrkk-p/\" rel=\"noopener\" target=\"_blank\">Global Cabernet Franc Masters</a>",
+            "modele": "m3700a6d8"
+          },
+          {
+            "element": "<a href=\"https://civb.cmail19.com/t/d-l-wiruiyk-ihjjkdtrkk-x/\" rel=\"noopener\" target=\"_blank\">Global Merlot Masters</a>",
+            "modele": "m3700a6d8"
+          }
+        ],
+        "modele": "mffbf75a2"
+      },
+      {
+        "sous_titre": "LE GDON COMMUNIQUE",
+        "modele": "m919f7d9b"
+      },
+      {
+        "titre": "VINITECH",
+        "liste_p": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Le GDON sera présent au salon Vinitech pour faire découvrir des <strong>outils de terrain développés pour accompagner les professionnels</strong> de la filière viticole :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li": [
+          {
+            "element": "POMME : un outil cartographique au service de la surveillance sanitaire du vignoble.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "L’éventail des symptômes et la Fiche insecte : deux outils d’aide à la reconnaissance des symptômes et de la cicadelle de la flavescence dorée.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_2": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "Vous pouvez participer à deux temps d’échanges différents :",
+            "modele": "ma258356e"
+          }
+        ],
+        "liste_li_2": [
+          {
+            "element": "<strong>Mercredi 2 décembre</strong> de 17h à 17h30 (Hall 1) : présentation des outils.",
+            "modele": "mbfd5a2c4"
+          },
+          {
+            "element": "<strong>Jeudi 3 décembre</strong> de 11h à 12h (Stand Vinopôle Bordeaux-Aquitaine – A 2409) : lancement officiel de la boîte à outils avec démonstrations, suivi d’un apéritif déjeunatoire.",
+            "modele": "mbfd5a2c4"
+          }
+        ],
+        "liste_p_3": [
+          {
+            "modele": "m47ef534c"
+          },
+          {
+            "texte": "<strong>Pour vous inscrire</strong> (avant le 30/11) : <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSeMXIwushLeAilRGxB9Zp2Svup_lbcrqTP_OT2x0nsnVpOnfw/viewform\" rel=\"noopener\" target=\"_blank\"><strong>CLIQUEZ ICI</strong></a>",
+            "modele": "ma258356e"
+          }
+        ],
+        "h1s": [
+          {
+            "modele": "m085d88b2"
+          },
+          {
+            "modele": "m085d88b2"
+          }
+        ],
+        "liste_p_4": [
+          {
+            "image": "/pro/wp-content/uploads/Vinitech-300x300.png",
+            "image_alt": "",
+            "modele": "md9047e8d"
+          },
+          {
+            "texte": "<strong>Votre contact :</strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong><a href=\"mailto:gdon@gdon-bordeaux.fr\" rel=\"noopener\" target=\"_blank\">gdon@gdon-bordeaux.fr</a></strong>",
+            "modele": "ma258356e"
+          },
+          {
+            "texte": "<strong>05 56 85 96 02</strong>",
+            "modele": "ma258356e"
+          }
+        ],
+        "modele": "m86d834d5"
+      },
+      {
+        "sous_titre": "Retrouvez le fil de vos infos en un clic :",
+        "cellule": "<a href=\"/pro/actus/bordeaux-info/linfo-des-bordeaux-2026\" rel=\"noopener\" target=\"_blank\">\n                  L'INFO<br/>\r\nDES BORDEAUX                  </a>",
+        "cellule_2": "<a href=\"/pro/contact\" rel=\"noopener\" target=\"_blank\">\n                  HORAIRES<br/>\r\nET CONTACTS                  </a>",
+        "cellule_3": "<a href=\"/pro/services/reglement-et-formulaires/reglement-et-formulaires\" rel=\"noopener\" target=\"_blank\">\n                  RÈGLEMENTS <br/>\r\nET FORMULAIRES                  </a>",
+        "cellule_4": "<a href=\"/pro/services/boite-a-outils/vos-outils\" rel=\"noopener\" target=\"_blank\">\n   BOÎTE<br/>\r\nÀ OUTILS   </a>",
+        "modele": "m5935204c"
+      },
+      {
+        "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+        "image_alt": "nous suivre",
+        "liste_a": [
+          {
+            "lien": "https://twitter.com/planetebordeaux",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+            "image_alt": "Twitter",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+            "image_alt": "facebook",
+            "modele": "ma9345253"
+          },
+          {
+            "lien": "https://www.instagram.com/planeteBordeaux/",
+            "image": "/pro/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+            "image_alt": "instagram",
+            "modele": "ma9345253"
+          }
+        ],
+        "cellule": "Vous recevez L'Info des Bordeaux car vous êtes adhérent de notre Syndicat ou professionnel de la filière.<br/>\n<a href=\"mailto:com@planete-bordeaux.fr\">Cliquez ici pour vous désabonner.</a>\n<br/> <br/>",
+        "modele": "m16b52892"
+      }
+    ]
+  }
+}

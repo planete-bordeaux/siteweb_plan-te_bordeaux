@@ -355,7 +355,15 @@ function main() {
   let rendues = 0;
   const pourIndex = { fr: [], en: [] };
 
+  // liens de suivi des vieilles lettres (newsletterpro.planete-bordeaux.fr/lt.php…) : remplacés par leur vraie destination
+  const LIENS = lireJSON(path.join(SITE, 'donnees', 'liens-remplaces.json'), {});
+  const direct = (h) => h.replace(/href="(https?:\/\/newsletter(?:pro)?\.planete-bordeaux\.fr\/[^"]*)"/g, (t, l) => {
+    const v = LIENS[l.replaceAll('&amp;', '&')];
+    return v ? `href="${ea(v)}"` : t;
+  });
+
   const ecritPage = (rel, h) => {
+    h = direct(h);
     const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
     h = chrome(h, rel ? '/' + rel : '/', lang);
     h = h.replace(AGE, AGE_APERCU);
@@ -381,7 +389,9 @@ function main() {
       if (rel === '_redirects.json' || rel.endsWith('/_redirects.json')) {
         const b = path.join(OUT, rel);
         fs.mkdirSync(path.dirname(b), { recursive: true });
-        fs.writeFileSync(b, transforme(fs.readFileSync(a, 'utf8'), rel).replaceAll('"' + ORIGIN + '/', '"/'));
+        const red = JSON.parse(transforme(fs.readFileSync(a, 'utf8'), rel).replaceAll('"' + ORIGIN + '/', '"/'));
+        // redirections ajoutées depuis la recopie (pages vides ou retirées de l'ancien site)
+        fs.writeFileSync(b, JSON.stringify(rel === '_redirects.json' ? { ...red, ...(lireJSON(path.join(SITE, 'donnees', 'redirections.json')) || {}) } : red));
         continue;
       }
       if (ent.name === 'index.html') {

@@ -41208,6 +41208,45 @@ content:
             step: 10
             unit: px
             slider: true
+        - name: texte_20
+          label: Texte 20
+          type: richtext
+          format: html
+          inline: true
+        - name: bouton_50
+          label: Bouton 50
+          type: richtext
+          format: html
+          inline: true
+        - name: bouton_50_adresse
+          label: Adresse du lien
+          type: string
+        - name: sous_titre_51
+          label: Sous-titre 51
+          type: richtext
+          format: html
+          inline: true
+        - name: bouton_51
+          label: Bouton 51
+          type: richtext
+          format: html
+          inline: true
+        - name: bouton_51_adresse
+          label: Adresse du lien
+          type: string
+        - name: sous_titre_52
+          label: Sous-titre 52
+          type: richtext
+          format: html
+          inline: true
+        - name: bouton_52
+          label: Bouton 52
+          type: richtext
+          format: html
+          inline: true
+        - name: bouton_52_adresse
+          label: Adresse du lien
+          type: string
       summary: '{sous_titre}'
       name: corps
       label: Corps de la page (blocs)
@@ -41933,6 +41972,64 @@ content:
         inline: true
         name: texte_2
         label: Texte 2
+      - type: list
+        collapsed: true
+        item:
+          type: object
+          fields:
+          - name: modele
+            label: Modèle
+            type: string
+            hidden: true
+          - type: richtext
+            format: html
+            inline: true
+            name: texte
+            label: Texte
+          - name: decalage
+            label: Position (ordinateur)
+            type: object
+            collapsed: true
+            description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+            fields:
+            - name: x
+              label: Horizontal (px)
+              type: number
+            - name: y
+              label: Vertical (px)
+              type: number
+          - name: apparence
+            label: Style
+            type: object
+            collapsed: true
+            fields:
+            - name: taille
+              label: Taille
+              type: number
+              min: 60
+              max: 160
+              step: 5
+              unit: '%'
+              slider: true
+            - name: largeur
+              label: Largeur du bloc
+              type: number
+              min: 120
+              max: 1400
+              step: 10
+              unit: px
+              slider: true
+            - name: hauteur
+              label: Hauteur minimale
+              type: number
+              min: 0
+              max: 1200
+              step: 10
+              unit: px
+              slider: true
+        summary: '{texte}'
+        name: liste_p
+        label: Paragraphes
     summary: '{texte}'
     name: liste_p
     label: Paragraphes
@@ -43767,6 +43864,64 @@ content:
       unit: px
       slider: true
     hidden: true
+  - type: list
+    collapsed: true
+    item:
+      type: object
+      fields:
+      - name: modele
+        label: Modèle
+        type: string
+        hidden: true
+      - type: richtext
+        format: html
+        inline: true
+        name: element
+        label: Élément
+      - name: decalage
+        label: Position (ordinateur)
+        type: object
+        collapsed: true
+        description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+        fields:
+        - name: x
+          label: Horizontal (px)
+          type: number
+        - name: y
+          label: Vertical (px)
+          type: number
+      - name: apparence
+        label: Style
+        type: object
+        collapsed: true
+        fields:
+        - name: taille
+          label: Taille
+          type: number
+          min: 60
+          max: 160
+          step: 5
+          unit: '%'
+          slider: true
+        - name: largeur
+          label: Largeur du bloc
+          type: number
+          min: 120
+          max: 1400
+          step: 10
+          unit: px
+          slider: true
+        - name: hauteur
+          label: Hauteur minimale
+          type: number
+          min: 0
+          max: 1200
+          step: 10
+          unit: px
+          slider: true
+    summary: '{element}'
+    name: liste_li
+    label: Éléments de liste
 - name: lettres-pro
   label: Lettres d’information pro
   description: 'L’Info des Bordeaux : les lettres pro depuis 2025, telles qu’affichées sur le site.'
@@ -44449,6 +44604,16 @@ content:
               summary: '{texte}'
               name: strongs
               label: Liste strongs
+            - type: richtext
+              format: html
+              inline: true
+              name: texte_2
+              label: Texte 2
+            - type: richtext
+              format: html
+              inline: true
+              name: texte_3
+              label: Texte 3
           summary: '{texte}'
           name: liste_p
           label: Paragraphes
@@ -44642,6 +44807,36 @@ content:
             - type: string
               name: lien_adresse
               label: Adresse du lien
+            - type: list
+              collapsed: true
+              item:
+                type: object
+                fields:
+                - name: modele
+                  label: Modèle
+                  type: string
+                  hidden: true
+                - type: image
+                  name: image
+                  label: Photo
+                - type: string
+                  name: image_alt
+                  label: Texte alternatif
+              name: strongs
+              label: Liste strongs
+            - type: richtext
+              format: html
+              inline: true
+              name: texte_2
+              label: Texte 2
+            - type: image
+              name: image_2
+              label: Photo 2
+            - type: richtext
+              format: html
+              inline: true
+              name: texte_3
+              label: Texte 3
           summary: '{texte}'
           name: liste_p_2
           label: Paragraphes 2
@@ -44795,6 +44990,28 @@ content:
               summary: '{texte}'
               name: liste_p_2
               label: Paragraphes 2
+            - type: list
+              collapsed: true
+              item:
+                type: object
+                fields:
+                - name: modele
+                  label: Modèle
+                  type: string
+                  hidden: true
+                - type: richtext
+                  format: html
+                  inline: true
+                  name: element
+                  label: Élément
+              summary: '{element}'
+              name: liste_li_2
+              label: Éléments de liste 2
+            - type: richtext
+              format: html
+              inline: true
+              name: element
+              label: Élément
           summary: '{texte}'
           name: liste_div
           label: Blocs
@@ -45915,6 +46132,28 @@ content:
                 step: 10
                 unit: px
                 slider: true
+            - type: list
+              collapsed: true
+              item:
+                type: object
+                fields:
+                - name: modele
+                  label: Modèle
+                  type: string
+                  hidden: true
+                - type: richtext
+                  format: html
+                  inline: true
+                  name: texte
+                  label: Texte
+              summary: '{texte}'
+              name: liste_p
+              label: Paragraphes
+            - type: richtext
+              format: html
+              inline: true
+              name: element
+              label: Élément
           summary: '{texte}'
           name: liste_div_2
           label: Blocs 2
@@ -46559,6 +46798,174 @@ content:
           summary: '{element}'
           name: xmsonormals
           label: Liste xmsonormals
+        - type: list
+          collapsed: true
+          item:
+            type: object
+            fields:
+            - name: modele
+              label: Modèle
+              type: string
+              hidden: true
+            - name: decalage
+              label: Position (ordinateur)
+              type: object
+              collapsed: true
+              description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+              fields:
+              - name: x
+                label: Horizontal (px)
+                type: number
+              - name: y
+                label: Vertical (px)
+                type: number
+            - name: apparence
+              label: Style
+              type: object
+              collapsed: true
+              fields:
+              - name: taille
+                label: Taille
+                type: number
+                min: 60
+                max: 160
+                step: 5
+                unit: '%'
+                slider: true
+              - name: largeur
+                label: Largeur du bloc
+                type: number
+                min: 120
+                max: 1400
+                step: 10
+                unit: px
+                slider: true
+              - name: hauteur
+                label: Hauteur minimale
+                type: number
+                min: 0
+                max: 1200
+                step: 10
+                unit: px
+                slider: true
+          name: h1s
+          label: Liste h1s
+        - type: list
+          collapsed: true
+          item:
+            type: object
+            fields:
+            - name: modele
+              label: Modèle
+              type: string
+              hidden: true
+            - type: richtext
+              format: html
+              inline: true
+              name: element
+              label: Élément
+            - name: decalage
+              label: Position (ordinateur)
+              type: object
+              collapsed: true
+              description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+              fields:
+              - name: x
+                label: Horizontal (px)
+                type: number
+              - name: y
+                label: Vertical (px)
+                type: number
+            - name: apparence
+              label: Style
+              type: object
+              collapsed: true
+              fields:
+              - name: taille
+                label: Taille
+                type: number
+                min: 60
+                max: 160
+                step: 5
+                unit: '%'
+                slider: true
+              - name: largeur
+                label: Largeur du bloc
+                type: number
+                min: 120
+                max: 1400
+                step: 10
+                unit: px
+                slider: true
+              - name: hauteur
+                label: Hauteur minimale
+                type: number
+                min: 0
+                max: 1200
+                step: 10
+                unit: px
+                slider: true
+          summary: '{element}'
+          name: x_msonormals_3
+          label: Liste x msonormals 3
+        - type: list
+          collapsed: true
+          item:
+            type: object
+            fields:
+            - name: modele
+              label: Modèle
+              type: string
+              hidden: true
+            - type: richtext
+              format: html
+              inline: true
+              name: texte
+              label: Texte
+            - name: decalage
+              label: Position (ordinateur)
+              type: object
+              collapsed: true
+              description: Glissez l'élément dans l'aperçu pour le placer ; 0, 0 = place normale.
+              fields:
+              - name: x
+                label: Horizontal (px)
+                type: number
+              - name: y
+                label: Vertical (px)
+                type: number
+            - name: apparence
+              label: Style
+              type: object
+              collapsed: true
+              fields:
+              - name: taille
+                label: Taille
+                type: number
+                min: 60
+                max: 160
+                step: 5
+                unit: '%'
+                slider: true
+              - name: largeur
+                label: Largeur du bloc
+                type: number
+                min: 120
+                max: 1400
+                step: 10
+                unit: px
+                slider: true
+              - name: hauteur
+                label: Hauteur minimale
+                type: number
+                min: 0
+                max: 1200
+                step: 10
+                unit: px
+                slider: true
+          summary: '{texte}'
+          name: x_msonormals_4
+          label: Liste x msonormals 4
       summary: '{sous_titre}'
       name: tables
       label: Tableaux
