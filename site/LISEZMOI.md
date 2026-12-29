@@ -94,6 +94,15 @@ Sans `PAGES_DIR`, le serveur fonctionne exactement comme avant (recopie de l'anc
 Le CMS doit être relié au dépôt GitHub du site (GitHub App « Planète Bordeaux CMS ») ; l'aperçu du CMS lit
 `site.preview_url` de `triaina.config.yml` (adresse Railway du site).
 
+### Médias de l'ancien site et pages publiées après la recopie
+
+- **Volume** : attacher un volume Railway au service (point de montage `/data`, 5 Go ou plus). Au démarrage, `server.js` y copie
+  les fichiers de `production/medias.tsv` qui manquent, depuis l'ancien site. État : `/sante/medias` (`terminée` = plus aucun appel
+  à l'ancien site). À finir **avant** la bascule DNS. Les envois de formulaires sont écrits sur ce même volume.
+- **`python3 site/outils/reprendre.py`** : reprend les flashs et lettres pro parus sur l'ancien WordPress et absents d'ici
+  (avec une adresse en paramètre : réécrit cette page). Utilisable jusqu'à la bascule seulement.
+- `site/donnees/redirections.json` : redirections ajoutées ; `site/donnees/liens-remplaces.json` : liens de suivi remplacés.
+
 ## Position et taille des textes, images et boutons
 
 Comme dans les autres sites du CMS Triaina (Beef Lodge, Loire Valley Lodges), chaque élément se place et se
