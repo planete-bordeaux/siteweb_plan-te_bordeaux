@@ -340,6 +340,43 @@ function rendPage(pg) {
   return nettoie(h);
 }
 
+// ------------------------------------------------------------------ balises de partage et données structurées
+// Complète le <head>, jamais le texte des pages : adresse canonique et Open Graph là où ils manquent ; sur l'accueil (FR, EN),
+// l'image de partage et le JSON-LD. Ce n'est pas un média : une organisation et son site, avec les coordonnées du pied de page.
+const PARTAGE = ORIGIN + '/medias/partage-planete-bordeaux.jpg';
+function balises(h, url, lang) {
+  const i = h.indexOf('</head>');
+  if (i < 0 || /^\/(en\/)?404$/.test(url) || /name="robots"[^>]*noindex|content="[^"]*noindex/.test(h.slice(0, i))) return h;
+  let tete = h.slice(0, i);
+  const titre = ((tete.match(/<title>([^<]*)<\/title>/) || [])[1] || '').trim();
+  if (!titre) return h;
+  const attr = (s) => s.replace(/"/g, '&quot;');
+  const metas = tete.match(/<meta\b[^>]*>/g) || [];
+  const meta = (n) => { const m = metas.find((x) => x.includes('="' + n + '"')); return m ? (m.match(/content="([^"]*)"/) || [])[1] || '' : ''; };
+  const accueil = url === '/' || url === '/en', adresse = ORIGIN + url, plus = [];
+  if (!/rel="canonical"/.test(tete)) plus.push(`<link href="${ea(adresse)}" rel="canonical"/>`);
+  const og = (n, v) => { if (v && !meta('og:' + n)) plus.push(`<meta content="${attr(v)}" property="og:${n}"/>`); };
+  const desc = meta('description');
+  og('type', 'website'); og('site_name', 'Planète Bordeaux'); og('locale', lang === 'en' ? 'en_GB' : 'fr_FR');
+  og('title', titre); og('description', desc); og('url', ea(adresse));
+  if (accueil) {
+    og('image', PARTAGE); og('image:width', '1200'); og('image:height', '630');
+    plus.push('<meta content="summary_large_image" name="twitter:card"/>');
+    const clair = (s) => s.replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&amp;/g, '&');
+    const orga = ORIGIN + '/#organisation', site = ORIGIN + '/#site', langue = lang === 'en' ? 'en' : 'fr-FR';
+    const ld = { '@context': 'https://schema.org', '@graph': [
+      { '@type': 'Organization', '@id': orga, name: 'Planète Bordeaux', url: ORIGIN + '/', logo: ORIGIN + '/_da/img/logo-bbs.svg', image: PARTAGE,
+        telephone: '+33557971920', email: 'accueil@planete-bordeaux.pro',
+        address: { '@type': 'PostalAddress', streetAddress: '1, route de Pasquina', postalCode: '33750', addressLocality: 'Beychac-et-Caillau', addressCountry: 'FR' },
+        sameAs: ['https://www.instagram.com/planeteBordeaux/', 'https://www.facebook.com/planetebordeaux/'] },
+      { '@type': 'WebSite', '@id': site, url: ORIGIN + '/', name: 'Planète Bordeaux', publisher: { '@id': orga }, inLanguage: ['fr-FR', 'en'] },
+      { '@type': 'WebPage', '@id': adresse + '#page', url: adresse, name: clair(titre), ...(desc ? { description: clair(desc) } : {}), isPartOf: { '@id': site }, about: { '@id': orga }, inLanguage: langue },
+    ] };
+    plus.push('<script type="application/ld+json">' + JSON.stringify(ld).replace(/</g, '\\u003c') + '</script>');
+  }
+  return tete + plus.join('\n') + '\n' + h.slice(i);
+}
+
 // ------------------------------------------------------------------ construction
 function copie(a, b) {
   try { fs.linkSync(a, b); } catch { fs.copyFileSync(a, b); }
@@ -367,7 +404,7 @@ function main() {
     const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
     h = chrome(h, rel ? '/' + rel : '/', lang);
     h = h.replace(AGE, AGE_APERCU);
-    h = limiteCartes(h);
+    h = balises(limiteCartes(h), rel ? '/' + rel : '/', lang);
     const f = path.join(OUT, rel, 'index.html');
     fs.mkdirSync(path.dirname(f), { recursive: true });
     fs.writeFileSync(f, h);

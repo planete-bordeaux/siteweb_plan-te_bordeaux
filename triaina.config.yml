@@ -591,6 +591,9 @@ content:
     - type: seo_title
       name: title
       label: Balise title
+    - type: seo_description
+      name: description
+      label: Meta description
   - name: hero
     label: Section « Bienvenue chez les Bordeaux »
     type: object
@@ -36496,6 +36499,9 @@ content:
     - type: seo_title
       name: title
       label: Balise title
+    - type: seo_description
+      name: description
+      label: Meta description
   - name: hero
     label: Section « Welcome to the home of Bordeaux »
     type: object
