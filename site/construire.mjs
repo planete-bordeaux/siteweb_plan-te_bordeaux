@@ -409,10 +409,23 @@ const FERIES = `const EXC=(()=>{const p=n=>String(n).padStart(2,'0'),r=[],y0=new
       const j=n=>{const t=new Date(y,Math.floor(q/31)-1,q%31+1+n);return p(t.getMonth()+1)+'-'+p(t.getDate());};
       for(const x of ['01-01',j(1),'05-01','05-08',j(39),j(50),'07-14','08-15','11-01','11-11','12-25'])for(const act of ORDER)r.push({act,date:y+'-'+x,why:'férié'});}
     return r;})();`;
+// Formulaires de la maquette (lettre, demande pour une salle) : ils envoient vraiment au serveur (production/server.js),
+// et le merci ne s'affiche qu'une fois la demande enregistrée.
+const ENVOI = `window.pbEnvoi=(u,o)=>fetch(u,{method:'POST',headers:{'Content-Type':'application/json','X-Envoi':'1'},body:JSON.stringify(o)}).then(r=>{if(!r.ok)throw new Error(r.status);});
+window.pbErreur=document.documentElement.lang==='en'?'Your message could not be sent. Please try again or call us on +33 5 57 97 19 20.':'L’envoi n’a pas abouti. Réessayez, ou appelez-nous au 05 57 97 19 20.';
+document.querySelectorAll('form.nl54-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const c=f.querySelector('input[type=email]'),b=f.querySelector('button'),ok=f.querySelector('.ok'),v=c.value.trim();
+ let er=f.querySelector('.nl-err');if(!er){er=document.createElement('p');er.className='nl-err';er.setAttribute('role','alert');f.append(er);}er.textContent='';
+ if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(v)){er.textContent=document.documentElement.lang==='en'?'Please check the e-mail address.':'Vérifiez l’adresse e-mail.';c.focus();return;}
+ b.disabled=true;pbEnvoi('/_lettre',{email:v,page:location.pathname}).then(()=>{ok.hidden=false;c.value='';},()=>{er.textContent=pbErreur;}).finally(()=>{b.disabled=false;});}));
+`;
 function scriptDA(s) {
-  const n = s.replace(/const EXC=\[[^\]]*\];/, () => FERIES);
-  if (n === s) throw new Error('da40.js : liste EXC introuvable, jours fériés non posés');
-  return n;
+  const rempl = (t, a, b, quoi) => { const n = t.replace(a, () => b); if (n === t) throw new Error('da40.js : ' + quoi + ' introuvable'); return n; };
+  s = rempl(s, /const EXC=\[[^\]]*\];/, FERIES, 'liste EXC (jours fériés)');
+  s = rempl(s, "err.textContent='';$('#lettre').classList.add('done');", "err.textContent='';pbEnvoi('/_lettre',{email:m,page:location.pathname}).then(()=>$('#lettre').classList.add('done'),()=>{err.textContent=pbErreur;});", 'formulaire de la lettre');
+  s = rempl(s, "form.hidden=true;thx.classList.add('show');thx.focus();});", `const bt=form.querySelector('[type=submit]');if(bt)bt.disabled=true;
+ const env={_objet:'demande pour une salle, '+$('#fName').value.trim()};rows.forEach(([k,v])=>{if(k!=='Contact')env[k==='Durée'?'Profil':k]=v;});Object.assign(env,{Nom:$('#fName').value.trim(),Organisation:$('#fOrg')?$('#fOrg').value.trim():'','E-mail':$('#fMail').value.trim(),Message:$('#fMsg')?$('#fMsg').value.trim():''});
+ pbEnvoi(location.pathname,env).then(()=>{form.hidden=true;thx.classList.add('show');thx.focus();},()=>{fsum.textContent=pbErreur;fsum.classList.add('show');fsum.focus();}).finally(()=>{if(bt)bt.disabled=false;});});`, 'demande pour une salle');
+  return ENVOI + s;
 }
 
 function main() {

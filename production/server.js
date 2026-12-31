@@ -12,7 +12,7 @@
 //
 // Formulaires (rien n'est perdu) : chaque envoi est ajouté à DATA_DIR/formulaires.jsonl, chaque inscription
 // à la lettre d'information à DATA_DIR/newsletter.jsonl. Si ENVOI_API (brevo ou resend), ENVOI_CLE, ENVOI_DE et
-// ENVOI_A sont définis, un e-mail part aussi à chaque envoi.
+// ENVOI_A sont définis, un e-mail part aussi à chaque message ; BREVO_LISTE (numéro de liste) : les inscriptions à la lettre vont dans Brevo.
 // Dépôt des fichiers (DEPOT_TOKEN défini) : curl -T site.tar -H "Authorization: Bearer $DEPOT_TOKEN" https://…/_depot
 // ajoute ou remplace les fichiers de l'archive tar (ou tar.gz) dans SITE_DIR. GET /_admin/formulaires.jsonl et
 // /_admin/newsletter.csv (même en-tête) donnent les envois.
@@ -129,47 +129,110 @@ function ajoute(fichier, rec) {
   fs.mkdirSync(DATA, { recursive: true });
   fs.appendFileSync(path.join(DATA, fichier), JSON.stringify(rec) + '\n');
 }
-async function envoieMail(sujet, corps) {
-  const api = process.env.ENVOI_API, cle = process.env.ENVOI_CLE, de = process.env.ENVOI_DE, a = process.env.ENVOI_A;
+async function envoieMail(sujet, corps, pro, pieces, repondre) {
+  const api = process.env.ENVOI_API, cle = process.env.ENVOI_CLE, de = process.env.ENVOI_DE, a = (pro && process.env.ENVOI_A_PRO) || process.env.ENVOI_A;
   if (!api || !cle || !de || !a) return 'non configuré';
   const dest = a.split(',').map((x) => x.trim()).filter(Boolean);
   try {
     let r;
     if (api === 'brevo') {
       r = await fetch('https://api.brevo.com/v3/smtp/email', { method: 'POST', headers: { 'api-key': cle, 'content-type': 'application/json' },
-        body: JSON.stringify({ sender: { email: de, name: 'Site Planète Bordeaux' }, to: dest.map((email) => ({ email })), subject: sujet, textContent: corps }) });
+        body: JSON.stringify({ sender: { email: de, name: 'Site Planète Bordeaux' }, to: dest.map((email) => ({ email })), subject: sujet, textContent: corps, ...(repondre ? { replyTo: { email: repondre } } : {}), ...(pieces && pieces.length ? { attachment: pieces.map((x) => ({ name: x.nom, content: x.data })) } : {}) }) });
     } else if (api === 'resend') {
       r = await fetch('https://api.resend.com/emails', { method: 'POST', headers: { Authorization: 'Bearer ' + cle, 'content-type': 'application/json' },
-        body: JSON.stringify({ from: 'Site Planète Bordeaux <' + de + '>', to: dest, subject: sujet, text: corps }) });
+        body: JSON.stringify({ from: 'Site Planète Bordeaux <' + de + '>', to: dest, subject: sujet, text: corps, ...(repondre ? { reply_to: repondre } : {}) }) });
     } else return 'ENVOI_API inconnu';
     return r.ok ? 'envoyé' : 'erreur ' + r.status;
   } catch (e) { return 'erreur ' + e.message; }
 }
 const CACHES = /^(planete_newsletter_form_submit_nonce|_wpnonce|_wp_http_referer|frm_action|form_id|form_key|item_key|frm_submit_entry_\w+|_wp_http_referer|item_meta\[0\]|frm_state|antispam_token|cf_\w+|_cf_\w+|formId|_cf_frm_id|_cf_frm_ct|cfajax|_cf_cr_pst|_cf_verify)$/;
-const lisible = (o) => Object.entries(o).filter(([k]) => !CACHES.test(k)).map(([k, v]) => k + ' : ' + [].concat(v).join(', ')).join('\n');
+// les deux formulaires de contact repris de WordPress ont des champs numérotés : leur nom, tel qu'écrit sur la page
+const NOMS = { 'item_meta[8]': 'Nom', 'item_meta[9]': 'Prénom', 'item_meta[14]': 'Raison sociale', 'item_meta[13]': 'Adresse', 'item_meta[15]': 'Code postal', 'item_meta[16]': 'Ville', 'item_meta[10]': 'E-mail', 'item_meta[18]': 'Vous êtes', 'item_meta[19]': 'Message', 'item_meta[20]': 'Réponse oui / non', 'item_meta[21]': 'Accord données personnelles',
+  fld_6011642: 'Nom', fld_7484203: 'Prénom', fld_4479102: 'Raison sociale', fld_5165458: 'Adresse', fld_5506666: 'Code postal', fld_6161172: 'Ville', fld_2411064: 'E-mail', fld_1047974: 'Vous êtes', fld_4131431: 'Message', fld_6883925: 'Réponse oui / non', fld_5129490: 'Accord données personnelles' };
+const nomChamp = (k) => NOMS[k] || NOMS[k.replace(/\[\w*\]$/, '')] || k;
+const lisible = (o) => Object.entries(o).filter(([k, v]) => !CACHES.test(k) && [].concat(v).join('').trim()).map(([k, v]) => nomChamp(k) + ' : ' + [].concat(v).join(', ')).join('\n');
+// adresse du visiteur : « Répondre » dans la messagerie lui écrit directement
+const visiteur = (o) => { const e = Object.entries(o).find(([k, v]) => /^(e-?mail|adresse e-mail|mel|mail|responsable_email)$/i.test(nomChamp(k)) && /^[^\s@,;<>]+@[^\s@,;<>]+\.[^\s@,;<>]{2,}$/.test(String(v).trim())); return e ? String(e[1]).trim() : ''; };
+
+// Lettre d'information : chaque inscription va dans une liste Brevo (BREVO_LISTE, et BREVO_LISTE_PRO pour l'espace pro),
+// pas dans la boîte de l'accueil. Messages (contact, devis, événements) : un e-mail à ENVOI_A (ENVOI_A_PRO pour l'espace pro).
+// Ce qui n'a pas pu partir (clé pas encore posée, panne) est repris au démarrage puis toutes les 30 minutes : ENVOYES liste ce qui est parti.
+const ENVOYES = 'envoyes.txt';
+const marque = (id) => { fs.mkdirSync(DATA, { recursive: true }); fs.appendFileSync(path.join(DATA, ENVOYES), id + '\n'); };
+const lignes = (f) => { try { return fs.readFileSync(path.join(DATA, f), 'utf8').split('\n').filter(Boolean); } catch (e) { return []; } };
+async function inscrit(rec) {
+  const cle = process.env.ENVOI_CLE, liste = Number((rec.pro && process.env.BREVO_LISTE_PRO) || process.env.BREVO_LISTE);
+  if (process.env.ENVOI_API !== 'brevo' || !cle || !liste) return 'non configuré';
+  try {
+    const r = await fetch('https://api.brevo.com/v3/contacts', { method: 'POST', headers: { 'api-key': cle, 'content-type': 'application/json' }, body: JSON.stringify({ email: rec.email, listIds: [liste], updateEnabled: true }) });
+    if (!r.ok) return 'erreur ' + r.status;
+    marque('L' + rec.quand + rec.email); return 'inscrit';
+  } catch (e) { return 'erreur ' + e.message; }
+}
+async function transmet(rec) {
+  const pieces = [];
+  for (const x of rec.pieces || []) { try { pieces.push({ nom: x.nom, data: fs.readFileSync(path.join(DATA, 'pieces', x.fichier)).toString('base64') }); } catch (e) { /* pièce absente */ } }
+  const r = await envoieMail('Site : ' + (rec.objet || 'message depuis ' + rec.page), 'Page : https://' + CANON + rec.page + '\nReçu le ' + rec.quand + '\n\n' + lisible(rec.champs), /^\/pro(\/|$)/.test(rec.page), pieces, visiteur(rec.champs));
+  if (r === 'envoyé') marque('F' + (rec.id || rec.quand));
+  return r;
+}
+let enCours = false;
+async function rattrape() {
+  if (enCours || !process.env.ENVOI_CLE) return; enCours = true;
+  try {
+    const faits = new Set(lignes(ENVOYES)), lis = (f) => lignes(f).map((l) => { try { return JSON.parse(l); } catch (e) { return null; } }).filter(Boolean);
+    for (const x of lis('newsletter.jsonl')) if (!faits.has('L' + x.quand + x.email)) console.log('reprise lettre', await inscrit(x));
+    for (const x of lis('formulaires.jsonl')) if (!faits.has('F' + (x.id || x.quand)) && !/TEST TRIAINA/.test(JSON.stringify(x.champs))) console.log('reprise formulaire', x.page, await transmet(x));
+  } finally { enCours = false; }
+}
+// Photos et PDF joints à une proposition d'événement : gardés dans DATA/pieces (500 Mo au plus) et joints à l'e-mail
+function gardePieces(id, l) {
+  const dir = path.join(DATA, 'pieces'), out = []; let total = 0;
+  fs.mkdirSync(dir, { recursive: true });
+  let pris = fs.readdirSync(dir).reduce((n, f) => n + fs.statSync(path.join(dir, f)).size, 0);
+  for (const x of (Array.isArray(l) ? l : []).slice(0, 8)) {
+    const m = /^data:(image\/jpeg|image\/png|image\/webp|application\/pdf);base64,([A-Za-z0-9+/=]+)$/.exec(String((x && x.data) || '')); if (!m) continue;
+    const b = Buffer.from(m[2], 'base64'), ext = { 'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp', 'application/pdf': 'pdf' }[m[1]];
+    if ((total += b.length) > 12e6 || (pris += b.length) > 500e6) break;
+    const nom = (String(x.nom || 'piece').replace(/\.\w+$/, '').normalize('NFD').replace(/[^\w -]/g, '').trim().slice(0, 60) || 'piece') + '.' + ext, fichier = id + '-' + (out.length + 1) + '.' + ext;
+    fs.writeFileSync(path.join(dir, fichier), b); out.push({ nom, fichier });
+  }
+  return out;
+}
 
 async function formulaire(req, res, site, rest) {
   const ip = String(req.headers['x-forwarded-for'] || req.socket.remoteAddress || '').split(',')[0].trim();
+  // envoi fait par le script de la page (da40.js) : réponse courte, la page affiche elle-même le merci ou l'erreur
+  const page = !!req.headers['x-envoi'], repond = (code) => texte(res, code, JSON.stringify({ ok: code === 200 }), 'application/json');
   let o;
-  try { o = champs(req, await lireCorps(req, 2e6)); } catch (e) { return texte(res, 413, 'Envoi trop volumineux'); }
+  try { o = champs(req, await lireCorps(req, page ? 20e6 : 2e6)); } catch (e) { return texte(res, 413, 'Envoi trop volumineux'); }
   const quand = new Date().toISOString(), hote = req.headers.host || '';
-  // lettre d'information (extension planete-newsletter de l'ancien WordPress)
-  if (/\/admin-ajax\.php$/.test(rest) && o.action === 'planete_newsletter_ajax') {
+  // lettre d'information (script de la page, ou extension planete-newsletter de l'ancien WordPress)
+  const lettre = rest === '/_lettre';
+  if (lettre || (/\/admin-ajax\.php$/.test(rest) && o.action === 'planete_newsletter_ajax')) {
     const email = String(o.email || '').trim().toLowerCase();
-    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200 || tropDEnvois(ip)) return texte(res, 200, JSON.stringify({ error: true }), 'application/json');
-    ajoute('newsletter.jsonl', { quand, email, site, ip });
-    envoieMail('Inscription à la lettre d\'information : ' + email, email + '\nInscrit le ' + quand + ' depuis ' + hote + '\n\nÀ ajouter dans phpList.').then((r) => console.log('newsletter', email, r));
-    return texte(res, 200, JSON.stringify({ error: false }), 'application/json');
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) || email.length > 200 || tropDEnvois(ip)) return lettre ? repond(400) : texte(res, 200, JSON.stringify({ error: true }), 'application/json');
+    const rec = { quand, email, site, ip, page: String(o.page || rest).slice(0, 200), pro: /^\/pro(\/|$)/.test(o.page || rest) };
+    ajoute('newsletter.jsonl', rec);
+    inscrit(rec).then((r) => console.log('lettre', r));
+    return lettre ? repond(200) : texte(res, 200, JSON.stringify({ error: false }), 'application/json');
   }
   if (/\/admin-ajax\.php$/.test(rest) || /^\/(wp-json|xmlrpc\.php|wp-login\.php|wp-admin|jeuvideo)/.test(rest)) {
     return texte(res, 200, JSON.stringify({ error: true, success: false }), 'application/json');
   }
-  // autres formulaires (contact…) : champ piège, limite par adresse IP
-  const piege = Object.keys(o).some((k) => /(^|_)(honeypot|hp|url_confirm|website)$/i.test(k) && o[k]);
-  if (piege || tropDEnvois(ip) || !Object.keys(o).length) return merci(res, rest);
-  ajoute('formulaires.jsonl', { quand, site, page: rest, ip, champs: o });
-  envoieMail('Formulaire du site : ' + rest, 'Page : https://' + hote + rest + '\nReçu le ' + quand + '\n\n' + lisible(o)).then((r) => console.log('formulaire', rest, r));
-  return merci(res, rest);
+  // autres formulaires (contact, devis, événements…) : champ piège, limite par adresse IP
+  const piege = Object.keys(o).some((k) => /(^|_)(honeypot|hp|url_confirm|website)$|^item_meta\[22\]$/i.test(k) && o[k]);
+  if (piege || !Object.keys(o).length) return page ? repond(200) : merci(res, rest);
+  if (tropDEnvois(ip)) return page ? repond(429) : merci(res, rest);
+  const id = quand.replace(/\D/g, '') + crypto.randomBytes(3).toString('hex'), rec = { id, quand, site, page: rest, ip, champs: o };
+  if (page) {
+    if (o._objet) rec.objet = String(o._objet).replace(/\s+/g, ' ').slice(0, 150);
+    if (o._pieces) rec.pieces = gardePieces(id, o._pieces);
+    delete o._objet; delete o._pieces;
+  }
+  ajoute('formulaires.jsonl', rec);
+  transmet(rec).then((r) => console.log('formulaire', rest, r));
+  return page ? repond(200) : merci(res, rest);
 }
 function merci(res, rest) {
   const esc = (s) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -369,4 +432,4 @@ http.createServer((req, res) => {
   const f404 = en && isFile(en) ? en : path.join(S.root, '404', 'index.html');
   if (isFile(f404)) return sendFile(req, res, f404, 404, extra);
   res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); res.end('Page introuvable');
-}).listen(PORT, () => { copieMedias().catch((e) => console.error('médias :', e)); console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + (PAGES ? PAGES + ' puis ' : '') + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'); });
+}).listen(PORT, () => { rattrape().catch((e) => console.error('reprise :', e)); setInterval(() => rattrape().catch((e) => console.error('reprise :', e)), 30 * 60e3).unref(); copieMedias().catch((e) => console.error('médias :', e)); console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + (PAGES ? PAGES + ' puis ' : '') + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'); });

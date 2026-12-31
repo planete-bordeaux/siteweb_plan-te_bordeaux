@@ -1,0 +1,23 @@
+_dmarc.planete-bordeaux.fr. 3599 IN	TXT	"v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc_rua@planete-bordeaux.fr; ruf=mailto:dmarc_ruf@planete-bordeaux.fr; fo=1; pct=100;"
+_railway-verify.pro.planete-bordeaux.fr. 300 IN	TXT "railway-verify=1b0fac6dd5f089e6769b4d8e261c4a04c7628f713eee49bd67defcfa0102bf93"
+_railway-verify.www.planete-bordeaux.fr. 300 IN	TXT "railway-verify=f860828888641fad10575f6c71d3844db6cb6776d235e39a66f0a3cc6e113c9f"
+autodiscover.planete-bordeaux.fr. 3599 IN CNAME	autodiscover.outlook.com.
+borne2.planete-bordeaux.fr. 3599 IN	A	149.202.178.76
+event.planete-bordeaux.fr. 3599	IN	A	149.202.178.76
+mail.planete-bordeaux.fr. 3599	IN	A	85.69.176.146
+newsletter.planete-bordeaux.fr.	3599 IN	A	149.202.178.76
+newsletterpro.planete-bordeaux.fr. 3599	IN A	149.202.178.76
+planete-bordeaux.fr.	300	IN	TXT	"MS=ms26617833"
+planete-bordeaux.fr.	300	IN	TXT	"MS=ms64068849"
+planete-bordeaux.fr.	300	IN	TXT	"facebook-domain-verification=oeiu3qui9gcm2a38klegto95s60s53"
+planete-bordeaux.fr.	300	IN	TXT	"google-site-verification=VdsBkrMOu1Wu_jOvvb2keoocN1C3V37YQ3b4110fFaA"
+planete-bordeaux.fr.	300	IN	TXT	"google-site-verification=uNguCc0NLuT_eB2bBSN_-QWDt9VcRF33YiBdMB6gzjw"
+planete-bordeaux.fr.	300	IN	TXT	"v=spf1 a mx a:mail.planete-bordeaux.pro ip4:62.106.138.52 ip4:62.106.138.50 ip4:217.128.101.58 ip4:163.172.83.114 ip4:62.106.138.55 include:spf.protection.outlook.com ~all"
+planete-bordeaux.fr.	3599	IN	A	149.202.178.76
+planete-bordeaux.fr.	3599	IN	MX	10 planetebordeaux-fr01i.mail.protection.outlook.com.
+planetefood.planete-bordeaux.fr. 3599 IN A	149.202.178.76
+planetefooding.planete-bordeaux.fr. 3599 IN A	149.202.178.76
+pro.planete-bordeaux.fr. 300	IN	CNAME	cfms85pj.up.railway.app.
+selector1._domainkey.planete-bordeaux.fr. 3599 IN CNAME	selector1-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com.
+selector2._domainkey.planete-bordeaux.fr. 3599 IN CNAME	selector2-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com.
+www.planete-bordeaux.fr. 300	IN	CNAME	i2jtnk16.up.railway.app.
