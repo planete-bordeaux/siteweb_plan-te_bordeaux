@@ -1,0 +1,99 @@
+{
+  "titre": "Réunion de secteur SUD GIRONDE",
+  "url": "/reunion-de-secteur-sud-gironde",
+  "date": "2026-12-29",
+  "seo": {
+    "title": "Newsletter Flash - Planète Bordeaux"
+  },
+  "texte": "<a href=\"\">Ouvrir cette lettre d'information dans votre navigateur</a>",
+  "lien": "/",
+  "image": "/wp-content/themes/planete-bordeaux/images-newsletter/logo-newsletter-2024.jpg",
+  "texte_2": "Flash d'information des AOC Bordeaux et Bordeaux Supérieur",
+  "image_2": "/wp-content/themes/planete-bordeaux/images-newsletter/bandeau-coul-2024.jpg",
+  "image_2_alt": "Planète Bordeaux",
+  "image_3": "/wp-content/uploads/Bandeau-emailing-11-scaled.png",
+  "image_3_alt": "Planète Bordeaux",
+  "liste_p": [
+    {
+      "texte": "Madame, Monsieur,",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Vous trouverez ci-jointe l’invitation à la réunion du secteur de SUD GIRONDE, le mardi 2 février 2027 à 17h30, à la Closière à Cadillac.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "J’attire votre attention sur les <u>élections</u> de votre secteur, et plus particulièrement sur les modalités de dépôt des candidatures, détaillées en page 3 de la convocation.",
+      "modele": "ma258356e"
+    },
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Pour les candidatures, merci de bien vouloir retourner à Sandrine RODRIGUES les documents suivants :",
+      "modele": "ma258356e"
+    }
+  ],
+  "liste_li": [
+    {
+      "element": "<strong>La fiche de candidature au poste de délégué : <a href=\"/wp-content/uploads/L_SUD-GIRONDE-E.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI.</a></strong>",
+      "modele": "mbfd5a2c4"
+    },
+    {
+      "element": "<strong>La charte du délégué, datée et signée : <a href=\"/wp-content/uploads/charte-delegue-11.pdf\" rel=\"noopener\" target=\"_blank\">CLIQUEZ ICI.</a></strong>",
+      "modele": "mbfd5a2c4"
+    }
+  ],
+  "liste_p_2": [
+    {
+      "modele": "m47ef534c"
+    },
+    {
+      "texte": "Sandrine RODRIGUES",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "<a href=\"mailto:contact@planete-bordeaux.fr\">contact@planete-bordeaux.fr</a>",
+      "modele": "ma258356e"
+    },
+    {
+      "texte": "05 57 97 19 23 – 06 15 99 32 13",
+      "modele": "ma258356e"
+    }
+  ],
+  "texte_3": "L'ABUS D'ALCOOL EST DANGEREUX POUR LA SANTE. A CONSOMMER AVEC MODERATION",
+  "image_4": "/wp-content/themes/planete-bordeaux/images-newsletter/nous-suivre-sur.png",
+  "image_4_alt": "nous suivre",
+  "liste_a": [
+    {
+      "lien": "https://twitter.com/planetebordeaux",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-twitter.png",
+      "image_alt": "Twitter",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.facebook.com/planetebordeaux/?fref=ts",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-facebook.png",
+      "image_alt": "Facebook",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://www.instagram.com/planeteBordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-instagram.png",
+      "image_alt": "instagram",
+      "modele": "ma9345253"
+    },
+    {
+      "lien": "https://fr.pinterest.com/planetebordeaux/",
+      "image": "/wp-content/themes/planete-bordeaux/images-newsletter/btn-pinterest.png",
+      "image_alt": "Pinterest",
+      "modele": "ma9345253"
+    }
+  ]
+}

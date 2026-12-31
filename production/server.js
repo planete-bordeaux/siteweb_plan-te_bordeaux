@@ -20,7 +20,7 @@
 // ce qui n'y est pas (médias de l'ancien site, 2,9 Go) est cherché dans SITE_DIR (volume), y compris dans une
 // recopie de l'ancien site (www/…, pro/…). _hotes.json est alors ignoré : un seul site, celui de PAGES_DIR.
 'use strict';
-const http = require('http'), fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
+const http = require('http'), https = require('https'), fs = require('fs'), path = require('path'), zlib = require('zlib'), crypto = require('crypto');
 const { spawn } = require('child_process');
 // Site du CMS (PAGES_DIR) avec un volume Railway : les médias vont toujours sur le volume, même si SITE_DIR est oublié
 const VOLUME = process.env.RAILWAY_VOLUME_MOUNT_PATH ? path.resolve(process.env.RAILWAY_VOLUME_MOUNT_PATH) : '';
@@ -212,8 +212,23 @@ function admin(req, res, rest) {
 // ---------- copie des médias de l'ancien site sur le volume (une fois, avant la bascule DNS)
 // production/medias.tsv liste tous les fichiers appelés par le site. Au démarrage sur Railway, ceux qui manquent sur
 // le volume sont copiés depuis l'ancien site vers SITE_DIR/www/… et SITE_DIR/pro/… ; ensuite, plus rien n'en dépend.
-// Après la bascule (www pointe ici), l'ancien site n'est plus joignable à ces adresses : la copie ne se lance plus
-// (il ne manque rien) ; MEDIAS_COPIE=non la désactive. État public, sans détail sensible : /sante/medias
+// Quand il ne manque rien, la copie ne se lance pas ; MEDIAS_COPIE=non la désactive. État public, sans détail sensible : /sante/medias
+// L'ancien serveur est appelé par son adresse IP (ANCIEN_SITE_IP) : copie et relais marchent donc aussi après la bascule,
+// tant qu'il reste allumé. Jamais par le nom de domaine : une fois basculé, le site s'appellerait lui-même.
+const ANCIEN_IP = process.env.ANCIEN_SITE_IP || '149.202.178.76';
+function ancien(h, p, ua, delai) {
+  const nom = h + '.planete-bordeaux.fr';
+  return new Promise((ok, ko) => {
+    const rq = https.request({ host: ANCIEN_IP, servername: nom, path: encodeURI(p).replace(/[?#]/g, encodeURIComponent), headers: { host: nom, 'user-agent': ua },
+      signal: AbortSignal.timeout(delai) }, (r) => {
+      const bouts = [];
+      r.on('data', (c) => bouts.push(c));
+      r.on('error', ko);
+      r.on('end', () => r.complete ? ok({ status: r.statusCode, type: r.headers['content-type'] || '', attendu: +r.headers['content-length'] || 0, corps: Buffer.concat(bouts) }) : ko(new Error('réponse coupée')));
+    });
+    rq.on('error', ko); rq.end();
+  });
+}
 const COPIE = { etat: 'inactive', total: 0, presents: 0, copies: 0, octets: 0, echecs: [] };
 const enPlace = (h, p) => path.join(ROOT, h, p);
 function dejaLa(h, p) {
@@ -240,16 +255,13 @@ async function copieMedias() {
       try {
         const st = fs.statfsSync(ROOT);
         if (st.bavail * st.bsize < 100e6) { COPIE.etat = 'volume plein'; return; }
-        const r = await fetch('https://' + h + '.planete-bordeaux.fr' + encodeURI(p).replace(/[?#]/g, encodeURIComponent),
-          { headers: { 'user-agent': 'PlaneteBordeaux-Copie/1.0' }, signal: AbortSignal.timeout(180000) });
-        if (!r.ok || (r.headers.get('content-type') || '').startsWith('text/html')) {
-          await r.arrayBuffer().catch(() => {});
+        const r = await ancien(h, p, 'PlaneteBordeaux-Copie/1.0', 180000);
+        if (r.status !== 200 || r.type.startsWith('text/html')) {
           if (r.status >= 500 || r.status === 429) throw new Error('statut ' + r.status);
           COPIE.echecs.push(h + p); return;
         }
-        const b = Buffer.from(await r.arrayBuffer());
-        const attendu = +r.headers.get('content-length');
-        if (!b.length || (attendu && !r.headers.get('content-encoding') && attendu !== b.length)) throw new Error('fichier incomplet');
+        const b = r.corps;
+        if (!b.length || (r.attendu && r.attendu !== b.length)) throw new Error('fichier incomplet');
         await fs.promises.mkdir(path.dirname(f), { recursive: true });
         await fs.promises.writeFile(tmp, b); await fs.promises.rename(tmp, f);
         COPIE.copies++; COPIE.octets += b.length; return;
@@ -269,13 +281,10 @@ async function copieMedias() {
 // médias de l'ancien site (www ou pro), relayés tels quels ; mis en cache une journée par le navigateur
 function relaie(req, res, rest, extra) {
   const pro = rest.startsWith('/pro/');
-  const src = 'https://' + (pro ? 'pro.planete-bordeaux.fr' : 'www.planete-bordeaux.fr') + encodeURI(decodeURIComponent(pro ? rest.slice(4) : rest));
-  fetch(src, { headers: { 'user-agent': 'PlaneteBordeaux-Relais/1.0' } }).then(async (r) => {
-    const type = r.headers.get('content-type') || '';
-    if (!r.ok || type.startsWith('text/html')) return texte(res, 404, 'Introuvable');
-    const corps = Buffer.from(await r.arrayBuffer());
-    res.writeHead(200, { 'Content-Type': type || 'application/octet-stream', 'Content-Length': corps.length, 'Cache-Control': 'public, max-age=86400', ...SEC, ...(extra || {}) });
-    res.end(req.method === 'HEAD' ? undefined : corps);
+  ancien(pro ? 'pro' : 'www', pro ? rest.slice(4) : rest, 'PlaneteBordeaux-Relais/1.0', 60000).then((r) => {
+    if (r.status !== 200 || r.type.startsWith('text/html')) return texte(res, 404, 'Introuvable');
+    res.writeHead(200, { 'Content-Type': r.type || 'application/octet-stream', 'Content-Length': r.corps.length, 'Cache-Control': 'public, max-age=86400', ...SEC, ...(extra || {}) });
+    res.end(req.method === 'HEAD' ? undefined : r.corps);
   }).catch(() => texte(res, 502, 'Média indisponible'));
 }
 
@@ -352,9 +361,9 @@ http.createServer((req, res) => {
     const enc = path.join(S.root, encodeURI(rest).toLowerCase(), 'index.html');
     if (enc.startsWith(S.root + path.sep) && isFile(enc)) f = enc;
   }
-  // Pendant la copie seulement (adresse Railway) : médias pas encore sur le volume → relayés depuis l'ancien site
+  // Tant que la copie n'est pas terminée (y compris sans volume, et après la bascule) : médias pas encore sur le volume → relayés depuis l'ancien site
   // (pas de redirection : l'aperçu du CMS ne suit pas une redirection vers un autre site). Copie finie : plus aucun appel.
-  if (!f && PAGES && ailleurs && COPIE.etat !== 'terminée' && /^\/(pro\/)?wp-content\//.test(rest)) return relaie(req, res, rest, extra);
+  if (!f && PAGES && COPIE.etat !== 'terminée' && /^\/(pro\/)?wp-content\//.test(rest)) return relaie(req, res, rest, extra);
   if (f) return sendFile(req, res, f, 200, extra);
   const en = /^\/(pro\/)?en(\/|$)/.test(rest) && path.join(S.root, 'en', '404', 'index.html');
   const f404 = en && isFile(en) ? en : path.join(S.root, '404', 'index.html');
