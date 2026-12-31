@@ -176,6 +176,13 @@ async function transmet(rec) {
   if (r === 'envoyé') marque('F' + (rec.id || rec.quand));
   return r;
 }
+// au démarrage, journal Railway : listes et expéditeurs du compte Brevo (noms et numéros, jamais la clé), pour choisir BREVO_LISTE et vérifier ENVOI_DE
+async function etatBrevo() {
+  const cle = process.env.ENVOI_CLE; if (process.env.ENVOI_API !== 'brevo' || !cle) return console.log('Brevo : clé absente, messages gardés dans ' + DATA);
+  const lit = async (u) => { const r = await fetch('https://api.brevo.com/v3/' + u, { headers: { 'api-key': cle } }); if (!r.ok) throw new Error(u.split('?')[0] + ' ' + r.status); return r.json(); };
+  try { console.log('Brevo listes :', ((await lit('contacts/lists?limit=50')).lists || []).map((l) => l.id + ' = ' + l.name).join(' | '), '; BREVO_LISTE =', process.env.BREVO_LISTE || 'à définir'); } catch (e) { console.log('Brevo : erreur', e.message); }
+  try { console.log('Brevo expéditeurs :', ((await lit('senders')).senders || []).map((x) => x.email + (x.active ? ' (actif)' : ' (inactif)')).join(' | ')); } catch (e) { console.log('Brevo : erreur', e.message); }
+}
 let enCours = false;
 async function rattrape() {
   if (enCours || !process.env.ENVOI_CLE) return; enCours = true;
@@ -432,4 +439,4 @@ http.createServer((req, res) => {
   const f404 = en && isFile(en) ? en : path.join(S.root, '404', 'index.html');
   if (isFile(f404)) return sendFile(req, res, f404, 404, extra);
   res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' }); res.end('Page introuvable');
-}).listen(PORT, () => { rattrape().catch((e) => console.error('reprise :', e)); setInterval(() => rattrape().catch((e) => console.error('reprise :', e)), 30 * 60e3).unref(); copieMedias().catch((e) => console.error('médias :', e)); console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + (PAGES ? PAGES + ' puis ' : '') + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'); });
+}).listen(PORT, () => { etatBrevo(); rattrape().catch((e) => console.error('reprise :', e)); setInterval(() => rattrape().catch((e) => console.error('reprise :', e)), 30 * 60e3).unref(); copieMedias().catch((e) => console.error('médias :', e)); console.log('Planète Bordeaux en ligne sur le port ' + PORT + ' (' + (PAGES ? PAGES + ' puis ' : '') + ROOT + (HOTES ? ', ' + Object.keys(SITES).join(' + ') : '') + ')'); });
