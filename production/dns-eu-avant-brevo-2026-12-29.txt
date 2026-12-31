@@ -1,0 +1,15 @@
+; Zone OVH de planete-bordeaux.eu avant l'ajout des lignes Brevo (relevée le 29 décembre 2026)
+$TTL 3599
+@ IN SOA dns103.ovh.net. tech.ovh.net. (2096487256 86400 3600 3600000 60)
+        IN NS dns103.ovh.net.
+        IN NS ns103.ovh.net.
+        IN MX 10 mx9.hosting-secure.com.
+        IN A 149.202.178.76
+        IN TXT "v=spf1 a mx a:klms8.hosting-secure.com a:mailgw-std.hosting-secure.com a:mailgw-ml1.hosting-secure.com ~all"
+_dmarc IN TXT "v=DMARC1;p=reject;sp=reject;adkim=r;aspf=r;rua=mailto:postmaster@planete-bordeaux.eu;fo=1"
+mail IN CNAME mx.titane-sarl.com.
+mail._domainkey IN TXT "v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQCo9wammbIiJHDtxUHBTPJ79cOq4/FN5/YqwChbWBBLAtmL2LXeYzIFBW2+ZEa4nwu3P44EdpbS2+2PMH1GaKZe999rF+uTT1YUXApMokY9k3S4TQFQRFfQuMhuIdHOOxYqpW9ShdoC1KmXngOZN3gDjRdWAO8y56OtU5soBq95oQIDAQAB"
+pop IN CNAME mx.titane-sarl.com.
+smtp IN CNAME mx.titane-sarl.com.
+webmail IN CNAME mx.titane-sarl.com.
+www IN A 149.202.178.76

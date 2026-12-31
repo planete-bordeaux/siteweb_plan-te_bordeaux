@@ -1,0 +1,25 @@
+; Zone OVH de planete-bordeaux.fr avant la bascule (relevée le 29 décembre 2026, 22 entrées)
+$TTL 3599
+@ IN SOA dns103.ovh.net. tech.ovh.net. (2096487255 86400 3600 3600000 60)
+        IN NS dns103.ovh.net.
+        IN NS ns103.ovh.net.
+        IN MX 10 planetebordeaux-fr01i.mail.protection.outlook.com.
+        IN A 149.202.178.76
+        IN TXT "v=spf1 a mx a:mail.planete-bordeaux.pro ip4:62.106.138.52 ip4:62.106.138.50 ip4:217.128.101.58 ip4:163.172.83.114 ip4:62.106.138.55 include:spf.protection.outlook.com ~all"
+        IN TXT "MS=ms26617833"
+        IN TXT "MS=ms64068849"
+        IN TXT "facebook-domain-verification=oeiu3qui9gcm2a38klegto95s60s53"
+        IN TXT "google-site-verification=uNguCc0NLuT_eB2bBSN_-QWDt9VcRF33YiBdMB6gzjw"
+_dmarc IN TXT "v=DMARC1; p=quarantine; sp=reject; rua=mailto:dmarc_rua@planete-bordeaux.fr; ruf=mailto:dmarc_ruf@planete-bordeaux.fr; fo=1; pct=100;"
+autodiscover IN CNAME autodiscover.outlook.com.
+borne2 IN A 149.202.178.76
+event IN A 149.202.178.76
+mail IN A 85.69.176.146
+newsletter IN A 149.202.178.76
+newsletterpro IN A 149.202.178.76
+planetefood IN A 149.202.178.76
+planetefooding IN A 149.202.178.76
+pro IN A 149.202.178.76
+selector1._domainkey IN CNAME selector1-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com.
+selector2._domainkey IN CNAME selector2-planetebordeaux-fr01i._domainkey.odgplanetebordeaux.onmicrosoft.com.
+www IN A 149.202.178.76
