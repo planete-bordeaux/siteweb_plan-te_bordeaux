@@ -344,7 +344,23 @@ function rendPage(pg) {
 // ------------------------------------------------------------------ balises de partage et données structurées
 // Complète le <head>, jamais le texte des pages : adresse canonique et Open Graph là où ils manquent ; sur l'accueil (FR, EN),
 // l'image de partage et le JSON-LD. Ce n'est pas un média : une organisation et son site, avec les coordonnées du pied de page.
-const PARTAGE = ORIGIN + '/medias/partage-planete-bordeaux.jpg';
+const PARTAGE = ORIGIN + '/medias/partage/accueil.jpg';
+// Image de partage (WhatsApp, Facebook…) : la photo de l'article (site/donnees/partage.json), sinon la carte de la rubrique
+// (site/partage/cartes.mjs), 1200 x 630.
+const IMAGES = lireJSON(path.join(SITE, 'donnees', 'partage.json'), {});
+const RUBRIQUES = [[/^(\/accueil)?\/?$/, 'accueil'], [/^\/la-cave|^\/cave-|calendrier-de-lavent|noel-avant-lheure|coffret/, 'cave'], [/^\/location-de-salles/, 'salles'],
+  [/^\/la-confrerie|ordre-des-vignerons/, 'confrerie'], [/^\/(agenda|diarycategory|proposer-un-evenement)/, 'agenda'], [/^\/(accords-mets-vins|recipe\w+)/, 'accords'],
+  [/nos-appellations|^\/(cepages|grapecolor|syndicat\/nos-)|our-appellations/, 'appellations'], [/^\/pro(\/|$)/, 'pro'], [/^\/contact/, 'contact'],
+  [/^\/(le-syndicat|syndicat|who-are-we|reunion|transactions|arrete|convocation|charte|cadeau-capsules)/, 'syndicat'], [/^\/(actualites|category|newscategory|vies-vignerons|ambassadeurs|author|tag)/, 'articles']];
+function imagePartage(url, lang) {
+  const a = IMAGES[url];
+  if (a) return { src: ORIGIN + encodeURI(a[0]), l: a[1], h: a[2] };
+  const u = url.replace(/^\/en(?=\/|$)/, '') || '/', r = RUBRIQUES.find(([x]) => x.test(u));
+  return { src: ORIGIN + '/medias/partage/' + (r ? r[1] : 'accueil') + (lang === 'en' ? '-en' : '') + '.jpg', l: 1200, h: 630 };
+}
+// Favicon : le « B » officiel dans l'anneau quatre couleurs (mêmes fichiers pour l'écran d'accueil du téléphone)
+const ICONES = '<link href="/favicon.ico" rel="icon" sizes="48x48"/><link href="/medias/icones/favicon.svg" rel="icon" type="image/svg+xml"/><link href="/medias/icones/apple-touch-icon.png" rel="apple-touch-icon"/><link href="/manifest.json" rel="manifest"/>';
+const icones = (h) => h.replace(/<link\b[^>]*\brel="(?:shortcut )?icon"[^>]*>|<link\b[^>]*\brel="apple-touch-icon[^"]*"[^>]*>/g, '').replace('</head>', ICONES + '\n</head>');
 function balises(h, url, lang) {
   const i = h.indexOf('</head>');
   if (i < 0 || /^\/(en\/)?404$/.test(url) || /name="robots"[^>]*noindex|content="[^"]*noindex/.test(h.slice(0, i))) return h;
@@ -360,9 +376,12 @@ function balises(h, url, lang) {
   const desc = meta('description');
   og('type', 'website'); og('site_name', 'Planète Bordeaux'); og('locale', lang === 'en' ? 'en_GB' : 'fr_FR');
   og('title', titre); og('description', desc); og('url', ea(adresse));
+  if (!meta('og:image')) {
+    const im = imagePartage(url, lang);
+    og('image', ea(im.src)); og('image:width', String(im.l)); og('image:height', String(im.h)); og('image:alt', titre);
+  }
+  if (!meta('twitter:card')) plus.push('<meta content="summary_large_image" name="twitter:card"/>');
   if (accueil) {
-    og('image', PARTAGE); og('image:width', '1200'); og('image:height', '630');
-    plus.push('<meta content="summary_large_image" name="twitter:card"/>');
     const clair = (s) => s.replace(/&quot;/g, '"').replace(/&#39;|&#x27;/g, "'").replace(/&amp;/g, '&');
     const orga = ORIGIN + '/#organisation', site = ORIGIN + '/#site', langue = lang === 'en' ? 'en' : 'fr-FR';
     const ld = { '@context': 'https://schema.org', '@graph': [
@@ -421,7 +440,7 @@ function main() {
     const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
     h = chrome(h, rel ? '/' + rel : '/', lang);
     h = h.replace(AGE, AGE_APERCU);
-    h = balises(limiteCartes(h), rel ? '/' + rel : '/', lang);
+    h = icones(balises(limiteCartes(h), rel ? '/' + rel : '/', lang));
     const f = path.join(OUT, rel, 'index.html');
     fs.mkdirSync(path.dirname(f), { recursive: true });
     fs.writeFileSync(f, h);
@@ -493,6 +512,11 @@ function main() {
   // médias déposés depuis le CMS
   const med = path.join(SITE, 'medias');
   if (fs.existsSync(med)) fs.cpSync(med, path.join(OUT, 'medias'), { recursive: true, filter: (s) => !ICLOUD.test(path.basename(s)) && path.basename(s) !== '.DS_Store' });
+
+  // favicon à la racine (Google et les navigateurs l'y cherchent) et nom du site sur l'écran d'accueil du téléphone
+  fs.copyFileSync(path.join(SITE, 'medias', 'icones', 'favicon.ico'), path.join(OUT, 'favicon.ico'));
+  fs.writeFileSync(path.join(OUT, 'manifest.json'), JSON.stringify({ name: 'Planète Bordeaux', short_name: 'Planète Bordeaux', start_url: '/', display: 'browser', background_color: '#ffffff', theme_color: '#ffffff',
+    icons: [192, 512].map((n) => ({ src: `/medias/icones/icone-${n}.png`, sizes: `${n}x${n}`, type: 'image/png' })).concat({ src: '/medias/icones/icone-512-pleine.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' }) }));
 
   // robots.txt et sitemap.xml
   fs.writeFileSync(path.join(OUT, 'robots.txt'),

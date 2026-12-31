@@ -568,7 +568,7 @@ content:
         slider: true
       hidden: true
 - name: page-accueil
-  label: Bienvenue chez les Bordeaux
+  label: Bienvenue à Planète Bordeaux
   type: file
   path: site/contenu/pages/fr/accueil.json
   preview: /
@@ -595,7 +595,7 @@ content:
       name: description
       label: Meta description
   - name: hero
-    label: Section « Bienvenue chez les Bordeaux »
+    label: Section « Bienvenue à Planète Bordeaux »
     type: object
     collapsed: false
     fields:
@@ -36476,7 +36476,7 @@ content:
       name: liste_li
       label: Liste « Contact… »
 - name: page-en-accueil
-  label: Welcome to the home of Bordeaux
+  label: Welcome to Planète Bordeaux
   type: file
   path: site/contenu/pages/en/accueil.json
   preview: /en
@@ -36503,7 +36503,7 @@ content:
       name: description
       label: Meta description
   - name: hero
-    label: Section « Welcome to the home of Bordeaux »
+    label: Section « Welcome to Planète Bordeaux »
     type: object
     collapsed: false
     fields:

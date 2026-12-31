@@ -1,12 +1,12 @@
 {
-  "page": "Welcome to the home of Bordeaux",
+  "page": "Welcome to Planète Bordeaux",
   "url": "/en",
   "seo": {
     "title": "Planète Bordeaux | Bordeaux and Bordeaux Supérieur wines",
     "description": "Planète Bordeaux, the home of the wine producers of the Bordeaux, Bordeaux Supérieur and Crémant de Bordeaux appellations: Wine Shop, venue hire, Syndicate."
   },
   "hero": {
-    "titre": "Welcome to the home of <span class=\"edo rv\">Bordeaux</span>",
+    "titre": "Welcome to Planète <span class=\"edo rv\">Bordeaux</span>",
     "tiles": [
       {
         "image": "/_da/img/c_cave_08_cave.webp",
