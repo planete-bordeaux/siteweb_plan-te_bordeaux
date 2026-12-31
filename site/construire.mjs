@@ -30,7 +30,7 @@ const ICLOUD = / \d+(\.\w+)?$/;   // doublons iCloud « index 2.html », « doss
 
 // ------------------------------------------------------------------ transformation (build_production.py)
 const esc = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-const HUB = /<a class="pb-hub"[^>]*>[\s\S]*?<\/a>/g;
+const HUB = /<a\b[^>]*\bclass="pb-hub"[^>]*>[\s\S]*?<\/a>/g; // l'ordre des attributs change sur les pages anglaises
 const NOTE = /<p class="mq-note">[\s\S]*?<\/p>/g;
 const LIEN_EXCLU = /<a [^>]*href="\/(?:en\/)?(?:moderation-agenda|suivi-de-mes-propositions)"[^>]*>[\s\S]*?<\/a>/g;
 const PRO_ABS = /https?:\/\/pro\.planete-bordeaux\.fr(?=[/"'\s<?#]|$)/g;
@@ -75,6 +75,31 @@ const CSS_TRIAINA = `
 :is(.sh,.sh53,.pro54-h) p.t2{color:var(--ink)}
 /* Salles : mention sous le téléphone (obligatoire, jamais utilisé pour de la publicité). */
 .aide54{display:block;margin-top:6px;font-size:.8rem;line-height:1.4;color:var(--ink2)}
+/* Sous-menus : --pb-dx (calculé par SOUS_MENUS) ramène vers la gauche ceux qui dépasseraient de l'en-tête (Les salles, Agenda). */
+.nav .vous>.vpanel.pv{left:calc(-8px + var(--pb-dx,0px))}
+@media (hover:hover) and (pointer:fine) and (min-width:1280px){.nav .vous:hover:has(>.vpanel.pv)::before{left:calc(-8px + var(--pb-dx,0px))}}
+/* Recette responsive du 31 décembre 2026 */
+.gal{grid-template-columns:minmax(0,1fr)}.art-g>*{min-width:0}
+.gal img{max-width:100%!important}
+.pp-tx,.pp-t{grid-template-columns:minmax(0,1fr)}.pp-t>*{min-width:0}
+.mail-frame{overflow-x:auto}.mail-frame a[href^="mailto:"],.rw-tx a{overflow-wrap:anywhere}
+img.nosrc,img[src=""]{display:none!important}
+.art-vis:has(img[src=""]){display:none}
+@media (max-width:767px){
+ .mail-frame li>ul{padding-left:12px}
+ input:not([type=checkbox]):not([type=radio]):not([type=submit]):not([type=button]),select,textarea{font-size:max(16px,1em)!important}
+}
+`;
+
+// Sous-menus de l'en-tête : aucun panneau ne sort de l'écran, il s'aligne au plus sur le bord droit de l'en-tête.
+const SOUS_MENUS = `
+/* sous-menus : le panneau reste dans l'en-tête, quelle que soit la largeur de la fenêtre */
+(function(){
+ const ps=[...document.querySelectorAll('.nav .vous>.vpanel.pv')],act=document.querySelector('.hd-act');if(!ps.length||!act)return;
+ const cale=()=>{const W=document.documentElement.clientWidth;if(W<1280)return;const max=Math.min(act.getBoundingClientRect().right,W-16);
+  ps.forEach(p=>{const d=p.parentElement,l=Math.min(640,W*.92),x=d.getBoundingClientRect().left-8;d.style.setProperty('--pb-dx',Math.round(Math.min(0,Math.max(max-x-l,16-x)))+'px');});};
+ cale();addEventListener('resize',cale);addEventListener('load',cale);document.fonts&&document.fonts.ready.then(cale);
+})();
 `;
 
 // Cartes d'aperçu des articles et actus (listes, « actus de l'espace ») : titre et chapô limités à 120 caractères,
@@ -412,12 +437,45 @@ const FERIES = `const EXC=(()=>{const p=n=>String(n).padStart(2,'0'),r=[],y0=new
 // Formulaires de la maquette (lettre, demande pour une salle) : ils envoient vraiment au serveur (production/server.js),
 // et le merci ne s'affiche qu'une fois la demande enregistrée.
 const ENVOI = `window.pbEnvoi=(u,o)=>fetch(u,{method:'POST',headers:{'Content-Type':'application/json','X-Envoi':'1'},body:JSON.stringify(o)}).then(r=>{if(!r.ok)throw new Error(r.status);});
-window.pbErreur=document.documentElement.lang==='en'?'Your message could not be sent. Please try again or call us on +33 5 57 97 19 20.':'L’envoi n’a pas abouti. Réessayez, ou appelez-nous au 05 57 97 19 20.';
+window.pbErreur=/^en/.test(document.documentElement.lang)?'Your message could not be sent. Please try again or call us on +33 5 57 97 19 20.':'L’envoi n’a pas abouti. Réessayez, ou appelez-nous au 05 57 97 19 20.';
 document.querySelectorAll('form.nl54-f').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const c=f.querySelector('input[type=email]'),b=f.querySelector('button'),ok=f.querySelector('.ok'),v=c.value.trim();
  let er=f.querySelector('.nl-err');if(!er){er=document.createElement('p');er.className='nl-err';er.setAttribute('role','alert');f.append(er);}er.textContent='';
- if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(v)){er.textContent=document.documentElement.lang==='en'?'Please check the e-mail address.':'Vérifiez l’adresse e-mail.';c.focus();return;}
+ if(!/^[^\\s@]+@[^\\s@]+\\.[^\\s@]{2,}$/.test(v)){er.textContent=/^en/.test(document.documentElement.lang)?'Please check the e-mail address.':'Vérifiez l’adresse e-mail.';c.focus();return;}
  b.disabled=true;pbEnvoi('/_lettre',{email:v,page:location.pathname}).then(()=>{ok.hidden=false;c.value='';},()=>{er.textContent=pbErreur;}).finally(()=>{b.disabled=false;});}));
 `;
+// Filtres des listes (recettes, vignerons, cépages, news pro) : site/donnees/filtres.json donne les pages de chaque choix
+// (relevées sur l'ancien site le 31 décembre 2026) ; la page rassemble les cartes de toute la liste et garde les bonnes.
+// Un choix sans aucune page est retiré, ainsi que la mention « Maquette » de la DA.
+const FILTRES = lireJSON(path.join(SITE, 'donnees', 'filtres.json'), {});
+function filtres(h, rel) {
+  h = h.replace(/<p class="flt-note"[^>]*>[\s\S]*?<\/p>/g, '');
+  const base = rel.replace(/\/page\/\d+$/, ''), termes = FILTRES[base];
+  if (!termes) return h;
+  let n = 1; while (fs.existsSync(path.join(SRC, base, 'page', String(n + 1), 'index.html'))) n++;
+  return h.replace(/<form\b[^>]*\bdata-filter=[^>]*>[\s\S]*?<\/form>/g, (form) => form
+    .replace(/<li\b[^>]*>\s*<a\b[^>]*data-term-id="(\d+)"[^>]*>[^<]*<\/a>\s*<\/li>/g, (li, id) => (termes[id] ? li : ''))
+    .replace('<form', () => `<form data-liste="${base}" data-pages="${n}"`));
+}
+const FILTRE_JS = `if(f.dataset.liste&&act.length)pbFiltre(f,act);});
+});
+let FT=null;const CARTES={};
+async function pbFiltre(f,act){const l=f.dataset.liste,g=$('.arch-g'),b=f.querySelector('[type=submit]');if(!g)return;if(b)b.disabled=true;
+ try{FT=FT||await fetch('/_da/filtres.json').then(r=>r.json());
+  if(!CARTES[l]){const ps=await Promise.all([...Array(+f.dataset.pages)].map((_,i)=>fetch('/'+l+(i?'/page/'+(i+1):'')).then(r=>r.text())));const vus=new Set();
+   CARTES[l]=ps.flatMap(h=>[...new DOMParser().parseFromString(h,'text/html').querySelectorAll('.arch-g .card')]).map(c=>[c.querySelector('a[href]').getAttribute('href').split(/[?#]/)[0].replace(/\\/$/,'').split('/').pop(),document.importNode(c,true)]).filter(x=>!vus.has(x[0])&&vus.add(x[0]));}
+  const t=FT[l],ok=CARTES[l].filter(x=>act.every(a=>t[a]&&t[a].includes(x[0]))).map(x=>x[1]);
+  if(ok.length)g.replaceChildren(...ok);else{const p=document.createElement('p');p.className='no-res';p.setAttribute('role','status');p.textContent=lang==='en'?'No results.':'Aucun résultat.';g.replaceChildren(p);}
+  $$('.l53-m .more-w').forEach(x=>{x.hidden=true;x.style.display='none';});
+  g.closest('.l53-m,.arch-in').scrollIntoView({block:'start',behavior:reduce?'auto':'smooth'});
+ }finally{if(b)b.disabled=false;}
+}`;
+const FORMULAIRES = `$$('form[data-mq]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();const en=lang==='en';
+ const objet=f.id==='gdrf-form'?'demande sur les données personnelles':/^(form_dymlu|CF5b1eb0467c36d_1)$/.test(f.id)?'message de la page Contact':'';
+ if(!objet){mqMsg(f,en?'This form is no longer active.':'Ce formulaire n’est plus actif.');return;}
+ const o={_objet:objet};new FormData(f).forEach((v,k)=>{if(typeof v!=='string')return;o[k]=o[k]===undefined?v:[].concat(o[k],v);});
+ const b=f.querySelector('[type=submit]');if(b)b.disabled=true;
+ pbEnvoi(location.pathname,o).then(()=>{f.reset();mqMsg(f,en?'Thank you. Your message has been sent.':'Merci. Votre message a bien été envoyé.');},()=>mqMsg(f,pbErreur)).finally(()=>{if(b)b.disabled=false;});}));`;
+
 function scriptDA(s) {
   const rempl = (t, a, b, quoi) => { const n = t.replace(a, () => b); if (n === t) throw new Error('da40.js : ' + quoi + ' introuvable'); return n; };
   s = rempl(s, /const EXC=\[[^\]]*\];/, FERIES, 'liste EXC (jours fériés)');
@@ -425,7 +483,18 @@ function scriptDA(s) {
   s = rempl(s, "form.hidden=true;thx.classList.add('show');thx.focus();});", `const bt=form.querySelector('[type=submit]');if(bt)bt.disabled=true;
  const env={_objet:'demande pour une salle, '+$('#fName').value.trim()};rows.forEach(([k,v])=>{if(k!=='Contact')env[k==='Durée'?'Profil':k]=v;});Object.assign(env,{Nom:$('#fName').value.trim(),Organisation:$('#fOrg')?$('#fOrg').value.trim():'','E-mail':$('#fMail').value.trim(),Message:$('#fMsg')?$('#fMsg').value.trim():''});
  pbEnvoi(location.pathname,env).then(()=>{form.hidden=true;thx.classList.add('show');thx.focus();},()=>{fsum.textContent=pbErreur;fsum.classList.add('show');fsum.focus();}).finally(()=>{if(bt)bt.disabled=false;});});`, 'demande pour une salle');
-  return ENVOI + s;
+  s = rempl(s, " if(note){note.hidden=false;}});\n});", FILTRE_JS, 'filtres des listes');
+  s = rempl(s, "if(avail[''] && location.search)location.href=avail[''];return;", "if(f.dataset.liste&&(Object.keys(CARTES).length||location.search))location.href='/'+f.dataset.liste;return;", 'filtres : tous');
+  // formulaires de contact et de données personnelles : vraiment envoyés ; concours et votes passés : plus actifs
+  s = rempl(s, "$$('form[data-mq]').forEach(f=>f.addEventListener('submit',e=>{e.preventDefault();mqMsg(f);}));", FORMULAIRES, 'formulaires des pages reprises');
+  // horaires et date du jour en anglais sur les pages anglaises
+  s = rempl(s, "const DAYS=['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];", "const EN=/^en/.test(document.documentElement.lang);const DAYS=EN?['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']:['dimanche','lundi','mardi','mercredi','jeudi','vendredi','samedi'];", 'jours');
+  s = rempl(s, "const MONTHS=['janvier',", "const MONTHS=EN?['January','February','March','April','May','June','July','August','September','October','November','December']:['janvier',", 'mois');
+  s = rempl(s, "function fmt(h,m){return ", "function fmt(h,m){if(EN)return h+':'+String(m||0).padStart(2,'0');return ", 'heures');
+  s = s.replaceAll("short:'Fermé'", "short:EN?'Closed':'Fermé'").replaceAll("short:'Ouvert'", "short:EN?'Open':'Ouvert'").replaceAll("(i===1?'demain':DAYS[d])", "(i===1?(EN?'tomorrow':'demain'):DAYS[d])");
+  s = rempl(s, "txt:'Fermé aujourd’hui · '+exc.why", "txt:EN?'today · public holiday':'Fermé aujourd’hui · '+exc.why", 'jour férié');
+  s = rempl(s, "tx.textContent=s.open?'ferme à '+nice(s.until):(s.next?'ouvre '+(/^\\d/.test(s.next)?'à ':'')", "tx.textContent=s.open?(lang==='en'?'closes at ':'ferme à ')+nice(s.until):(s.next?(lang==='en'?'opens ':'ouvre ')+(/^\\d/.test(s.next)?(lang==='en'?'at ':'à '):'')", 'statuts');
+  return ENVOI + s + SOUS_MENUS;
 }
 
 function main() {
@@ -448,12 +517,16 @@ function main() {
   // numéro de version du script de la DA d'après son contenu : les navigateurs reprennent le fichier dès qu'il change
   const vjs = createHash('md5').update(scriptDA(fs.readFileSync(path.join(SRC, '_da', 'da40.js'), 'utf8'))).digest('hex').slice(0, 10);
 
+  const vcss = createHash('md5').update(fs.readFileSync(path.join(SRC, '_da', 'da40.css'), 'utf8') + CSS_TRIAINA).digest('hex').slice(0, 10);
+
   const ecritPage = (rel, h) => {
-    h = direct(h).replace(/da40\.js\?v=\w+/g, 'da40.js?v=' + vjs);
+    // image laissée vide dans un ancien flash : pas de cadre cassé
+    h = h.replace(/<img\b(?=[^>]*\ssrc="")(?![^>]*\sstyle=)/g, '<img style="display:none"');
+    h = direct(h).replace(HUB, '').replace(/da40\.js\?v=\w+/g, 'da40.js?v=' + vjs).replace(/da40\.css\?v=\w+/g, 'da40.css?v=' + vcss);
     const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
     h = chrome(h, rel ? '/' + rel : '/', lang);
     h = h.replace(AGE, AGE_APERCU);
-    h = icones(balises(limiteCartes(h), rel ? '/' + rel : '/', lang));
+    h = icones(balises(limiteCartes(filtres(h, rel)), rel ? '/' + rel : '/', lang));
     const f = path.join(OUT, rel, 'index.html');
     fs.mkdirSync(path.dirname(f), { recursive: true });
     fs.writeFileSync(f, h);
@@ -510,6 +583,8 @@ function main() {
     for (const l of ['fr', 'en']) { const d = pourIndex[l][pourIndex[l].length - 1]; if (d && d.adresse === '/' + rel) d.nouvelle = true; }
     rendues++;
   }
+
+  fs.writeFileSync(path.join(OUT, '_da', 'filtres.json'), JSON.stringify(FILTRES));
 
   // index de la recherche : titres des pages + rubriques (intertitres, surtitres, cartes vers une section)
   let rubriquesIndexees = 0;
