@@ -13,25 +13,25 @@
     "cn54_cs": [
       {
         "sous_titre": "Horaires – La Cave des Bordeaux",
-        "texte": "Toute l’année, du lundi au vendredi de 10 h à 12 h 30 et de 14 h à 18 h 30.",
+        "texte": "Toute l’année sauf jours fériés, du lundi au vendredi de 10 h à 12 h 30 et de 14 h à 18 h 30.",
         "texte_2": "Tél. <a href=\"tel:+33557973817\">05 57 97 38 17</a>",
         "modele": "m13c05618"
       },
       {
         "sous_titre": "Horaires – Location de salles",
-        "texte": "Toute l’année, du lundi au vendredi de 9 h à 12 h 30 et de 14 h à 17 h 30.",
+        "texte": "Toute l’année sauf jours fériés, du lundi au vendredi de 9 h à 12 h 30 et de 14 h à 17 h 30.",
         "texte_2": "Tél. <a href=\"tel:+33557971920\">05 57 97 19 20</a>",
         "modele": "m34c44379"
       },
       {
         "sous_titre": "Horaires – Le Syndicat",
-        "texte": "Toute l’année, du lundi au vendredi de 9 h à 12 h 30 et de 14 h à 17 h 30.",
+        "texte": "Toute l’année sauf jours fériés, du lundi au vendredi de 9 h à 12 h 30 et de 14 h à 17 h 30.",
         "texte_2": "Tél. <a href=\"tel:+33557971920\">05 57 97 19 20</a>",
         "modele": "mbe35221e"
       },
       {
         "sous_titre": "Horaires – Service capsules",
-        "texte": "Toute l’année, du lundi au jeudi de 8 h 30 à 12 h et de 14 h à 16 h 30, le vendredi de 8 h 30 à 12 h.",
+        "texte": "Toute l’année sauf jours fériés, du lundi au jeudi de 8 h 30 à 12 h et de 14 h à 16 h 30, le vendredi de 8 h 30 à 12 h.",
         "texte_2": "Tél. <a href=\"tel:+33557971933\">05 57 97 19 33</a>",
         "modele": "m2d7a78dc"
       }

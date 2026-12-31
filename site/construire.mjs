@@ -13,6 +13,7 @@
 // 3. Sur toutes les pages, le menu et le pied de page sont refaits depuis site/contenu/commun/{fr,en}.json.
 // 4. Médias du CMS (site/medias → /medias), robots.txt, sitemap.xml.
 import fs from 'node:fs';
+import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { marqueBoites } from './boites.mjs';
@@ -382,6 +383,19 @@ function copie(a, b) {
   try { fs.linkSync(a, b); } catch { fs.copyFileSync(a, b); }
 }
 
+// Horaires (« Ouvert · ferme à… », « Fermé · ouvre… ») : tout Planète Bordeaux est fermé chaque jour férié français.
+// Les 11 jours fériés sont calculés dans la page, chaque année, à la place de la liste de dates de la maquette.
+const FERIES = `const EXC=(()=>{const p=n=>String(n).padStart(2,'0'),r=[],y0=new Date().getFullYear();
+    for(let y=y0-1;y<=y0+1;y++){const a=y%19,b=Math.floor(y/100),c=y%100,d=Math.floor(b/4),e=b%4,f=Math.floor((b+8)/25),g=Math.floor((b-f+1)/3),h=(19*a+b-d-g+15)%30,i=Math.floor(c/4),k=c%4,l=(32+2*e+2*i-h-k)%7,m=Math.floor((a+11*h+22*l)/451),q=h+l-7*m+114;
+      const j=n=>{const t=new Date(y,Math.floor(q/31)-1,q%31+1+n);return p(t.getMonth()+1)+'-'+p(t.getDate());};
+      for(const x of ['01-01',j(1),'05-01','05-08',j(39),j(50),'07-14','08-15','11-01','11-11','12-25'])for(const act of ORDER)r.push({act,date:y+'-'+x,why:'férié'});}
+    return r;})();`;
+function scriptDA(s) {
+  const n = s.replace(/const EXC=\[[^\]]*\];/, () => FERIES);
+  if (n === s) throw new Error('da40.js : liste EXC introuvable, jours fériés non posés');
+  return n;
+}
+
 function main() {
   const t0 = Date.now();
   if (!fs.existsSync(SRC)) { console.error('Introuvable : ' + SRC); process.exit(1); }
@@ -399,8 +413,11 @@ function main() {
     return v ? `href="${ea(v)}"` : t;
   });
 
+  // numéro de version du script de la DA d'après son contenu : les navigateurs reprennent le fichier dès qu'il change
+  const vjs = createHash('md5').update(scriptDA(fs.readFileSync(path.join(SRC, '_da', 'da40.js'), 'utf8'))).digest('hex').slice(0, 10);
+
   const ecritPage = (rel, h) => {
-    h = direct(h);
+    h = direct(h).replace(/da40\.js\?v=\w+/g, 'da40.js?v=' + vjs);
     const lang = /<html\b[^>]*\blang="en/.test(h.slice(0, 600)) ? 'en' : 'fr';
     h = chrome(h, rel ? '/' + rel : '/', lang);
     h = h.replace(AGE, AGE_APERCU);
@@ -445,6 +462,7 @@ function main() {
       if (TEXTE.includes(path.extname(ent.name))) {
         let s = transforme(fs.readFileSync(a, 'utf8'), rel);
         if (rel === '_da/da40.css') s += CSS_TRIAINA;
+        if (rel === '_da/da40.js') s = scriptDA(s);
         fs.writeFileSync(b, s);
       } else {
         copie(a, b);
